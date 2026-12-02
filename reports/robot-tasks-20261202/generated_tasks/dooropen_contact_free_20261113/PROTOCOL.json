@@ -1,0 +1,14 @@
+{
+  "version": "dooropen_v59_no_current_contact_v1",
+  "selected_by_user": "没有意义啊 取消接触要求",
+  "default_for_future_dooropen_evaluation": true,
+  "success": "door_angle >= original_threshold AND unlock_seen AND (unlock_now OR latch_released_once) AND NOT forbidden_contact_now",
+  "removed_operand": "push_gripper_contact_now",
+  "return_to_rest_required": false,
+  "require_previous_contact_success": false,
+  "preserved": ["original door threshold (60deg)", "unlock/latch conditions", "forbidden-contact exclusion", "physics", "controller", "observations", "weights", "reward function source"],
+  "all_methods_use_same_success_protocol": true,
+  "legacy_contact_metrics_retained": true,
+  "training_authorized_by_this_change": false,
+  "historical_journal_limitation": "Old journals did not record unlock_seen/unlock_now/latch_released_once. Door-angle-only counts are observable upper bounds, not exact revised success rates."
+}

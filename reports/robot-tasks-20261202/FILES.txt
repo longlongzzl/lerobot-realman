@@ -1,3 +1,4 @@
+CURRENT_DOOROPEN_SUCCESS_PROTOCOL.json
 CURRENT_DRAWER_GRASP.json
 CURRENT_PA_GRASP.json
 CURRENT_PA_TRAINING.json
@@ -76,6 +77,10 @@ diagnostics/dooropen_seed45_allocator_20261125/QUEUE_STATUS_20261126.json
 diagnostics/dooropen_seed45_allocator_20261125/STAGED_20261126.json
 diagnostics/dooropen_seed45_allocator_20261125/STUDENT_SCAN_20261126.json
 diagnostics/drawer_v68_release_criteria_20261130.json
+diagnostics/frozen_task_sources/closedoor_v16/RM75_close_door_rewrite.py
+diagnostics/frozen_task_sources/closedoor_v16/RM75_close_full_v16.py
+diagnostics/frozen_task_sources/closedoor_v16/RM75_reach_handle_v14.py
+diagnostics/frozen_task_sources/closedoor_v16/RM75_reach_handle_v15.py
 diagnostics/full_task_closure_20261109/parallel_review_20261110/target_grasp/identity2146/CPU_FIXTURE_ROWS.json
 diagnostics/full_task_closure_20261109/parallel_review_20261110/target_grasp/identity2146/REVIEW_RESULT.txt
 diagnostics/full_task_closure_20261109/parallel_review_20261110/target_grasp/identity2146/rgb_instance_tracker.py
@@ -2802,6 +2807,8 @@ generated_tasks/cup_nesting_20261130/paper_training/stage_pipeline_7001_7001.jso
 generated_tasks/cup_nesting_20261130/README.md
 generated_tasks/cup_nesting_20261130/smoke_x.json
 generated_tasks/cup_nesting_20261130/smoke_y.json
+generated_tasks/dooropen_contact_free_20261113/contact_free_success.py
+generated_tasks/dooropen_contact_free_20261113/PROTOCOL.json
 generated_tasks/remote_dock_v2/band_196608_axis_report_2222.json
 generated_tasks/remote_dock_v2/band_393216_axis_report_2222.json
 generated_tasks/remote_dock_v2/band_393216_load_read_2222.json
@@ -3050,6 +3057,8 @@ generated_tasks/remote_dock_v2/white_progress_stage_2222.json
 generated_tasks/remote_dock_v2/white_stage_video_2222.json
 generated_tasks/remote_dock_v2/white5_video_2222.json
 generated_tasks/remote_return_20261201/physics_preview.json
+microduck-runtime-comparison-20261109/compare-four-versions.py
+microduck-runtime-comparison-20261109/four-version-comparison.json
 outputs/任务交付_20261111/00_总索引.md
 outputs/任务交付_20261111/03_Drawer_抽屉.md
 outputs/Ball_双槽手柄_20261125/02_handle_dual_slots_PRINT_mm.stl
@@ -3592,3 +3601,20 @@ source_exports/pick_signed2_attribution_20261202/7009_mani_skill_vector_wrappers
 source_exports/pick_signed2_attribution_20261202/action_probe.py
 source_exports/pick_signed2_attribution_20261202/register_cross.py
 source_exports/pick_signed2_continue10m_20261202/register.py
+tasks/ball.md
+tasks/broom.md
+tasks/cup-nesting.md
+tasks/door-close.md
+tasks/door-open.md
+tasks/drawer.md
+tasks/hanger.md
+tasks/microduck.md
+tasks/operations.md
+tasks/pa.md
+tasks/pen.md
+tasks/pick.md
+tasks/pour.md
+tasks/remote-dock.md
+tasks/stack.md
+tasks/target.md
+tasks/tower.md

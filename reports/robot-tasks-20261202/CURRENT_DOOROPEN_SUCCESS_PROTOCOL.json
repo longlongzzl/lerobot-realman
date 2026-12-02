@@ -1,0 +1,44 @@
+{
+  "version": "dooropen_v59_no_current_contact_v1",
+  "selected_at": "2026-11-13T18:37:39.765623+08:00",
+  "user_instruction": "没有意义啊 取消接触要求",
+  "scope": "all future DoorOpen frozen-checkpoint evaluations, all methods and V59 reference",
+  "patch": "D:\\codex_project\\机器人\\generated_tasks\\dooropen_contact_free_20261113\\contact_free_success.py",
+  "patch_sha256": "11a41b9c72b8a68c450c331125ceef1bac44bbf069c673169b5f9d20f9ad318d",
+  "base_task_sha256": "082d9e7e4e0f9f434479c2cacc58ee1c9917115a7c230f9d60cd183fc951c3ff",
+  "cpu_logic_verified": true,
+  "cases": 160,
+  "native_re_evaluation_performed": true,
+  "training_steps": 0,
+  "optimizer_updates": 0,
+  "historical_scores_keep_legacy_version": true,
+  "return_to_rest_required": false,
+  "exact_new_score_from_old_journals_available": false,
+  "missing_historical_fields": [
+    "press_then_push_unlocked",
+    "valid_inside_unlock_now",
+    "door_latch_released_once"
+  ],
+  "required_fields_for_new_runs": [
+    "success",
+    "legacy_contact_success",
+    "door_angle",
+    "press_then_push_unlocked",
+    "valid_inside_unlock_now",
+    "door_latch_released_once",
+    "push_forbidden_contact_now",
+    "push_gripper_contact_now",
+    "return_complete"
+  ],
+  "latest_native_re_evaluation": {
+    "accepted_checkpoints": 13,
+    "episodes_per_checkpoint": 256,
+    "total_episodes": 3328,
+    "controls": 332800,
+    "report": "D:\\codex_project\\机器人\\outputs\\DoorOpen_统一判据重评_20261113\\统一判据验收.json",
+    "remote_root": "/data4/py/codex_dooropen_contact_free_eval_2222_20261113_r1",
+    "checkpoint_updates": 0,
+    "optimizer_updates": 0,
+    "same_trajectory_legacy_comparison": true
+  }
+}
