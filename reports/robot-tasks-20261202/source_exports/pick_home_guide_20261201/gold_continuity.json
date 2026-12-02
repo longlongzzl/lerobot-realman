@@ -1,0 +1,93 @@
+{
+  "checkpoint_sha256": "0536c20757dc0cc8fa38b0d3b97a0bbe224de9999c8ba26ae4102448dfc24b30",
+  "summary_sha256": "b1f6f9459c87ee88823362d343080658b061f0e7837af49cc129ba05bdee627e",
+  "scope": "archived 20 Hz simulator control frames",
+  "historical_summary": {
+    "episodes": 256,
+    "strict_at_end": 203
+  },
+  "traces_available": {
+    "episodes": 224,
+    "strict_at_end": 177,
+    "uninterrupted_valid_hold_from_first_lift_and_strict_end": 177,
+    "uninterrupted_bilateral_from_first_grasp_and_strict_end": 175
+  },
+  "missing_traces": [
+    {
+      "seed": 20261017,
+      "strict_at_end_from_summary": 26
+    }
+  ],
+  "seeds": [
+    {
+      "seed": 20261010,
+      "trace_sha256": "050f0cd142bc35b7b755a1bb01c5cead53d12a1d34260fa061e46a80ccaa48ad",
+      "counts": {
+        "episodes": 32,
+        "strict_at_end": 26,
+        "uninterrupted_valid_hold_from_first_lift_and_strict_end": 26,
+        "uninterrupted_bilateral_from_first_grasp_and_strict_end": 26
+      }
+    },
+    {
+      "seed": 20261011,
+      "trace_sha256": "14b778e4776a941c3c2d906cf57fbf44467d6f6966a67e6ddb74f74d0995e279",
+      "counts": {
+        "episodes": 32,
+        "strict_at_end": 27,
+        "uninterrupted_valid_hold_from_first_lift_and_strict_end": 27,
+        "uninterrupted_bilateral_from_first_grasp_and_strict_end": 26
+      }
+    },
+    {
+      "seed": 20261012,
+      "trace_sha256": "420fc8597b671bab9064fca7ffce9e0868975fdad88c9802e150f0e8fe7ae297",
+      "counts": {
+        "episodes": 32,
+        "strict_at_end": 24,
+        "uninterrupted_valid_hold_from_first_lift_and_strict_end": 24,
+        "uninterrupted_bilateral_from_first_grasp_and_strict_end": 24
+      }
+    },
+    {
+      "seed": 20261013,
+      "trace_sha256": "4b79bd0c2e37ed623b6c40009add9f255de3999d997649d44c27d5c4cec05516",
+      "counts": {
+        "episodes": 32,
+        "strict_at_end": 24,
+        "uninterrupted_valid_hold_from_first_lift_and_strict_end": 24,
+        "uninterrupted_bilateral_from_first_grasp_and_strict_end": 24
+      }
+    },
+    {
+      "seed": 20261014,
+      "trace_sha256": "ad3e0145b9ad3f67ac9fa146ba202d84ea1736f5a36eae28dfbbe3ad9a50ffba",
+      "counts": {
+        "episodes": 32,
+        "strict_at_end": 24,
+        "uninterrupted_valid_hold_from_first_lift_and_strict_end": 24,
+        "uninterrupted_bilateral_from_first_grasp_and_strict_end": 23
+      }
+    },
+    {
+      "seed": 20261015,
+      "trace_sha256": "b4c99c0561d2aa173ab22fcda573efe7a1a736e4e9dd31af4c3338f9e4c4b7c5",
+      "counts": {
+        "episodes": 32,
+        "strict_at_end": 24,
+        "uninterrupted_valid_hold_from_first_lift_and_strict_end": 24,
+        "uninterrupted_bilateral_from_first_grasp_and_strict_end": 24
+      }
+    },
+    {
+      "seed": 20261016,
+      "trace_sha256": "d4a9e0ae639a97238e31c67751b9fa5782bec3f1ec60bb9bdeedbafd8c3d6fc2",
+      "counts": {
+        "episodes": 32,
+        "strict_at_end": 28,
+        "uninterrupted_valid_hold_from_first_lift_and_strict_end": 28,
+        "uninterrupted_bilateral_from_first_grasp_and_strict_end": 28
+      }
+    }
+  ]
+}

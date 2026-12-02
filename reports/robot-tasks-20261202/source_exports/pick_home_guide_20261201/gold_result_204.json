@@ -1,0 +1,65 @@
+{
+  "episodes": 256,
+  "success_at_end": 204,
+  "success_once": 206,
+  "worst_scene": 25,
+  "deterministic": true,
+  "checkpoint_sha256": "0536c20757dc0cc8fa38b0d3b97a0bbe224de9999c8ba26ae4102448dfc24b30",
+  "checkpoint": "/data-training/zz/claude_robot_rl/out/pick_diag/positive/pick_good.pt",
+  "training_steps": null,
+  "positive_control": true,
+  "strict_load": true,
+  "scenes": [
+    {
+      "seed": 20001,
+      "episodes": 32,
+      "success_at_end": 25,
+      "success_once": 25
+    },
+    {
+      "seed": 20002,
+      "episodes": 32,
+      "success_at_end": 25,
+      "success_once": 26
+    },
+    {
+      "seed": 20003,
+      "episodes": 32,
+      "success_at_end": 25,
+      "success_once": 26
+    },
+    {
+      "seed": 20004,
+      "episodes": 32,
+      "success_at_end": 26,
+      "success_once": 26
+    },
+    {
+      "seed": 20005,
+      "episodes": 32,
+      "success_at_end": 25,
+      "success_once": 25
+    },
+    {
+      "seed": 20006,
+      "episodes": 32,
+      "success_at_end": 25,
+      "success_once": 25
+    },
+    {
+      "seed": 20007,
+      "episodes": 32,
+      "success_at_end": 25,
+      "success_once": 25
+    },
+    {
+      "seed": 20008,
+      "episodes": 32,
+      "success_at_end": 28,
+      "success_once": 28
+    }
+  ],
+  "seconds": 559.9876399040222,
+  "standard_passed": true,
+  "source_sha256": "074715f218b0c57179448bb50f19442ec40af6c587a40b0f70dfd6340de7b57f"
+}

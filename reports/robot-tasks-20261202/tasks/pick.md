@@ -26,3 +26,8 @@
 - [固定闭爪动作替换](../diagnostics/pick_signed2_attribution_20261202/fixed_closed_contact_audit.json)
 - [HOME 机制研究](../diagnostics/pick_home_joint_study_20261201/STUDY_SUMMARY.json)
 
+
+## 固定 HOME 复现与接管工具
+
+- 找回的历史 `pick_good.pt` 在固定 HOME 口径下，两次独立仿真严格末帧成功分别为 203/256 和 204/256。该口径使用固定 HOME，当前逐局 HOME 的独立成功率见前文。[203/256 回执](../source_exports/pick_home_guide_20261201/gold_summary_203.json) · [204/256 回执](../source_exports/pick_home_guide_20261201/gold_result_204.json)
+- 逐局 HOME 的接管对照中，54 个已夹稳抬起的回合全部在接管后 0.25–0.80 秒重新受到桌面支撑，其中 14 局仍通过旧的末帧判据。`catchup` 先让目标角追上实测姿态，再让七轴同步回程。目前完成离线动作回放，实物和仿真带载成功率均待验证。[接管控制](../source_exports/pick_home_guide_20261201/controller.py) · [回放证据](../source_exports/pick_home_guide_20261201/evidence.json) · [复现说明](../source_exports/pick_home_guide_20261201/README.txt)

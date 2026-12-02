@@ -19,3 +19,7 @@
 - [离线对照源码](../microduck-runtime-comparison-20261109/compare-four-versions.py)
 - [逐帧结果](../microduck-runtime-comparison-20261109/four-version-comparison.json)
 
+
+## 手柄桥接
+
+12 月 2 日复核时北通手柄在线，桥接最近收到输入约 11 ms 前，设备处于停控卸力。历史故障中的 IMU 状态曾含 `Infinity`，导致前端解析失败，修复后 XInput 连接状态可正常显示。已核验 X 键配置加载 kissqy 翻滚 9999，Start 保留原行走与起身策略。该次检查只验证连接与加载，实物动作仍以此前测试为准。
