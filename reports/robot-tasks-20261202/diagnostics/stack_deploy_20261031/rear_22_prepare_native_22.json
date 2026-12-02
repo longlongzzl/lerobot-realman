@@ -1,0 +1,22 @@
+{
+  "host": "22",
+  "started": "2026-11-30T16:05:22.117598+08:00",
+  "finished": "2026-11-30T16:05:27.404105+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "root": "/home/lpy/claude_exp/broom_rear_5to10_port_1130/broom_rear_stage_510_20261129_r1_from_1291_22",
+    "job": "broom_rear_stage_510_20261129_r1_from_1291_22",
+    "command": [
+      "/home/lpy/anaconda3/envs/maniskill3/bin/python",
+      "-B",
+      "-u",
+      "/home/lpy/claude_exp/broom_rear_5to10_port_1130/broom_rear_stage_510_20261129_r1_from_1291_22/trial_supervisor.py"
+    ],
+    "source_checkpoint": "4672d5221aa5dba83ca8e21bfa04a58a632d8862905114154c6fd50f4e13f73b",
+    "parent": 1291,
+    "end": 1974,
+    "remaining_steps": 5595136,
+    "cpu_dry": true
+  }
+}

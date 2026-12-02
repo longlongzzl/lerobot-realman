@@ -1,0 +1,13 @@
+{
+  "id": "broom_510_pair_reducer_install",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "pid": 2336345,
+    "result": "/data4/py/broom_size_profile_5to10_20261126/broom_terminal_5to10/PAIRED_EVAL.json"
+  },
+  "host": "2222",
+  "started": "2026-11-26T18:09:10.540662+08:00",
+  "finished": "2026-11-26T18:09:10.675601+08:00",
+  "persistent_connection": true
+}

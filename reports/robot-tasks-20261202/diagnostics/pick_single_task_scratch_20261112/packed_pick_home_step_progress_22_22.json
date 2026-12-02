@@ -1,0 +1,34 @@
+{
+  "host": "22",
+  "started": "2026-11-30T15:52:11.577534+08:00",
+  "finished": "2026-11-30T15:52:19.181305+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_episode_home_step_progress_22_20261130_r1",
+    "status": "queued",
+    "budget": 125829120,
+    "checks": {
+      "synthetic": {
+        "cancels_equal_reverse_motion": true,
+        "no_drop_or_regrasp_bonus": true,
+        "progresses_from_inside_previous_dead_zone": true,
+        "repeated_step_idempotent": true,
+        "independent_partial_reset": true,
+        "original_grasp_reward_and_hold_success": true
+      },
+      "replay": {
+        "controls": 10240,
+        "positive_toward": 2098,
+        "negative_away": 6088,
+        "recovered_old_zero": 2032,
+        "positive_without_continuous_grasp": 0,
+        "mean_positive_raw": 0.005861004814505577,
+        "mean_positive_normalized": 0.0009768340969458222,
+        "q95_absolute_raw": 0.05673397704958916,
+        "max_absolute_raw": 0.13410043716430664,
+        "median_grasp_raw": 3.1586484909057617
+      }
+    }
+  }
+}

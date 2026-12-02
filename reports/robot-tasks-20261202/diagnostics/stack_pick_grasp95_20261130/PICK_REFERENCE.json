@@ -1,0 +1,8 @@
+{
+  "task.py": "b7478e10efb11b04dfa4f40da4eaf658988ee82c233e2c914c3fe1c9887a9f44",
+  "reflong_grasp_reward.py": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f",
+  "train.py": "56b2daaec6443de3b4839d67ff5620137ddf8d21e4ac83a5d30d36a591273adf",
+  "EXPERIMENT.json": "c6c0af6f5888edba4f6e90b70ae12380d64ae78c2967102500d1cc41979cfa7f",
+  "env_config.json": "8d3618690bb7afea469685ffa24a0fb03c62e1953a798240114a1fd6d175f154",
+  "protocol.json": "c31201afa1bf03b79ca557adb574d3ffd1748444d3425efc1060d298fa4d5495"
+}

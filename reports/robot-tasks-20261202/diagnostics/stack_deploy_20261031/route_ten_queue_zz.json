@@ -1,0 +1,120 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T23:02:25.493473+08:00",
+  "finished": "2026-12-01T23:02:33.831073+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "serial": false,
+    "gate": true,
+    "marker": "drawer_h3c_rounded_verify_20261201_r3",
+    "status": "running",
+    "age_s": 119,
+    "health": [],
+    "queued": [
+      "ours_a_stack_s_s1",
+      "ours_a_stack_s_s2",
+      "ours_a_stack_s_s3",
+      "broom_route_ten_safe_path_1476_r1",
+      "broom_route_ten_straight_path_1476_r1"
+    ],
+    "ours": {
+      "broom_route_ten_safe_path_1476_r1": {
+        "status": "queued",
+        "gpu": null,
+        "ready": [
+          [
+            0,
+            "19025",
+            false,
+            "{'reason': 'shared needs budget+8GiB', 'free': 19025, 'budget': 17803}"
+          ],
+          [
+            1,
+            "69791",
+            true,
+            "{'total': 81920, 'free': 69791, 'current_used': 12129, 'new_budget': 17803, 'peak_sum': 11250, 'existing': [{'lease': '/"
+          ],
+          [
+            2,
+            "52793",
+            true,
+            "{'total': 81920, 'free': 52793, 'current_used': 29127, 'new_budget': 17803, 'peak_sum': 28296, 'existing': [{'lease': '/"
+          ],
+          [
+            3,
+            "51546",
+            true,
+            "{'total': 81920, 'free': 51546, 'current_used': 30374, 'new_budget': 17803, 'peak_sum': 29978, 'existing': [], 'untracke"
+          ],
+          [
+            4,
+            "68878",
+            true,
+            "{'total': 81920, 'free': 68878, 'current_used': 13042, 'new_budget': 17803, 'peak_sum': 29908.0, 'existing': [{'lease': "
+          ],
+          [
+            5,
+            "15380",
+            false,
+            "{'reason': 'shared needs budget+8GiB', 'free': 15380, 'budget': 17803}"
+          ],
+          [
+            6,
+            "66976",
+            true,
+            "{'total': 81920, 'free': 66976, 'current_used': 14944, 'new_budget': 17803, 'peak_sum': 14136, 'existing': [], 'untracke"
+          ]
+        ]
+      },
+      "broom_route_ten_straight_path_1476_r1": {
+        "status": "queued",
+        "gpu": null,
+        "ready": [
+          [
+            0,
+            "19025",
+            false,
+            "{'reason': 'shared needs budget+8GiB', 'free': 19025, 'budget': 17803}"
+          ],
+          [
+            1,
+            "69791",
+            true,
+            "{'total': 81920, 'free': 69791, 'current_used': 12129, 'new_budget': 17803, 'peak_sum': 11250, 'existing': [{'lease': '/"
+          ],
+          [
+            2,
+            "52793",
+            true,
+            "{'total': 81920, 'free': 52793, 'current_used': 29127, 'new_budget': 17803, 'peak_sum': 28296, 'existing': [{'lease': '/"
+          ],
+          [
+            3,
+            "51160",
+            true,
+            "{'total': 81920, 'free': 51160, 'current_used': 30760, 'new_budget': 17803, 'peak_sum': 29942, 'existing': [], 'untracke"
+          ],
+          [
+            4,
+            "68878",
+            true,
+            "{'total': 81920, 'free': 68878, 'current_used': 13042, 'new_budget': 17803, 'peak_sum': 29908.0, 'existing': [{'lease': "
+          ],
+          [
+            5,
+            "15380",
+            false,
+            "{'reason': 'shared needs budget+8GiB', 'free': 15380, 'budget': 17803}"
+          ],
+          [
+            6,
+            "66976",
+            true,
+            "{'total': 81920, 'free': 66976, 'current_used': 14944, 'new_budget': 17803, 'peak_sum': 14136, 'existing': [], 'untracke"
+          ]
+        ]
+      }
+    }
+  }
+}

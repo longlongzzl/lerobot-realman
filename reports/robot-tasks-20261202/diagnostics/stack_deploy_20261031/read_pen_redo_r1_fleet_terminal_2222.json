@@ -1,0 +1,28 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T16:33:07.080104+08:00",
+  "finished": "2026-12-01T16:33:07.960867+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "artifacts/FAILURE.json": [
+      "{",
+      "  \"error\": \"RuntimeError('Native mechanics guard: preserve completed checkpoint and all attempted costs; goal not verified')\",",
+      "  \"traceback\": \"Traceback (most recent call last):\\n  File \\\"/data4/py/pen_redo_grasp_20261201_r1/train.py\\\", line 124, in <module>\\n    try:main()\\n  File \\\"/data4/py/pen_redo_grasp_20261201_r1/train.py\\\", line 120, in main\\n    os.chdir(W);paper.train(p)\\n  File \\\"/data4/py/pen_redo_grasp_20261201_r1/paper_bound.py\\\", line 2784, in train\\n    next_obs, reward, terminations, truncations, infos = envs.step(action)\\n  File \\\"/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/vector/wrappers/gymnasium.py\\\", line 181, in step\\n    obs, rew, terminations, truncations, infos = self._env.step(actions)\\n  File \\\"/data4/py/baseline_validation_22/venv/lib/python3.9/site-packages/gymnasium/co",
+      "  \"at\": 1796113688.41788",
+      "}"
+    ],
+    "train.log": [
+      "  File \"/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/vector/wrappers/gymnasium.py\", line 181, in step",
+      "    obs, rew, terminations, truncations, infos = self._env.step(actions)",
+      "  File \"/data4/py/baseline_validation_22/venv/lib/python3.9/site-packages/gymnasium/core.py\", line 522, in step",
+      "    observation, reward, terminated, truncated, info = self.env.step(action)",
+      "  File \"/data4/py/pen_redo_grasp_20261201_r1/train.py\", line 89, in observed_native_step",
+      "    __import__('native_mechanics').observe(env.unwrapped,monitor)",
+      "  File \"/data4/py/pen_redo_grasp_20261201_r1/native_mechanics.py\", line 22, in observe",
+      "    raise RuntimeError('Native mechanics guard: preserve completed checkpoint and all attempted costs; goal not verified')",
+      "RuntimeError: Native mechanics guard: preserve completed checkpoint and all attempted costs; goal not verified"
+    ],
+    "worker_alive": false
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "host": "22",
+  "started": "2026-12-01T14:31:36.219620+08:00",
+  "finished": "2026-12-01T14:31:38.092705+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "files": [
+      "evaluations_trace_10.json",
+      "evaluations_trace_6.json",
+      "evaluations_trace_2.json",
+      "evaluations_trace_5.json",
+      "evaluations_trace_8.json",
+      "evaluations_trace_11.json",
+      "evaluations_trace_12.json",
+      "job.json",
+      "evaluations_trace_7.json",
+      "evaluations_trace_1.json",
+      "evaluations_trace_3.json",
+      "evaluations_trace_13.json",
+      "evaluations_trace_9.json",
+      "run.log",
+      "evaluations_trace_4.json"
+    ],
+    "run.log": [
+      [
+        "Epoch: 1, global_step=0",
+        "eval_success_once_mean=0.96875"
+      ],
+      [
+        "Epoch: 1, global_step=0",
+        "eval_success_at_end_mean=0.96875"
+      ],
+      [
+        "Epoch: 1, global_step=0",
+        "model saved to runs/EHomeLong320_dense_long_20261014_1/ckpt_1_success0.969.pt"
+      ],
+      [
+        "Epoch: 26, global_step=1024000",
+        "eval_success_once_mean=1.0"
+      ],
+      [
+        "Epoch: 26, global_step=1024000",
+        "eval_success_at_end_mean=1.0"
+      ],
+      [
+        "Epoch: 26, global_step=1024000",
+        "model saved to runs/EHomeLong320_dense_long_20261014_1/ckpt_26_success1.000.pt"
+      ],
+      [
+        "Epoch: 51, global_step=2048000",
+        "eval_success_once_mean=1.0"
+      ],
+      [
+        "Epoch: 51, global_step=2048000",
+        "eval_success_at_end_mean=1.0"
+      ],
+      [
+        "Epoch: 51, global_step=2048000",
+        "model saved to runs/EHomeLong320_dense_long_20261014_1/ckpt_51_success1.000.pt"
+      ],
+      [
+        "Epoch: 76, global_step=3072000",
+        "eval_success_once_mean=1.0"
+      ],
+      [
+        "Epoch: 76, global_step=3072000",
+        "eval_success_at_end_mean=1.0"
+      ],
+      [
+        "Epoch: 76, global_step=3072000",
+        "model saved to runs/EHomeLong320_dense_long_20261014_1/ckpt_76_success1.000.pt"
+      ],
+      [
+        "Epoch: 101, global_step=4096000",
+        "eval_success_once_mean=0.96875"
+      ],
+      [
+        "Epoch: 101, global_step=4096000",
+        "eval_success_at_end_mean=0.96875"
+      ],
+      [
+        "Epoch: 101, global_step=4096000",
+        "model saved to runs/EHomeLong320_dense_long_20261014_1/ckpt_101_success0.969.pt"
+      ],
+      [
+        "Epoch: 126, global_step=5120000",
+        "eval_success_once_mean=0.96875"
+      ],
+      [
+        "Epoch: 126, global_step=5120000",
+        "eval_success_at_end_mean=0.96875"
+      ],
+      [
+        "Epoch: 126, global_step=5120000",
+        "model saved to runs/EHomeLong320_dense_long_20261014_1/ckpt_126_success0.969.pt"
+      ],
+      [
+        "Epoch: 151, global_step=6144000",
+        "eval_success_once_mean=0.96875"
+      ],
+      [
+        "Epoch: 151, global_step=6144000",
+        "eval_success_at_end_mean=0.96875"
+      ],
+      [
+        "Epoch: 151, global_step=6144000",
+        "model saved to runs/EHomeLong320_dense_long_20261014_1/ckpt_151_success0.969.pt"
+      ],
+      [
+        "Epoch: 176, global_step=7168000",
+        "eval_success_once_mean=0.9375"
+      ],
+      [
+        "Epoch: 176, global_step=7168000",
+        "eval_success_at_end_mean=0.9375"
+      ],
+      [
+        "Epoch: 176, global_step=7168000",
+        "model saved to runs/EHomeLong320_dense_long_20261014_1/ckpt_176_success0.938.pt"
+      ],
+      [
+        "Epoch: 201, global_step=8192000",
+        "eval_success_once_mean=1.0"
+      ],
+      [
+        "Epoch: 201, global_step=8192000",
+        "eval_success_at_end_mean=1.0"
+      ],
+      [
+        "Epoch: 201, global_step=8192000",
+        "model saved to runs/EHomeLong320_dense_long_20261014_1/ckpt_201_success1.000.pt"
+      ],
+      [
+        "Epoch: 226, global_step=9216000",
+        "eval_success_once_mean=0.96875"
+      ],
+      [
+        "Epoch: 226, global_step=9216000",
+        "eval_success_at_end_mean=0.96875"
+      ],
+      [
+        "Epoch: 226, global_step=9216000",
+        "model saved to runs/EHomeLong320_dense_long_20261014_1/ckpt_226_success0.969.pt"
+      ],
+      [
+        "Epoch: 251, global_step=10240000",
+        "eval_success_once_mean=0.96875"
+      ],
+      [
+        "Epoch: 251, global_step=10240000",
+        "eval_success_at_end_mean=0.96875"
+      ],
+      [
+        "Epoch: 251, global_step=10240000",
+        "model saved to runs/EHomeLong320_dense_long_20261014_1/ckpt_251_success0.969.pt"
+      ],
+      [
+        "Epoch: 276, global_step=11264000",
+        "eval_success_once_mean=0.96875"
+      ],
+      [
+        "Epoch: 276, global_step=11264000",
+        "eval_success_at_end_mean=0.96875"
+      ],
+      [
+        "Epoch: 276, global_step=11264000",
+        "model saved to runs/EHomeLong320_dense_long_20261014_1/ckpt_276_success0.969.pt"
+      ],
+      [
+        "Epoch: 301, global_step=12288000",
+        "eval_success_once_mean=1.0"
+      ],
+      [
+        "Epoch: 301, global_step=12288000",
+        "eval_success_at_end_mean=1.0"
+      ]
+    ],
+    "task_fields": [
+      [
+        13,
+        "self.reward_terms = components(info, VARIANT)"
+      ],
+      [
+        18,
+        "# Diagnostics only: do NOT replace strict held/low-speed ten-step success."
+      ],
+      [
+        20,
+        "(info['diag_height'] >= .001) & (info['home_error'] < .2))"
+      ]
+    ],
+    "long_trace_groups": {
+      "evaluations_trace_10.json": 320,
+      "evaluations_trace_6.json": 320,
+      "evaluations_trace_2.json": 320,
+      "evaluations_trace_5.json": 320,
+      "evaluations_trace_8.json": 320,
+      "evaluations_trace_11.json": 320,
+      "evaluations_trace_12.json": 320,
+      "evaluations_trace_7.json": 320,
+      "evaluations_trace_1.json": 320,
+      "evaluations_trace_3.json": 320,
+      "evaluations_trace_13.json": 320,
+      "evaluations_trace_9.json": 320,
+      "evaluations_trace_4.json": 320
+    }
+  }
+}

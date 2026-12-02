@@ -1,0 +1,283 @@
+{
+  "historical": {
+    "flags": [
+      "--ppo.reconfiguration-freq=10",
+      "--ppo.eval-reconfiguration-freq=1",
+      "--env-kwargs-json-path=/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/env_config.json",
+      "--ppo.exp-name=ESigned320_long_20261012"
+    ],
+    "config_sha256": "7f940f02bea5dd062211ce7b45a0203b91c8124c9cbcb725a9a9c0141d3cd7ea",
+    "config": {
+      "base_camera_settings": {
+        "pos": [
+          0.7035496563941342,
+          -0.3293347125034253,
+          0.483487136398154
+        ],
+        "target": [
+          -0.62,
+          0.415,
+          -0.205
+        ],
+        "fov": 0.7557
+      },
+      "background_images_dir": "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/data/wood_texture_650",
+      "greenscreen_overlay_path": "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/data/greenscreen.png",
+      "table_texture_dir": "",
+      "spawn_box_pos": [
+        0.25,
+        0.05
+      ],
+      "spawn_box_half_size": 0.1,
+      "domain_randomization_config": {
+        "robot_color": null,
+        "use_background_randomlization": true,
+        "cube_a_friction_range": [
+          0.3,
+          0.9
+        ],
+        "joint_observation_noise": false
+      },
+      "max_episode_steps": 320,
+      "arm_action_scale": 1,
+      "gripper_action_delay_max_steps": 0
+    }
+  },
+  "current": {
+    "ours_pick_episode_home_step_progress_7009_20261130_r1": {
+      "status": "running",
+      "dir": "/myhome/lpy/claude_exp_queue_20261027/pick_episode_home_step_progress_7009_20261130_r1",
+      "flags": [
+        "--ppo.reconfiguration-freq=10",
+        "--ppo.eval-reconfiguration-freq=1",
+        "--env-kwargs-json-path=/myhome/lpy/claude_exp_queue_20261027/pick_episode_home_step_progress_7009_20261130_r1/env_config.json",
+        "--ppo.num-steps=320",
+        "--ppo.exp-name=ours_pick_episode_home_step_progress_7009_20261130_r1"
+      ],
+      "config": {
+        "base_camera_settings": {
+          "pos": [
+            0.7035496563941342,
+            -0.3293347125034253,
+            0.483487136398154
+          ],
+          "target": [
+            -0.62,
+            0.415,
+            -0.205
+          ],
+          "fov": 0.7557
+        },
+        "background_images_dir": "/myhome/lpy/claude_exp_queue_20261027/pick_repair_v3_20261113_s1/compat/assets/reference7009/lerobot-sim2real/wood_texture_650",
+        "greenscreen_overlay_path": "/myhome/lpy/claude_exp_queue_20261027/pick_repair_v3_20261113_s1/compat/assets/greenscreen.png",
+        "table_texture_dir": "",
+        "spawn_box_pos": [
+          0.25,
+          0.05
+        ],
+        "spawn_box_half_size": 0.1,
+        "domain_randomization_config": {
+          "robot_color": null,
+          "use_background_randomlization": true,
+          "cube_a_friction_range": [
+            0.3,
+            0.9
+          ],
+          "joint_observation_noise": false
+        },
+        "max_episode_steps": 320,
+        "arm_action_scale": 1,
+        "gripper_action_delay_max_steps": 0
+      },
+      "config_sha256": "a90410191b64149397b19d4adc6cf3fb9e4c501d6d2df35386d18a842d38f1fe",
+      "init": {
+        "checkpoint": null
+      },
+      "source": {
+        "task.py": {
+          "sha256": "ec7186c8654396575d5149d8f24ae6ff65218f3f7177252d68917218455b849a",
+          "lines": [
+            "32 class PickCubeFleet8(RM75GraspOnlyEnv):"
+          ]
+        },
+        "parent_v35.py": {
+          "sha256": "1b8c5ad1cb2ca2e79d433089a2a2f17766e597fa9ebbf52c9115ac9c101586f2",
+          "lines": [
+            "96     use_background_randomlization: bool = True",
+            "101     camera_target_noise: float = 1e-3",
+            "102     camera_view_rot_noise: float = 5e-3",
+            "103     camera_fov_noise: float = np.deg2rad(2)",
+            "110     cube_color_jitter: float = 0.08",
+            "134 class RM75StackCubeEnv(BaseDigitalTwinEnv):",
+            "150         domain_randomization: bool = True,",
+            "165         table_texture_dir: str = \"\",",
+            "183         self.use_table_texture_randomization = bool(table_texture_dir)",
+            "184         self.table_texture_dir = table_texture_dir if table_texture_dir else \"\"",
+            "224         self.use_background_randomlization = (",
+            "225             self.domain_randomization_config.use_background_randomlization",
+            "291                     -self.domain_randomization_config.camera_fov_noise,",
+            "292                     self.domain_randomization_config.camera_fov_noise,",
+            "474     def sample_camera_poses(self, n: int, settings: Optional[Dict[str, Any]] = None):",
+            "924     def _before_control_step(self):",
+            "925         super()._before_control_step()",
+            "927             self.camera_mount.set_pose(self.sample_camera_poses(n=self.num_envs))",
+            "1357             camera_pose_all = self.camera_mount.pose.raw_pose.clone().to(self.device)",
+            "1358             camera_pose_all[env_idx] = self.sample_camera_poses(n=batch).raw_pose",
+            "1361                     p=camera_pose_all[:, :3],",
+            "1362                     q=camera_pose_all[:, 3:7],"
+          ]
+        },
+        "grasp_only.py": {
+          "sha256": "375a3d9f8d327017b646279aaa476a7f25cfc8e7b13c5f2e5fc99786628f0e61",
+          "lines": [
+            "12 class RM75GraspOnlyEnv(BaseStackCubeEnv):",
+            "30     def _before_control_step(self):",
+            "31         return super(BaseStackCubeEnv, self)._before_control_step()"
+          ]
+        },
+        "train.py": {
+          "sha256": "1d784b81ae199b435b2a68f042f3ac5a45148c3162e569fed3184d9aa04dd5f1",
+          "lines": []
+        },
+        "runtime/lerobot_sim2real/rl/ppo_rgb.py": {
+          "sha256": "1b69574f4733190a4c577cebe7157632d67393b40adfdfbc5f6e04ae8a72ccb9",
+          "lines": [
+            "229     env_kwargs: dict = field(default_factory=dict)",
+            "2093     env_kwargs = dict(",
+            "2097         env_kwargs[\"control_mode\"] = args.control_mode",
+            "2098     env_kwargs.update(args.env_kwargs)",
+            "2105         env_kwargs[\"reset_state_path_anywhere\"] = args.reset_state_path_anywhere",
+            "2106         env_kwargs[\"reset_state_path_near_grasp\"] = args.reset_state_path_near_grasp",
+            "2107         env_kwargs[\"reset_state_path_grasped\"] = args.reset_state_path_grasped",
+            "2108         env_kwargs[\"reset_state_path_near_goal\"] = args.reset_state_path_near_goal",
+            "2109         env_kwargs[\"reset_state_ratio\"] = args.reset_state_ratio",
+            "2110         env_kwargs[\"reset_state_seed\"] = args.reset_state_seed",
+            "2112     eval_envs = gym.make(args.env_id, num_envs=args.num_eval_envs, reconfiguration_freq=args.eval_reconfiguration_freq, **env_kwargs)",
+            "2113     envs = gym.make(args.env_id, num_envs=args.num_envs if not args.evaluate else 1, reconfiguration_freq=args.reconfiguration_freq, **env_kwargs)",
+            "2142             config[\"env_cfg\"] = dict(**env_kwargs, num_envs=args.num_envs, env_id=args.env_id, reward_mode=\"normalized_dense\", env_horizon=max_episode_steps, partial_reset=args.partial_reset)",
+            "2143             config[\"eval_env_cfg\"] = dict(**env_kwargs, num_envs=args.num_eval_envs, env_id=args.env_id, reward_mode=\"normalized_dense\", env_horizon=max_episode_steps, partial_reset=args.partial_reset)"
+          ]
+        }
+      }
+    },
+    "ours_pick_home_after_grasp_finetune_7009_20261201_r1": {
+      "status": "completed",
+      "dir": "/myhome/lpy/claude_exp_queue_20261027/pick_home_after_grasp_finetune_7009_20261201_r1",
+      "flags": [
+        "--ppo.reconfiguration-freq=10",
+        "--ppo.eval-reconfiguration-freq=1",
+        "--env-kwargs-json-path=/myhome/lpy/claude_exp_queue_20261027/pick_home_after_grasp_finetune_7009_20261201_r1/env_config.json",
+        "--ppo.num-steps=320",
+        "--ppo.exp-name=ours_pick_home_after_grasp_finetune_7009_20261201_r1",
+        "--ppo.checkpoint=/myhome/lpy/claude_exp_queue_20261027/pick_home_after_grasp_finetune_7009_20261201_r1/parent_model.pt"
+      ],
+      "config": {
+        "base_camera_settings": {
+          "pos": [
+            0.7035496563941342,
+            -0.3293347125034253,
+            0.483487136398154
+          ],
+          "target": [
+            -0.62,
+            0.415,
+            -0.205
+          ],
+          "fov": 0.7557
+        },
+        "background_images_dir": "/myhome/lpy/claude_exp_queue_20261027/pick_repair_v3_20261113_s1/compat/assets/reference7009/lerobot-sim2real/wood_texture_650",
+        "greenscreen_overlay_path": "/myhome/lpy/claude_exp_queue_20261027/pick_repair_v3_20261113_s1/compat/assets/greenscreen.png",
+        "table_texture_dir": "",
+        "spawn_box_pos": [
+          0.25,
+          0.05
+        ],
+        "spawn_box_half_size": 0.1,
+        "domain_randomization_config": {
+          "robot_color": null,
+          "use_background_randomlization": true,
+          "cube_a_friction_range": [
+            0.3,
+            0.9
+          ],
+          "joint_observation_noise": false
+        },
+        "max_episode_steps": 320,
+        "arm_action_scale": 1,
+        "gripper_action_delay_max_steps": 0
+      },
+      "config_sha256": "a90410191b64149397b19d4adc6cf3fb9e4c501d6d2df35386d18a842d38f1fe",
+      "init": {
+        "checkpoint": "/myhome/lpy/claude_exp_queue_20261027/pick_home_after_grasp_finetune_7009_20261201_r1/parent_model.pt",
+        "checkpoint_sha256": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+        "new_training_steps": 2048000
+      },
+      "source": {
+        "task.py": {
+          "sha256": "7fa8583cf23279ddecaceb4077caaddc9ca72585c2fbda1e86cac4562ea46457",
+          "lines": [
+            "32 class PickCubeFleet8(RM75GraspOnlyEnv):"
+          ]
+        },
+        "parent_v35.py": {
+          "sha256": "1b8c5ad1cb2ca2e79d433089a2a2f17766e597fa9ebbf52c9115ac9c101586f2",
+          "lines": [
+            "96     use_background_randomlization: bool = True",
+            "101     camera_target_noise: float = 1e-3",
+            "102     camera_view_rot_noise: float = 5e-3",
+            "103     camera_fov_noise: float = np.deg2rad(2)",
+            "110     cube_color_jitter: float = 0.08",
+            "134 class RM75StackCubeEnv(BaseDigitalTwinEnv):",
+            "150         domain_randomization: bool = True,",
+            "165         table_texture_dir: str = \"\",",
+            "183         self.use_table_texture_randomization = bool(table_texture_dir)",
+            "184         self.table_texture_dir = table_texture_dir if table_texture_dir else \"\"",
+            "224         self.use_background_randomlization = (",
+            "225             self.domain_randomization_config.use_background_randomlization",
+            "291                     -self.domain_randomization_config.camera_fov_noise,",
+            "292                     self.domain_randomization_config.camera_fov_noise,",
+            "474     def sample_camera_poses(self, n: int, settings: Optional[Dict[str, Any]] = None):",
+            "924     def _before_control_step(self):",
+            "925         super()._before_control_step()",
+            "927             self.camera_mount.set_pose(self.sample_camera_poses(n=self.num_envs))",
+            "1357             camera_pose_all = self.camera_mount.pose.raw_pose.clone().to(self.device)",
+            "1358             camera_pose_all[env_idx] = self.sample_camera_poses(n=batch).raw_pose",
+            "1361                     p=camera_pose_all[:, :3],",
+            "1362                     q=camera_pose_all[:, 3:7],"
+          ]
+        },
+        "grasp_only.py": {
+          "sha256": "375a3d9f8d327017b646279aaa476a7f25cfc8e7b13c5f2e5fc99786628f0e61",
+          "lines": [
+            "12 class RM75GraspOnlyEnv(BaseStackCubeEnv):",
+            "30     def _before_control_step(self):",
+            "31         return super(BaseStackCubeEnv, self)._before_control_step()"
+          ]
+        },
+        "train.py": {
+          "sha256": "96333c6399b1de4f7b04f7f02d8c9b225b015a7831a0994f693ddc0f41de9dbc",
+          "lines": []
+        },
+        "runtime/lerobot_sim2real/rl/ppo_rgb.py": {
+          "sha256": "24c809bd5780b98c66669964f7ee91f87f0cba26e6c2285724c5c57c20218caf",
+          "lines": [
+            "229     env_kwargs: dict = field(default_factory=dict)",
+            "2093     env_kwargs = dict(",
+            "2097         env_kwargs[\"control_mode\"] = args.control_mode",
+            "2098     env_kwargs.update(args.env_kwargs)",
+            "2105         env_kwargs[\"reset_state_path_anywhere\"] = args.reset_state_path_anywhere",
+            "2106         env_kwargs[\"reset_state_path_near_grasp\"] = args.reset_state_path_near_grasp",
+            "2107         env_kwargs[\"reset_state_path_grasped\"] = args.reset_state_path_grasped",
+            "2108         env_kwargs[\"reset_state_path_near_goal\"] = args.reset_state_path_near_goal",
+            "2109         env_kwargs[\"reset_state_ratio\"] = args.reset_state_ratio",
+            "2110         env_kwargs[\"reset_state_seed\"] = args.reset_state_seed",
+            "2112     eval_envs = gym.make(args.env_id, num_envs=args.num_eval_envs, reconfiguration_freq=args.eval_reconfiguration_freq, **env_kwargs)",
+            "2113     envs = gym.make(args.env_id, num_envs=args.num_envs if not args.evaluate else 1, reconfiguration_freq=args.reconfiguration_freq, **env_kwargs)",
+            "2142             config[\"env_cfg\"] = dict(**env_kwargs, num_envs=args.num_envs, env_id=args.env_id, reward_mode=\"normalized_dense\", env_horizon=max_episode_steps, partial_reset=args.partial_reset)",
+            "2143             config[\"eval_env_cfg\"] = dict(**env_kwargs, num_envs=args.num_eval_envs, env_id=args.env_id, reward_mode=\"normalized_dense\", env_horizon=max_episode_steps, partial_reset=args.partial_reset)"
+          ]
+        }
+      }
+    }
+  }
+}

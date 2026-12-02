@@ -1,0 +1,17 @@
+{
+  "model": "v3",
+  "checkpoint_sha256": "a63893c880ccc0c81e0e24b8f40e669a3c6a969d75ceac806472bc53ac2b9261",
+  "seed": 761102,
+  "count": 32,
+  "horizon": 120,
+  "control_hz": 20,
+  "grasp": 30,
+  "pulled": 24,
+  "end_pulled": 22,
+  "video_lanes": {
+    "first": 0,
+    "opened": 0,
+    "missed": 1
+  },
+  "archive_sha256": "af5fad4d867d1b827c69cc6e551cfb3449e35ae174917d48d60e6c1f3663b14f"
+}

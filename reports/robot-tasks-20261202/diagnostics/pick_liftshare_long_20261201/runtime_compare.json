@@ -1,0 +1,104 @@
+{
+  "pick_episode_home_step_progress_7009_20261130_r1": {
+    "hashes": {
+      "env_config.json": "a90410191b64149397b19d4adc6cf3fb9e4c501d6d2df35386d18a842d38f1fe",
+      "benchmark_trace.py": "2d3c3e1ff132ba3c516a3e5bad07996849ed2713c7c7646709d7909f28f4f472",
+      "grasp_only.py": "375a3d9f8d327017b646279aaa476a7f25cfc8e7b13c5f2e5fc99786628f0e61",
+      "parent_v35.py": "1b8c5ad1cb2ca2e79d433089a2a2f17766e597fa9ebbf52c9115ac9c101586f2",
+      "train.py": "1d784b81ae199b435b2a68f042f3ac5a45148c3162e569fed3184d9aa04dd5f1",
+      "runtime/lerobot_sim2real/rl/ppo_rgb.py": "1b69574f4733190a4c577cebe7157632d67393b40adfdfbc5f6e04ae8a72ccb9"
+    },
+    "trace": [
+      "\"\"\"Frozen benchmark readback for stable grasp, lift, hold, and empty-closure recovery.\"\"\"",
+      "",
+      "import json",
+      "",
+      "import numpy as np",
+      "import torch",
+      "",
+      "SCENE_SEEDS = tuple(range(941201, 941217))",
+      "CONTROLS = 320",
+      "",
+      "",
+      "class BenchmarkTrace:",
+      "    def __init__(self, env, output):",
+      "        self.env = env"
+    ],
+    "metrics": [
+      "INITIALIZATION.json"
+    ],
+    "latest": [
+      "Epoch: 2112, global_step=86466560",
+      "SPS: 995",
+      "Epoch: 2113, global_step=86507520"
+    ]
+  },
+  "pick_home_liftshare_7009_20261201_r1": {
+    "hashes": {
+      "env_config.json": "a90410191b64149397b19d4adc6cf3fb9e4c501d6d2df35386d18a842d38f1fe",
+      "benchmark_trace.py": "2d3c3e1ff132ba3c516a3e5bad07996849ed2713c7c7646709d7909f28f4f472",
+      "grasp_only.py": "375a3d9f8d327017b646279aaa476a7f25cfc8e7b13c5f2e5fc99786628f0e61",
+      "parent_v35.py": "1b8c5ad1cb2ca2e79d433089a2a2f17766e597fa9ebbf52c9115ac9c101586f2",
+      "train.py": "62f73044fac5a82b110580afd36e91199e0a4db5258d5292e498080be043848d",
+      "runtime/lerobot_sim2real/rl/ppo_rgb.py": "24c809bd5780b98c66669964f7ee91f87f0cba26e6c2285724c5c57c20218caf"
+    },
+    "trace": [
+      "\"\"\"Frozen benchmark readback for stable grasp, lift, hold, and empty-closure recovery.\"\"\"",
+      "",
+      "import json",
+      "",
+      "import numpy as np",
+      "import torch",
+      "",
+      "SCENE_SEEDS = tuple(range(941201, 941217))",
+      "CONTROLS = 320",
+      "",
+      "",
+      "class BenchmarkTrace:",
+      "    def __init__(self, env, output):",
+      "        self.env = env"
+    ],
+    "metrics": [
+      "FINETUNE_INITIALIZATION.json"
+    ],
+    "latest": [
+      "Epoch: 43, global_step=1720320",
+      "SPS: 771",
+      "Epoch: 44, global_step=1761280"
+    ]
+  },
+  "pick_reflong_full_hold_20261125_r1": {
+    "hashes": {
+      "env_config.json": "8d3618690bb7afea469685ffa24a0fb03c62e1953a798240114a1fd6d175f154",
+      "benchmark_trace.py": "2d3c3e1ff132ba3c516a3e5bad07996849ed2713c7c7646709d7909f28f4f472",
+      "grasp_only.py": "375a3d9f8d327017b646279aaa476a7f25cfc8e7b13c5f2e5fc99786628f0e61",
+      "parent_v35.py": "1b8c5ad1cb2ca2e79d433089a2a2f17766e597fa9ebbf52c9115ac9c101586f2",
+      "train.py": "56b2daaec6443de3b4839d67ff5620137ddf8d21e4ac83a5d30d36a591273adf",
+      "runtime/lerobot_sim2real/rl/ppo_rgb.py": "c99540d40932ff72a268e0ca7472581a5f9e1124f859dded16dab5b2a6cc9e0f"
+    },
+    "trace": [
+      "\"\"\"Frozen benchmark readback for stable grasp, lift, hold, and empty-closure recovery.\"\"\"",
+      "",
+      "import json",
+      "",
+      "import numpy as np",
+      "import torch",
+      "",
+      "SCENE_SEEDS = tuple(range(941201, 941217))",
+      "CONTROLS = 320",
+      "",
+      "",
+      "class BenchmarkTrace:",
+      "    def __init__(self, env, output):",
+      "        self.env = env"
+    ],
+    "metrics": [
+      "INITIALIZATION.json"
+    ],
+    "latest": [
+      "GRASP99_HELDOUT_SCENE_COMPLETE 941216",
+      "model saved to runs/ours_pick_reflong_full_hold_7009_20261125_r1_1/final_ckpt.pt",
+      "FLEET_PPO_RETURNED_SUCCESSFULLY formal_scratch absolute reflong_full_hold"
+    ]
+  }
+}

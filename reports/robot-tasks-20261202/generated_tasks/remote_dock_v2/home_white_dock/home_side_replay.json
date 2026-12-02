@@ -1,0 +1,108 @@
+{
+  "actual_traces": {
+    "home_0": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5245146992130834,
+      "max_side_grip_frames": 127
+    },
+    "home_90": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5289330531875027,
+      "max_side_grip_frames": 127
+    },
+    "home_minus90": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5245034818572465,
+      "max_side_grip_frames": 127
+    },
+    "no_grasp": {
+      "phase": 0,
+      "success": false,
+      "end": -0.0006891578579914318,
+      "mean": 0.06113167023037571,
+      "max_side_grip_frames": 0
+    },
+    "no_release": {
+      "phase": 3,
+      "success": false,
+      "end": 0.6494885964123638,
+      "mean": 0.4840365625920262,
+      "max_side_grip_frames": 163
+    },
+    "early_release": {
+      "phase": 2,
+      "success": false,
+      "end": -0.004719009537503386,
+      "mean": 0.0979948374149867,
+      "max_side_grip_frames": 28
+    },
+    "rim": {
+      "phase": 2,
+      "success": false,
+      "end": 0.11883821244354546,
+      "mean": 0.33205983236956194,
+      "max_side_grip_frames": 109
+    },
+    "band_0_0": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5212614015303166,
+      "max_side_grip_frames": 124
+    },
+    "band_0_90": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5231709041588152,
+      "max_side_grip_frames": 124
+    },
+    "band_14_0": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5174603182482297,
+      "max_side_grip_frames": 127
+    },
+    "band_14_90": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5269901165487408,
+      "max_side_grip_frames": 127
+    },
+    "band_23_0": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5301484674694676,
+      "max_side_grip_frames": 122
+    },
+    "band_23_90": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5235119876030143,
+      "max_side_grip_frames": 125
+    }
+  },
+  "ungrasped_contrast": {
+    "home": 0.03210145405081085,
+    "far": -0.10736979192669814
+  },
+  "bilateral_load_transfer_test": {
+    "flat": 0.24852940615485697,
+    "unloaded": 0.29852940054500804,
+    "raised_6mm": 0.34411761339973
+  },
+  "measured_top_press_test": {
+    "normalized_reward": -0.17139844333424287,
+    "side_grip_quality": 0.0
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T23:00:36.184181+08:00",
+  "finished": "2026-11-29T23:00:37.109552+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "[('pa_cp2262_recipe_closed20_scratch50m_7009_20261129_r1', 'failed'), ('pa_cp2262_recipe_closed20_scratch50m_7009_20261129_r2', 'running')]\n[('events.jsonl', 'ror/pa_cp2262_recipe_closed20_scratch50m_7009_20261129_r2/train.log\"}\\n{\"time\": 1795966869.8378935, \"event\": \"dispatch_latency\", \"id\": \"pa_cp2262_recipe_closed20_scratch50m_7009_20261129_r2\", \"eligible_at\": 1795966869.8328536, \"latency_seconds\": 0.004936933517456055, \"order\": [3, 0, true, 3, \"pa_cp2262_recipe_closed20_scratch50m_7009_20261129_r2\"]}\\n')]\n"
+}

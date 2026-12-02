@@ -1,0 +1,31 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T17:22:05.012612+08:00",
+  "finished": "2026-12-01T17:22:12.068778+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_home_after_grasp_finetune_7009_20261201_r1",
+    "status": "queued",
+    "gpu": 1,
+    "budget": 2048000,
+    "matched_files": {
+      "grasp_only.py": true,
+      "parent_v35.py": true,
+      "env_config.json": true,
+      "benchmark_trace.py": true,
+      "reflong_retry_tracker.py": true,
+      "pick_carry_home_reward.py": true,
+      "parent_model.pt": true
+    },
+    "matched_runtime_python_files": 593,
+    "control": "ours_pick_dense_home_decay1_finetune_7009_20261201_r1",
+    "cpu": {
+      "same_reward_at_0_6_30cm": true,
+      "home_reward_immediate_at_stable": true,
+      "dropped_home_zero": true,
+      "strict_success_independent_of_training_reward": true,
+      "minimum_vertex_clearance_test": true
+    }
+  }
+}

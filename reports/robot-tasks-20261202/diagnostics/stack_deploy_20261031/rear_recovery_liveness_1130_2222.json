@@ -1,0 +1,39 @@
+{
+  "id": "rear_recovery_liveness_1130",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "queue": [
+      [
+        "broom_rear_stage_510_20261129_r1",
+        "failed",
+        6
+      ],
+      [
+        "broom_rear_control_510_20261129_r1",
+        "failed",
+        7
+      ],
+      [
+        "broom_rear_control_510_20261129_r1_from_1118",
+        "running",
+        6
+      ],
+      [
+        "broom_rear_stage_510_20261129_r1_from_1291",
+        "queued",
+        null
+      ]
+    ],
+    "watch": "",
+    "stage_old": "ile \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/rear_sweep_reward.py\", line 130, in reward\n    base = previous_reward(env, obs, action, info)\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/brush_height_reward.py\", line 39, in reward\n    terminal = terminal_reward(self, obs, action, info)\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/terminal_sweep_reward.py\", line 26, in reward\n    native_reward(self, obs, action, info)\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/runtime/stop_reward14.py\", line 34, in compute\n    base=reward(self,obs,action,info)\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/runtime/RM75_sweep_table_v60.py\", line 72, in compute_dense_reward\n    assert torch.allclose(rebuilt[fresh], old[fresh], atol=1e-3), float((rebuilt - old)[fresh].abs().max())\nAssertionError: 0.2835920453071594\n",
+    "stage_new": [
+      "/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1_from_1291"
+    ],
+    "reader_alive": true
+  },
+  "host": "2222",
+  "started": "2026-11-30T15:46:52.118882+08:00",
+  "finished": "2026-11-30T15:46:52.304445+08:00",
+  "persistent_connection": true
+}

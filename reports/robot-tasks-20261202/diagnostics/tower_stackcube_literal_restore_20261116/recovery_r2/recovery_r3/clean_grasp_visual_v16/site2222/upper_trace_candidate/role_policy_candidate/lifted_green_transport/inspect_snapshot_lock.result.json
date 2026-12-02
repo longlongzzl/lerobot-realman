@@ -1,0 +1,18 @@
+{
+  "id": "387ef7ce76e349eba7ef565e619e25c3",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "request_pid": 3744699,
+    "request_uid": 1031,
+    "available": true,
+    "owners": []
+  },
+  "host": "2222",
+  "started": "2026-11-26T23:41:38.550248+08:00",
+  "finished": "2026-11-26T23:41:38.630302+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

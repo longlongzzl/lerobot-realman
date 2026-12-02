@@ -1,0 +1,99 @@
+{
+  "host": "22",
+  "started": "2026-11-27T00:39:50.099657+08:00",
+  "finished": "2026-11-27T00:39:50.997404+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_aligned_home_22_20261126_r1",
+    "status": "failed",
+    "reason": "vram",
+    "exit_code": -15,
+    "gpu": 1,
+    "lease": "/home/lpy/claude_gpu_leases/gpu1_queue_ours_pick_aligned_home_22_20261126_r1/owner.json",
+    "peak_mib": 19621,
+    "measured_peak_mib": 15497,
+    "guard_retry": false,
+    "model_training_cap": 125829120,
+    "max_runtime_seconds": 345600,
+    "train.log": [
+      "SPS: 799",
+      "Epoch: 109, global_step=4423680",
+      "SPS: 799",
+      "Epoch: 110, global_step=4464640",
+      "SPS: 798",
+      "Epoch: 111, global_step=4505600",
+      "SPS: 798",
+      "Epoch: 112, global_step=4546560",
+      "SPS: 798",
+      "Epoch: 113, global_step=4587520",
+      "SPS: 798",
+      "Epoch: 114, global_step=4628480",
+      "SPS: 798",
+      "Epoch: 115, global_step=4669440",
+      "SPS: 799",
+      "Epoch: 116, global_step=4710400",
+      "SPS: 802",
+      "Epoch: 117, global_step=4751360"
+    ],
+    "supervisor.log": [],
+    "ours_pick_aligned_home_22_20261126_r1.result.json": [
+      "{",
+      "  \"status\": \"failed\",",
+      "  \"worker_pid\": 52932,",
+      "  \"exit_code\": -15,",
+      "  \"reason\": \"vram\",",
+      "  \"observed_peak_mib\": 21263,",
+      "  \"finished\": 1795709890.1205266",
+      "}"
+    ],
+    "update_accounting": {
+      "rounds": 116,
+      "last": {
+        "iteration": 116,
+        "step": 4751360,
+        "actual": 6,
+        "planned": 128,
+        "approx_kl": 0.055129170417785645,
+        "kl_limit": 0.05,
+        "learning_rate": 0.0001
+      },
+      "actual": 14698,
+      "planned": 14848,
+      "truncated_rounds": 2
+    },
+    "durable_policy_snapshots": [
+      "ckpt_101_success0.000.pt",
+      "ckpt_1_success0.000.pt",
+      "ckpt_51_success0.000.pt"
+    ],
+    "resume_state_exists": false,
+    "adjusted_peak_budget_mib": 26540,
+    "host_admission": {
+      "0": {
+        "ok": true,
+        "evidence": {
+          "total": 32768,
+          "free": 32492,
+          "current_used": 276,
+          "new_budget": 26540,
+          "peak_sum": 0,
+          "existing": [],
+          "untracked": 0
+        }
+      },
+      "1": {
+        "ok": true,
+        "evidence": {
+          "total": 32768,
+          "free": 32493,
+          "current_used": 275,
+          "new_budget": 26540,
+          "peak_sum": 0,
+          "existing": [],
+          "untracked": 0
+        }
+      }
+    }
+  }
+}

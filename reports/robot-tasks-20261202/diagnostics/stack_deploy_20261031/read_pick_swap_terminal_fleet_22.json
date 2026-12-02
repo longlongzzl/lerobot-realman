@@ -1,0 +1,52 @@
+{
+  "host": "22",
+  "started": "2026-12-02T17:03:53.641090+08:00",
+  "finished": "2026-12-02T17:03:54.219534+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "r1": {
+      "files": [
+        "OOO.json",
+        "PLAN.json",
+        "cache",
+        "probe.py",
+        "supervisor.log",
+        "tmp",
+        "train.log"
+      ],
+      "tail": [
+        "  File \"/home/lpy/claude_exp_queue_20261027/pick_signed_action_swap_22_20261202_r1/probe.py\", line 9, in main",
+        "    subprocess.run([sys.executable,'-B','-u',str(Path(__file__).resolve())]+sys.argv[1:],env=dict(os.environ,PICK_PROBE_BRANCH=name),cwd=str(ROOT),check=True)",
+        "  File \"/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/subprocess.py\", line 528, in run",
+        "    raise CalledProcessError(retcode, process.args,",
+        "subprocess.CalledProcessError: Command '['/home/lpy/anaconda3/envs/maniskill3/bin/python', '-B', '-u', '/home/lpy/claude_exp_queue_20261027/pick_signed_action_swap_22_20261202_r1/probe.py', '--net-type=4', '--ppo.alpha=0.2', '--ppo.end_alpha=0.4', '--ppo.sigma=0.2', '--ppo.tcl_weight=1.0', '--ppo.tcl_choice=5', '--ppo.search_entropy=1', '--ppo.ent_coef=0.0', '--ppo.target_kl=0.05', '--ppo.act_type=1', '--ppo.no-partial-reset', '--choice=10', '--z_detach=0', '--use_attn=1', '-"
+      ]
+    },
+    "r2": {
+      "files": [
+        "NNN.json",
+        "NNO.json",
+        "NON.json",
+        "NOO.json",
+        "ONN.json",
+        "ONO.json",
+        "OON.json",
+        "OOO.json",
+        "PLAN.json",
+        "cache",
+        "probe.py",
+        "supervisor.log",
+        "tmp",
+        "train.log"
+      ],
+      "tail": [
+        "####",
+        "args.num_iterations=1 args.num_envs=128 args.num_eval_envs=32",
+        "args.minibatch_size=2560 args.batch_size=40960 args.update_epochs=8",
+        "####",
+        "PAIRED_ACTION_PROBE_COMPLETE"
+      ]
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "host": "7009",
+  "started": "2026-11-30T20:57:57.050631+08:00",
+  "finished": "2026-11-30T20:57:57.724775+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "reason": null,
+    "steps": 4280320,
+    "gpu": 1,
+    "rounds": 835,
+    "recent_closed": {
+      "episodes": 64,
+      "opened": 64,
+      "grasp": 0.0
+    },
+    "updates": 875,
+    "recent_rounds": 20,
+    "evals": [
+      {
+        "steps": 102400,
+        "attempts": 3,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "held": 0.0,
+        "retry_lift": 0,
+        "empty": 0,
+        "opened": 0,
+        "reclosed": 0,
+        "regrasp": 0
+      },
+      {
+        "steps": 1003520,
+        "attempts": 0,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "held": 0.0,
+        "retry_lift": 0,
+        "empty": 0,
+        "opened": 0,
+        "reclosed": 0,
+        "regrasp": 0
+      },
+      {
+        "steps": 2001920,
+        "attempts": 0,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "held": 0.0,
+        "retry_lift": 0,
+        "empty": 0,
+        "opened": 0,
+        "reclosed": 0,
+        "regrasp": 0
+      },
+      {
+        "steps": 3000320,
+        "attempts": 0,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "held": 0.0,
+        "retry_lift": 0,
+        "empty": 0,
+        "opened": 0,
+        "reclosed": 0,
+        "regrasp": 0
+      },
+      {
+        "steps": 4003840,
+        "attempts": 0,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "held": 0.0,
+        "retry_lift": 0,
+        "empty": 0,
+        "opened": 0,
+        "reclosed": 0,
+        "regrasp": 0
+      }
+    ],
+    "fail": null
+  }
+}

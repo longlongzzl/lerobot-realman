@@ -1,0 +1,17 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T14:23:13.945961+08:00",
+  "finished": "2026-12-01T14:23:17.234032+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "gpu": 1,
+    "recovery": {
+      "iteration": 944,
+      "restored_steps": 4833280,
+      "discarded_controls": 18432,
+      "reason": "du scanned a concurrently removed scipy temporary file"
+    }
+  }
+}

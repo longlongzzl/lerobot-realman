@@ -1,0 +1,21 @@
+{
+  "host": "22",
+  "started": "2026-11-30T15:36:25.128090+08:00",
+  "finished": "2026-11-30T15:36:25.827411+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "gpu": [
+      "0, Tesla V100S-PCIE-32GB, 32768, 32492, 0",
+      "1, Tesla V100S-PCIE-32GB, 32768, 32493, 0"
+    ],
+    "active": [],
+    "matched": [
+      [
+        "ours_pick_aligned_home_22_20261127_r4",
+        "completed",
+        "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r4"
+      ]
+    ]
+  }
+}

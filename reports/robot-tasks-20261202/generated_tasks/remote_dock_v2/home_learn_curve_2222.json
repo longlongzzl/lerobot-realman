@@ -1,0 +1,82 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T22:37:45.282507+08:00",
+  "finished": "2026-12-01T22:37:46.594885+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "eval": [
+      {
+        "train_steps": 196608,
+        "metric": "eval/success_once",
+        "value": 0.0
+      },
+      {
+        "train_steps": 196608,
+        "metric": "eval/return",
+        "value": -0.2183113694190979
+      },
+      {
+        "train_steps": 196608,
+        "metric": "eval/success_at_end",
+        "value": 0.0
+      },
+      {
+        "train_steps": 262144,
+        "metric": "eval/success_once",
+        "value": 0.0
+      },
+      {
+        "train_steps": 262144,
+        "metric": "eval/return",
+        "value": -0.6131649017333984
+      },
+      {
+        "train_steps": 262144,
+        "metric": "eval/success_at_end",
+        "value": 0.0
+      },
+      {
+        "train_steps": 327680,
+        "metric": "eval/success_once",
+        "value": 0.0
+      },
+      {
+        "train_steps": 327680,
+        "metric": "eval/return",
+        "value": -0.21776601672172546
+      },
+      {
+        "train_steps": 327680,
+        "metric": "eval/success_at_end",
+        "value": 0.0
+      },
+      {
+        "train_steps": 393216,
+        "metric": "eval/success_once",
+        "value": 0.0
+      },
+      {
+        "train_steps": 393216,
+        "metric": "eval/return",
+        "value": -0.21782560646533966
+      },
+      {
+        "train_steps": 393216,
+        "metric": "eval/success_at_end",
+        "value": 0.0
+      }
+    ],
+    "frozen": {
+      "start_median_mm": 126.11795806884766,
+      "end_median_mm": 663.6972045898438,
+      "closest_single_mm": 101.69630432128906,
+      "farthest_single_mm": 791.9465942382812,
+      "grip_cmd": [
+        -0.3418353199958801,
+        0.009372233413159847
+      ],
+      "last_median_grip": -0.3399161696434021
+    }
+  }
+}

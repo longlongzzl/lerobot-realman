@@ -1,0 +1,12 @@
+{
+  "ready": true,
+  "file": "/data4/py/remote_dock_home_band_20261201_r4/runs/remote_dock_home_band_s4_120129/final_ckpt.pt",
+  "sha256": "89b106e1b040e4ac212a4804eb283271f3f47806c5da5979a9b4154b17fa0de4",
+  "bytes": 6885986,
+  "steps": 1048576,
+  "adam_updates": 16191,
+  "success_at_end": 0.0,
+  "protocol": "frozen_48",
+  "source": "RM75RemoteDockHome-v4",
+  "local_filename": "home_band_v4_step_1048576.pt"
+}

@@ -1,0 +1,33 @@
+{
+  "host": "22",
+  "started": "2026-12-01T22:10:32.922329+08:00",
+  "finished": "2026-12-01T22:10:35.158222+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "cp8437760": {
+      "n": 16,
+      "near6": 11,
+      "near3": 2,
+      "near15mm": 0,
+      "single_or_both_object_contact": 7,
+      "pair": 0,
+      "table": 0,
+      "near6_and_closed80": 0,
+      "median_nearest_cm": 4.29
+    },
+    "new_steps": 5120,
+    "new": {
+      "n": 64,
+      "near6": 0,
+      "near3": 0,
+      "near15mm": 0,
+      "single_or_both_object_contact": 0,
+      "pair": 0,
+      "table": 0,
+      "near6_and_closed80": 0,
+      "median_nearest_cm": 14.06
+    },
+    "penalty": "\"\"\"Small measured-state cost for premature empty closure, never an opening bonus.\"\"\"\nimport torch\n\nWEIGHT=.25\ndef empty_close_penalty(info):\n q=info['gripper_close_fraction'];d=info['finger_center_distance'];height=info['home_height']\n left=info['left_object_contact_force'];right=info['right_object_contact_force']\n finite=torch.isfinite(q)&torch.isfinite(d)&torch.isfinite(height)&torch.isfinite(left)&torch.isfinite(right)\n # Protect the first genuine pad contact, well before bilateral grasp qualification.\n empty=(left<.01)&(right<.01)&~info['touching_table'].bool()&~info['lift_ever'].bool()&(height.abs()<.01)&finite\n closed_excess=((torch.nan_to_num(q,nan=0.,posinf=1.,neginf=0.).clamp(0,1)-.55)/.45).clamp(0,1)\n outside_capture=((torch.nan_to_num(d,nan=0.,posinf=0.,neginf=0.)-.025)/.035).clamp(0,1)\n return -WEIGHT*empty.float()*closed_excess*outside_capture\n"
+  }
+}

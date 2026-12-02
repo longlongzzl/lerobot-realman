@@ -1,0 +1,120 @@
+{
+  "host": "22",
+  "started": "2026-11-30T15:58:29.548087+08:00",
+  "finished": "2026-11-30T15:58:56.733136+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "vk": [
+      "deviceName     = Tesla V100S-PCIE-32GB",
+      "VK_KHR_external_memory_fd           : extension revision  1",
+      "VK_KHR_ray_tracing_pipeline         : extension revision  1",
+      "VK_KHR_timeline_semaphore           : extension revision  2",
+      "deviceName     = Tesla V100S-PCIE-32GB",
+      "VK_KHR_external_memory_fd           : extension revision  1",
+      "VK_KHR_ray_tracing_pipeline         : extension revision  1",
+      "VK_KHR_timeline_semaphore           : extension revision  2"
+    ],
+    "space": 76411641856,
+    "resources": {
+      "/home/lpy/baseline_resources": [
+        "maniskill_data",
+        "wood_texture_org",
+        "fixed_background_clean",
+        "wood_texture_650",
+        "test2017",
+        "smoke_textures",
+        "smoke_backgrounds"
+      ],
+      "/home/lpy/lerobot-sim2real": [
+        "generic_open_door_object_partially_open_robot_anywhere_states.pkl",
+        "wood_texture_650",
+        "test2017",
+        "lerobot",
+        "lerobot_sim2real"
+      ],
+      "/home/lpy/.maniskill": [],
+      "/home/lpy/MORL_baselines": [],
+      "/home/lpy/claude_exp": [
+        "broom_ppo2_noon_eval_20261101",
+        "broom_migration_readiness_20261103",
+        "codex_broom_ppo_noon_queue_20261101",
+        "broom_port22_incoming_20261103",
+        "broom_ppo1_noon_eval_20261101",
+        "eval_tower_background_pickup_v19_1640_22_20261122",
+        "broom_frozen_short_20261103",
+        "broom_geometry_probe_20261103"
+      ],
+      "/home/lpy/baseline_validation_22": [
+        "fixed_background_smoke_matrix.py",
+        "register_background_dextrah_protocol.py",
+        "sensor_background_preflight.py",
+        "vendor",
+        "fixed_background_matrix_launch.py"
+      ]
+    },
+    "venvs": {
+      "/home/lpy/baseline_validation_22/venv": "3.9.19 (main, May  6 2024, 19:43:03) \n[GCC 11.2.0] 2.6.0+cu124 3.0.0b1 /home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/__init__.py /home/lpy/.maniskill/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.urdf\n/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/albumentations/check_version.py:147: UserWarning: Error fetching version info <urlopen error [Errno -2] Name or service not known>\n  data = fetch_version_info()\n\u001b[33;1m2026-11-30 15:59:43,852 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n",
+      "/home/lpy/anaconda3/envs/maniskill3": "3.9.19 (main, May  6 2024, 19:43:03) \n[GCC 11.2.0] 2.6.0+cu124 3.0.0b1 /home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/__init__.py /home/lpy/.maniskill/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.urdf\n/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.\n  import pkg_resources\n/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/albumentations/check_version.py:147: UserWarning: Error fetching version info <urlopen error [Errno -2] Name or service not known>\n  data = fetch_version_info()\n\u001b[33;1m2026-11-30 15:59:58,221 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n"
+    },
+    "queue_fields": [
+      {
+        "id": "eval_pick_episode_home_reward_69632000_22_20261130",
+        "task": "PickCube per-episode HOME reward replay audit",
+        "status": "completed",
+        "workdir": "/home/lpy/claude_exp_queue_20261027/pick_episode_home_reward_69632000_20261130",
+        "command": [
+          "/home/lpy/anaconda3/envs/maniskill3/bin/python",
+          "-u",
+          "/home/lpy/claude_exp_queue_20261027/pick_episode_home_reward_69632000_20261130/train.py",
+          "--net-type=4",
+          "--ppo.alpha=0.2",
+          "--ppo.end_alpha=0.4",
+          "--ppo.sigma=0.2",
+          "--ppo.tcl_weight=1.0",
+          "--ppo.tcl_choice=5",
+          "--ppo.search_entropy=1",
+          "--ppo.ent_coef=0.0",
+          "--ppo.target_kl=0.05",
+          "--ppo.act_type=1",
+          "--ppo.no-partial-reset",
+          "--choice=10",
+          "--z_detach=0",
+          "--use_attn=1",
+          "--critic_use_pi=1",
+          "--ppo.reconfiguration-freq=10",
+          "--ppo.eval-reconfiguration-freq=1",
+          "--env-id=RM75StackCube-v1",
+          "--ppo.gamma=0.99",
+          "--ppo.gae_lambda=0.95",
+          "--env-kwargs-json-path=/home/lpy/claude_exp_queue_20261027/pick_episode_home_reward_69632000_20261130/env_config.json",
+          "--ppo.seed=1",
+          "--ppo.num_envs=128",
+          "--ppo.num-steps=320",
+          "--ppo.update_epochs=8",
+          "--ppo.num_minibatches=16",
+          "--ppo.learning-rate=0.0001",
+          "--ppo.total_timesteps=40960",
+          "--ppo.num_eval_envs=32",
+          "--ppo.num-eval-steps=320",
+          "--ppo.eval-freq=50",
+          "--ppo.exp-name=eval_pick_episode_home_reward_69632000_22_20261130",
+          "--ppo.control_mode=pd_joint_target_delta_pos",
+          "--ppo.no-capture-video",
+          "--ppo.evaluate",
+          "--ppo.checkpoint=/home/lpy/claude_exp_queue_20261027/pick_episode_home_reward_69632000_20261130/eval_input.pt"
+        ],
+        "max_runtime_seconds": 420,
+        "measured_peak_mib": 7600,
+        "peak_mib": 10144,
+        "validated_rebuilds": 0,
+        "evaluation_peak_covered": false,
+        "priority_tier_requested": 3,
+        "priority": 85,
+        "evaluation_steps": null,
+        "training_steps": null,
+        "dependencies": []
+      }
+    ]
+  }
+}

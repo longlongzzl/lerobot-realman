@@ -1,0 +1,22 @@
+{
+  "id": "8fba5fca677849538ea2b72332926528",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "sha": "1f1319ee90946fc4360ebcccf620bb2c376dbadba9c6e75e8bc3a4d1dea61b2c",
+    "original_sha": "2a78850924bcc7e48143c4f7289d73dae124bcee38e7d3bdd60a5e15b6dc5088",
+    "model": "07b4948b89bd5113292c7e9627625cb5654ba8789eebcc8c22b7592db224db51",
+    "step": 1007616,
+    "adam": 20748,
+    "iteration": 82,
+    "episodes": 256,
+    "reward_version": "tower_six_stage_contact_v1"
+  },
+  "host": "2222",
+  "started": "2026-11-30T17:17:57.234535+08:00",
+  "finished": "2026-11-30T17:18:02.654201+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,70 @@
+{
+  "best_heldout.json": {
+    "success_at_end": 0.0,
+    "step": 100352,
+    "checkpoint": "/data4/py/codex_hanger_squint_s3_resume_sol2520_r2/sandbox/hanger_squint/runs/best.pt",
+    "sha256": "72ac4e3f75c3749a925b932532a43b1eb510f33ae41a1e9711d9ee22309c1098"
+  },
+  "final_heldout.json": {
+    "success_at_end": 0.0,
+    "step": 49999872,
+    "checkpoint": "/data4/py/codex_hanger_squint_s3_resume_sol2520_r2/sandbox/hanger_squint/runs/final.pt",
+    "sha256": "5d9e2f91949c6bd808330352f1390d2645f3a3c78de1b540933a485adde273e5"
+  },
+  "last": {
+    "step": 49999872,
+    "seeds": [
+      {
+        "seed": 910001,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      },
+      {
+        "seed": 910002,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      },
+      {
+        "seed": 910003,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      },
+      {
+        "seed": 910004,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      },
+      {
+        "seed": 910005,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      },
+      {
+        "seed": 910006,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      },
+      {
+        "seed": 910007,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      },
+      {
+        "seed": 910008,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      }
+    ],
+    "n": 256,
+    "success_at_end": 0,
+    "success_once": 0
+  }
+}

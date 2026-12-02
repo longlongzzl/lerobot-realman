@@ -1,0 +1,41 @@
+{
+  "id": "rear_prepare_pair",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "variants": [
+      {
+        "root": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1",
+        "passed": true,
+        "actual_dry": true,
+        "shape_reward": true,
+        "tests": {
+          "ledger_passed": true,
+          "geometry_waypoints_passed": 64,
+          "too_close_rejected": 64,
+          "elevated_waypoints_rejected": 64
+        },
+        "full_sha256": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3",
+        "model_sha256": "99b8bccd92372e2185f7a7418df275beb0abb06da992146587e43120c581658d"
+      },
+      {
+        "root": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1",
+        "passed": true,
+        "actual_dry": true,
+        "shape_reward": false,
+        "tests": {
+          "ledger_passed": true,
+          "geometry_waypoints_passed": 64,
+          "too_close_rejected": 64,
+          "elevated_waypoints_rejected": 64
+        },
+        "full_sha256": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3",
+        "model_sha256": "99b8bccd92372e2185f7a7418df275beb0abb06da992146587e43120c581658d"
+      }
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:31:46.266364+08:00",
+  "finished": "2026-11-29T23:32:05.129303+08:00",
+  "persistent_connection": true
+}

@@ -1,0 +1,132 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T21:10:59.571535+08:00",
+  "finished": "2026-12-01T21:11:00.111139+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "reason": null,
+    "steps": 8222720,
+    "gpu": 1,
+    "rounds": 1605,
+    "recent_closed": {
+      "episodes": 64,
+      "opened": 64,
+      "grasp": 0.0
+    },
+    "updates": 941,
+    "recent_rounds": 20,
+    "evals": [
+      {
+        "steps": 102400,
+        "attempts": 3,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "held": 0.0,
+        "retry_lift": 0,
+        "empty": 0,
+        "opened": 0,
+        "reclosed": 0,
+        "regrasp": 0
+      },
+      {
+        "steps": 1003520,
+        "attempts": 0,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "held": 0.0,
+        "retry_lift": 0,
+        "empty": 0,
+        "opened": 0,
+        "reclosed": 0,
+        "regrasp": 0
+      },
+      {
+        "steps": 2001920,
+        "attempts": 0,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "held": 0.0,
+        "retry_lift": 0,
+        "empty": 0,
+        "opened": 0,
+        "reclosed": 0,
+        "regrasp": 0
+      },
+      {
+        "steps": 3000320,
+        "attempts": 0,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "held": 0.0,
+        "retry_lift": 0,
+        "empty": 0,
+        "opened": 0,
+        "reclosed": 0,
+        "regrasp": 0
+      },
+      {
+        "steps": 4003840,
+        "attempts": 0,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "held": 0.0,
+        "retry_lift": 0,
+        "empty": 0,
+        "opened": 0,
+        "reclosed": 0,
+        "regrasp": 0
+      },
+      {
+        "steps": 5002240,
+        "attempts": 0,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "held": 0.0,
+        "retry_lift": 0,
+        "empty": 0,
+        "opened": 0,
+        "reclosed": 0,
+        "regrasp": 0
+      },
+      {
+        "steps": 6000640,
+        "attempts": 0,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "held": 0.0,
+        "retry_lift": 0,
+        "empty": 0,
+        "opened": 0,
+        "reclosed": 0,
+        "regrasp": 0
+      },
+      {
+        "steps": 7004160,
+        "attempts": 28,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "held": 0.0,
+        "retry_lift": 0,
+        "empty": 0,
+        "opened": 0,
+        "reclosed": 0,
+        "regrasp": 0
+      },
+      {
+        "steps": 8002560,
+        "attempts": 29,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "held": 0.0,
+        "retry_lift": 0,
+        "empty": 0,
+        "opened": 0,
+        "reclosed": 0,
+        "regrasp": 0
+      }
+    ],
+    "fail": null
+  }
+}

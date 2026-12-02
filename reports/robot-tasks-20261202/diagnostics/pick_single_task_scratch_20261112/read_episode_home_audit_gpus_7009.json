@@ -1,0 +1,8 @@
+{
+  "host": "7009",
+  "started": "2026-11-30T15:36:25.127080+08:00",
+  "finished": "2026-11-30T15:36:25.810433+08:00",
+  "rc": 1,
+  "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 5, in <module>\n  File \"/usr/lib/python3.6/pathlib.py\", line 1196, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n  File \"/usr/lib/python3.6/pathlib.py\", line 1183, in open\n    opener=self._opener)\n  File \"/usr/lib/python3.6/pathlib.py\", line 1037, in _opener\n    return self._accessor.open(self, flags, mode)\n  File \"/usr/lib/python3.6/pathlib.py\", line 387, in wrapped\n    return strfunc(str(pathobj), *args)\nFileNotFoundError: [Errno 2] No such file or directory: '/home/lpy/claude_exp_queue_20261027/claude_queue/queue.jsonl'\n",
+  "stdout": ""
+}

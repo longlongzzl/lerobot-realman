@@ -1,0 +1,19 @@
+{
+  "id": "6082dbced64d4a3580948dc87f46a654",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_tower_sixstage_reward_readback_2222_20261129_r3",
+    "status": "queued",
+    "priority": 90,
+    "gpu": 1,
+    "episodes": 64
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:25:32.224155+08:00",
+  "finished": "2026-11-29T23:25:35.248322+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

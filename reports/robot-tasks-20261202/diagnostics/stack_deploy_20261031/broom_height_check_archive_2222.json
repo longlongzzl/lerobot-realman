@@ -1,0 +1,33 @@
+{
+  "host": "2222",
+  "started": "2026-11-29T23:15:36.281602+08:00",
+  "finished": "2026-11-29T23:15:37.180099+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "known_resweeps": [
+      {
+        "seed": 970005,
+        "lane": 7,
+        "success": false,
+        "distinct_resweep": true
+      }
+    ],
+    "original": {
+      "available_iterations": [
+        "resume_1974_model.pt",
+        "resume_1973_model.pt",
+        "resume_1974_pre_evaluation_model.pt"
+      ],
+      "brake_last": "{\"iteration\": 754, \"c\": 0.3, \"logstd_constraint\": \"qualified arm clamp_max(-4.2); explicit repair branch\", \"post_landing_action_rms\": {\"n\": 249, \"mean\": 0.03565297648310661, \"p50\": 0.03284598886966705, \"p95\": 0.06241840869188309, \"max\": 0.09582992643117905}, \"post_landing_mu_rms\": {\"n\": 249, \"mean\": 0.032329071313142776, \"p50\": 0.02961966022849083, \"p95\": 0.05521366000175476, \"max\": 0.08886390924453735}, \"qualified_sample_frames\": 249, \"finish_distribution\": {\"0\": 8192}, \"stop_count_distribution\": {\"0\": 8192}, \"stop_reward_controls\": 0, \"stop_r"
+    },
+    "terminal": {
+      "available_iterations": [
+        "resume_1974_model.pt",
+        "resume_1973_model.pt",
+        "resume_1974_pre_evaluation_model.pt"
+      ],
+      "brake_last": "{\"iteration\": 754, \"c\": 0.3, \"logstd_constraint\": \"qualified arm clamp_max(-4.2); explicit repair branch\", \"post_landing_action_rms\": {\"n\": 249, \"mean\": 0.03565297648310661, \"p50\": 0.03284598886966705, \"p95\": 0.06241840869188309, \"max\": 0.09582992643117905}, \"post_landing_mu_rms\": {\"n\": 249, \"mean\": 0.032329071313142776, \"p50\": 0.02961966022849083, \"p95\": 0.05521366000175476, \"max\": 0.08886390924453735}, \"qualified_sample_frames\": 249, \"finish_distribution\": {\"0\": 8192}, \"stop_count_distribution\": {\"0\": 8192}, \"stop_reward_controls\": 0, \"stop_r"
+    }
+  }
+}

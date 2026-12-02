@@ -1,0 +1,44 @@
+{
+  "job": "drawer_h3c_rounded_train_20261201_r2",
+  "preferred_gpu": 4,
+  "admissions": [
+    [
+      2,
+      true,
+      {
+        "total": 81920,
+        "free": 47531,
+        "current_used": 34389,
+        "new_budget": 17700,
+        "peak_sum": 33552,
+        "existing": [
+          {
+            "lease": "/data-training/zz/claude_robot_rl/claude_gpu_leases/gpu2_queue_stack_pick_grasp95_cp211_resume_zz_20261201_r1/owner.json",
+            "peak_mib": 20008
+          }
+        ],
+        "untracked": 13544
+      }
+    ],
+    [
+      4,
+      true,
+      {
+        "total": 81920,
+        "free": 68878,
+        "current_used": 13042,
+        "new_budget": 17700,
+        "peak_sum": 12208,
+        "existing": [
+          {
+            "lease": "/data-training/zz/claude_robot_rl/claude_gpu_leases/gpu4_queue_drawer_fresh_train_20261201_r2/owner.json",
+            "peak_mib": 11792
+          }
+        ],
+        "untracked": 416
+      }
+    ]
+  ],
+  "serial_ready": false,
+  "at": 1796138050.1235964
+}

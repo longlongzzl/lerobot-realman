@@ -1,0 +1,39 @@
+{
+  "job": "drawer_v44_soft_rail_force_20261126_r1",
+  "preferred_gpu": 4,
+  "admissions": [
+    [
+      2,
+      true,
+      {
+        "total": 81920,
+        "free": 56135,
+        "current_used": 25785,
+        "new_budget": 17700,
+        "peak_sum": 24980,
+        "existing": [],
+        "untracked": 24980
+      }
+    ],
+    [
+      4,
+      true,
+      {
+        "total": 81920,
+        "free": 58111,
+        "current_used": 23809,
+        "new_budget": 17700,
+        "peak_sum": 22992,
+        "existing": [
+          {
+            "lease": "/data-training/zz/claude_robot_rl/claude_gpu_leases/gpu4_queue_drawer_v44_soft_cabinet_sizes_20261126_r1/owner.json",
+            "peak_mib": 5898
+          }
+        ],
+        "untracked": 17094
+      }
+    ]
+  ],
+  "serial_ready": true,
+  "at": 1795705184.9071035
+}

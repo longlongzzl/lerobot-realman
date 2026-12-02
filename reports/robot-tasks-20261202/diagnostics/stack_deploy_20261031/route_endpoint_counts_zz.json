@@ -1,0 +1,44 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T21:57:17.081036+08:00",
+  "finished": "2026-12-01T21:57:17.555103+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "safe_path": [
+      {
+        "seed": 965127,
+        "success": 0,
+        "early": 0,
+        "no_touch": 8,
+        "stage": 0,
+        "timeout": 8
+      },
+      {
+        "seed": 965128,
+        "success": 0,
+        "early": 0,
+        "no_touch": 8,
+        "stage": 0,
+        "timeout": 8
+      },
+      {
+        "seed": 965129,
+        "success": 0,
+        "early": 0,
+        "no_touch": 8,
+        "stage": 0,
+        "timeout": 8
+      },
+      {
+        "seed": 965130,
+        "success": 0,
+        "early": 0,
+        "no_touch": 8,
+        "stage": 0,
+        "timeout": 8
+      }
+    ],
+    "straight_path": []
+  }
+}

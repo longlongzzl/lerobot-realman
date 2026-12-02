@@ -1,0 +1,39 @@
+{
+  "selected_on": "2026-11-26",
+  "scope": "Drawer 自然起点抓把手的当前工作基线",
+  "version": "v44",
+  "checkpoint": "diagnostics/ckpt_901_success0.812_v44_drawer.pt",
+  "checkpoint_sha256": "1e6c12cf96facc1a2ac3f5ae700a2dd9fa3cbf29c0052638133ef19c4f3f780c",
+  "environment_source": "diagnostics/drawer_v44_frozen/drawer_v24_env.py",
+  "environment_source_sha256": "7ea97ed39c5a66dc5fc2a82555dc0475c365dd0667fa944cc4ca66774c23422a",
+  "arm_control_mode": "pd_joint_target_delta_pos",
+  "arm_delta_upper_rad": 0.05,
+  "gripper_use_delta": true,
+  "gripper_use_target": false,
+  "evaluation": {
+    "host": "2222",
+    "reference_directory": "/data4/py/drawer_grasp_legacy_20261114_r1",
+    "checkpoint": "inputs/reference_v44.pt",
+    "environment": "legacy/drawer_v24_env.py",
+    "config": "env_config.json",
+    "config_sha256": "cf709fdceca3a89036d22adfd7b3eab55fd05fe8c62cdafc154f4cb2e1e5e721",
+    "entrypoint": "video_native.py",
+    "entrypoint_sha256": "8f0f83136e08fa52307a71e96638396fafdf66723173d1d38c3d8cedd2ea92bd",
+    "evidence": "tmp/drawer_grasp_restore_20261114/status_legacy_2222.json",
+    "scene_seeds": [
+      761101,
+      761102
+    ],
+    "episodes_per_seed": 32,
+    "controls_per_episode": 120,
+    "grasped_episodes_per_seed": [
+      29,
+      29
+    ],
+    "metric": "episode with at least one physical handle grasp"
+  },
+  "baseline_status": "locked",
+  "locked_scope": "V44 ckpt 901, native grasp/open/release front end. Return policies are separate artifacts.",
+  "gripper_target_equation": "q_measured + 0.05 * clip(action, -1, 1)",
+  "arm_target_equation": "q_previous_target + 0.05 * clip(action, -1, 1)"
+}

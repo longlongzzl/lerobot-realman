@@ -1,0 +1,27 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T17:20:41.440557+08:00",
+  "finished": "2026-12-01T17:20:42.049951+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "name": "ubuntu",
+    "mem": 0.8287835696314384,
+    "gpus": [
+      "0, NVIDIA GeForce RTX 3090, 24576, 8727",
+      "1, NVIDIA GeForce RTX 3090, 24576, 24257"
+    ],
+    "paths": {
+      "/myhome/lpy/claude_exp_queue_20261027/pick_repair_v3_20261113_s1/compat": true,
+      "/myhome/lpy/baseline_suite/venv/bin/python": true,
+      "/myhome/lpy/claude_exp_queue_20261027/claude_queue/unified_dispatcher.py": true,
+      "/data4/py/baseline_validation_22/venv/bin/python": false,
+      "/data4/py/claude_queue": false,
+      "/data4/py/codex_pick_reward_v2_gate_20261112_r1": false,
+      "/data4/py/baseline_resources": false,
+      "/data4/py/codex_teacher_pick_resume_20261111_r1": false,
+      "/data4/py/codex_pick_scratch16_compare_20261111_r1": false
+    },
+    "pick_dirs_2222": []
+  }
+}

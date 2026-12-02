@@ -1,0 +1,19 @@
+{
+  "id": "8601351785324a7d89bb2eada7a78701",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_tower_green_drifting_2050_fixed_2222_20261127",
+    "status": "queued",
+    "priority": 90,
+    "gpu": 1,
+    "episodes": 160
+  },
+  "host": "2222",
+  "started": "2026-11-27T09:01:44.561383+08:00",
+  "finished": "2026-11-27T09:01:47.840237+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

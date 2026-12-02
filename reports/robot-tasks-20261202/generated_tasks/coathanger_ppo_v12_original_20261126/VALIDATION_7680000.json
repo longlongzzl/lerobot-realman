@@ -1,0 +1,219 @@
+{
+  "validation": [
+    {
+      "step": 768000,
+      "episodes": 32,
+      "ever_grasped": 3,
+      "ever_held_clear_5mm": 0,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0,
+      "grasp_frames": 11
+    },
+    {
+      "step": 1536000,
+      "episodes": 32,
+      "ever_grasped": 4,
+      "ever_held_clear_5mm": 1,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0,
+      "grasp_frames": 40
+    },
+    {
+      "step": 2304000,
+      "episodes": 32,
+      "ever_grasped": 3,
+      "ever_held_clear_5mm": 0,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0,
+      "grasp_frames": 42
+    },
+    {
+      "step": 3072000,
+      "episodes": 32,
+      "ever_grasped": 2,
+      "ever_held_clear_5mm": 1,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0,
+      "grasp_frames": 26
+    },
+    {
+      "step": 3840000,
+      "episodes": 32,
+      "ever_grasped": 11,
+      "ever_held_clear_5mm": 2,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0,
+      "grasp_frames": 294
+    },
+    {
+      "step": 4608000,
+      "episodes": 32,
+      "ever_grasped": 10,
+      "ever_held_clear_5mm": 3,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0,
+      "grasp_frames": 215
+    },
+    {
+      "step": 5376000,
+      "episodes": 32,
+      "ever_grasped": 17,
+      "ever_held_clear_5mm": 11,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0,
+      "grasp_frames": 1288
+    },
+    {
+      "step": 6144000,
+      "episodes": 32,
+      "ever_grasped": 16,
+      "ever_held_clear_5mm": 12,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0,
+      "grasp_frames": 1570
+    },
+    {
+      "step": 6912000,
+      "episodes": 32,
+      "ever_grasped": 9,
+      "ever_held_clear_5mm": 8,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0,
+      "grasp_frames": 811
+    },
+    {
+      "step": 7680000,
+      "episodes": 32,
+      "ever_grasped": 19,
+      "ever_held_clear_5mm": 18,
+      "ever_held_clear_3cm": 1,
+      "final_success": 0,
+      "grasp_frames": 2181
+    }
+  ],
+  "partial_scenes": 0,
+  "last_round": {
+    "iteration": 526,
+    "step": 8079360,
+    "actual": 29,
+    "planned": 64,
+    "kl": 0.4327443242073059,
+    "memory": {
+      "process_mib": 10371,
+      "allocated_mib": 1234.70068359375,
+      "reserved_mib": 2868.0
+    },
+    "elapsed": 12984.377059258986,
+    "sps": 622.2370128525844
+  },
+  "total_updates": 21809,
+  "shortened": 426,
+  "n_rounds": 526,
+  "controls": {
+    "hanger_ppo_realview_20261125_s2_r1": [
+      [
+        768000,
+        0,
+        0
+      ],
+      [
+        1536000,
+        0,
+        0
+      ],
+      [
+        2304000,
+        0,
+        0
+      ],
+      [
+        3072000,
+        0,
+        0
+      ],
+      [
+        3840000,
+        0,
+        0
+      ],
+      [
+        4608000,
+        0,
+        0
+      ],
+      [
+        5376000,
+        0,
+        0
+      ],
+      [
+        6144000,
+        0,
+        0
+      ],
+      [
+        6912000,
+        0,
+        0
+      ],
+      [
+        7680000,
+        0,
+        0
+      ]
+    ],
+    "hanger_ppo_precontact_close_s2_20261125_r2": [
+      [
+        768000,
+        80,
+        0
+      ],
+      [
+        1536000,
+        1894,
+        6
+      ],
+      [
+        2304000,
+        2329,
+        0
+      ],
+      [
+        3072000,
+        1997,
+        0
+      ],
+      [
+        3840000,
+        1507,
+        0
+      ],
+      [
+        4608000,
+        1100,
+        0
+      ],
+      [
+        5376000,
+        886,
+        0
+      ],
+      [
+        6144000,
+        1504,
+        0
+      ],
+      [
+        6912000,
+        1028,
+        0
+      ],
+      [
+        7680000,
+        1488,
+        0
+      ]
+    ]
+  },
+  "checked_at": 1795695110.0083542
+}

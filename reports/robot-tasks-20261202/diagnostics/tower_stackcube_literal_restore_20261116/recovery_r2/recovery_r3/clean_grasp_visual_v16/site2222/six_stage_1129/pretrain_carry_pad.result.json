@@ -1,0 +1,42 @@
+{
+  "id": "94f870af55954fc5991aa2a3c2f5313f",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_carry_pad_target_s1_2222_20261201_r1",
+    "goal": 29995008,
+    "gpus": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pins": {
+      "full_task_factory.py": [
+        "f0060e0fb1c975a8f2f89a593fbae5180514d89207f3f04db80c0a12d7e0b3a6",
+        "3ced5afd86a1f02a836046bf328195e92ad7bd5560c1a80421ab2f664814bcc4"
+      ]
+    },
+    "gpu_state": [
+      "0, 10455, 52",
+      "1, 4546, 63",
+      "2, 4556, 93",
+      "3, 8519, 5",
+      "4, 10482, 26",
+      "5, 8503, 0",
+      "6, 8788, 60",
+      "7, 9191, 0"
+    ],
+    "queued": false
+  },
+  "host": "2222",
+  "started": "2026-12-01T16:08:44.211731+08:00",
+  "finished": "2026-12-01T16:08:44.558853+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "6a2ca0d491e7472094676f740e5f4d28",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "failed",
+    "gpu": 3,
+    "rc": -11,
+    "native.log": "40670 张图片...\n  已加载 10000/40670 张图片...\n  已加载 11000/40670 张图片...\n  已加载 12000/40670 张图片...\n  已加载 13000/40670 张图片...\n  已加载 14000/40670 张图片...\n  已加载 15000/40670 张图片...\n  已加载 16000/40670 张图片...\n  已加载 17000/40670 张图片...\n  已加载 18000/40670 张图片...\n  已加载 19000/40670 张图片...\n  已加载 20000/40670 张图片...\n  已加载 21000/40670 张图片...\n  已加载 22000/40670 张图片...\n  已加载 23000/40670 张图片...\n  已加载 24000/40670 张图片...\n  已加载 25000/40670 张图片...\n  已加载 26000/40670 张图片...\n  已加载 27000/40670 张图片...\n  已加载 28000/40670 张图片...\n  已加载 29000/40670 张图片...\n  已加载 30000/40670 张图片...\n  已加载 31000/40670 张图片...\n  已加载 32000/40670 张图片...\n  已加载 33000/40670 张图片...\n  已加载 34000/40670 张图片...\n  已加载 35000/40670 张图片...\n  已加载 36000/40670 张图片...\n  已加载 37000/40670 张图片...\n  已加载 38000/40670 张图片...\n  已加载 39000/40670 张图片...\n  已加载 40000/40670 张图片...\n✓ 背景图片加载完成\n✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）\n/data4/py/codex_paper_pick_s3_2222_sol2535/pick/experiments/pickcube_fleet8_20261010/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nTraceback (most recent call last):\n  File \"/data4/py/diag_tower_vertical_carry_1640_2222_20261126/long_entry.py\", line 192, in <module>\n    report['scenes'].append(rollout(env,net,seed,assist))\n  File \"/data4/py/diag_tower_vertical_carry_1640_2222_20261126/long_entry.py\", line 137, in rollout\n    assert torch.allclose(arm_target,u._get_arm_target_qpos(),rtol=0,atol=1e-5)\nAssertionError\n",
+    "supervisor.log": ""
+  },
+  "host": "2222",
+  "started": "2026-11-26T16:52:52.035850+08:00",
+  "finished": "2026-11-26T16:52:52.223320+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

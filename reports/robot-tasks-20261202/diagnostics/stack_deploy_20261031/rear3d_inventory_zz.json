@@ -1,0 +1,162 @@
+{
+  "host": "zz",
+  "started": "2026-11-30T21:59:02.601460+08:00",
+  "finished": "2026-11-30T21:59:03.364378+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "q": "/data-training/zz/claude_robot_rl/out/dispatcher_ops16",
+    "funcs": {
+      "admission": "def admission(job, gpu, uuid, total, free, others, *, worker_launch=None):\n    if not allocator_requires_empty_gpu(job):\n        return _allocator_previous_admission(job, gpu, uuid, total, free, others)\n    idle, evidence = allocator_check_empty_gpu(gpu, uuid, others, job, worker_launch)\n    if not idle:\n        return False, evidence\n    accepted, evidence = _allocator_previous_admission(job, gpu, uuid, total, free, others)\n    if accepted and job.get(\"a6_card_class\") != \"empty\":\n        return False, {\"reason\": \"original dispatcher did not grant empty-card admission\"}\n    return accepted, evidence\n",
+      "new_budget": "    def new_budget(j):\n        if j.get('id') not in IDS:return old['new_budget'](j)\n        # Historical SAME SEED 7001 process peak is a reference, not zz full peak.\n        peak=j.get('zz_measured_peak_mib') or j.get('source_reference_peak_mib')\n        b=ns['peak_budget'](peak)\n        if b is None:return False\n        j['cold_start_estimate_mib']=peak;j['peak_mib']=b\n        j['budget_basis']='same-seed 7001 observed peak reference *1.2+2048; zz rebuild/evaluation peak unmeasured' if not j.get('zz_measured_peak_mib') else 'zz actual observed peak *1.2+2048'\n        return True\n",
+      "verified": "def verified(j):\n for n,h in j.get('transfer_manifest',{}).items():\n  p=pathlib.Path(j['workdir'])/n\n  if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=h:return False\n return bool(j.get('transfer_manifest'))\n",
+      "active_leases": "def active_leases(gpu,uuid):\n result=[]\n for root in C['lease_roots']:\n  for p in pathlib.Path(root).rglob('*.json'):\n   if p.name!='owner.json' and p.parent!=pathlib.Path(root):continue\n   if any(x.startswith(('released_','idle_')) for x in p.parts):continue\n   try:d=json.loads(p.read_text())\n   except Exception:continue\n   if not isinstance(d,dict):continue\n   if str(d.get('status','')).lower().startswith(('idle','released','finished','complete','paused','failed','stopped')):continue\n   match=d.get('gpu_uuid')==uuid or str(d.get('gpu_index',d.get('gpu','')))==str(gpu) or bool(re.match(r'gpu'+str(gpu)+r'[_\\.]',p.parent.name if p.name=='owner.json' else p.name))\n   if not match:continue\n   # An active record without trustworthy PID evidence remains reserved.\n   pids=[v for k,v in d.items() if 'pid' in k and isinstance(v,int)]\n   if pids and not any(live(v) for v in pids):continue\n   result.append((p,d))\n return result\n",
+      "storage_ok": "def storage_ok():\n out=pathlib.Path(C['output_root'])\n return shutil.disk_usage(out).free>=2000000000\n"
+    },
+    "sample": {
+      "kind": "authorized-ours-PPO-fullstate",
+      "task": "broom_paper_2to6",
+      "priority_tier_requested": 3,
+      "allowed_gpus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "preferred_gpu": 1,
+      "output_ceiling_bytes": 1342177280,
+      "measured_peak_mib": 13982,
+      "peak_evidence": "matching 128+8 parent PPO, 2222 observed 13634 MiB; conservative prior measured 13982, different host",
+      "validated_rebuilds": 0,
+      "evaluation_peak_covered": false,
+      "require_empty_gpu": true,
+      "training_steps": 2097152,
+      "optimizer_step_cap": 32768,
+      "evaluation_episodes": 64,
+      "evaluation_budget": 32000,
+      "max_runtime_seconds": 129600,
+      "automatic_retry": false,
+      "guard_retry": true,
+      "auto_extend": false,
+      "checkpoint_sha256": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3",
+      "checkpoint": "/data-training/zz/claude_robot_rl/out/broom_progress_original_753_zz_20261122_r1/reference/full.pt",
+      "log": "/data-training/zz/claude_robot_rl/out/broom_progress_original_753_zz_20261122_r1/native.log",
+      "supervisor_log": "/data-training/zz/claude_robot_rl/out/broom_progress_original_753_zz_20261122_r1/supervisor.log",
+      "resume_checkpoint": "/data-training/zz/claude_robot_rl/out/broom_progress_original_753_zz_20261122_r1/no_automatic_resume",
+      "workdir": "/data-training/zz/claude_robot_rl/out/broom_progress_original_753_zz_20261122_r1",
+      "id": "broom_progress_original_753_zz_20261122_r1",
+      "status": "held",
+      "dependencies": [],
+      "method": "matched_native_contact_progress",
+      "priority": 22,
+      "command": [
+        "/data-training/zz/claude_robot_rl/envs/maniskill3/bin/python",
+        "-B",
+        "-u",
+        "/data-training/zz/claude_robot_rl/out/broom_progress_original_753_zz_20261122_r1/trial_supervisor.py"
+      ],
+      "peak_mib": 17803,
+      "budget_basis": "30b measured peak; validated rebuilds=0",
+      "a6_card_class": "shared",
+      "hold_reason": "same 753 matched arms relocating to 2222, prevent duplicate training"
+    },
+    "env": {
+      "HOME": "/data-training/zz/claude_robot_rl/out/broom_progress_original_753_zz_20261122_r1/cache",
+      "XDG_CACHE_HOME": "/data-training/zz/claude_robot_rl/out/broom_progress_original_753_zz_20261122_r1/cache",
+      "TMPDIR": "/dev/shm/zz_claude_tmp",
+      "MPLCONFIGDIR": "/data-training/zz/claude_robot_rl/out/broom_progress_original_753_zz_20261122_r1/cache",
+      "TORCH_HOME": "/data-training/zz/claude_robot_rl/out/broom_progress_original_753_zz_20261122_r1/cache",
+      "CUDA_CACHE_PATH": "/data-training/zz/claude_robot_rl/out/broom_progress_original_753_zz_20261122_r1/cache",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONNOUSERSITE": "1",
+      "BROOM_DR_CANONICAL_JOB": "broom_progress_original_753_zz_20261122_r1",
+      "BROOM_REPAIR_REWARD": "1",
+      "BROOM_ACTION_REPAIR_ARM": "N",
+      "BROOM_STD_RESOURCES": "/data-training/zz/claude_robot_rl/out/broom_final753_replay_20261120/zz_pair_r3/resources",
+      "MS_ASSET_DIR": "/data-training/zz/claude_robot_rl/assets/reference7009/.maniskill",
+      "OPENBLAS_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "NO_ALBUMENTATIONS_UPDATE": "1",
+      "PYTHONUTF8": "1",
+      "PYTHONIOENCODING": "utf-8",
+      "MATERIAL26_OUT": "/data-training/zz/claude_robot_rl/out/broom_progress_original_753_zz_20261122_r1/native_readbacks/material26_readbacks.jsonl.gz",
+      "VK_ICD_FILENAMES": "/etc/vulkan/icd.d/nvidia_icd.json",
+      "PYTHONPATH": "/data-training/zz/claude_robot_rl/out/broom_progress_original_753_zz_20261122_r1:/data-training/zz/claude_robot_rl/out/broom_progress_original_753_zz_20261122_r1/runtime:/data-training/zz/claude_robot_rl/out/ops18/sapien301_from7001:/data-training/zz/claude_robot_rl/assets/reference7009/lerobot-sim2real:/data-training/zz/claude_robot_rl/code/zz_env"
+    },
+    "brooms": [
+      [
+        "broom_fix3_ours_seed3",
+        "placed_elsewhere"
+      ],
+      [
+        "eval_broom_final753_original_zz_20261120_r1",
+        "held"
+      ],
+      [
+        "eval_broom_final753_near_highwater_zz_20261120_r1",
+        "failed"
+      ],
+      [
+        "eval_broom_final753_paired_zz_20261120_r2",
+        "failed"
+      ],
+      [
+        "eval_broom_final753_paired_zz_20261120_r3",
+        "failed"
+      ],
+      [
+        "broom_retry_reaim_753_zz_20261120_r1",
+        "failed"
+      ],
+      [
+        "broom_retry_control_753_zz_20261120_r1",
+        "failed"
+      ],
+      [
+        "eval_broom_final753_paired_zz_20261120_r4",
+        "failed"
+      ],
+      [
+        "broom_retry_reaim_753_zz_20261120_r2",
+        "failed"
+      ],
+      [
+        "broom_retry_reaim_887_zz_20261120_r3",
+        "failed"
+      ],
+      [
+        "broom_progress_contact_753_zz_20261122_r1",
+        "held"
+      ],
+      [
+        "broom_progress_original_753_zz_20261122_r1",
+        "held"
+      ]
+    ],
+    "pending": [],
+    "config": {
+      "host": "zz",
+      "data_root": "/data-training/zz/claude_robot_rl",
+      "lease_root": "/data-training/zz/claude_robot_rl/claude_gpu_leases",
+      "lease_roots": [
+        "/data-training/zz/claude_robot_rl/claude_gpu_leases"
+      ],
+      "output_root": "/data-training/zz/claude_robot_rl/out",
+      "tmp_root": "/dev/shm/zz_claude_tmp",
+      "owner": "ops16",
+      "original_dispatcher": 795124,
+      "shared_util_max": 100,
+      "shared_yield_util": 101,
+      "claude_note": "11-06 user: pack several jobs per zz card, watch VRAM/RAM/CPU; util limits lifted, free<4096 VRAM yield kept",
+      "sps_yield_ratio": 0.0,
+      "max_jobs_per_gpu": 3
+    },
+    "home": "/home/zz",
+    "disk": 3308622422016,
+    "opts": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "7beb781e158b4a9ca9378ade782c08e4",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "diag_tower_stage_sampled_credit_1640_2222_20261126",
+    "result": "queued",
+    "priority": 90,
+    "site": "2222",
+    "gpu": 5,
+    "eligible": [
+      5
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T02:26:56.391542+08:00",
+  "finished": "2026-11-26T02:26:57.614048+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

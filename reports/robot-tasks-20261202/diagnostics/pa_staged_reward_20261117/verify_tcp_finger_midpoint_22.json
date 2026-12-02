@@ -1,0 +1,8 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:41:52.907727+08:00",
+  "finished": "2026-11-26T18:41:53.471150+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "\nfrom .realman_with_gripper import RM75Robot   # RM75机械臂\nfrom .realman_right_hand import RM75RightHand\nrealman_with_gripper.py     def tcp_pos(self):\n        return self.tcp.pose.p #(self.finger1_pad.pose.p + self.finger2_pad.pose.p) / 2\n\n    @property\n    def tcp_pose(self):\n        return Pose.create_from_pq(self.tcp_pos, self.tcp.pose.q)\nrealman_with_gripper.py     def tcp_pose(self):\n        return Pose.create_from_pq(self.tcp_pos, self.tcp.pose.q)\n\n    @property\n    def _sensor_configs(self):\n        return []\npick_anything.py class PickAnythingAbsoluteRobot(parent.RM75Robot):\n    uid = \"RM75PickAnythingAbsoluteV8\"\n\n    @property\n    def _controller_configs(self):\n        configs = deepcopy(super()._controller_configs)\n"
+}

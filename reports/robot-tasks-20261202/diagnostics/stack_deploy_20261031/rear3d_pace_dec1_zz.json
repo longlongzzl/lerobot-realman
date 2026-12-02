@@ -1,0 +1,25 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T14:21:49.134005+08:00",
+  "finished": "2026-12-01T14:21:49.633037+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "iteration": 1316,
+    "recent20_sec_per_iteration": 105.23044332265854,
+    "remaining_hours": 19.23378658508592,
+    "steps": 4612096,
+    "updates": 67559,
+    "approach": 702858,
+    "push": 761,
+    "controls": 36032,
+    "miss": {
+      "first_miss": 161,
+      "retreat": 50,
+      "later_brush": 95,
+      "distinct_resweep": 0,
+      "later_success": 6,
+      "successful_distinct_resweep": 0
+    }
+  }
+}

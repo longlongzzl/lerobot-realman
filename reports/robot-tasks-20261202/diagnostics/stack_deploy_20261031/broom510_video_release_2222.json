@@ -1,0 +1,15 @@
+{
+  "host": "2222",
+  "started": "2026-11-27T23:24:14.024449+08:00",
+  "finished": "2026-11-27T23:24:17.675062+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job": "broom_510_rgb_pair_20261127_r1",
+    "gpu": 0,
+    "eligible": [
+      0
+    ],
+    "dir": "/data4/py/broom_size_profile_5to10_20261126/video_20261127_2321/broom_510_rgb_pair_20261127_r1"
+  }
+}

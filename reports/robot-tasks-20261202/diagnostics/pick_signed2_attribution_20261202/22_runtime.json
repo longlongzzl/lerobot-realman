@@ -1,0 +1,39 @@
+{
+  "files": [
+    "evaluations_trace_10.json",
+    "tmpvl7wi788",
+    "evaluations_trace_6.json",
+    "evaluations_trace_2.json",
+    "evaluations_trace_5.json",
+    "evaluations.jsonl",
+    "evaluations_trace_8.json",
+    "evaluations_trace_11.json",
+    "evaluations_trace_12.json",
+    "evaluations_trace_7.json",
+    "evaluations_trace_1.json",
+    "evaluations_trace_3.json",
+    "evaluations_trace_13.json",
+    "runs",
+    "evaluations_trace_9.json",
+    "run.log",
+    "evaluations_trace_4.json",
+    "result.json"
+  ],
+  "logs": [
+    "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/long/runs/ESigned320_long_20261012_1/events.out.tfevents.1791810311.user-R8424-G11.37487.0"
+  ],
+  "configs": [
+    "status.json",
+    "env_config.json",
+    "launch.json",
+    "uploaded_hashes.json",
+    "protocol.json"
+  ],
+  "longcp": [
+    "pickcube_E_signed_home_long_20261012/jobs/phased/long/runs/ESigned320_long_20261012_1/ckpt_226_success0.906.pt",
+    "pickcube_E_signed_home_long_20261012/jobs/phased/long/runs/ESigned320_long_20261012_1/ckpt_276_success0.938.pt",
+    "pickcube_E_signed_home_long_20261012/jobs/phased/long/runs/ESigned320_long_20261012_1/ckpt_51_success0.938.pt",
+    "pickcube_E_signed_home_long_20261012/jobs/phased/long/runs/ESigned320_long_20261012_1/ckpt_101_success0.969.pt",
+    "pickcube_E_signed_home_long_20261012/jobs/phased/long/runs/ESigned320_long_20261012_1/ckpt_251_success0.969.pt"
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "revision": "tower_six_stage_pad_closure_v3",
+  "server": "2222",
+  "workdir": "/data4/py/codex_tower_pad_closure_s1_2222_20261201_r3",
+  "local_sources": "D:\\codex_project\\机器人\\diagnostics\\tower_stackcube_literal_restore_20261116\\recovery_r2\\recovery_r3\\clean_grasp_visual_v16\\site2222\\six_stage_1129\\pad_alignment_1201",
+  "source_sha256": {
+    "grasp_alignment.py": "fb206aa7f5b7fbefe61ac50b8e5551eee6014525376a959bc807f8467fe05b95",
+    "literal_two_placements.py": "e3cb9f1f4cc9e6aa10d59ea5e34999f5b87c9ce8af3ffb32c2c44194a1721ed3",
+    "full_task_factory.py": "3ced5afd86a1f02a836046bf328195e92ad7bd5560c1a80421ab2f664814bcc4",
+    "action_domain_training_bridge.py": "c589104ac895763f7ee06b38b020a5a6de8a1483143ace772416ade648f7a246",
+    "native_reference_gate.py": "baa6dbfb5ff6e504582d753812007a06c5a21f641faaefb785a03610d2c61584",
+    "full_task_contract.py": "7ffeaf88fd0c744e92cf2da6f3d886516937d8a6f16a8bb1d0c7a1ad4396014b"
+  },
+  "ready_job": "ours_tower_pad_closure_s1_2222_20261201_r3",
+  "training_started": false,
+  "exercised_checkpoint": "1127 CP2441 (frozen)",
+  "eval_job": "eval_tower_pad_closure_physics_2222_20261201_r3",
+  "close_probe": [
+    {
+      "seed": 30001,
+      "mode": "red",
+      "triggers": 30,
+      "touch_at_trigger": 7,
+      "eventual_contact": 30,
+      "held3": 28,
+      "held3_clean": 27,
+      "held3_from_no_contact": 22,
+      "interfered": 1,
+      "visits": [
+        32,
+        30,
+        30,
+        9,
+        6,
+        2
+      ],
+      "ordered_lower": 16,
+      "green_clean_grip": 2,
+      "upper_ok": 0
+    },
+    {
+      "seed": 30002,
+      "mode": "natural",
+      "triggers": 0,
+      "touch_at_trigger": 0,
+      "eventual_contact": 0,
+      "held3": 0,
+      "held3_clean": 0,
+      "held3_from_no_contact": 0,
+      "interfered": 0,
+      "visits": [
+        32,
+        31,
+        30,
+        15,
+        7,
+        7
+      ],
+      "ordered_lower": 20,
+      "green_clean_grip": 6,
+      "upper_ok": 0
+    },
+    {
+      "seed": 554063,
+      "mode": "green",
+      "triggers": 6,
+      "touch_at_trigger": 0,
+      "eventual_contact": 6,
+      "held3": 5,
+      "held3_clean": 5,
+      "held3_from_no_contact": 5,
+      "interfered": 0,
+      "visits": [
+        32,
+        32,
+        32,
+        9,
+        6,
+        6
+      ],
+      "ordered_lower": 14,
+      "green_clean_grip": 6,
+      "upper_ok": 0
+    },
+    {
+      "seed": 30004,
+      "mode": "home_negative",
+      "triggers": 32,
+      "touch_at_trigger": 0,
+      "eventual_contact": 0,
+      "held3": 0,
+      "held3_clean": 0,
+      "held3_from_no_contact": 0,
+      "interfered": 0,
+      "visits": [
+        32,
+        32,
+        32,
+        15,
+        7,
+        6
+      ],
+      "ordered_lower": 19,
+      "green_clean_grip": 5,
+      "upper_ok": 0
+    }
+  ],
+  "natural_trace": [
+    {
+      "missed_reference_upper": [
+        {
+          "lane": 4,
+          "carried": true,
+          "ever_over": true,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": true,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9927753806114197,
+          "drop": {
+            "xy_mm": 24.6,
+            "gap_mm": 11.9,
+            "opening": 0.435,
+            "clean": true
+          }
+        },
+        {
+          "lane": 16,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9924368262290955,
+          "drop": {
+            "xy_mm": 22.9,
+            "gap_mm": -0.0,
+            "opening": 0.447,
+            "clean": false
+          }
+        },
+        {
+          "lane": 23,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9141594767570496,
+          "drop": {
+            "xy_mm": 19.9,
+            "gap_mm": 19.0,
+            "opening": 0.376,
+            "clean": true
+          }
+        },
+        {
+          "lane": 24,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9764299392700195,
+          "drop": {
+            "xy_mm": 52.1,
+            "gap_mm": 17.5,
+            "opening": 0.331,
+            "clean": true
+          }
+        },
+        {
+          "lane": 27,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9950771927833557,
+          "drop": {
+            "xy_mm": 20.9,
+            "gap_mm": 2.0,
+            "opening": 0.425,
+            "clean": false
+          }
+        },
+        {
+          "lane": 28,
+          "carried": true,
+          "ever_over": true,
+          "ever_release": true,
+          "ever_clear": true,
+          "held_over": true,
+          "supported_ticks": 16,
+          "max_open_supported": 0.9948297142982483,
+          "drop": {
+            "xy_mm": 13.8,
+            "gap_mm": 14.9,
+            "opening": 0.324,
+            "clean": true
+          }
+        },
+        {
+          "lane": 29,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9471719861030579,
+          "drop": {
+            "xy_mm": 10.6,
+            "gap_mm": 1.1,
+            "opening": 0.473,
+            "clean": true
+          }
+        }
+      ],
+      "seed": 30001,
+      "roles": {
+        "red": {
+          "physical_grasps": 30,
+          "prior_closeable": 29,
+          "old_open_tcp": 23
+        },
+        "green": {
+          "physical_grasps": 6,
+          "prior_closeable": 6,
+          "old_open_tcp": 4
+        }
+      },
+      "visited_per_stage": [
+        32,
+        30,
+        30,
+        9,
+        8,
+        5
+      ],
+      "qualified_release": 12,
+      "handoff": 9,
+      "reference_upper": 16
+    },
+    {
+      "missed_reference_upper": [
+        {
+          "lane": 6,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9943702220916748,
+          "drop": {
+            "xy_mm": 6.1,
+            "gap_mm": 2.6,
+            "opening": 0.493,
+            "clean": true
+          }
+        },
+        {
+          "lane": 8,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9730814099311829,
+          "drop": {
+            "xy_mm": 8.5,
+            "gap_mm": 0.1,
+            "opening": 0.468,
+            "clean": true
+          }
+        },
+        {
+          "lane": 13,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9891173243522644,
+          "drop": {
+            "xy_mm": 21.9,
+            "gap_mm": 15.0,
+            "opening": 0.39,
+            "clean": true
+          }
+        },
+        {
+          "lane": 14,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9917824864387512,
+          "drop": {
+            "xy_mm": 23.4,
+            "gap_mm": 17.0,
+            "opening": 0.334,
+            "clean": true
+          }
+        },
+        {
+          "lane": 18,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.995212733745575,
+          "drop": {
+            "xy_mm": 19.7,
+            "gap_mm": 0.4,
+            "opening": 0.434,
+            "clean": true
+          }
+        },
+        {
+          "lane": 21,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9950072765350342,
+          "drop": {
+            "xy_mm": 21.8,
+            "gap_mm": 15.2,
+            "opening": 0.417,
+            "clean": true
+          }
+        },
+        {
+          "lane": 23,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9733030796051025,
+          "drop": {
+            "xy_mm": 24.2,
+            "gap_mm": 9.6,
+            "opening": 0.43,
+            "clean": true
+          }
+        }
+      ],
+      "seed": 30002,
+      "roles": {
+        "red": {
+          "physical_grasps": 30,
+          "prior_closeable": 29,
+          "old_open_tcp": 27
+        },
+        "green": {
+          "physical_grasps": 9,
+          "prior_closeable": 8,
+          "old_open_tcp": 7
+        }
+      },
+      "visited_per_stage": [
+        32,
+        31,
+        30,
+        15,
+        7,
+        7
+      ],
+      "qualified_release": 15,
+      "handoff": 15,
+      "reference_upper": 22
+    },
+    {
+      "missed_reference_upper": [
+        {
+          "lane": 7,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9882428646087646,
+          "drop": {
+            "xy_mm": 12.6,
+            "gap_mm": 0.1,
+            "opening": 0.489,
+            "clean": true
+          }
+        },
+        {
+          "lane": 8,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9834753274917603,
+          "drop": {
+            "xy_mm": 20.2,
+            "gap_mm": -0.0,
+            "opening": 0.521,
+            "clean": false
+          }
+        },
+        {
+          "lane": 10,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9803364276885986,
+          "drop": {
+            "xy_mm": 1.9,
+            "gap_mm": 0.1,
+            "opening": 0.496,
+            "clean": true
+          }
+        },
+        {
+          "lane": 19,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9745439887046814,
+          "drop": {
+            "xy_mm": 32.2,
+            "gap_mm": 4.3,
+            "opening": 0.511,
+            "clean": false
+          }
+        },
+        {
+          "lane": 24,
+          "carried": true,
+          "ever_over": false,
+          "ever_release": false,
+          "ever_clear": false,
+          "held_over": false,
+          "supported_ticks": 11,
+          "max_open_supported": 0.989446759223938,
+          "drop": {
+            "xy_mm": 23.0,
+            "gap_mm": 23.5,
+            "opening": 0.337,
+            "clean": true
+          }
+        },
+        {
+          "lane": 27,
+          "carried": true,
+          "ever_over": true,
+          "ever_release": true,
+          "ever_clear": true,
+          "held_over": true,
+          "supported_ticks": 11,
+          "max_open_supported": 0.9948364496231079,
+          "drop": {
+            "xy_mm": 24.0,
+            "gap_mm": -0.7,
+            "opening": 0.414,
+            "clean": false
+          }
+        }
+      ],
+      "seed": 554063,
+      "roles": {
+        "red": {
+          "physical_grasps": 32,
+          "prior_closeable": 29,
+          "old_open_tcp": 23
+        },
+        "green": {
+          "physical_grasps": 9,
+          "prior_closeable": 7,
+          "old_open_tcp": 5
+        }
+      },
+      "visited_per_stage": [
+        32,
+        32,
+        32,
+        9,
+        5,
+        5
+      ],
+      "qualified_release": 13,
+      "handoff": 9,
+      "reference_upper": 15
+    }
+  ],
+  "ordered_physics": {
+    "sequence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "held_ticks": [
+      63,
+      63
+    ],
+    "max_center_z": [
+      0.14614437520503998,
+      0.1460605263710022
+    ],
+    "final_positions": [
+      [
+        0.09510589390993118,
+        -0.0004097894416190684,
+        0.07000190764665604
+      ],
+      [
+        0.09999928623437881,
+        -3.357824311933655e-07,
+        0.02499999850988388
+      ],
+      [
+        0.09402912855148315,
+        -0.0006178714102134109,
+        0.10500197112560272
+      ]
+    ],
+    "handed_off": true,
+    "full_stable20": true,
+    "clean_releases": 53,
+    "collision_ticks": 0,
+    "control_steps": 300
+  },
+  "independent_native_receipt": true,
+  "bootstrap_and_gradient_checks": true,
+  "remote_verified": {
+    "pins": {
+      "literal_two_placements.py": "e3cb9f1f4cc9e6aa10d59ea5e34999f5b87c9ce8af3ffb32c2c44194a1721ed3",
+      "grasp_alignment.py": "fb206aa7f5b7fbefe61ac50b8e5551eee6014525376a959bc807f8467fe05b95",
+      "full_task_factory.py": "3ced5afd86a1f02a836046bf328195e92ad7bd5560c1a80421ab2f664814bcc4",
+      "full_task_contract.py": "7ffeaf88fd0c744e92cf2da6f3d886516937d8a6f16a8bb1d0c7a1ad4396014b",
+      "native_reference_gate.py": "baa6dbfb5ff6e504582d753812007a06c5a21f641faaefb785a03610d2c61584",
+      "action_domain_training_bridge.py": "c589104ac895763f7ee06b38b020a5a6de8a1483143ace772416ade648f7a246"
+    },
+    "pad_geometry": {
+      "passed": true,
+      "CPU_only": true,
+      "centered_red": true,
+      "one_sided_rejected": true,
+      "beside_rejected": true,
+      "high_rejected": true,
+      "width_sensitive": true,
+      "rotated_cube_checked": true,
+      "world_rotation_equivariant": true
+    },
+    "stages": {
+      "passed": true,
+      "CPU_only": true,
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "lane_controls": 390,
+      "unordered_terminal_rejected": true,
+      "natural_contact_exempt": true,
+      "early_drop_rejected": true,
+      "pregrasp_wrong_contact_penalized": true,
+      "actual_aperture_used": true,
+      "partial_reset": true,
+      "repeated_reads": true,
+      "normalization_divisor": 8
+    },
+    "default_path": "/data4/py/codex_tower_green_postlift_red_topple_s1_2222_20261127_r1",
+    "long_in_queue": false,
+    "workdir": "/data4/py/codex_tower_pad_closure_s1_2222_20261201_r3",
+    "row_id": "ours_tower_pad_closure_s1_2222_20261201_r3"
+  },
+  "physical_task_controls": 300,
+  "reference_policy_natural_transport": {
+    "fixed": {
+      "roles": {
+        "episodes": 256,
+        "stable10": 156,
+        "role_seen_by_actor": 156,
+        "ordered_lower10": 149,
+        "ordered_switched": 149,
+        "on_last_tick": 0,
+        "delay_ticks": [
+          1
+        ]
+      },
+      "ordered_grips": 64,
+      "ordered_lifts": 49,
+      "hold_exit": {
+        "grip_lost": 31,
+        "episode_end": 14,
+        "base_unstable": 4
+      },
+      "near20": 0,
+      "near20_gate_off_also": 0,
+      "position_ok": 0,
+      "pose_ok": 0,
+      "full": 0,
+      "episode_medians": {
+        "xy_at_lift_mm": 104.73,
+        "xy_best_mm": 85.55,
+        "max_z_gap_mm": -16.1,
+        "remaining": 148,
+        "held_first_streak": 53
+      },
+      "reached_goal_height": 9,
+      "minimum_xy_best": 44.78
+    },
+    "heldout": {
+      "roles": {
+        "episodes": 256,
+        "stable10": 156,
+        "role_seen_by_actor": 156,
+        "ordered_lower10": 151,
+        "ordered_switched": 151,
+        "on_last_tick": 0,
+        "delay_ticks": [
+          1
+        ]
+      },
+      "ordered_grips": 66,
+      "ordered_lifts": 53,
+      "hold_exit": {
+        "grip_lost": 29,
+        "base_unstable": 6,
+        "episode_end": 18
+      },
+      "near20": 0,
+      "near20_gate_off_also": 0,
+      "position_ok": 0,
+      "pose_ok": 0,
+      "full": 0,
+      "episode_medians": {
+        "xy_at_lift_mm": 114.8,
+        "xy_best_mm": 83.06,
+        "max_z_gap_mm": -14.61,
+        "remaining": 133,
+        "held_first_streak": 70
+      },
+      "reached_goal_height": 9,
+      "minimum_xy_best": 36.33
+    }
+  }
+}

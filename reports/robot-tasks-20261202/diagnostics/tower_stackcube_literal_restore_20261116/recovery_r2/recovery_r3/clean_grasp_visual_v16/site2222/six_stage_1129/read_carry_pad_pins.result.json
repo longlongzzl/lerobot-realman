@@ -1,0 +1,54 @@
+{
+  "id": "0c21a4cb6057428f965ab4959c0772c8",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_carry_pad_target_s1_2222_20261201_r1",
+    "task_version": "Tower-six-stage-carry-pad-target-v4",
+    "directory": "/data4/py/codex_tower_carry_pad_target_s1_2222_20261201_r1",
+    "pins": {
+      "literal_two_placements.py": "f8db5876f8c85a9e8779675aef6db41a626cd2a794c4fd1ed62ae54ee63a0253",
+      "grasp_alignment.py": "15a76311cbfb4ec742e30f066f07ae49b70ed18d7e41dd9a649e18b28bba5b3d",
+      "full_task_contract.py": "857b0f6a5da1be4d8939fa37b5f6ca83b5f16b2a2194bcf34e2f3d015a02275a",
+      "action_domain_training_bridge.py": "9ed32d82291ce0094dcc0805ea1862e539f39d7cbd2faefb93a515099adf258e",
+      "native_reference_gate.py": "6a7cdc3218ce3c629da13d35003d364563d4f9991e5c74e0e5f152d8d9430626",
+      "full_task_factory.py": "3ced5afd86a1f02a836046bf328195e92ad7bd5560c1a80421ab2f664814bcc4"
+    },
+    "stage_tests": {
+      "passed": true,
+      "CPU_only": true,
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "lane_controls": 420,
+      "off_center_compensation": true,
+      "wrist_turn": true,
+      "lost_support_cancels_release": true,
+      "slip_cannot_replace_cube_progress": true,
+      "regrasp_recaptured": true,
+      "unordered_terminal_rejected": true,
+      "natural_contact_exempt": true,
+      "early_drop_rejected": true,
+      "pregrasp_wrong_contact_penalized": true,
+      "actual_aperture_used": true,
+      "partial_reset": true,
+      "repeated_reads": true,
+      "normalization_divisor": 8
+    },
+    "ppo": true,
+    "prior_selected": "/data4/py/codex_tower_green_postlift_red_topple_s1_2222_20261127_r1",
+    "in_long_queue": false
+  },
+  "host": "2222",
+  "started": "2026-12-01T16:02:04.710464+08:00",
+  "finished": "2026-12-01T16:02:04.919712+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

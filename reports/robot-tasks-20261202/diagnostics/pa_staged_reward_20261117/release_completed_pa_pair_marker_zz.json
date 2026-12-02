@@ -1,0 +1,11 @@
+{
+  "host": "zz",
+  "started": "2026-11-28T00:09:25.671556+08:00",
+  "finished": "2026-11-28T00:09:26.916430+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "completed_job": "pa_retry_paired_20261127_r1",
+    "archived": true
+  }
+}

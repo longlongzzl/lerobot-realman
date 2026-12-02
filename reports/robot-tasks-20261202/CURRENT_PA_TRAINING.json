@@ -1,0 +1,29 @@
+{
+  "host": "22",
+  "gpu": 1,
+  "id": "pa_cp2262_pickhome_scratch_20261201_r1",
+  "root": "/home/lpy/claude_exp/pa_cp2262_pickhome_scratch_20261201_r1",
+  "total_training_steps": 50000000,
+  "closed_start_fraction": 0.2,
+  "require_empty_gpu": true,
+  "resumed_steps": 0,
+  "initialization": "scratch",
+  "status_script": "D:\\codex_project\\机器人\\diagnostics\\pa_staged_reward_20261117\\poll_pa_pickhome_main.py",
+  "acquisition_reward": "CP2262 v8",
+  "home_recipe": "ours_pick_liftshare_physical_home_scratch_7009_20261201_r1",
+  "concurrent_acquisition_control": {
+    "host": "zz",
+    "gpu": 1,
+    "id": "pa_closed20_du_resume_20261201_r1",
+    "root": "/data-training/zz/claude_robot_rl/out/pa_closed20_du_resume_20261201_r1",
+    "resumed_iteration": 944,
+    "resumed_steps": 4833280,
+    "total_training_steps": 50000000,
+    "closed_start_fraction": 0.2,
+    "require_empty_gpu": true,
+    "source_host": "7009",
+    "status_script": "D:\\codex_project\\机器人\\diagnostics\\pa_staged_reward_20261117\\closed20_progress_grasp_zz.py",
+    "migration_receipt": "D:\\codex_project\\机器人\\diagnostics\\pa_staged_reward_20261117\\stage_start_pa_zz_migration_zz.json",
+    "recovery_receipt": "D:\\codex_project\\机器人\\diagnostics\\pa_staged_reward_20261117\\resume_pa_after_du_failure_zz.json"
+  }
+}

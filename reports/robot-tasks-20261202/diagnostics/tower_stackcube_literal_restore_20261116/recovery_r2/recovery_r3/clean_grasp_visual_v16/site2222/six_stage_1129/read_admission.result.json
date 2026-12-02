@@ -1,0 +1,45 @@
+{
+  "id": "ddb104e5b0004b2aa98101ce96f45adb",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "state": {
+      "status": "queued",
+      "hold_reason": null,
+      "preferred_gpu": 1,
+      "gpu": null,
+      "priority": 90,
+      "last_reason": null
+    },
+    "waiting": [
+      "eval_tower_sixstage_reward_readback_2222_20261129"
+    ],
+    "running": [],
+    "GPU1": "2 MiB, 0 %",
+    "logs": [
+      [
+        "dispatcher_short_eval_reload.log",
+        1799885
+      ],
+      [
+        "dispatcher_ram20_reload.log",
+        2408631
+      ],
+      [
+        "ops14c_dispatcher.log",
+        2650873
+      ],
+      [
+        "dispatcher.log",
+        2784621
+      ]
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-29T22:58:33.280288+08:00",
+  "finished": "2026-11-29T22:58:33.562026+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

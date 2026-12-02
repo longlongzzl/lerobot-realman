@@ -1,0 +1,347 @@
+{
+  "id": "c7f3b9d273cc4ac1abfb8c44133f29c7",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "gpu": 3,
+    "rc": 0,
+    "scenes": 8,
+    "paired_homes": 128,
+    "same_home": 128,
+    "unforked_matches": 121,
+    "both_intervened": 7,
+    "physically_matched": 6,
+    "windows": {
+      "1": {
+        "n": 6,
+        "original_60mm_n": 2,
+        "original_60mm_median_mm": 1.1559517886183812,
+        "towards_over_1mm": 3,
+        "away_over_1mm": 0,
+        "median_mm": 0.7596029229262058,
+        "min_mm": -0.6683823380197462,
+        "max_mm": 2.173353973688563
+      },
+      "4": {
+        "n": 6,
+        "original_60mm_n": 2,
+        "original_60mm_median_mm": 7.095482498485239,
+        "towards_over_1mm": 4,
+        "away_over_1mm": 1,
+        "median_mm": 3.716292407083266,
+        "min_mm": -1.1525774844007852,
+        "max_mm": 14.901959525900565
+      },
+      "8": {
+        "n": 4,
+        "original_60mm_n": 1,
+        "original_60mm_median_mm": 20.660568892452602,
+        "towards_over_1mm": 3,
+        "away_over_1mm": 1,
+        "median_mm": 10.832477089179005,
+        "min_mm": -8.559605247556167,
+        "max_mm": 20.660568892452602
+      },
+      "16": {
+        "n": 3,
+        "original_60mm_n": 0,
+        "original_60mm_median_mm": null,
+        "towards_over_1mm": 2,
+        "away_over_1mm": 1,
+        "median_mm": 6.276524549264195,
+        "min_mm": -8.368536639087765,
+        "max_mm": 41.30175833548044
+      },
+      "32": {
+        "n": 1,
+        "original_60mm_n": 0,
+        "original_60mm_median_mm": null,
+        "towards_over_1mm": 1,
+        "away_over_1mm": 0,
+        "median_mm": 34.89900958152248,
+        "min_mm": 34.89900958152248,
+        "max_mm": 34.89900958152248
+      }
+    },
+    "model": "415a2bc3a923e85b02e33c38b5ce2775dd3218cd00e0d481dbdf5ab5136a6bd9",
+    "rows": [
+      {
+        "seed": 30001,
+        "lane": 8,
+        "matched": true,
+        "prefix": true,
+        "actual_shift_mm": 58.05719207319271,
+        "blue_shift_mm": 58.0295971446958,
+        "initial_green_tcp_delta_mm": 0.0,
+        "original_60mm_screen": true,
+        "initial_contact_free_and_supported": true,
+        "t": 169,
+        "synthetic_support_shift_px": 13.572315070468802,
+        "visible": 0.9999992847442627,
+        "image_changed": true,
+        "arm_action_change": 0.40967583656311035,
+        "windows": {
+          "1": {
+            "clean": true,
+            "green_follow_mm": 2.173353973688563,
+            "tcp_follow_mm": 2.0494418443774975
+          },
+          "4": {
+            "clean": true,
+            "green_follow_mm": 14.901959525900565,
+            "tcp_follow_mm": 15.017140047802968
+          },
+          "8": {
+            "clean": true,
+            "green_follow_mm": 20.660568892452602,
+            "tcp_follow_mm": 21.757125150998036
+          },
+          "16": {
+            "clean": false,
+            "green_follow_mm": 25.686186574176872,
+            "tcp_follow_mm": 28.924453263556416
+          },
+          "32": {
+            "clean": false,
+            "green_follow_mm": 57.97371764501236,
+            "tcp_follow_mm": 52.01554858817303
+          }
+        }
+      },
+      {
+        "seed": 30001,
+        "lane": 13,
+        "matched": true,
+        "prefix": true,
+        "actual_shift_mm": 57.994410300239,
+        "blue_shift_mm": 57.805995149180944,
+        "initial_green_tcp_delta_mm": 0.0,
+        "original_60mm_screen": false,
+        "initial_contact_free_and_supported": true,
+        "t": 120,
+        "synthetic_support_shift_px": 9.370953686100458,
+        "visible": 0.999998927116394,
+        "image_changed": true,
+        "arm_action_change": 0.3413170278072357,
+        "windows": {
+          "1": {
+            "clean": true,
+            "green_follow_mm": 0.3560385491425677,
+            "tcp_follow_mm": 0.6461917194258149
+          },
+          "4": {
+            "clean": true,
+            "green_follow_mm": 3.5756984712236317,
+            "tcp_follow_mm": 3.979724577163779
+          },
+          "8": {
+            "clean": true,
+            "green_follow_mm": 4.470591026660031,
+            "tcp_follow_mm": 3.8885598563069834
+          },
+          "16": {
+            "clean": true,
+            "green_follow_mm": 6.276524549264195,
+            "tcp_follow_mm": 5.802904234911921
+          },
+          "32": {
+            "clean": true,
+            "green_follow_mm": 34.89900958152248,
+            "tcp_follow_mm": 31.924568698372013
+          }
+        }
+      },
+      {
+        "seed": 30001,
+        "lane": 19,
+        "matched": true,
+        "prefix": true,
+        "actual_shift_mm": 57.177862520937595,
+        "blue_shift_mm": 57.187659654083454,
+        "initial_green_tcp_delta_mm": 0.0,
+        "original_60mm_screen": false,
+        "initial_contact_free_and_supported": true,
+        "t": 222,
+        "synthetic_support_shift_px": 5.447732311883006,
+        "visible": 0.9999998807907104,
+        "image_changed": true,
+        "arm_action_change": 0.1551297903060913,
+        "windows": {
+          "1": {
+            "clean": true,
+            "green_follow_mm": -0.6683823380197462,
+            "tcp_follow_mm": -0.6590023648208043
+          },
+          "4": {
+            "clean": true,
+            "green_follow_mm": -1.1525774844007852,
+            "tcp_follow_mm": -1.2299266177678847
+          },
+          "8": {
+            "clean": true,
+            "green_follow_mm": -8.559605247556167,
+            "tcp_follow_mm": -8.412627972605113
+          },
+          "16": {
+            "clean": true,
+            "green_follow_mm": -8.368536639087765,
+            "tcp_follow_mm": -8.633220040515699
+          },
+          "32": {
+            "clean": false,
+            "green_follow_mm": 39.43572544359486,
+            "tcp_follow_mm": 36.90496266915555
+          }
+        }
+      },
+      {
+        "seed": 30001,
+        "lane": 25,
+        "matched": true,
+        "prefix": true,
+        "actual_shift_mm": 58.13403687457708,
+        "blue_shift_mm": 58.14260372358149,
+        "initial_green_tcp_delta_mm": 0.0,
+        "original_60mm_screen": true,
+        "initial_contact_free_and_supported": true,
+        "t": 129,
+        "synthetic_support_shift_px": 13.704889879508118,
+        "visible": 0.9999672174453735,
+        "image_changed": true,
+        "arm_action_change": 0.3802008032798767,
+        "windows": {
+          "1": {
+            "clean": true,
+            "green_follow_mm": 0.13854960354819923,
+            "tcp_follow_mm": 0.232472856083632
+          },
+          "4": {
+            "clean": true,
+            "green_follow_mm": -0.7109945289300867,
+            "tcp_follow_mm": 0.4466160468439284
+          },
+          "8": {
+            "clean": false,
+            "green_follow_mm": -2.383967278262844,
+            "tcp_follow_mm": -0.8841122149476632
+          },
+          "16": {
+            "clean": false,
+            "green_follow_mm": -16.847099860171966,
+            "tcp_follow_mm": 2.219455921959934
+          },
+          "32": {
+            "clean": false,
+            "green_follow_mm": 35.25099400067688,
+            "tcp_follow_mm": -8.027714073762127
+          }
+        }
+      },
+      {
+        "seed": 30001,
+        "lane": 31,
+        "matched": false,
+        "prefix": true,
+        "actual_shift_mm": 57.96869381583747,
+        "blue_shift_mm": 57.6453509060002,
+        "initial_green_tcp_delta_mm": 0.0,
+        "original_60mm_screen": false,
+        "initial_contact_free_and_supported": false
+      },
+      {
+        "seed": 30002,
+        "lane": 19,
+        "matched": true,
+        "prefix": true,
+        "actual_shift_mm": 57.19137803475016,
+        "blue_shift_mm": 56.87592443270839,
+        "initial_green_tcp_delta_mm": 0.0,
+        "original_60mm_screen": false,
+        "initial_contact_free_and_supported": true,
+        "t": 110,
+        "synthetic_support_shift_px": 7.880473850634508,
+        "visible": 0.9999996423721313,
+        "image_changed": true,
+        "arm_action_change": 0.41528600454330444,
+        "windows": {
+          "1": {
+            "clean": true,
+            "green_follow_mm": 1.7049088454910155,
+            "tcp_follow_mm": 0.6844545872528585
+          },
+          "4": {
+            "clean": true,
+            "green_follow_mm": 3.8568863429429,
+            "tcp_follow_mm": 4.731217176007441
+          },
+          "8": {
+            "clean": true,
+            "green_follow_mm": 17.194363151697978,
+            "tcp_follow_mm": 17.399066984926215
+          },
+          "16": {
+            "clean": true,
+            "green_follow_mm": 41.30175833548044,
+            "tcp_follow_mm": 38.28961281577037
+          },
+          "32": {
+            "clean": false,
+            "green_follow_mm": 47.48403856497774,
+            "tcp_follow_mm": 43.073949682947976
+          }
+        }
+      },
+      {
+        "seed": 30004,
+        "lane": 14,
+        "matched": true,
+        "prefix": true,
+        "actual_shift_mm": 58.14771657350093,
+        "blue_shift_mm": 57.91958796902463,
+        "initial_green_tcp_delta_mm": 0.0,
+        "original_60mm_screen": false,
+        "initial_contact_free_and_supported": true,
+        "t": 248,
+        "synthetic_support_shift_px": 6.5040441778560325,
+        "visible": 0.9999958276748657,
+        "image_changed": true,
+        "arm_action_change": 0.24621491134166718,
+        "windows": {
+          "1": {
+            "clean": true,
+            "green_follow_mm": 1.1631672967098439,
+            "tcp_follow_mm": 1.0362057665815883
+          },
+          "4": {
+            "clean": true,
+            "green_follow_mm": 8.052676594900277,
+            "tcp_follow_mm": 7.579442250090551
+          },
+          "8": {
+            "clean": false,
+            "green_follow_mm": 18.024238983457508,
+            "tcp_follow_mm": 16.075060118424744
+          },
+          "16": {
+            "clean": false,
+            "green_follow_mm": 29.916340849297285,
+            "tcp_follow_mm": 19.915595027839572
+          },
+          "32": {
+            "clean": false,
+            "green_follow_mm": 33.479426740882445,
+            "tcp_follow_mm": 43.99814958674142
+          }
+        }
+      }
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T16:40:15.066124+08:00",
+  "finished": "2026-11-26T16:40:15.454543+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

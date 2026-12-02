@@ -1,0 +1,21 @@
+{
+  "steps": 8063232,
+  "updates": 124588,
+  "model": "0d7ccadf115c9232b6f161cfe610c37220671839fa8804f56d83b0734612a3d1",
+  "adam_states": 58,
+  "reset_state": {
+    "table-workspace": "c4bfa663ab943f74f08efa8e9c07b23390aaa26b0dc40390b97928c2a7cead56",
+    "pen": "dceaae288134fb9312af3faddcf4aeefcec0bc7a08ce1b61d9bcfcc2084fb556",
+    "holder": "6f12de5111a25964226b0aef6e92dcbcd2c873d8dec809e82bdc9467cdb7f467",
+    "goal_pen": "4d0d9891de01ba8cb8c7630c6e4da058dbc1aee8fbfaaa7455b89b4d9344ab84",
+    "camera_mount": "591841a608014d18304d04d4825c7fe8bf82877d1a01303b04dff6e650d2fd3a",
+    "RM75": "81d8d840a4589cbb6dbf333cdcdcbaadd81afd7c208dd7504378ee3c1246688b"
+  },
+  "role": "waived",
+  "mm": 2.5,
+  "counts": [
+    16,
+    32,
+    16
+  ]
+}

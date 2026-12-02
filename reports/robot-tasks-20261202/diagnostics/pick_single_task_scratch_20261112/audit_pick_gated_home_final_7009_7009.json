@@ -1,0 +1,299 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T22:35:07.051099+08:00",
+  "finished": "2026-11-29T22:35:07.753888+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "final_model_hash": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+    "original_model_hash": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+    "final": {
+      "groups": 16,
+      "episodes": 512,
+      "grasp": 473,
+      "lift": 431,
+      "held_end": 424,
+      "natural_failed": 62,
+      "natural_reopened": 35,
+      "natural_regrasp": 26,
+      "natural_recovered": 26,
+      "mean_open_command": 0.059741211822256446
+    },
+    "original_final": {
+      "groups": 16,
+      "episodes": 512,
+      "grasp": 473,
+      "lift": 431,
+      "held_end": 424,
+      "natural_failed": 62,
+      "natural_reopened": 35,
+      "natural_regrasp": 26,
+      "natural_recovered": 26,
+      "mean_open_command": 0.059741211822256446
+    },
+    "initial_match": true,
+    "full_curve_matches": true,
+    "first_grasp": {
+      "step": 10240000,
+      "grasp": 4,
+      "lift": 0,
+      "held_end": 0
+    },
+    "first_lift": {
+      "step": 83968000,
+      "grasp": 30,
+      "lift": 16,
+      "held_end": 16
+    },
+    "last_fixed": {
+      "step": 124928000,
+      "grasp": 29,
+      "lift": 25,
+      "held_end": 24
+    },
+    "perfect_grasp": [
+      {
+        "step": 79872000,
+        "grasp": 32,
+        "lift": 0,
+        "held_end": 0
+      }
+    ],
+    "best_fixed_hold": {
+      "step": 108544000,
+      "grasp": 27,
+      "lift": 27,
+      "held_end": 27
+    },
+    "heldout_breakdown": [
+      {
+        "seed": 941201,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 30,
+        "lift": 26,
+        "held_end": 25,
+        "natural_failed": 4,
+        "natural_reopened": 2,
+        "natural_regrasp": 2,
+        "natural_recovered": 2,
+        "mean_open_command": 0.05283203348517418
+      },
+      {
+        "seed": 941202,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 30,
+        "lift": 26,
+        "held_end": 24,
+        "natural_failed": 2,
+        "natural_reopened": 1,
+        "natural_regrasp": 0,
+        "natural_recovered": 0,
+        "mean_open_command": 0.0615234375
+      },
+      {
+        "seed": 941203,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 29,
+        "lift": 25,
+        "held_end": 25,
+        "natural_failed": 7,
+        "natural_reopened": 4,
+        "natural_regrasp": 4,
+        "natural_recovered": 4,
+        "mean_open_command": 0.06005859375
+      },
+      {
+        "seed": 941204,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 28,
+        "lift": 28,
+        "held_end": 28,
+        "natural_failed": 5,
+        "natural_reopened": 4,
+        "natural_regrasp": 3,
+        "natural_recovered": 3,
+        "mean_open_command": 0.06298828125
+      },
+      {
+        "seed": 941205,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 25,
+        "lift": 21,
+        "held_end": 21,
+        "natural_failed": 7,
+        "natural_reopened": 2,
+        "natural_regrasp": 1,
+        "natural_recovered": 1,
+        "mean_open_command": 0.04990234598517418
+      },
+      {
+        "seed": 941206,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 31,
+        "lift": 26,
+        "held_end": 26,
+        "natural_failed": 2,
+        "natural_reopened": 0,
+        "natural_regrasp": 0,
+        "natural_recovered": 0,
+        "mean_open_command": 0.04580078274011612
+      },
+      {
+        "seed": 941207,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 30,
+        "lift": 30,
+        "held_end": 29,
+        "natural_failed": 5,
+        "natural_reopened": 4,
+        "natural_regrasp": 3,
+        "natural_recovered": 3,
+        "mean_open_command": 0.078125
+      },
+      {
+        "seed": 941208,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 31,
+        "lift": 25,
+        "held_end": 24,
+        "natural_failed": 1,
+        "natural_reopened": 0,
+        "natural_regrasp": 0,
+        "natural_recovered": 0,
+        "mean_open_command": 0.04960937425494194
+      },
+      {
+        "seed": 941209,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 31,
+        "lift": 30,
+        "held_end": 30,
+        "natural_failed": 4,
+        "natural_reopened": 3,
+        "natural_regrasp": 3,
+        "natural_recovered": 3,
+        "mean_open_command": 0.0595703125
+      },
+      {
+        "seed": 941210,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 31,
+        "lift": 27,
+        "held_end": 26,
+        "natural_failed": 4,
+        "natural_reopened": 3,
+        "natural_regrasp": 3,
+        "natural_recovered": 3,
+        "mean_open_command": 0.05576172098517418
+      },
+      {
+        "seed": 941211,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 25,
+        "lift": 23,
+        "held_end": 23,
+        "natural_failed": 6,
+        "natural_reopened": 2,
+        "natural_regrasp": 0,
+        "natural_recovered": 0,
+        "mean_open_command": 0.08271484822034836
+      },
+      {
+        "seed": 941212,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 30,
+        "lift": 27,
+        "held_end": 27,
+        "natural_failed": 3,
+        "natural_reopened": 2,
+        "natural_regrasp": 2,
+        "natural_recovered": 2,
+        "mean_open_command": 0.05917968973517418
+      },
+      {
+        "seed": 941213,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 30,
+        "lift": 29,
+        "held_end": 29,
+        "natural_failed": 2,
+        "natural_reopened": 1,
+        "natural_regrasp": 0,
+        "natural_recovered": 0,
+        "mean_open_command": 0.05634765699505806
+      },
+      {
+        "seed": 941214,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 32,
+        "lift": 30,
+        "held_end": 30,
+        "natural_failed": 5,
+        "natural_reopened": 4,
+        "natural_regrasp": 4,
+        "natural_recovered": 4,
+        "mean_open_command": 0.05253906175494194
+      },
+      {
+        "seed": 941215,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 31,
+        "lift": 29,
+        "held_end": 29,
+        "natural_failed": 2,
+        "natural_reopened": 1,
+        "natural_regrasp": 1,
+        "natural_recovered": 1,
+        "mean_open_command": 0.0537109375
+      },
+      {
+        "seed": 941216,
+        "groups": 1,
+        "episodes": 32,
+        "grasp": 29,
+        "lift": 29,
+        "held_end": 28,
+        "natural_failed": 3,
+        "natural_reopened": 2,
+        "natural_regrasp": 0,
+        "natural_recovered": 0,
+        "mean_open_command": 0.0751953125
+      }
+    ],
+    "home_gate": {
+      "fixed_evaluations": 62,
+      "max_scale": 0.0,
+      "max_streak": 0,
+      "qualified": []
+    },
+    "updates": {
+      "rounds": 3072,
+      "last": {
+        "iteration": 3072,
+        "step": 125829120,
+        "actual": 128,
+        "planned": 128,
+        "approx_kl": 0.01570591889321804,
+        "kl_limit": 0.05,
+        "learning_rate": 2e-05
+      },
+      "actual": 172414,
+      "planned": 393216
+    }
+  }
+}

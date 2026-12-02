@@ -1,0 +1,1306 @@
+{
+  "parent_iteration": 1348,
+  "iteration": 1476,
+  "seeds": [
+    965127,
+    965128,
+    965129,
+    965130
+  ],
+  "arms": {
+    "safe_path": {
+      "steps": 1048576,
+      "PPO_updates": 15682,
+      "zero_update_rounds": 0,
+      "model_sha256": "c4b056a8f083c6d54bc49ed1d986d0bb72b8b0070c9484f6ea8382d104acbdf9",
+      "final": {
+        "episodes": 32,
+        "early_touch": 0,
+        "no_contact": 32,
+        "clean_stage": 0,
+        "any_stage": 0,
+        "post_stage_push": 0,
+        "success": 0,
+        "fail": 0,
+        "timeout": 32
+      },
+      "batches": [
+        {
+          "episodes": 8,
+          "early_touch": 0,
+          "no_contact": 8,
+          "clean_stage": 0,
+          "any_stage": 0,
+          "post_stage_push": 0,
+          "success": 0,
+          "fail": 0,
+          "timeout": 8
+        },
+        {
+          "episodes": 8,
+          "early_touch": 0,
+          "no_contact": 8,
+          "clean_stage": 0,
+          "any_stage": 0,
+          "post_stage_push": 0,
+          "success": 0,
+          "fail": 0,
+          "timeout": 8
+        },
+        {
+          "episodes": 8,
+          "early_touch": 0,
+          "no_contact": 8,
+          "clean_stage": 0,
+          "any_stage": 0,
+          "post_stage_push": 0,
+          "success": 0,
+          "fail": 0,
+          "timeout": 8
+        },
+        {
+          "episodes": 8,
+          "early_touch": 0,
+          "no_contact": 8,
+          "clean_stage": 0,
+          "any_stage": 0,
+          "post_stage_push": 0,
+          "success": 0,
+          "fail": 0,
+          "timeout": 8
+        }
+      ],
+      "training_contacts_charged": 1899,
+      "training_paid_push_steps": 0
+    },
+    "straight_path": {
+      "steps": 1048576,
+      "PPO_updates": 15190,
+      "zero_update_rounds": 0,
+      "model_sha256": "6d571ade28d02df36e95a3afae527b88f08532c411448a7824dfcbf85116efad",
+      "final": {
+        "episodes": 32,
+        "early_touch": 0,
+        "no_contact": 32,
+        "clean_stage": 0,
+        "any_stage": 0,
+        "post_stage_push": 0,
+        "success": 0,
+        "fail": 0,
+        "timeout": 32
+      },
+      "batches": [
+        {
+          "episodes": 8,
+          "early_touch": 0,
+          "no_contact": 8,
+          "clean_stage": 0,
+          "any_stage": 0,
+          "post_stage_push": 0,
+          "success": 0,
+          "fail": 0,
+          "timeout": 8
+        },
+        {
+          "episodes": 8,
+          "early_touch": 0,
+          "no_contact": 8,
+          "clean_stage": 0,
+          "any_stage": 0,
+          "post_stage_push": 0,
+          "success": 0,
+          "fail": 0,
+          "timeout": 8
+        },
+        {
+          "episodes": 8,
+          "early_touch": 0,
+          "no_contact": 8,
+          "clean_stage": 0,
+          "any_stage": 0,
+          "post_stage_push": 0,
+          "success": 0,
+          "fail": 0,
+          "timeout": 8
+        },
+        {
+          "episodes": 8,
+          "early_touch": 0,
+          "no_contact": 8,
+          "clean_stage": 0,
+          "any_stage": 0,
+          "post_stage_push": 0,
+          "success": 0,
+          "fail": 0,
+          "timeout": 8
+        }
+      ],
+      "training_contacts_charged": 2514,
+      "training_paid_push_steps": 1
+    }
+  },
+  "paired_batches": [
+    {
+      "seed": 965127,
+      "matching_starts": 8,
+      "field_matches": {
+        "rgb": 8,
+        "mesh": 8,
+        "paper": 8,
+        "pan": 8,
+        "brush": 8,
+        "joints": 8,
+        "diameters": 8,
+        "diameter_m": 8
+      }
+    },
+    {
+      "seed": 965128,
+      "matching_starts": 8,
+      "field_matches": {
+        "rgb": 8,
+        "mesh": 8,
+        "paper": 8,
+        "pan": 8,
+        "brush": 8,
+        "joints": 8,
+        "diameters": 8,
+        "diameter_m": 8
+      }
+    },
+    {
+      "seed": 965129,
+      "matching_starts": 8,
+      "field_matches": {
+        "rgb": 8,
+        "mesh": 8,
+        "paper": 8,
+        "pan": 8,
+        "brush": 8,
+        "joints": 8,
+        "diameters": 8,
+        "diameter_m": 8
+      }
+    },
+    {
+      "seed": 965130,
+      "matching_starts": 8,
+      "field_matches": {
+        "rgb": 8,
+        "mesh": 8,
+        "paper": 8,
+        "pan": 8,
+        "brush": 8,
+        "joints": 8,
+        "diameters": 8,
+        "diameter_m": 8
+      }
+    }
+  ],
+  "matching_starts": 32,
+  "checkpoint_chains": {
+    "safe_path": [
+      {
+        "job": "broom_route_safe_path_1348_1201_r1",
+        "parent": 1348,
+        "end": 1455,
+        "parent_full_sha256": "2798a6b9882e162863596a80884abe94200c524828604aed63e5ac382284d5c4",
+        "final_full_sha256": "44daa3b5c53a92213f9fc9d57bd6ccf1d1f7d0ca851964e01e2414d7f016df0d",
+        "final_model_sha256": "0c8a3fd0dd308a94de66f6b6a6ddbb14b434324a6aa5a3787d73cdbce7e22641",
+        "steps": 876544,
+        "main_updates": 12994,
+        "uncommitted": [
+          "1456"
+        ],
+        "exact_model_main_ROI_four_RNG": true,
+        "simulation_state_restored": false,
+        "detector_updates": 0
+      },
+      {
+        "job": "broom_route_safe_path_1348_1201_r1_from1455_v2",
+        "parent": 1455,
+        "end": 1476,
+        "parent_full_sha256": "44daa3b5c53a92213f9fc9d57bd6ccf1d1f7d0ca851964e01e2414d7f016df0d",
+        "final_full_sha256": "9cac86b20d03de2d54b89c3f77d0ef61218098d19ffa8f9dcefe5df63edd5885",
+        "final_model_sha256": "c4b056a8f083c6d54bc49ed1d986d0bb72b8b0070c9484f6ea8382d104acbdf9",
+        "steps": 172032,
+        "main_updates": 2688,
+        "uncommitted": [],
+        "exact_model_main_ROI_four_RNG": true,
+        "simulation_state_restored": false,
+        "detector_updates": 0,
+        "reset_audit": {
+          "passed": true,
+          "position_error_m": 1.4901161193847656e-08,
+          "position_bound_m": 1.430511474609375e-05,
+          "quaternion_component_error": 5.960464477539062e-07,
+          "quaternion_bound": 4.76837158203125e-07,
+          "joint_error_rad": 0.0,
+          "joint_bound_rad": 7.94288382621744e-07,
+          "float32_epsilon": 1.1920928955078125e-07,
+          "world_coordinate_scale_m": 30.0,
+          "criterion": "four float32 rounding units at actual world coordinate scale; original task thresholds unchanged",
+          "raw_component_check_passed": false,
+          "rotation_vertex_error_m": 3.478355588101024e-09,
+          "rotation_vertex_bound_m": 4.76837158203125e-07,
+          "relative_rotation_rad": 8.351398626828939e-08,
+          "relative_rotation_bound_rad": 8.619670028447164e-06,
+          "raw_quaternion_norm_error": 8.344650268554688e-07,
+          "orientation_mesh_readback_passed": true
+        },
+        "additional_setup_attempt": {
+          "job": "broom_route_safe_path_1348_1201_r1_from1455",
+          "committed_rounds": 0,
+          "issued_rounds": [
+            1456
+          ]
+        }
+      }
+    ],
+    "straight_path": [
+      {
+        "job": "broom_route_straight_path_1348_1201_r1",
+        "parent": 1348,
+        "end": 1455,
+        "parent_full_sha256": "2798a6b9882e162863596a80884abe94200c524828604aed63e5ac382284d5c4",
+        "final_full_sha256": "2c204b366173bcb60006d100762336c2986df7787f914da8aac757670e7c08e4",
+        "final_model_sha256": "347c3a0cc466f9b2943ac495ca14d13b760ea3875eae07f4e3f22dd9b8427d16",
+        "steps": 876544,
+        "main_updates": 12502,
+        "uncommitted": [
+          "1456"
+        ],
+        "exact_model_main_ROI_four_RNG": true,
+        "simulation_state_restored": false,
+        "detector_updates": 0
+      },
+      {
+        "job": "broom_route_straight_path_1348_1201_r1_from1455_v2",
+        "parent": 1455,
+        "end": 1476,
+        "parent_full_sha256": "2c204b366173bcb60006d100762336c2986df7787f914da8aac757670e7c08e4",
+        "final_full_sha256": "b78d9c21b80c29b14cf051e16f8d6a1343c49bd5765e25cb0f0c1d70313d8037",
+        "final_model_sha256": "6d571ade28d02df36e95a3afae527b88f08532c411448a7824dfcbf85116efad",
+        "steps": 172032,
+        "main_updates": 2688,
+        "uncommitted": [],
+        "exact_model_main_ROI_four_RNG": true,
+        "simulation_state_restored": false,
+        "detector_updates": 0,
+        "reset_audit": {
+          "passed": true,
+          "position_error_m": 1.4901161193847656e-08,
+          "position_bound_m": 1.430511474609375e-05,
+          "quaternion_component_error": 5.960464477539062e-07,
+          "quaternion_bound": 4.76837158203125e-07,
+          "joint_error_rad": 0.0,
+          "joint_bound_rad": 7.94288382621744e-07,
+          "float32_epsilon": 1.1920928955078125e-07,
+          "world_coordinate_scale_m": 30.0,
+          "criterion": "four float32 rounding units at actual world coordinate scale; original task thresholds unchanged",
+          "raw_component_check_passed": false,
+          "rotation_vertex_error_m": 3.478355588101024e-09,
+          "rotation_vertex_bound_m": 4.76837158203125e-07,
+          "relative_rotation_rad": 8.351398626828939e-08,
+          "relative_rotation_bound_rad": 8.619670028447164e-06,
+          "raw_quaternion_norm_error": 8.344650268554688e-07,
+          "orientation_mesh_readback_passed": true
+        }
+      }
+    ]
+  },
+  "per_episode": [
+    {
+      "seed": 965127,
+      "lane": 0,
+      "matched_start": true,
+      "straight": {
+        "lane": 0,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 0,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965127,
+      "lane": 1,
+      "matched_start": true,
+      "straight": {
+        "lane": 1,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 1,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965127,
+      "lane": 2,
+      "matched_start": true,
+      "straight": {
+        "lane": 2,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 2,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965127,
+      "lane": 3,
+      "matched_start": true,
+      "straight": {
+        "lane": 3,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 3,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965127,
+      "lane": 4,
+      "matched_start": true,
+      "straight": {
+        "lane": 4,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 4,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965127,
+      "lane": 5,
+      "matched_start": true,
+      "straight": {
+        "lane": 5,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 5,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965127,
+      "lane": 6,
+      "matched_start": true,
+      "straight": {
+        "lane": 6,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 6,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965127,
+      "lane": 7,
+      "matched_start": true,
+      "straight": {
+        "lane": 7,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 7,
+        "seed": 965127,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965128,
+      "lane": 0,
+      "matched_start": true,
+      "straight": {
+        "lane": 0,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 0,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965128,
+      "lane": 1,
+      "matched_start": true,
+      "straight": {
+        "lane": 1,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 1,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965128,
+      "lane": 2,
+      "matched_start": true,
+      "straight": {
+        "lane": 2,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 2,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965128,
+      "lane": 3,
+      "matched_start": true,
+      "straight": {
+        "lane": 3,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 3,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965128,
+      "lane": 4,
+      "matched_start": true,
+      "straight": {
+        "lane": 4,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 4,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965128,
+      "lane": 5,
+      "matched_start": true,
+      "straight": {
+        "lane": 5,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 5,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965128,
+      "lane": 6,
+      "matched_start": true,
+      "straight": {
+        "lane": 6,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 6,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965128,
+      "lane": 7,
+      "matched_start": true,
+      "straight": {
+        "lane": 7,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 7,
+        "seed": 965128,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965129,
+      "lane": 0,
+      "matched_start": true,
+      "straight": {
+        "lane": 0,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 0,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965129,
+      "lane": 1,
+      "matched_start": true,
+      "straight": {
+        "lane": 1,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 1,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965129,
+      "lane": 2,
+      "matched_start": true,
+      "straight": {
+        "lane": 2,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 2,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965129,
+      "lane": 3,
+      "matched_start": true,
+      "straight": {
+        "lane": 3,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 3,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965129,
+      "lane": 4,
+      "matched_start": true,
+      "straight": {
+        "lane": 4,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 4,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965129,
+      "lane": 5,
+      "matched_start": true,
+      "straight": {
+        "lane": 5,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 5,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965129,
+      "lane": 6,
+      "matched_start": true,
+      "straight": {
+        "lane": 6,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 6,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965129,
+      "lane": 7,
+      "matched_start": true,
+      "straight": {
+        "lane": 7,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 7,
+        "seed": 965129,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965130,
+      "lane": 0,
+      "matched_start": true,
+      "straight": {
+        "lane": 0,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 0,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965130,
+      "lane": 1,
+      "matched_start": true,
+      "straight": {
+        "lane": 1,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 1,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965130,
+      "lane": 2,
+      "matched_start": true,
+      "straight": {
+        "lane": 2,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 2,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965130,
+      "lane": 3,
+      "matched_start": true,
+      "straight": {
+        "lane": 3,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 3,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965130,
+      "lane": 4,
+      "matched_start": true,
+      "straight": {
+        "lane": 4,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 4,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965130,
+      "lane": 5,
+      "matched_start": true,
+      "straight": {
+        "lane": 5,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 5,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965130,
+      "lane": 6,
+      "matched_start": true,
+      "straight": {
+        "lane": 6,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 6,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "seed": 965130,
+      "lane": 7,
+      "matched_start": true,
+      "straight": {
+        "lane": 7,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "safe": {
+        "lane": 7,
+        "seed": 965130,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    }
+  ]
+}

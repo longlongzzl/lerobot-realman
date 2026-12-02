@@ -1,0 +1,222 @@
+{
+  "id": "stack_tower_grasp_smoke_22_20261126_r1",
+  "host": "22",
+  "status": "running",
+  "gpu": 0,
+  "at": 1795682707.6874964,
+  "worker_alive": false,
+  "result": {
+    "status": "completed",
+    "worker_pid": 31034,
+    "exit_code": 0,
+    "reason": null,
+    "observed_peak_mib": 12755,
+    "finished": 1795682691.375478
+  },
+  "failure": null,
+  "steps": 36864,
+  "charged": 36864,
+  "updates": 768,
+  "dr": true,
+  "native": true,
+  "rebuilds": 8,
+  "reuse": 64,
+  "random_init": {
+    "parent_checkpoint": null,
+    "seed": 20261125,
+    "model_steps": 0,
+    "adam_states": 0,
+    "tensors": 60,
+    "sha256": "7d1d294ad21a0f8215879d87110fa866bd02340a69baf9c3aa05d4d45aa5de04"
+  },
+  "zero_kl": 0.0,
+  "checkpoint": {
+    "sha256": "c60e70af87489a2367c4887364614bfc4f8d1810d2d412bb4bf9c9d258399a9b",
+    "step": 36864,
+    "iteration": 3
+  },
+  "checkpoint_sha_verified": true,
+  "last_health": [
+    {
+      "iteration": 1,
+      "step": 12288,
+      "actual": 256,
+      "planned": 256,
+      "healthy": true,
+      "model_finite": true,
+      "gradient_finite": true,
+      "kl_finite": true,
+      "sps": 564.7578665929848,
+      "elapsed_seconds": 21.757997058331966,
+      "opening_samples": 6146,
+      "closing_samples": 6142,
+      "full_open_samples": 1928,
+      "full_close_samples": 1951,
+      "actor_lr": 0.0003,
+      "effective_gripper_std": 0.999727725982666,
+      "definition": "actual optimizer updates>=50% planned and finite model; no outer-loop stop or LR change"
+    },
+    {
+      "iteration": 2,
+      "step": 24576,
+      "actual": 256,
+      "planned": 256,
+      "healthy": true,
+      "model_finite": true,
+      "gradient_finite": true,
+      "kl_finite": true,
+      "sps": 565.3669950083282,
+      "elapsed_seconds": 21.73455491475761,
+      "opening_samples": 6216,
+      "closing_samples": 6072,
+      "full_open_samples": 1956,
+      "full_close_samples": 1914,
+      "actor_lr": 0.0003,
+      "effective_gripper_std": 0.9994519948959351,
+      "definition": "actual optimizer updates>=50% planned and finite model; no outer-loop stop or LR change"
+    },
+    {
+      "iteration": 3,
+      "step": 36864,
+      "actual": 256,
+      "planned": 256,
+      "healthy": true,
+      "model_finite": true,
+      "gradient_finite": true,
+      "kl_finite": true,
+      "sps": 560.0109290444683,
+      "elapsed_seconds": 21.9424289111048,
+      "opening_samples": 5984,
+      "closing_samples": 6304,
+      "full_open_samples": 1893,
+      "full_close_samples": 1997,
+      "actor_lr": 0.0003,
+      "effective_gripper_std": 0.9982137680053711,
+      "definition": "actual optimizer updates>=50% planned and finite model; no outer-loop stop or LR change"
+    }
+  ],
+  "action_domain": {
+    "mean_min": -0.0035132071934640408,
+    "mean_max": 0.0052867187187075615,
+    "effective_gripper_std": 1.0,
+    "closing_samples": 62,
+    "opening_samples": 66,
+    "samples": 128
+  },
+  "cpu": {
+    "passed": true,
+    "reward_cases": 8,
+    "synthetic_cpu_optimizer_steps": 1,
+    "hardware_or_simulation_steps": 0
+  },
+  "final": {
+    "normal": {
+      "opened": 0,
+      "fully_open": 0,
+      "grasped": 0,
+      "held_5": 0,
+      "reopened_and_held_5": 0,
+      "reopened_grasp_and_lift": 0,
+      "grasp_and_lift": 0,
+      "stable_released_stack": 0,
+      "stack_home": 0,
+      "bilateral_hold_3": 0,
+      "bilateral_hold_5": 0,
+      "bilateral_lift_hold_10": 0,
+      "reached_capture_22mm": 0,
+      "asked_to_close_at_capture": 0,
+      "grasp_held_5_by_step50": 0,
+      "stack_home_end": 0,
+      "stable_released_stack_end": 0,
+      "episodes": 32,
+      "bilateral_grasp_end": 0,
+      "raw_full_open_commands": 0,
+      "raw_full_closed_commands": 0,
+      "capture_controls": 0,
+      "bilateral_lift_hold_10_end": 0,
+      "held_at_least_1cm": 0,
+      "held_at_least_2cm": 0,
+      "held_at_least_3cm": 0,
+      "held_at_least_4cm": 0
+    },
+    "empty": {
+      "opened": 32,
+      "fully_open": 0,
+      "grasped": 0,
+      "held_5": 0,
+      "reopened_and_held_5": 0,
+      "reopened_grasp_and_lift": 0,
+      "grasp_and_lift": 0,
+      "stable_released_stack": 0,
+      "stack_home": 0,
+      "bilateral_hold_3": 0,
+      "bilateral_hold_5": 0,
+      "bilateral_lift_hold_10": 0,
+      "reached_capture_22mm": 0,
+      "asked_to_close_at_capture": 0,
+      "grasp_held_5_by_step50": 0,
+      "stack_home_end": 0,
+      "stable_released_stack_end": 0,
+      "episodes": 32,
+      "bilateral_grasp_end": 0,
+      "raw_full_open_commands": 0,
+      "raw_full_closed_commands": 0,
+      "capture_controls": 0,
+      "bilateral_lift_hold_10_end": 0,
+      "held_at_least_1cm": 0,
+      "held_at_least_2cm": 0,
+      "held_at_least_3cm": 0,
+      "held_at_least_4cm": 0
+    }
+  },
+  "final_geometry": {
+    "normal": {
+      "closest_pad_m": 0.1174384206533432,
+      "median_closest_pad_m": 0.16014549881219864,
+      "raw_gripper_mean": 0.04727151617407799
+    },
+    "empty": {
+      "closest_pad_m": 0.07334388792514801,
+      "median_closest_pad_m": 0.09808305278420448,
+      "raw_gripper_mean": 0.03793790563941002
+    }
+  },
+  "evaluations": [
+    {
+      "step": 12288,
+      "normal": {
+        "episodes": 32,
+        "bilateral_hold_3": 0,
+        "held_5": 0,
+        "grasp_and_lift": 0,
+        "bilateral_hold_5": 0,
+        "bilateral_lift_hold_10": 0,
+        "bilateral_lift_hold_10_end": 0,
+        "stable_released_stack": 0,
+        "stack_home_end": 0,
+        "reached_capture_22mm": 0,
+        "asked_to_close_at_capture": 0,
+        "raw_full_open_commands": 0,
+        "raw_full_closed_commands": 0,
+        "capture_controls": 0
+      }
+    }
+  ],
+  "env_counts": {
+    "training_calls_attempted": 288,
+    "training_calls_returned": 288,
+    "evaluation_calls_attempted": 960,
+    "evaluation_calls_returned": 960,
+    "training_transition_attempts": 36864,
+    "evaluation_transition_attempts": 30720
+  },
+  "complete": {
+    "model_steps": 36864,
+    "charged": 36864,
+    "optimizer_updates": 768,
+    "scientific_acceptance": false,
+    "independent_normal_start_evaluation_pending": false
+  },
+  "tail": "ION {\"iteration\": 3, \"retained_model_steps\": 36864, \"added_retained_model_steps\": 36864, \"checkpoint\": {\"sha256\": \"c60e70af87489a2367c4887364614bfc4f8d1810d2d412bb4bf9c9d258399a9b\", \"step\": 36864, \"iteration\": 3}, \"normal_start_uses_no_bank\": true, \"deterministic\": true, \"evaluation_optimizer_updates\": 0, \"startup_check\": false, \"scoring_controls\": 20480, \"totals\": {\"normal\": {\"opened\": 0, \"fully_open\": 0, \"grasped\": 0, \"held_5\": 0, \"reopened_and_held_5\": 0, \"reopened_grasp_and_lift\": 0, \"grasp_and_lift\": 0, \"stable_released_stack\": 0, \"stack_home\": 0, \"bilateral_hold_3\": 0, \"bilateral_hold_5\": 0, \"bilateral_lift_hold_10\": 0, \"reached_capture_22mm\": 0, \"asked_to_close_at_capture\": 0, \"grasp_held_5_by_step50\": 0, \"stack_home_end\": 0, \"stable_released_stack_end\": 0, \"episodes\": 32, \"bilateral_grasp_end\": 0, \"raw_full_open_commands\": 0, \"raw_full_closed_commands\": 0, \"capture_controls\": 0, \"bilateral_lift_hold_10_end\": 0, \"held_at_least_1cm\": 0, \"held_at_least_2cm\": 0, \"held_at_least_3cm\": 0, \"held_at_least_4cm\": 0}, \"empty\": {\"opened\": 32, \"fully_open\": 0, \"grasped\": 0, \"held_5\": 0, \"reopened_and_held_5\": 0, \"reopened_grasp_and_lift\": 0, \"grasp_and_lift\": 0, \"stable_released_stack\": 0, \"stack_home\": 0, \"bilateral_hold_3\": 0, \"bilateral_hold_5\": 0, \"bilateral_lift_hold_10\": 0, \"reached_capture_22mm\": 0, \"asked_to_close_at_capture\": 0, \"grasp_held_5_by_step50\": 0, \"stack_home_end\": 0, \"stable_released_stack_end\": 0, \"episodes\": 32, \"bilateral_grasp_end\": 0, \"raw_full_open_commands\": 0, \"raw_full_closed_commands\": 0, \"capture_controls\": 0, \"bilateral_lift_hold_10_end\": 0, \"held_at_least_1cm\": 0, \"held_at_least_2cm\": 0, \"held_at_least_3cm\": 0, \"held_at_least_4cm\": 0}}}\nSPS: 284",
+  "events": []
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "train",
+  "training_cap_per_arm": 13107200,
+  "random_initialization": true,
+  "checkpoint": null,
+  "tcl_weight": 0,
+  "absolute_gripper": true,
+  "cabinet_mass_kg": 5,
+  "forbid_base_translation_m": 0.01,
+  "forbid_base_lift_m": 0.005,
+  "forbid_base_rotation_degrees": 3,
+  "objective": "stable_grasp",
+  "hold_controls": 20,
+  "initial_jaw_drive_rad": null,
+  "natural_fraction": 0.5,
+  "ready_unheld_fraction": 0.25,
+  "held_fraction": 0.25,
+  "holdout_source_ids": [
+    54,
+    66
+  ],
+  "natural_eval_only": true,
+  "approach_reward": "v44_native_pregrasp",
+  "practice_controls": 32,
+  "natural_controls": 320
+}

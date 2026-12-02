@@ -1,0 +1,128 @@
+{
+  "host": "7009",
+  "started": "2026-11-27T12:35:55.189568+08:00",
+  "finished": "2026-11-27T12:35:55.785468+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "carry_home_fixed": [
+      {
+        "step": 75776000,
+        "n": 32,
+        "seed": 20261010,
+        "grasp_ever": 0,
+        "lift_ever": 0,
+        "held_at_end": 0,
+        "regrasp": 0,
+        "home_end": 0,
+        "tcp_distance": 0.007514269091188908
+      },
+      {
+        "step": 77824000,
+        "n": 32,
+        "seed": 20261010,
+        "grasp_ever": 0,
+        "lift_ever": 0,
+        "held_at_end": 0,
+        "regrasp": 0,
+        "home_end": 0,
+        "tcp_distance": 0.012281574308872223
+      },
+      {
+        "step": 79872000,
+        "n": 32,
+        "seed": 20261010,
+        "grasp_ever": 0,
+        "lift_ever": 0,
+        "held_at_end": 0,
+        "regrasp": 0,
+        "home_end": 0,
+        "tcp_distance": 0.013784962706267834
+      }
+    ],
+    "full_hold_recent": [
+      {
+        "step": 118784000,
+        "n": 32,
+        "seed": 20261010,
+        "grasp_ever": 28,
+        "lift_ever": 26,
+        "held_at_end": 23,
+        "regrasp": 1,
+        "home_end": null,
+        "tcp_distance": 0.04942626878619194
+      },
+      {
+        "step": 120832000,
+        "n": 32,
+        "seed": 20261010,
+        "grasp_ever": 27,
+        "lift_ever": 25,
+        "held_at_end": 25,
+        "regrasp": 2,
+        "home_end": null,
+        "tcp_distance": 0.04040857031941414
+      },
+      {
+        "step": 122880000,
+        "n": 32,
+        "seed": 20261010,
+        "grasp_ever": 29,
+        "lift_ever": 27,
+        "held_at_end": 27,
+        "regrasp": 0,
+        "home_end": null,
+        "tcp_distance": 0.07669144123792648
+      },
+      {
+        "step": 124928000,
+        "n": 32,
+        "seed": 20261010,
+        "grasp_ever": 29,
+        "lift_ever": 25,
+        "held_at_end": 24,
+        "regrasp": 1,
+        "home_end": null,
+        "tcp_distance": 0.06256213039159775
+      }
+    ],
+    "full_hold_first_positive_lift": {
+      "step": 83968000,
+      "n": 32,
+      "seed": 20261010,
+      "grasp_ever": 30,
+      "lift_ever": 16,
+      "held_at_end": 16,
+      "regrasp": 1,
+      "home_end": null,
+      "tcp_distance": 0.042407408356666565
+    },
+    "full_hold_matched_2048000": {
+      "step": 2048000,
+      "n": 32,
+      "seed": 20261010,
+      "grasp_ever": 0,
+      "lift_ever": 0,
+      "held_at_end": 0,
+      "regrasp": 0,
+      "home_end": null,
+      "tcp_distance": 0.09727316349744797
+    },
+    "updates_summary": {
+      "rounds": 1950,
+      "actual": 100050,
+      "planned": 249600,
+      "truncated_rounds": 1559,
+      "max_reported_kl": 0.14450667798519135,
+      "last": {
+        "iteration": 1950,
+        "step": 79872000,
+        "actual": 5,
+        "planned": 128,
+        "approx_kl": 0.052080750465393066,
+        "kl_limit": 0.05,
+        "learning_rate": 3.6733333333333336e-05
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T17:10:18.616958+08:00",
+  "finished": "2026-12-01T17:10:19.962479+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_pick_decay1_finetune_pair_video_7009_20261201",
+    "status": "queued",
+    "gpu": 1,
+    "lanes": [
+      9,
+      29,
+      26,
+      24
+    ],
+    "steps": [
+      1024000,
+      2048000
+    ],
+    "episodes": 64
+  }
+}

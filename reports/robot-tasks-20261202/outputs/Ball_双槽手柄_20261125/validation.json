@@ -1,0 +1,29 @@
+{
+  "units": "mm",
+  "original_sha256": "e234bb635b090f82149ac000795b915e37709833905b0b8137ba281ecb14a857",
+  "stl_sha256": "4ebeef25efe8ef5fb9b9e5a8fa096f1bf09afd9882d2a94ff5aee8c117beefc6",
+  "envelope_mm": [
+    151.0,
+    64.0,
+    18.0
+  ],
+  "pockets": 2,
+  "pocket_center_x_print_mm": -40.0,
+  "mouth_length_mm": 28,
+  "parallel_seat_length_mm": 26,
+  "flat_floor_length_mm": 24.0,
+  "depth_per_side_mm": 3,
+  "full_height_mm": 18.0,
+  "mouth_lead_depth_mm": 0.9,
+  "floor_fillet_radius_mm": 1.0,
+  "remaining_core_width_mm": 24.0,
+  "removed_volume_cm3": 2.8247872944177215,
+  "watertight_single_solid": true,
+  "additions_mm3": 0.0,
+  "removal_outside_pockets_mm3": 0.0,
+  "jaw_proxy_overlap_mm3": [
+    0.0,
+    0.0
+  ],
+  "physical_fit_verified": false
+}

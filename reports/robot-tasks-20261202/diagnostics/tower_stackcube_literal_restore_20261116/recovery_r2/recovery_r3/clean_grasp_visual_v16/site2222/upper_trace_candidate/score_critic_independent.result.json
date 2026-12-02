@@ -1,0 +1,404 @@
+{
+  "id": "ca42e7c333f84638af931f2250d9a589",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "seeds": [
+      51803,
+      62011,
+      73417
+    ],
+    "paired": 53,
+    "terms_critic": "stage_1640",
+    "critic_readback_error": 2.6702880859375e-05,
+    "successful": {
+      "n": 28,
+      "scores": {
+        "R3/stock": {
+          "majority": 9,
+          "every": 6,
+          "none": 16,
+          "positive_offsets": 70,
+          "total_offsets": 224,
+          "median": -0.2155
+        },
+        "R3/stage": {
+          "majority": 10,
+          "every": 2,
+          "none": 3,
+          "positive_offsets": 111,
+          "total_offsets": 224,
+          "median": 0.141
+        },
+        "stage_0410/stock": {
+          "majority": 11,
+          "every": 10,
+          "none": 7,
+          "positive_offsets": 100,
+          "total_offsets": 224,
+          "median": -0.0977
+        },
+        "stage_0410/stage": {
+          "majority": 11,
+          "every": 1,
+          "none": 0,
+          "positive_offsets": 110,
+          "total_offsets": 224,
+          "median": -0.1468
+        },
+        "stock_0410/stock": {
+          "majority": 4,
+          "every": 4,
+          "none": 9,
+          "positive_offsets": 50,
+          "total_offsets": 224,
+          "median": -0.3961
+        },
+        "stock_0410/stage": {
+          "majority": 6,
+          "every": 0,
+          "none": 2,
+          "positive_offsets": 96,
+          "total_offsets": 224,
+          "median": -0.4113
+        },
+        "stage_0820/stock": {
+          "majority": 9,
+          "every": 8,
+          "none": 17,
+          "positive_offsets": 74,
+          "total_offsets": 224,
+          "median": -3.9037
+        },
+        "stage_0820/stage": {
+          "majority": 3,
+          "every": 0,
+          "none": 6,
+          "positive_offsets": 63,
+          "total_offsets": 224,
+          "median": -6.756
+        },
+        "stock_0820/stock": {
+          "majority": 12,
+          "every": 10,
+          "none": 6,
+          "positive_offsets": 104,
+          "total_offsets": 224,
+          "median": -0.1208
+        },
+        "stock_0820/stage": {
+          "majority": 8,
+          "every": 1,
+          "none": 1,
+          "positive_offsets": 103,
+          "total_offsets": 224,
+          "median": -0.6085
+        },
+        "stage_1230/stock": {
+          "majority": 13,
+          "every": 13,
+          "none": 13,
+          "positive_offsets": 106,
+          "total_offsets": 224,
+          "median": -0.7778
+        },
+        "stage_1230/stage": {
+          "majority": 3,
+          "every": 0,
+          "none": 7,
+          "positive_offsets": 54,
+          "total_offsets": 224,
+          "median": -7.2281
+        },
+        "stock_1230/stock": {
+          "majority": 11,
+          "every": 10,
+          "none": 7,
+          "positive_offsets": 101,
+          "total_offsets": 224,
+          "median": -0.0548
+        },
+        "stock_1230/stage": {
+          "majority": 16,
+          "every": 0,
+          "none": 1,
+          "positive_offsets": 117,
+          "total_offsets": 224,
+          "median": 0.5145
+        },
+        "stage_1640/stock": {
+          "majority": 16,
+          "every": 14,
+          "none": 3,
+          "positive_offsets": 138,
+          "total_offsets": 224,
+          "median": 0.998
+        },
+        "stage_1640/stage": {
+          "majority": 10,
+          "every": 0,
+          "none": 2,
+          "positive_offsets": 80,
+          "total_offsets": 224,
+          "median": -10.84
+        },
+        "stock_1640/stock": {
+          "majority": 13,
+          "every": 13,
+          "none": 8,
+          "positive_offsets": 116,
+          "total_offsets": 224,
+          "median": -0.0181
+        },
+        "stock_1640/stage": {
+          "majority": 10,
+          "every": 3,
+          "none": 0,
+          "positive_offsets": 118,
+          "total_offsets": 224,
+          "median": -0.313
+        }
+      },
+      "terms": {
+        "total": {
+          "majority_positive": 10,
+          "median": -10.839955297308606
+        },
+        "reward_only": {
+          "majority_positive": 16,
+          "median": 0.9704237539272054
+        },
+        "interior_value": {
+          "majority_positive": 2,
+          "median": 0.0
+        },
+        "end_value": {
+          "majority_positive": 10,
+          "median": -12.7939186009063
+        },
+        "combined_value": {
+          "majority_positive": 10,
+          "median": -11.486298772576077
+        },
+        "keep_discount": {
+          "majority_positive": 10,
+          "median": -10.839955297308602
+        },
+        "n": 28,
+        "guidance_off_within96": 0.0,
+        "free_off_within96": 0.0,
+        "guidance_always_qualified": 18,
+        "free_always_qualified": 28,
+        "observed_to_end_positive": 26,
+        "observed_to_end_median": 27.92483776165465,
+        "reward_favors_guidance_but_total_does_not": 14,
+        "episode_current_bootstrap": {
+          "positive": 26,
+          "median": 19.830113332096904
+        },
+        "episode_terminal_zero": {
+          "positive": 26,
+          "median": 23.876320665826583
+        }
+      }
+    },
+    "unsuccessful": {
+      "n": 20,
+      "scores": {
+        "R3/stock": {
+          "majority": 5,
+          "every": 4,
+          "none": 12,
+          "positive_offsets": 43,
+          "total_offsets": 160,
+          "median": -0.3662
+        },
+        "R3/stage": {
+          "majority": 7,
+          "every": 2,
+          "none": 6,
+          "positive_offsets": 63,
+          "total_offsets": 160,
+          "median": -8.2503
+        },
+        "stage_0410/stock": {
+          "majority": 11,
+          "every": 9,
+          "none": 3,
+          "positive_offsets": 97,
+          "total_offsets": 160,
+          "median": 0.054
+        },
+        "stage_0410/stage": {
+          "majority": 8,
+          "every": 3,
+          "none": 2,
+          "positive_offsets": 74,
+          "total_offsets": 160,
+          "median": -4.9364
+        },
+        "stock_0410/stock": {
+          "majority": 7,
+          "every": 5,
+          "none": 6,
+          "positive_offsets": 65,
+          "total_offsets": 160,
+          "median": -0.3639
+        },
+        "stock_0410/stage": {
+          "majority": 6,
+          "every": 1,
+          "none": 3,
+          "positive_offsets": 59,
+          "total_offsets": 160,
+          "median": -4.7109
+        },
+        "stage_0820/stock": {
+          "majority": 3,
+          "every": 2,
+          "none": 15,
+          "positive_offsets": 27,
+          "total_offsets": 160,
+          "median": -5.1618
+        },
+        "stage_0820/stage": {
+          "majority": 1,
+          "every": 1,
+          "none": 10,
+          "positive_offsets": 31,
+          "total_offsets": 160,
+          "median": -16.9095
+        },
+        "stock_0820/stock": {
+          "majority": 4,
+          "every": 1,
+          "none": 5,
+          "positive_offsets": 44,
+          "total_offsets": 160,
+          "median": -0.6709
+        },
+        "stock_0820/stage": {
+          "majority": 1,
+          "every": 0,
+          "none": 3,
+          "positive_offsets": 34,
+          "total_offsets": 160,
+          "median": -10.5317
+        },
+        "stage_1230/stock": {
+          "majority": 4,
+          "every": 4,
+          "none": 12,
+          "positive_offsets": 36,
+          "total_offsets": 160,
+          "median": -3.6722
+        },
+        "stage_1230/stage": {
+          "majority": 1,
+          "every": 0,
+          "none": 10,
+          "positive_offsets": 19,
+          "total_offsets": 160,
+          "median": -20.3503
+        },
+        "stock_1230/stock": {
+          "majority": 4,
+          "every": 3,
+          "none": 9,
+          "positive_offsets": 41,
+          "total_offsets": 160,
+          "median": -0.5455
+        },
+        "stock_1230/stage": {
+          "majority": 4,
+          "every": 0,
+          "none": 4,
+          "positive_offsets": 39,
+          "total_offsets": 160,
+          "median": -7.1425
+        },
+        "stage_1640/stock": {
+          "majority": 5,
+          "every": 5,
+          "none": 3,
+          "positive_offsets": 58,
+          "total_offsets": 160,
+          "median": -2.1672
+        },
+        "stage_1640/stage": {
+          "majority": 0,
+          "every": 0,
+          "none": 3,
+          "positive_offsets": 24,
+          "total_offsets": 160,
+          "median": -36.912
+        },
+        "stock_1640/stock": {
+          "majority": 7,
+          "every": 7,
+          "none": 6,
+          "positive_offsets": 69,
+          "total_offsets": 160,
+          "median": -0.2775
+        },
+        "stock_1640/stage": {
+          "majority": 4,
+          "every": 0,
+          "none": 1,
+          "positive_offsets": 52,
+          "total_offsets": 160,
+          "median": -6.4979
+        }
+      },
+      "terms": {
+        "total": {
+          "majority_positive": 0,
+          "median": -36.91203970047921
+        },
+        "reward_only": {
+          "majority_positive": 9,
+          "median": -3.0301346182449693
+        },
+        "interior_value": {
+          "majority_positive": 10,
+          "median": 0.9057326592202306
+        },
+        "end_value": {
+          "majority_positive": 0,
+          "median": -33.74741068411869
+        },
+        "combined_value": {
+          "majority_positive": 0,
+          "median": -32.07390142333682
+        },
+        "keep_discount": {
+          "majority_positive": 0,
+          "median": -35.2127878230379
+        },
+        "n": 20,
+        "guidance_off_within96": 20.0,
+        "free_off_within96": 0.0,
+        "guidance_always_qualified": 7,
+        "free_always_qualified": 20,
+        "observed_to_end_positive": 10,
+        "observed_to_end_median": -15.106783980007544,
+        "reward_favors_guidance_but_total_does_not": 9,
+        "episode_current_bootstrap": {
+          "positive": 3,
+          "median": -55.97693073965428
+        },
+        "episode_terminal_zero": {
+          "positive": 9,
+          "median": -17.720247852112735
+        }
+      }
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-26T02:27:52.784172+08:00",
+  "finished": "2026-11-26T02:27:59.150476+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

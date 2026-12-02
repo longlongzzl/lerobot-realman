@@ -1,0 +1,78 @@
+{
+  "id": "068dd7157f61430489d9a7798e2945e9",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "literal_two_placements.py": [
+      [
+        18,
+        "self.ca=StackCubePair(env,env.cube_c,env.physical_a,.015,.02)"
+      ],
+      [
+        47,
+        "ca=self._original_reward(self.ca,obs,action,info['phase_current'].bool(),info['ca_current'].bool(),info['good_current'].bool(),"
+      ],
+      [
+        48,
+        "upper=self.upper_carry,supported=info['phase_current'] & (force.norm(dim=-1)>.05))"
+      ]
+    ],
+    "reference/task_source.py": [
+      [
+        1049,
+        "def _compute_stack_target_pos(self) -> torch.Tensor:"
+      ],
+      [
+        1050,
+        "target_pos = self.cube_b.pose.p.clone()"
+      ],
+      [
+        1053,
+        "+ self.target_cuboid_half_height"
+      ],
+      [
+        1054,
+        "+ self.cube_half_sizes"
+      ]
+    ],
+    "full_task_contract.py": [
+      [
+        20,
+        "ca = ((p[:,2,:2]-p[:,0,:2]).norm(dim=-1) <= .01) & ((p[:,2,2]-p[:,0,2]-.035).abs() < .01) & upright[:,[0,2]].all(-1)"
+      ]
+    ],
+    "green_carry_reward.py": [
+      [
+        32,
+        "use_transport = after & supported & clean_grip & ~info['is_cubeA_on_cubeB'] & ~info['success']"
+      ],
+      [
+        34,
+        "difference = goal - pair.cube_a.pose.p"
+      ],
+      [
+        35,
+        "far = torch.linalg.vector_norm(difference[:, :2], dim=1) >= .02"
+      ],
+      [
+        36,
+        "difference[:, 2] += .03 * far.to(difference.dtype)"
+      ],
+      [
+        38,
+        "place_reward = 1 - torch.tanh(5 * distance)"
+      ],
+      [
+        40,
+        "carry_score = 3 + 2 * place_reward - low_carry"
+      ]
+    ]
+  },
+  "host": "2222",
+  "started": "2026-12-01T15:44:46.267807+08:00",
+  "finished": "2026-12-01T15:44:46.321329+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

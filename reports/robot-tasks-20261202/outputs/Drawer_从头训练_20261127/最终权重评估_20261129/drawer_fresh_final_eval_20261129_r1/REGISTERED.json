@@ -1,0 +1,34 @@
+{
+  "job": "drawer_fresh_final_eval_20261129_r1",
+  "preferred_gpu": 4,
+  "admissions": [
+    [
+      2,
+      true,
+      {
+        "total": 81920,
+        "free": 40281,
+        "current_used": 41639,
+        "new_budget": 17700,
+        "peak_sum": 40834,
+        "existing": [],
+        "untracked": 40834
+      }
+    ],
+    [
+      4,
+      true,
+      {
+        "total": 81920,
+        "free": 48954,
+        "current_used": 32966,
+        "new_budget": 17700,
+        "peak_sum": 32164,
+        "existing": [],
+        "untracked": 32164
+      }
+    ]
+  ],
+  "serial_ready": false,
+  "at": 1795963029.7868164
+}

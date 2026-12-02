@@ -1,0 +1,61 @@
+{
+  "host": "2222",
+  "started": "2026-11-26T17:30:49.015480+08:00",
+  "finished": "2026-11-26T17:30:50.154155+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "matches": {
+      "near_highwater_training_integration.py": [
+        "ENV_ID='RM75SweepTableS2PaperDR26-v1'",
+        "assert plan['camera_randomization_profile']=='FRAME' and plan['diameter_m']==[.02,.06]"
+      ],
+      "long_original_CPU_audit_v1_before_manifest_config.py": [
+        "assert cfg.num_envs==128 and cfg.num_steps==64 and cfg.env_id=='RM75SweepTableS2PaperDR26-v1'"
+      ],
+      "long_candidate_CPU_audit.py": [
+        "assert cfg.num_envs==128 and cfg.num_steps==64 and cfg.env_id=='RM75SweepTableS2PaperDR26-v1'"
+      ],
+      "env.py": [
+        "@register_env('RM75SweepTableS2PaperDR26-v1', max_episode_steps=500)",
+        "data = dict(schema='broom-s2-paper-dr-v2-outer-diameter2to6cm', phase=phase, build=self._paper_build_index,"
+      ],
+      "ablation_hooks.py": [
+        "stats=dict(counter_semantics='success/fail are lane-control flags, not episode counts',controls=0,natural_success=0,natural_fail=0,natural_time_limit=0,max_elapsed=0,max_finish=0,stop_reward_total=0.,full_scene_rebuild_interval_controls=1024,partial_reset_unchanged=True,diameter_m=[.02,.06],arm_std_initial_factor=PLAN['arm_std_initial_factor'])"
+      ],
+      "paper_randomization.py": [
+        "diameter_min_m: float = 0.02",
+        "diameter_max_m: float = 0.06"
+      ],
+      "train.py": [
+        "if a and a[0]=='RM75SweepTableS2PaperDR26-v1':",
+        "if a and a[0]=='RM75SweepTableS2PaperDR26-v1':",
+        "source=source.replace(anchor,\"cfg.env_id='RM75SweepTableS2PaperDR26-v1'\\n\"+anchor)"
+      ],
+      "runtime/RM75_sweep_table_v55.py": [
+        "PAPER_BOUNDS=(.14,.20,.105,.155)",
+        "PAPER_BOUNDS=PAPER_BOUNDS"
+      ],
+      "runtime/RM75_sweep_table_v15.py": [
+        "PAPER_BOUNDS=(.14,.20,.105,.155)",
+        "xmin,xmax,ymin,ymax=self.PAPER_BOUNDS"
+      ],
+      "runtime/train_sweep_v15_direct.py": [
+        "paper_bounds=RM75_sweep_table_v15.RM75SweepTableSafeRegionEnv.PAPER_BOUNDS,"
+      ],
+      "long_original_CPU_audit.py": [
+        "assert cfg.num_envs==128 and cfg.num_steps==64 and cfg.env_id=='RM75SweepTableS2PaperDR26-v1'"
+      ],
+      "runtime/train_sweep_v16_direct.py": [
+        "paper_bounds=RM75_sweep_table_v16.RM75SweepTableSmoothClosureEnv.PAPER_BOUNDS,"
+      ]
+    },
+    "checks": {
+      "runtime/RM75_sweep_table_v15.py": "\"\"\"Full-start candidate with a smaller paper region and accidental-contact cost.\"\"\"\nimport torch\nfrom mani_skill.utils.registration import register_env\nfrom mani_skill.utils.structs import Pose\nfrom RM75_sweep_table_v14 import RM75SweepTableGroundedPanEnv\n\n\n@register_env('RM75SweepTable-v11',max_episode_steps=800)\nclass RM75SweepTableSafeRegionEnv(RM75SweepTableGroundedPanEnv):\n    PAPER_BOUNDS=(.14,.20,.105,.155)\n\n    def _initialize_episode(self,env_idx,options):\n        super()._initialize_episode(env_idx,options)\n        pos=self.paper.pose.p[env_idx].clone()\n        fraction=(pos[:,:2]-torch.tensor([.14,.085],device=self.device))/torch.tensor([.10,.11],device=self.device)\n        xmin,xmax,ymin,ymax=self.PAPER_BOUNDS\n        pos[:,:2]=torch.tensor([xmin,ymin],device=self.device)+fraction*torch.tensor([xmax-xmin,ymax-ymin],device=self.device)\n        self.paper.set_pose(Pose.create_from_pq(p=pos))\n        self.initial_p[env_idx]=pos;self.previous_p[env_idx]=pos\n\n    def evaluate(self):\n        info=super().evaluate()\n        # Normal handle contact with the two support/finger faces is expected.\n        excluded={self.agent.finger1_link.name,self.agent.finger2_link.name,\n                  'gripper_tcp','left_pad','right_pad','gripper_base'}\n        forces=[torch.linalg.vector_norm(self.scene.get_pairwise_contact_forces(link,self.broom),dim=-1)\n                for link in self.agent.robot.links if link.name not in excluded]\n        info['accidental_broom_robot_force_n']=torch.stack(forces).max(0).values\n        return info\n\n    def compute_dense_reward(self,obs,action,info):\n        # A direct full-start learning signal, not an expert action or curriculum.\n        # This control-step cost is not a substitute for 500Hz validation peaks.\n        return super().compute_dense_reward(obs,action,info)-2*(info['accidental_broom_robot_force_n']/5).clamp(0,1)\n",
+      "paper_actor.py": "\"\"\"SAPIEN adapter; imported only by the isolated simulation environment.\"\"\"\nfrom pathlib import Path\nimport numpy as np\nimport sapien\nimport torch\nfrom mani_skill.utils.structs import Actor\n\nfrom paper_randomization import load_obj, sample_paper, write_mesh\n\n\ndef build_paper(env, assets):\n    base, _ = load_obj(Path(assets) / 'paper_ball.obj')\n    env._paper_bounds_np = np.stack([base.min(0), base.max(0)])\n    cfg = env.paper_dr\n    env._paper_build_index += 1\n    rows, actors, vertices = [], [], []\n    scales = []\n    for i in range(env.num_envs):\n        v, f, recipe = sample_paper(base, cfg, env._paper_build_index, i)\n        scale = recipe['scale']\n        if recipe['legacy_geometry']:\n            visual = Path(assets) / 'paper_ball.glb'\n            collision = Path(assets) / 'paper_ball.obj'\n            digest = env._paper_source_sha\n        else:\n            visual, digest = write_mesh(env.paper_cache, v, f)\n            collision = visual\n        b = env.scene.create_actor_builder()\n        b.set_scene_idxs([i])\n        b.initial_pose = sapien.Pose(p=np.array(env.layout['desk_center']) + env.layout['paper_origin'])\n        material = sapien.render.RenderMaterial()\n        material.set_base_color(recipe['rgba'])\n        material.set_roughness(recipe['roughness'])\n        material.set_specular(recipe['specular'])\n        b.add_visual_from_file(str(visual), scale=[scale] * 3, material=material)\n        b.add_convex_collision_from_file(str(collision), scale=[scale] * 3,\n            material=sapien.physx.PhysxMaterial(cfg.static_friction, cfg.dynamic_friction, 0),\n            density=cfg.density)\n        actor = b.build(f'paper_dr_{i}')\n        env.remove_from_state_dict_registry(actor)\n        actors.append(actor)\n        vertices.append(v)\n        scales.append(scale)\n        rows.append(dict(scene=i, mesh_sha256=digest, visual_path=str(visual),\n                         collision_path=str(collision), **recipe))\n    paper = Actor.merge(actors, name='paper')\n    env.add_to_state_dict_registry(paper)\n    env.paper_scales = torch.tensor(scales, device=env.device, dtype=torch.float32)\n    env.paper_local_vertices = torch.tensor(np.stack(vertices), device=env.device, dtype=torch.float32)\n    env._paper_min_z = env.paper_local_vertices[:, :, 2].amin(1)\n    env._paper_recipes = rows\n    return paper\n\n\ndef restore_and_read_materials(env):\n    \"\"\"Run AFTER the original material26 patch; read actual rendered materials.\"\"\"\n    from sapien.render import RenderBodyComponent\n    rows = []\n    if len(env.paper._objs) != env.num_envs:\n        raise RuntimeError('Expected one paper actor per scene')\n    for i, obj in enumerate(env.paper._objs):\n        ent = getattr(obj, 'entity', obj)\n        body = ent.find_component_by_type(RenderBodyComponent)\n        if body is None:\n            raise RuntimeError('Paper has no render body')\n        recipe = env._paper_recipes[i]\n        parts = []\n        for shape in body.render_shapes:\n            for part in shape.parts:\n                m = part.material\n                m.set_base_color(recipe['rgba'])\n                m.set_roughness(recipe['roughness'])\n                m.set_specular(recipe['specular'])\n                color = np.asarray(m.base_color, dtype=float)\n                rough, spec = float(m.roughness), float(m.specular)\n                if not (np.allclose(color, recipe['rgba'], atol=1e-6) and\n                        abs(rough - recipe['roughness']) < 1e-6 and abs(spec - recipe['specular']) < 1e-6):\n                    raise RuntimeError('Paper render-material readback mismatch')\n                parts.append(dict(rgba=color.tolist(), roughness=rough, specular=spec))\n        if not parts:\n            raise RuntimeError('Paper has no rendered parts')\n        mass = float(env.paper.mass[i].detach().cpu().reshape(-1)[0])\n        expected = recipe['collision_mass_expected_kg']\n        if not np.isfinite(mass) or mass <= 0 or abs(mass - expected) > .05 * expected:\n            raise RuntimeError(f'Paper cooked mass mismatch: scene {i}, {mass} vs {expected}')\n        rows.append(dict(scene=i, parts=parts, mass_kg=mass, expected_mass_kg=expected))\n    return rows\n",
+      "task_private15.py": "\"\"\"Task-only private observations, preserving the original15D API and networks.\n\nThe actor continues to receive RGB and30D proprioception. These fields are for\nthe existing asymmetric critic and existing private-state alignment target.\n\"\"\"\nimport torch\n\nKEY='broom_pan_size_training_private'\nPROTOCOL='broom_private15_pan_xy_diameter_dm_v1'\n\n\ndef install_environment():\n    from env import BroomS2PaperDREnv\n    cls=BroomS2PaperDREnv\n    assert not getattr(cls,'_task_private15_installed',False)\n    native=cls.evaluate\n\n    def evaluate(self):\n        info=native(self)\n        build=self._paper_build_index\n        if getattr(self,'_private15_recipe_build',None)!=build:\n            self._private15_diameters=torch.tensor([r['actual_diameter_m'] for r in self._paper_recipes],device=self.device,dtype=torch.float32)\n            self._private15_recipe_build=build\n        # cat allocates a snapshot, so final_info remains valid after auto-reset.\n        info[KEY]=torch.cat([self.pan.pose.p[:,:2],(self._private15_diameters*10)[:,None]],dim=-1)\n        return info\n\n    cls.evaluate=evaluate\n    cls._task_private15_installed=True\n\n\ndef transform(original,info,profile):\n    assert original.ndim==2 and original.shape[-1]==15\n    if profile=='LEGACY':return original\n    x=info[KEY]\n    assert x.shape==(len(original),3) and torch.isfinite(x).all()\n    if profile=='PAN_GOAL':return torch.cat([x[:,:2],original[:,2:]],dim=-1)\n    if profile=='PAN_SIZE':return torch.cat([x,original[:,3:]],dim=-1)\n    raise ValueError(profile)\n\n\ndef install_getter(P,profile):\n    assert profile in ['LEGACY','PAN_GOAL','PAN_SIZE']\n    native=P.get_infos\n    def get_infos(env_id,info):\n        old=native(env_id,info)\n        return transform(old,info,profile) if env_id.startswith('RM75SweepTable') else old\n    P.get_infos=get_infos\n    return native\n"
+    },
+    "completed": 1974,
+    "root": "/data4/py/broom_original_10m_753_2222_20261125_r1"
+  }
+}

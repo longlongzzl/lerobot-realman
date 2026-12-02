@@ -1,0 +1,74 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:19:39.287452+08:00",
+  "finished": "2026-11-26T18:19:40.107371+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "sha": "2c93461dea626a2ed83ffbbce57f962e520f5d1a52b2c41fb9cad8839cdd2ca0",
+    "source_counter_checks": [
+      " assert sha(ROOT/'resume_parent.pt')==c['resume_checkpoint_sha256']",
+      " parent=real_torch_load(ROOT/'resume_parent.pt',map_location=dev,weights_only=False)",
+      " assert parent['iteration']==c['parent_iteration'] and parent['initial_model_digest']==initial_digest",
+      " agent.load_state_dict(parent['model'],strict=True);optimizer.load_state_dict(parent['main_optimizer']);roi_optimizer.load_state_dict(parent['roi_optimizer']);critic_optimizer.load_state_dict(parent['critic_optimizer'])",
+      " save('CRITIC_REWARD_SWITCH.json',dict(first_moment_cleared=True,base_checkpoint_iteration=parent['iteration'],",
+      "     retained_second_moment=True,retained_critic_clock=parent['critic_updates']))",
+      " if c.get('critic_stage_warmup_reset',False):",
+      "   if 'step' in _state:_state['step'].fill_(parent['critic_updates'])",
+      " assert budget.read()['critic_completed']==parent['critic_new_updates'] and parent['critic_updates']==c['value_clock_origin']+parent['critic_new_updates']",
+      " assert model_digest(agent.state_dict())==parent['model_digest']",
+      " assert budget.read()['training_completed']==parent['training_completed']+c['entry_retired_unupdated_rollout_controls']",
+      " assert budget.read()['main_completed']==parent['main_updates'] and budget.read()['roi_completed']==parent['ROI_updates']",
+      " restore_rng(parent['rng'],torch,np,random)",
+      " save('INITIALIZATION.json',dict(from_scratch_origin=True,mechanical_continuation=True,parent=dict(path=str(ROOT/'resume_parent.pt'),sha256=sha(ROOT/'resume_parent.pt')),",
+      "  main_Adam_states=len(optimizer.state),ROI_Adam_states=len(roi_optimizer.state),critic_Adam_states=len(critic_optimizer.state),critic_updates=parent['critic_updates'],value_optimizer_adapter=parent['value_optimizer_adapter'],main_updates=parent['main_updates'],ROI_updates=parent['ROI_updates'],",
+      "  all8_actions_one_actor=True,normal_evaluation_no_prefix=True,training_own_recorded_prefix_bank=bool(c['provided_training_starts']),authorized_nonmodel_rng_artifact_reads=1,learning_rate=c['learning_rate'],RNG_restored=True,physical_state_exact_resume=False,controller_variant=controller_variant,actor_state_width=23,critic_width=47,bilateral_state_adapter=parent['bilateral_state_adapter']))"
+    ],
+    "media": [
+      0,
+      "10.4.0\n/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux64-v4.2.2",
+      ""
+    ],
+    "fonts": [
+      "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Oblique.ttf",
+      "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-BoldOblique.ttf",
+      "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf",
+      "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Oblique.ttf",
+      "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+      "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-BoldOblique.ttf",
+      "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed.ttf",
+      "/usr/share/fonts/truetype/dejavu/DejaVuSans-BoldOblique.ttf",
+      "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
+    ],
+    "ffprobe": "/usr/bin/ffprobe",
+    "gpu": "0, 32768, 32492, 0\n1, 32768, 32493, 0\n",
+    "marks": {
+      "300101": {
+        "lift": 4.0,
+        "hold": 3.0,
+        "recovered": [
+          12
+        ]
+      },
+      "300102": {
+        "lift": 4.0,
+        "hold": 4.0,
+        "recovered": [
+          2
+        ]
+      },
+      "300103": {
+        "lift": 6.0,
+        "hold": 5.0,
+        "recovered": []
+      },
+      "300104": {
+        "lift": 6.0,
+        "hold": 5.0,
+        "recovered": [
+          13
+        ]
+      }
+    }
+  }
+}

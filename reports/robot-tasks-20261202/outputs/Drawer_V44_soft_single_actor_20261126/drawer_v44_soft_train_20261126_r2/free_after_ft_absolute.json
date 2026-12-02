@@ -1,0 +1,88 @@
+[
+  {
+    "seed": 761101,
+    "n": 32,
+    "grasp": 0,
+    "opened": 0,
+    "released": 0,
+    "ever": 0,
+    "final": 0,
+    "moved": 0,
+    "bad": 0,
+    "physical_root_fixed": false,
+    "cabinet_mass": 5,
+    "switches": 0,
+    "policy_steps": 240,
+    "peak_after_release": {
+      "base": [
+        0.0010000922484323382,
+        0.0010002327617257833,
+        0.0010010640835389495
+      ],
+      "angle": [
+        1.784705455065705e-05,
+        0.00017682209727354348,
+        0.00020826025865972042
+      ],
+      "lift": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rail": null,
+      "force": null,
+      "tcp": null,
+      "arm": null,
+      "rail_slide": null,
+      "open_force": null,
+      "open_rail": null,
+      "release_base": null,
+      "release_angle": null,
+      "release_lift": null
+    },
+    "live_grip_target_max_error_rad": 0.0
+  },
+  {
+    "seed": 761102,
+    "n": 32,
+    "grasp": 0,
+    "opened": 0,
+    "released": 0,
+    "ever": 0,
+    "final": 0,
+    "moved": 2,
+    "bad": 2,
+    "physical_root_fixed": false,
+    "cabinet_mass": 5,
+    "switches": 0,
+    "policy_steps": 240,
+    "peak_after_release": {
+      "base": [
+        0.0010000941110774875,
+        0.028012022376060486,
+        0.27516305446624756
+      ],
+      "angle": [
+        3.602544529712759e-05,
+        0.13323108851909637,
+        0.7450258731842041
+      ],
+      "lift": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rail": null,
+      "force": null,
+      "tcp": null,
+      "arm": null,
+      "rail_slide": null,
+      "open_force": null,
+      "open_rail": null,
+      "release_base": null,
+      "release_angle": null,
+      "release_lift": null
+    },
+    "live_grip_target_max_error_rad": 0.0
+  }
+]

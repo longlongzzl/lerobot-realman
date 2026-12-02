@@ -1,0 +1,17 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T21:53:11.067489+08:00",
+  "finished": "2026-12-01T21:53:13.207194+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "before_grasp_unchanged": true,
+    "approach_direction": true,
+    "supported_zero": true,
+    "rotated_table_clearance": true,
+    "first_event_once": true,
+    "release_zero": true,
+    "recapture_no_new_event": true,
+    "reset_target": true
+  }
+}

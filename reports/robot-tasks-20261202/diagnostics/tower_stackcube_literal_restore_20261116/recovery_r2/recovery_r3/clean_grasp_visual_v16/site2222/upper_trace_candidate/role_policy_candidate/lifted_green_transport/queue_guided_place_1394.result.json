@@ -1,0 +1,19 @@
+{
+  "id": "22f6ccbe1a1841e2bc718ab7474288a5",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_tower_guided_place_1394_2222_20261127",
+    "status": "queued",
+    "priority": 90,
+    "gpu": 1,
+    "episodes": 512
+  },
+  "host": "2222",
+  "started": "2026-11-27T04:51:26.231995+08:00",
+  "finished": "2026-11-27T04:51:29.197664+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,10 @@
+{
+  "host": "22",
+  "started": "2026-12-01T22:11:07.727472+08:00",
+  "finished": "2026-12-01T22:11:08.354353+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "parent_v52.py": "def _get_object_grasp_point(self) -> torch.Tensor:\n        \"\"\"Return the world-space geometric center of each sampled mesh.\"\"\"\n        local_center = self.cube_bounds_centers\n        quat = self.cube.pose.q  # wxyz\n        quat_vec = quat[:, 1:]\n        rotated_center = local_center + 2.0 * (\n            quat[:, :1] * torch.cross(quat_vec, local_center, dim=-1)\n            + torch.cross(\n                quat_vec,\n                torch.cross(quat_vec, local_center, dim=-1),\n                dim=-1,\n            )\n        )\n        return self.cube.pose.p + rotated_center\n\n    @property"
+  }
+}

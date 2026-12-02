@@ -1,0 +1,35 @@
+{
+  "id": "stack_pick_grasp95_cp211_resume_zz_20261201_r1",
+  "status": "queued",
+  "host": "zz",
+  "workdir": "/data-training/zz/claude_robot_rl/out/stack_pick_grasp95_cp211_resume_zz_20261201_r1",
+  "parent": {
+    "sha256": "df52e2f62ab3fa3b7dc2d5ca3801f9ebe24d9ea84dd8c3c7db50f043d81e4faa",
+    "step": 8642560,
+    "iteration": 211
+  },
+  "original_result": "VRAM guard",
+  "parent_measured_peak_mib": 21838,
+  "admission_peak_mib": 27230,
+  "initial_charge": 8683520,
+  "additional_steps": 14417920,
+  "target_steps": 23060480,
+  "target_rounds": 563,
+  "target_charged_steps": 23101440,
+  "original_cap": 23106432,
+  "cpu_preflight": {
+    "passed": true,
+    "step": 8642560,
+    "iteration": 211,
+    "cuda_initialized": false,
+    "previous_updates": 26906,
+    "model_tensors": 61,
+    "adam_states": 59,
+    "training_scene_asset_counts": [
+      40670,
+      647
+    ],
+    "torch": "2.6.0+cu124",
+    "simulator": "/data-training/zz/claude_robot_rl/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/base_env.py"
+  }
+}

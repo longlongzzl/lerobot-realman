@@ -1,0 +1,16 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:42:16.801785+08:00",
+  "finished": "2026-11-26T18:42:17.808720+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "pa_cp3062_tcp_measure_22_20261126_r1",
+    "status": "queued",
+    "admitted_gpu_candidates": [
+      0,
+      1
+    ],
+    "at": 1795689797.6091433
+  }
+}

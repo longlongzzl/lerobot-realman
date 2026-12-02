@@ -1,0 +1,55 @@
+{
+  "id": "89e462bbb50b4ea886df354efae4b716",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "e": [
+      "current_simultaneous_full_success",
+      "episodes",
+      "horizon",
+      "iteration",
+      "mean_protocol",
+      "model_digest",
+      "optimizer_steps",
+      "physical_quality_counts",
+      "placement_counts",
+      "policy_protocol",
+      "reward_version",
+      "scenes",
+      "std_protocol",
+      "success",
+      "training_model_step"
+    ],
+    "s": [
+      "episodes",
+      "no_auto_reset",
+      "original_episode_end_steps",
+      "physical_quality",
+      "seed",
+      "success",
+      "success_flags"
+    ],
+    "seed": 30001,
+    "meta": {},
+    "media": [],
+    "replays": [
+      "eval_tower_support_center_2050_2222_20261127"
+    ],
+    "art": [
+      "private_run",
+      "supervisor.log",
+      "native",
+      ".io",
+      "native.log",
+      "cache",
+      "inputs"
+    ]
+  },
+  "host": "2222",
+  "started": "2026-12-01T14:32:21.118333+08:00",
+  "finished": "2026-12-01T14:32:21.180784+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

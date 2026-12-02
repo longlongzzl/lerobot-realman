@@ -1,0 +1,47 @@
+{
+  "status": "completed",
+  "job": "eval_tower_sixstage_home_2441_heldout_22_20261130",
+  "iteration": 2441,
+  "group": "heldout",
+  "gpu": 0,
+  "episodes": 256,
+  "counters": {
+    "green_search": 0,
+    "finger_hit_before_grip": 0,
+    "arm_hit_before_grip": 0,
+    "topple_before_grip": 0,
+    "base_unseated_before_grip": 0,
+    "green_grasp": 0,
+    "green_release": 0,
+    "first_green_grip_controls": 0,
+    "full_ordered": 0,
+    "strict_before_grip": 0,
+    "strict_finger_hit": 0,
+    "strict_hit_red": 0,
+    "strict_hit_blue": 0,
+    "red_grasp": 0,
+    "red_lift10": 0,
+    "carried_lower10": 0,
+    "carried_green_grasp3": 0,
+    "carried_green_lift10": 0,
+    "carried_full20": 0,
+    "success": 0
+  },
+  "model": "b0d5404de2e2979e72646835db1bf97b4046d23b00f145b36b547e0f1ed52477",
+  "same_steps_release": {
+    "original": 0,
+    "proposed": 0,
+    "physical_clean10": 0,
+    "original_tower": 0,
+    "proposed_tower": 0,
+    "centered_path": 0
+  },
+  "video": {
+    "sha": "5a36da765e69d6bc4e1447727ffe371c65f4fff7eb492c253f61ff157a0954b9",
+    "seed": 554063,
+    "lane": 0,
+    "full": false,
+    "frames": 75,
+    "path": "D:\\codex_project\\机器人\\outputs\\Tower_六阶段奖励_20261129\\Tower_HOME_29995008_heldout_554063_lane00.mp4"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "rear_queue_pair",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "queued": [
+      "broom_rear_stage_510_20261129_r1",
+      "broom_rear_control_510_20261129_r1"
+    ],
+    "free_cards": [
+      3,
+      5,
+      6,
+      7
+    ],
+    "preferred": [
+      6,
+      7
+    ],
+    "time": 1795966373.5260103
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:32:45.479749+08:00",
+  "finished": "2026-11-29T23:32:49.073119+08:00",
+  "persistent_connection": true
+}

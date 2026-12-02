@@ -1,0 +1,58 @@
+{
+  "physics": {
+    "mass_kg": 4.9999999278225005,
+    "shell_mass_kg": 4.880204200744629,
+    "nonroot_mass_kg": 0.11979572707787156,
+    "collision_size_m": [
+      0.11900000274181366,
+      0.10850000381469727,
+      0.1120000034570694
+    ],
+    "local_center_of_mass": [
+      0.0,
+      0.06347374618053436,
+      0.0560000017285347
+    ],
+    "root_inertia": [
+      0.013351439498364925,
+      0.01660512201488018,
+      0.015086401253938675
+    ],
+    "free_root": true,
+    "rail_joint": {
+      "friction": 0.25,
+      "damping": 20.0,
+      "stiffness": 0.0
+    }
+  },
+  "dt": 0.009999999776482582,
+  "n": 32,
+  "measurements": {
+    "start": {
+      "valid": 32,
+      "bracketed": 32,
+      "zero_force": 0,
+      "median_N": 0.052734375,
+      "upper_cap_N": 8.0,
+      "grid_N": 0.001953125,
+      "median_frame_drift_mm": 0.012883431278169155,
+      "initial_extension_m": 0.0,
+      "initial_velocity_m_s": 0.0,
+      "time_s": 0.4999999888241291,
+      "target_displacement_m": 0.001
+    },
+    "moving": {
+      "valid": 32,
+      "bracketed": 32,
+      "zero_force": 0,
+      "median_N": 1.267578125,
+      "upper_cap_N": 8.0,
+      "grid_N": 0.001953125,
+      "median_frame_drift_mm": 0.003471764735877514,
+      "initial_extension_m": 0.02,
+      "initial_velocity_m_s": 0.05,
+      "time_s": 0.19999999552965164,
+      "target_displacement_m": 0.01
+    }
+  }
+}

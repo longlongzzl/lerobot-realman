@@ -1,0 +1,24 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T21:08:09.862611+08:00",
+  "finished": "2026-11-30T21:08:10.898468+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "runtime/material26.py": [],
+    "runtime/RM75_sweep_table_v60std.py": [
+      "\n    def _before_control_step(self):\n        super()._before_control_step()\n        self._record_rendered_fov()"
+    ],
+    "runtime/ppo_rgb_sweep_v33_impl.py": [],
+    "runtime/RM75_sweep_table_v49.py": [],
+    "runtime/RM75_sweep_table_v34.py": [],
+    "runtime/RM75_sweep_table.py": [
+      "        b.add_convex_collision_from_file(str(ROOT/'assets/paper_ball.obj'),\n            material=sapien.physx.PhysxMaterial(.12,.08,0),density=230)\n        return b.build('paper')\n",
+      "        b.initial_pose=sapien.Pose(p=center+L['stand_origin'])\n        rack_mat=sapien.physx.PhysxMaterial(.12,.06,0)\n        rack_visual=sapien.render.RenderMaterial(); rack_visual.set_base_color([.25,.34,.4,1]); rack_visual.set_roughness(.7)\n        # Flip the wedge around the broom's upright axis. Rotate both the",
+      "        # rigid strip in the simulator.\n        material=sapien.physx.PhysxMaterial(.18,.08,0)\n        # Candidate grip-contact friction; keep brush/table contact unchanged.\n        handle_material=sapien.physx.PhysxMaterial(2.0,1.5,0)",
+      "        # Candidate grip-contact friction; keep brush/table contact unchanged.\n        handle_material=sapien.physx.PhysxMaterial(2.0,1.5,0)\n        b.add_convex_collision_from_file(str(a/'broom_head_collision.obj'),material=material,density=550)\n        # The real handle is a narrow hollow loop.  Keep the visible loop, but",
+      "\n    def _before_control_step(self):\n        pass\n"
+    ],
+    "recipes": "dict_keys(['schema', 'phase', 'build', 'config', 'config_sha256', 'recipes', 'materials', 'recent_light_samples', 'native_GPU_gate_passed', 'scope'])"
+  }
+}

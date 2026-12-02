@@ -1,0 +1,17 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:12:34.921708+08:00",
+  "finished": "2026-11-26T18:12:37.467442+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "staged": true,
+    "root": "/home/lpy/claude_exp/pa_cp3062_grasp_grid_22_20261126_r2",
+    "pins": 51,
+    "checkpoint": {
+      "model_digest": "70c2e5c5bfd0f47f37af0a6d3d01e1aefe64024c0a883aee770feedf0a4bf768",
+      "checkpoint_iteration": 3062
+    },
+    "evaluation_only": true
+  }
+}

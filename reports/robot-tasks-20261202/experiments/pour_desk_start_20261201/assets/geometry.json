@@ -1,0 +1,19 @@
+{
+  "bottle_source_sha256": "53e62cd5674c1ffcdecc23fabe560f24ff852a8e8ed123a7258cdda1c54fc48c",
+  "removed_top_faces": 256,
+  "bottle_height_m": 0.145,
+  "neck_inner_diameter_m": 0.028,
+  "wall_thickness_m": 0.003,
+  "collision_cells": 48,
+  "ball_count": 16,
+  "ball_diameter_m": 0.008,
+  "holder_source": "peninholder holder.glb",
+  "holder_scale": [
+    0.121001,
+    0.118932,
+    0.131089
+  ],
+  "holder_measured_outer_diameter_m": 0.08,
+  "holder_measured_inner_diameter_m": 0.073,
+  "holder_measured_height_m": 0.119015
+}

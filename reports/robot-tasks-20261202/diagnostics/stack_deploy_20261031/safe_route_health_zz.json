@@ -1,0 +1,30 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T18:09:44.918453+08:00",
+  "finished": "2026-12-01T18:09:45.945134+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "eval_broom_route_1364_1201_r1": {
+      "status": "running",
+      "gpu": 3,
+      "last_log_age_s": 471,
+      "last_health": "{\"healthy\": true, \"step\": 20, \"time\": 1796119293.0621321}",
+      "log": "urceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).\n  self._camera_eyes=torch.tensor(self.base_camera_settings['pos'],device=self.device).float().repeat(self.num_envs,1)\n/data-training/zz/claude_robot_rl/out/eval_broom_route_1364_1201_r1/runtime/RM75_sweep_table_v56.py:33: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).\n  self._camera_targets=torch.tensor(self.base_camera_settings['target'],device=self.device).float().repeat(self.num_envs,1)\n[sweep] lighting\nV60STD_MANIFEST {\"mismatches\": [], \"fov\": 0.7786656795874484, \"textures\": 647, \"backgrounds\": 40670}\n"
+    },
+    "broom_route_safe_path_1348_1201_r1": {
+      "status": "running",
+      "gpu": 2,
+      "last_log_age_s": 0,
+      "last_health": "{\"iteration\": 1374, \"policy_controls\": 5087232, \"main_updates\": 128, \"at\": 1796119784.467005, \"healthy\": true}",
+      "log": "de_robot_rl/out/broom_route_safe_path_1348_1201_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1374_model.pt\", \"completed_iteration\": 1374, \"sha256\": \"0dadf575909b556ef6eec656f45dad4e51196ee2133f29268649036cdc319eff\", \"model_sha256\": \"4dd737461d017321fda839045366c804af49314e186d4985a37472d48f8050d7\", \"adam_states\": 40, \"roi_adam_states\": 18, \"rng\": [\"torch\", \"cuda\", \"numpy\", \"python\"]}\nEpoch: 1375, global_step=11255808\n/data-training/zz/claude_robot_rl/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n"
+    },
+    "broom_route_straight_path_1348_1201_r1": {
+      "status": "running",
+      "gpu": 6,
+      "last_log_age_s": 28,
+      "last_health": "{\"iteration\": 1358, \"policy_controls\": 4956160, \"main_updates\": 128, \"at\": 1796119754.7627635, \"healthy\": true}",
+      "log": "obot_rl/out/broom_route_straight_path_1348_1201_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1358_model.pt\", \"completed_iteration\": 1358, \"sha256\": \"76e38e70d70fb13e10c987bb278a47539783dc183ffb3914a069c50a349541e9\", \"model_sha256\": \"5a185c7af977c8243b6130adf724c3817fe5dbb67b46591f623deb951925ac53\", \"adam_states\": 40, \"roi_adam_states\": 18, \"rng\": [\"torch\", \"cuda\", \"numpy\", \"python\"]}\nEpoch: 1359, global_step=11124736\n/data-training/zz/claude_robot_rl/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n"
+    }
+  }
+}

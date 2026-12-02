@@ -1,0 +1,108 @@
+{
+  "host": "7001",
+  "started": "2026-12-02T02:15:01.876674+08:00",
+  "finished": "2026-12-02T02:15:02.882669+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "queue": "/myhome/lpy/claude_exp_7001/claude_queue",
+    "ram_gib": {
+      "MemTotal": 220.2625274658203,
+      "MemAvailable": 122.30154037475586,
+      "SwapFree": 0.024425506591796875
+    },
+    "gpus": [
+      "0, 1, 0",
+      "1, 1, 0",
+      "2, 1, 0",
+      "3, 1, 0"
+    ],
+    "queued": 0,
+    "related": [
+      {
+        "id": "ours_tower_red_center_distance_s1_7001_20261201_r1",
+        "status": "failed",
+        "gpu": 2,
+        "reason": null
+      },
+      {
+        "id": "ours_tower_red_center_distance_s1_7001_20261201_r2",
+        "status": "running",
+        "gpu": 2,
+        "reason": null
+      }
+    ],
+    "evals": [],
+    "saved": [
+      "artifacts/inputs/phase_handoff_step0.pt",
+      "artifacts/native/watch_0003.pt",
+      "artifacts/native/resume.pt"
+    ],
+    "SIX_STAGE_EXPOSURE.jsonl": {
+      "controls": 36864,
+      "counts": {
+        "arm_hit": 0,
+        "full_ordered": 0,
+        "hit_stack_during_green_pickup": 0,
+        "near_goal": 0,
+        "red_toppled": 0,
+        "stage_1": 36855,
+        "stage_2": 7,
+        "stage_3": 2,
+        "stage_4": 0,
+        "stage_5": 0,
+        "stage_6": 0,
+        "valid_release": 0,
+        "wrong_block": 79,
+        "wrong_gripper": 98
+      },
+      "iteration": 3
+    },
+    "original_stack_stats.jsonl": {
+      "iteration": 17,
+      "global_step": 208896,
+      "n_minibatch_updates": 256,
+      "n_minibatch_expected": 256,
+      "early_stopped": false,
+      "clipfrac_mean": 0.31452434085076675,
+      "approx_kl_last": 0.020808178931474686,
+      "grad_actor": 22.403746744942044,
+      "grad_critic": 0.010486337725883803,
+      "grad_total": 22.403751945658225,
+      "clip_coef_mean": 0.022317689416268018,
+      "bound_loss": null,
+      "gripper_frac_absmu_gt1_mb": 0.0,
+      "gripper_logstd": 0.015926357358694077,
+      "cuda_alloc_MiB": 302,
+      "cuda_reserved_MiB": 1222,
+      "cuda_max_alloc_MiB": 918,
+      "lr_actor": 0.0003,
+      "lr_critic": 0.0003,
+      "terminated_count": 0,
+      "timeout_only_count": 0,
+      "rollout_value_absmax": 0.4570121169090271,
+      "final_bootstrap_absmax": 0.0,
+      "return_absmax": 0.5691463947296143,
+      "clip_coef_mean_semantics": "hypothetical shared coefficient at the mean total norm",
+      "actor_clip_coef_mean": 0.024319974705576897,
+      "critic_clip_coef_mean": 1.0
+    },
+    "ram_code": [
+      "def mem():",
+      " return m['MemAvailable']/m['MemTotal']",
+      "  if mem()<.4 or not storage_ok():",
+      "   emit('admission_paused',ram=mem(),storage_ok=storage_ok());save_queue(rows);return",
+      "   assert mem()>=.4 and storage_ok() and verified(j),'RAM/storage/manifest changed'",
+      "   if stopping[0] or used>j['guard_mib'] or mem()<.15:",
+      "    reason='owner_stop' if stopping[0] else 'vram' if used>j['guard_mib'] else 'ram';break"
+    ],
+    "result": {
+      "status": "failed",
+      "worker_pid": 2273020,
+      "exit_code": -15,
+      "reason": "ram",
+      "observed_peak_mib": 6799,
+      "finished": 1796134853.0451343
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "host": "zz",
+  "started": "2026-11-27T23:31:32.402330+08:00",
+  "finished": "2026-11-27T23:31:32.908492+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "common": 25,
+    "matched": {
+      "8m": {
+        "reopen": 11,
+        "reclose": 2,
+        "failure_tick_median": 107
+      },
+      "11m": {
+        "reopen": 0,
+        "reclose": 0,
+        "failure_tick_median": 50
+      }
+    },
+    "archived_action_traces": []
+  }
+}

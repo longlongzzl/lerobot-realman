@@ -1,0 +1,69 @@
+{
+  "host": "22",
+  "started": "2026-11-27T00:42:24.677305+08:00",
+  "finished": "2026-11-27T00:42:25.307837+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_aligned_home_22_20261127_r3",
+    "status": "running",
+    "gpu": 1,
+    "reason": null,
+    "exit_code": null,
+    "worker_pid": null,
+    "guard_mib": 26540,
+    "INITIALIZATION.json": {
+      "checkpoint": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r3/parent_model.pt",
+      "fresh_adam": true,
+      "charged_steps": 4751360,
+      "model_sha256": "ec17bfa5f914744cddf0cf9face8c2959cc2601aa7fcd2ecca6934f1d1daf4d7",
+      "planned_training_steps": 125829120,
+      "optimizer_groups": 1
+    },
+    "NATIVE_HOME_RESET.json": {
+      "goal_is_actual_reset": true,
+      "episodes": 32,
+      "max_error": 0.0
+    },
+    "log": [
+      "         ...,",
+      "         [159, 165, 157],",
+      "         [158, 164, 155],",
+      "         [158, 163, 154]]], device='cuda:0', dtype=torch.uint8)}",
+      "正在加载 647 张背景图片...",
+      "✓ 背景图片加载完成",
+      "✓ 已加载 647 个背景图片（CPU内存，128x128，约 30.3MB）",
+      "FLEET_CONTROLLER_VERIFIED absolute pick_carry_home 128 PDJointPosMimicControllerConfig(joint_names=['gripper_Right_1_Joint', 'gripper_Left_1_Joint'], lower=0.0, upper=0.91, stiffness=1000.0, damping=100, force_limit=5, friction=1, use_delta=False, use_target=False, interpolate=False, normalize_action=True, drive_mode='force', mimic={'gripper_Left_1_Joint': {'joint': 'gripper_Right_1_Joint', 'multiplier': 1.0, 'offset': 0.0}})",
+      "Running training",
+      "Dict('state': Box(-inf, inf, (22,), float32), 'rgb_0': Box(0, 255, (128, 128, 3), uint8))",
+      "[ROI] discovered roi keys: ('gripper', 'cube_a', 'cube_b')",
+      "####",
+      "args.num_iterations=3072 args.num_envs=128 args.num_eval_envs=32",
+      "args.minibatch_size=2560 args.batch_size=40960 args.update_epochs=8",
+      "####",
+      "Epoch: 117, global_step=4751360",
+      "SPS: 775",
+      "Epoch: 118, global_step=4792320"
+    ],
+    "preflight": null,
+    "updates": [
+      {
+        "iteration": 117,
+        "step": 4792320,
+        "actual": 128,
+        "planned": 128,
+        "approx_kl": 0.009002669714391232,
+        "kl_limit": 0.05,
+        "learning_rate": 0.0001
+      }
+    ],
+    "lease": {
+      "status": "running",
+      "peak_mib": 14493,
+      "worker_pid": 28315
+    },
+    "gpu_apps": [
+      "28315, 14493"
+    ]
+  }
+}

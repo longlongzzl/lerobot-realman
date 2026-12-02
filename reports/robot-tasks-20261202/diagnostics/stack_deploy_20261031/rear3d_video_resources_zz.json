@@ -1,0 +1,19 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T14:24:56.175301+08:00",
+  "finished": "2026-12-01T14:24:56.916188+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "smi": "0, NVIDIA A800-SXM4-80GB, 19055\n1, NVIDIA A800-SXM4-80GB, 74104\n2, NVIDIA A800-SXM4-80GB, 72832\n3, NVIDIA A800-SXM4-80GB, 55035\n4, NVIDIA A800-SXM4-80GB, 78438\n5, NVIDIA A800-SXM4-80GB, 15380\n6, NVIDIA A800-SXM4-80GB, 69876\n7, NVIDIA A800-SXM4-80GB, 58155\n",
+    "serial": true,
+    "ffmpeg": false,
+    "pending": [],
+    "job": [
+      [
+        "broom_rear_3d_510_zz_1130_r1",
+        "running"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "qpos": [
+    0.7853981633974483,
+    1.1120043,
+    0.0592641,
+    -1.8746263,
+    0.111035,
+    -1.5921114,
+    1.013642
+  ],
+  "pad_position": [
+    0.14394114539027214,
+    -0.0819210633635521,
+    0.2589232921600342
+  ],
+  "forward": [
+    0.5606015901309067,
+    -0.4308025029794969,
+    -0.7072022769825472
+  ],
+  "jaw_axis": [
+    0.6093299804281055,
+    0.7929167515887727,
+    1.1802897730867133e-06
+  ],
+  "cases": [
+    {
+      "seed": 251101,
+      "lane": 0,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0005647474352258153,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.08391319980155675,
+      "steps": 146,
+      "close_end": [
+        "close",
+        true,
+        -8.661339817772618e-05,
+        0.005771231816902031,
+        0.08136871457099915
+      ],
+      "final": [
+        "hold",
+        true,
+        0.08391598761789502,
+        0.005809266853315802,
+        0.08137084543704987
+      ]
+    },
+    {
+      "seed": 251101,
+      "lane": 1,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0005828163091971553,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.07685793729275466,
+      "steps": 145,
+      "close_end": [
+        "close",
+        true,
+        -6.661134995519791e-05,
+        0.004365280437819308,
+        0.07418171316385269
+      ],
+      "final": [
+        "hold",
+        true,
+        0.07752018233537673,
+        0.009801452010060503,
+        0.06512098759412766
+      ]
+    },
+    {
+      "seed": 251102,
+      "lane": 0,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0005429481434707116,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.08453397668238032,
+      "steps": 145,
+      "close_end": [
+        "close",
+        true,
+        -8.822206049226289e-05,
+        0.005650842524302984,
+        0.08204180002212524
+      ],
+      "final": [
+        "hold",
+        true,
+        0.08453397668238032,
+        0.00569950690288264,
+        0.08196987956762314
+      ]
+    },
+    {
+      "seed": 251102,
+      "lane": 1,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.000582331021572344,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.0837610654324293,
+      "steps": 145,
+      "close_end": [
+        "close",
+        true,
+        -8.582454631106406e-05,
+        0.005462757575482731,
+        0.0815596655011177
+      ],
+      "final": [
+        "hold",
+        true,
+        0.08376224038433282,
+        0.005401333725989951,
+        0.08138248324394226
+      ]
+    },
+    {
+      "seed": 251103,
+      "lane": 0,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0006091732093919686,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.08420710159707813,
+      "steps": 144,
+      "close_end": [
+        "close",
+        true,
+        -0.00013373005252798054,
+        0.0056182787559524005,
+        0.08194351196289062
+      ],
+      "final": [
+        "hold",
+        true,
+        0.08420852059449536,
+        0.00572302849573386,
+        0.08190328627824783
+      ]
+    },
+    {
+      "seed": 251103,
+      "lane": 1,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0005905665016118762,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.07771075231730938,
+      "steps": 146,
+      "close_end": [
+        "close",
+        true,
+        -8.159132897854471e-05,
+        0.005423925052250197,
+        0.07184749841690063
+      ],
+      "final": [
+        "hold",
+        true,
+        0.07781319321841,
+        0.007753966285465518,
+        0.06490666419267654
+      ]
+    },
+    {
+      "seed": 251104,
+      "lane": 0,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0005798514636210596,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.08486384924277661,
+      "steps": 146,
+      "close_end": [
+        "close",
+        true,
+        -5.729090645910373e-05,
+        0.0057991434975878,
+        0.08206865936517715
+      ],
+      "final": [
+        "hold",
+        true,
+        0.08486446586446837,
+        0.005916209187064539,
+        0.08194154500961304
+      ]
+    },
+    {
+      "seed": 251104,
+      "lane": 1,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0005568653646397356,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.07793322637453677,
+      "steps": 145,
+      "close_end": [
+        "close",
+        true,
+        -8.118187300862334e-05,
+        0.004664240124624825,
+        0.07442031055688858
+      ],
+      "final": [
+        "hold",
+        true,
+        0.0779335822328925,
+        0.004595542956202088,
+        0.07349688559770584
+      ]
+    },
+    {
+      "seed": 251105,
+      "lane": 0,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0005851325791093762,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.0777239220753312,
+      "steps": 145,
+      "close_end": [
+        "close",
+        true,
+        -0.00010219009816646307,
+        0.003849078187394861,
+        0.07183565199375153
+      ],
+      "final": [
+        "hold",
+        true,
+        0.0777777639195323,
+        0.003636290511891476,
+        0.06872114539146423
+      ]
+    },
+    {
+      "seed": 251105,
+      "lane": 1,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0006112845167656911,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.08469402199183822,
+      "steps": 145,
+      "close_end": [
+        "close",
+        true,
+        -0.00012107585896739548,
+        0.00591979549608383,
+        0.08114716410636902
+      ],
+      "final": [
+        "hold",
+        true,
+        0.08469423815908377,
+        0.00600652867588682,
+        0.08103968948125839
+      ]
+    },
+    {
+      "seed": 251106,
+      "lane": 0,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0005899012755998511,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.07901343865096568,
+      "steps": 144,
+      "close_end": [
+        "close",
+        true,
+        -9.356003478171171e-05,
+        0.006835951318178593,
+        0.06760640442371368
+      ],
+      "final": [
+        "hold",
+        true,
+        0.07901406552419067,
+        0.006556816486579481,
+        0.06756235659122467
+      ]
+    },
+    {
+      "seed": 251106,
+      "lane": 1,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0005793242146171144,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.0845626205771463,
+      "steps": 145,
+      "close_end": [
+        "close",
+        true,
+        -7.5260794162757e-05,
+        0.005774325582317658,
+        0.08168190717697144
+      ],
+      "final": [
+        "hold",
+        true,
+        0.0845626205771463,
+        0.005870696286880944,
+        0.08156709372997284
+      ]
+    },
+    {
+      "seed": 251107,
+      "lane": 0,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0005844488917689274,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.08430961253218118,
+      "steps": 145,
+      "close_end": [
+        "close",
+        true,
+        -0.00012890042262152235,
+        0.0056486679883599985,
+        0.08154008537530899
+      ],
+      "final": [
+        "hold",
+        true,
+        0.08431046112711772,
+        0.00564020740725352,
+        0.08154959231615067
+      ]
+    },
+    {
+      "seed": 251107,
+      "lane": 1,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0005540417278202657,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.07799804311022161,
+      "steps": 144,
+      "close_end": [
+        "close",
+        true,
+        -6.494481340051095e-05,
+        0.006138769723020693,
+        0.06649939715862274
+      ],
+      "final": [
+        "hold",
+        true,
+        0.0780029827799648,
+        0.005995043580394093,
+        0.0665382519364357
+      ]
+    },
+    {
+      "seed": 251108,
+      "lane": 0,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0006191673572677533,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.08415886392782558,
+      "steps": 145,
+      "close_end": [
+        "close",
+        true,
+        -9.336364362386163e-06,
+        0.005845644909331533,
+        0.08063040673732758
+      ],
+      "final": [
+        "hold",
+        true,
+        0.08415955465776497,
+        0.005928770383550015,
+        0.08065256476402283
+      ]
+    },
+    {
+      "seed": 251108,
+      "lane": 1,
+      "grasp_then_lift": true,
+      "initial_clear": true,
+      "hazards": [],
+      "holder_drift_m": 0.0005657928154742535,
+      "grasp_steps": 120,
+      "final_held_steps": 10,
+      "final_min_clearance_m": 0.08335152375521139,
+      "steps": 145,
+      "close_end": [
+        "close",
+        true,
+        -7.57586861960674e-05,
+        0.004830548600834248,
+        0.08169174939393997
+      ],
+      "final": [
+        "hold",
+        true,
+        0.08335152375521139,
+        0.005041646633630047,
+        0.08156918734312057
+      ]
+    }
+  ],
+  "passed": 16,
+  "n": 16,
+  "criterion": "both fingers in opposing contact and bottle clearance >=50 mm for final ten consecutive controls, no cup/desk hazard or initial bottle contact, cup drift <=5 mm",
+  "scope": "Scripted CPU PhysX; 16 rigid particles; nominal friction/masses; 20 Hz control, 240 Hz physics; no policy."
+}

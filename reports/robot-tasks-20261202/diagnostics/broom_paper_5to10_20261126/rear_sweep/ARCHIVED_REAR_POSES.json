@@ -1,0 +1,21 @@
+{
+  "id": "rear_replay_plausibility",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "original": {
+      "episodes": 64,
+      "any_geometric_rear_pose": 0,
+      "median_best_approach": 0.32709163427352905
+    },
+    "terminal": {
+      "episodes": 64,
+      "any_geometric_rear_pose": 1,
+      "median_best_approach": 0.285371333360672
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:36:07.095139+08:00",
+  "finished": "2026-11-29T23:36:26.220115+08:00",
+  "persistent_connection": true
+}

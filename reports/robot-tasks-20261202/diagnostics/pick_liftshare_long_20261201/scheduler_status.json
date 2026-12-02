@@ -1,0 +1,23 @@
+{
+  "last_pid": {
+    "pid": 35534,
+    "started": 1793806231.2076097,
+    "host": "7009"
+  },
+  "last_pid_command": "/myhome/lpy/baseline_suite/venv/bin/python -B -u /myhome/lpy/claude_exp_queue_20261027/claude_queue/unified_dispatcher.py ",
+  "matching": {
+    "35534": "/myhome/lpy/baseline_suite/venv/bin/python -B -u /myhome/lpy/claude_exp_queue_20261027/claude_queue/unified_dispatcher.py "
+  },
+  "queue_files": [
+    "dispatcher.lock",
+    "unified_dispatcher.py",
+    "dispatcher.pid.json",
+    "unified_dispatcher.before_ops14b_canonical.py",
+    "unified_dispatcher.before_ops13.py",
+    "unified_dispatcher.before_ops10.py",
+    "dispatcher.log"
+  ],
+  "recent_events": [
+    "{\"time\": 1796134787.2239323, \"event\": \"tick_error\", \"error\": \"TypeError('string indices must be integers')\"}"
+  ]
+}

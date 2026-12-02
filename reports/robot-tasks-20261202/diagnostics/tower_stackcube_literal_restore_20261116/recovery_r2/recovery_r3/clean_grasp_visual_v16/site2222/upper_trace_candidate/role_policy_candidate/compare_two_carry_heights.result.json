@@ -1,0 +1,550 @@
+{
+  "id": "8c119fdfc18448319f6405035c837815",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "red": {
+      "episodes": 21,
+      "away20": 16,
+      "reached_height": 16,
+      "exceeded_by_12mm": 15,
+      "entered_xy20": 20,
+      "peak_height_quantiles_mm": [
+        11.427998542785645,
+        24.26580238342285,
+        29.52626323699951,
+        36.424978256225586,
+        55.85984802246094
+      ],
+      "at_least_120_controls_left": 21
+    },
+    "green": {
+      "episodes": 21,
+      "away20": 21,
+      "reached_height": 1,
+      "exceeded_by_12mm": 1,
+      "entered_xy20": 0,
+      "peak_height_quantiles_mm": [
+        -40.92131423950195,
+        -27.688636779785156,
+        -19.287273406982422,
+        -13.129443168640137,
+        13.477310180664062
+      ],
+      "at_least_120_controls_left": 14
+    },
+    "rows": [
+      {
+        "seed": 30001,
+        "lane": 0,
+        "red": {
+          "remaining": 267,
+          "held_controls": 23,
+          "away_controls": 16,
+          "peak_z_above_goal_mm": 19.076385498046875,
+          "best_xy_while_above_goal_mm": 24.962865829467773,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 12,
+          "held_controls": 13,
+          "away_controls": 13,
+          "peak_z_above_goal_mm": -13.129443168640137,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30001,
+        "lane": 8,
+        "red": {
+          "remaining": 268,
+          "held_controls": 14,
+          "away_controls": 11,
+          "peak_z_above_goal_mm": 26.774070739746094,
+          "best_xy_while_above_goal_mm": 20.034273147583008,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 137,
+          "held_controls": 16,
+          "away_controls": 16,
+          "peak_z_above_goal_mm": -23.086406707763672,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30001,
+        "lane": 13,
+        "red": {
+          "remaining": 271,
+          "held_controls": 12,
+          "away_controls": 3,
+          "peak_z_above_goal_mm": 25.474369049072266,
+          "best_xy_while_above_goal_mm": 23.6043643951416,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 181,
+          "held_controls": 182,
+          "away_controls": 182,
+          "peak_z_above_goal_mm": -9.830668449401855,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30001,
+        "lane": 19,
+        "red": {
+          "remaining": 270,
+          "held_controls": 25,
+          "away_controls": 17,
+          "peak_z_above_goal_mm": 41.53418731689453,
+          "best_xy_while_above_goal_mm": 20.05715560913086,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 79,
+          "held_controls": 80,
+          "away_controls": 80,
+          "peak_z_above_goal_mm": -5.979761600494385,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30001,
+        "lane": 25,
+        "red": {
+          "remaining": 269,
+          "held_controls": 9,
+          "away_controls": 0,
+          "peak_z_above_goal_mm": null,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 172,
+          "held_controls": 4,
+          "away_controls": 4,
+          "peak_z_above_goal_mm": -34.44904708862305,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30001,
+        "lane": 31,
+        "red": {
+          "remaining": 263,
+          "held_controls": 10,
+          "away_controls": 5,
+          "peak_z_above_goal_mm": 11.427998542785645,
+          "best_xy_while_above_goal_mm": 20.725332260131836,
+          "reached_height": true,
+          "exceeded_by_12mm": false,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 159,
+          "held_controls": 23,
+          "away_controls": 23,
+          "peak_z_above_goal_mm": -26.656112670898438,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30002,
+        "lane": 19,
+        "red": {
+          "remaining": 270,
+          "held_controls": 10,
+          "away_controls": 0,
+          "peak_z_above_goal_mm": null,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 191,
+          "held_controls": 68,
+          "away_controls": 68,
+          "peak_z_above_goal_mm": -16.050092697143555,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30002,
+        "lane": 31,
+        "red": {
+          "remaining": 265,
+          "held_controls": 14,
+          "away_controls": 10,
+          "peak_z_above_goal_mm": 12.195639610290527,
+          "best_xy_while_above_goal_mm": 20.69654655456543,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 20,
+          "held_controls": 20,
+          "away_controls": 20,
+          "peak_z_above_goal_mm": -7.918998718261719,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30004,
+        "lane": 14,
+        "red": {
+          "remaining": 262,
+          "held_controls": 31,
+          "away_controls": 31,
+          "peak_z_above_goal_mm": 32.47819137573242,
+          "best_xy_while_above_goal_mm": 23.93720054626465,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": false
+        },
+        "green": {
+          "remaining": 53,
+          "held_controls": 54,
+          "away_controls": 54,
+          "peak_z_above_goal_mm": -16.630611419677734,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30005,
+        "lane": 9,
+        "red": {
+          "remaining": 267,
+          "held_controls": 77,
+          "away_controls": 62,
+          "peak_z_above_goal_mm": 24.047889709472656,
+          "best_xy_while_above_goal_mm": 21.24598503112793,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 100,
+          "held_controls": 3,
+          "away_controls": 3,
+          "peak_z_above_goal_mm": -40.92131423950195,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30005,
+        "lane": 12,
+        "red": {
+          "remaining": 270,
+          "held_controls": 11,
+          "away_controls": 0,
+          "peak_z_above_goal_mm": null,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 195,
+          "held_controls": 8,
+          "away_controls": 8,
+          "peak_z_above_goal_mm": -37.07109451293945,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30005,
+        "lane": 23,
+        "red": {
+          "remaining": 270,
+          "held_controls": 53,
+          "away_controls": 21,
+          "peak_z_above_goal_mm": 55.85984802246094,
+          "best_xy_while_above_goal_mm": 21.37708282470703,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 143,
+          "held_controls": 62,
+          "away_controls": 62,
+          "peak_z_above_goal_mm": -12.241207122802734,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30005,
+        "lane": 31,
+        "red": {
+          "remaining": 266,
+          "held_controls": 12,
+          "away_controls": 6,
+          "peak_z_above_goal_mm": 39.787567138671875,
+          "best_xy_while_above_goal_mm": 20.813451766967773,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 76,
+          "held_controls": 11,
+          "away_controls": 11,
+          "peak_z_above_goal_mm": -27.688636779785156,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30006,
+        "lane": 1,
+        "red": {
+          "remaining": 270,
+          "held_controls": 14,
+          "away_controls": 5,
+          "peak_z_above_goal_mm": 35.304115295410156,
+          "best_xy_while_above_goal_mm": 21.885108947753906,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 156,
+          "held_controls": 157,
+          "away_controls": 157,
+          "peak_z_above_goal_mm": -17.257034301757812,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30006,
+        "lane": 11,
+        "red": {
+          "remaining": 269,
+          "held_controls": 20,
+          "away_controls": 16,
+          "peak_z_above_goal_mm": 27.678630828857422,
+          "best_xy_while_above_goal_mm": 23.22926139831543,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 186,
+          "held_controls": 140,
+          "away_controls": 140,
+          "peak_z_above_goal_mm": -15.495635986328125,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30006,
+        "lane": 17,
+        "red": {
+          "remaining": 260,
+          "held_controls": 25,
+          "away_controls": 21,
+          "peak_z_above_goal_mm": 32.0748405456543,
+          "best_xy_while_above_goal_mm": 23.0812931060791,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 143,
+          "held_controls": 7,
+          "away_controls": 7,
+          "peak_z_above_goal_mm": -19.287273406982422,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30007,
+        "lane": 1,
+        "red": {
+          "remaining": 269,
+          "held_controls": 16,
+          "away_controls": 13,
+          "peak_z_above_goal_mm": 24.33843994140625,
+          "best_xy_while_above_goal_mm": 20.765846252441406,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 211,
+          "held_controls": 40,
+          "away_controls": 40,
+          "peak_z_above_goal_mm": -24.431861877441406,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30007,
+        "lane": 13,
+        "red": {
+          "remaining": 258,
+          "held_controls": 1,
+          "away_controls": 0,
+          "peak_z_above_goal_mm": null,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 203,
+          "held_controls": 204,
+          "away_controls": 204,
+          "peak_z_above_goal_mm": 13.477310180664062,
+          "best_xy_while_above_goal_mm": 109.51729583740234,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30008,
+        "lane": 3,
+        "red": {
+          "remaining": 269,
+          "held_controls": 7,
+          "away_controls": 0,
+          "peak_z_above_goal_mm": null,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 160,
+          "held_controls": 12,
+          "away_controls": 12,
+          "peak_z_above_goal_mm": -24.47342872619629,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30008,
+        "lane": 8,
+        "red": {
+          "remaining": 272,
+          "held_controls": 13,
+          "away_controls": 10,
+          "peak_z_above_goal_mm": 45.791908264160156,
+          "best_xy_while_above_goal_mm": 21.6767578125,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 182,
+          "held_controls": 16,
+          "away_controls": 16,
+          "peak_z_above_goal_mm": -35.232154846191406,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      },
+      {
+        "seed": 30008,
+        "lane": 14,
+        "red": {
+          "remaining": 269,
+          "held_controls": 19,
+          "away_controls": 9,
+          "peak_z_above_goal_mm": 31.3738956451416,
+          "best_xy_while_above_goal_mm": 20.6658935546875,
+          "reached_height": true,
+          "exceeded_by_12mm": true,
+          "entered_xy20": true
+        },
+        "green": {
+          "remaining": 22,
+          "held_controls": 17,
+          "away_controls": 17,
+          "peak_z_above_goal_mm": -30.79482078552246,
+          "best_xy_while_above_goal_mm": null,
+          "reached_height": false,
+          "exceeded_by_12mm": false,
+          "entered_xy20": false
+        }
+      }
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T16:42:44.830411+08:00",
+  "finished": "2026-11-26T16:42:45.045193+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

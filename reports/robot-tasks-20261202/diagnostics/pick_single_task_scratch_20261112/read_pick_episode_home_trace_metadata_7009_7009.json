@@ -1,0 +1,64 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T22:49:41.694315+08:00",
+  "finished": "2026-11-29T22:49:42.371730+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "exists": true,
+    "metadata": {
+      "tail_names": [
+        "tcp_xyz",
+        "cube_xyz",
+        "arm_target_q",
+        "q_actual",
+        "root_pose",
+        "arm_action",
+        "executed_action",
+        "arm_speed"
+      ],
+      "tail_widths": [
+        3,
+        3,
+        7,
+        13,
+        7,
+        7,
+        8,
+        1
+      ],
+      "joints": [
+        "joint_1",
+        "joint_2",
+        "joint_3",
+        "joint_4",
+        "joint_5",
+        "joint_6",
+        "joint_7",
+        "gripper_Left_1_Joint",
+        "gripper_Left_2_Joint",
+        "gripper_Right_1_Joint",
+        "gripper_Right_2_Joint",
+        "gripper_Left_Support_Joint",
+        "gripper_Right_Support_Joint"
+      ],
+      "tcp_link": "gripper_tcp",
+      "root_link": "base_link",
+      "urdf_path": "/home/lpy/.maniskill/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.urdf"
+    },
+    "traces": [
+      [
+        "direct_hold_trace.npy",
+        2539648
+      ],
+      [
+        "direct_trace.npy",
+        2539648
+      ]
+    ],
+    "resets": [
+      "direct_reset.txt",
+      "direct_hold_reset.txt"
+    ]
+  }
+}

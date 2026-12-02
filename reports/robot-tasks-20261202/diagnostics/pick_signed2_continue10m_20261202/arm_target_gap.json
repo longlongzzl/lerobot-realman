@@ -1,0 +1,26 @@
+{
+  "rows": [
+    {
+      "cumulative": 3072000,
+      "seed": 20261010,
+      "n_tot": 32,
+      "n": 26,
+      "medians": {
+        "gap_l2_at_lift": 0.8048,
+        "gap_max_abs_at_lift": 0.8002,
+        "gap_l2_at_end": 4.4449,
+        "outward_projection_rad_at_lift": 0.3909,
+        "actual_motion_toward": 0.0776,
+        "target_motion_toward": -3.1971,
+        "actual_motion_first_20": 0.0329,
+        "target_motion_first_20": -0.7365,
+        "max_outward_joint_debt": 0.8002,
+        "max_joint_steps_to_undo_outward_target": 16.5
+      },
+      "outward_projection_positive": 26,
+      "gt_020_origin_gap": 26,
+      "gt_020_motion": 0
+    }
+  ],
+  "units": "radians; positive motion means reduced distance to reset arm posture; projection positive when arm target is ahead of measured joints away from HOME; per-joint steps assumes fixed original joint positions and maximum opposing .05 rad/tick; continuous-carry lanes only."
+}

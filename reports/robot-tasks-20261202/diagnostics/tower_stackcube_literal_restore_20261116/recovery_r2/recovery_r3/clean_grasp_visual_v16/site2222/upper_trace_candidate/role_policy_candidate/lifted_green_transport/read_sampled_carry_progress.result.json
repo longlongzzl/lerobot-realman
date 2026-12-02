@@ -1,0 +1,24 @@
+{
+  "id": "e2b4884d5b9942ad8b9607555792a78c",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "gpu": 3,
+    "pid": null,
+    "worker_pid": null,
+    "started_at": null,
+    "reason": null,
+    "exit_code": null,
+    "scenes": 2,
+    "supervisor.log": "",
+    "native.log": "片...\n  已加载 37000/40670 张图片...\n  已加载 38000/40670 张图片...\n  已加载 39000/40670 张图片...\n  已加载 40000/40670 张图片...\n✓ 背景图片加载完成\n✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）\n/data4/py/codex_paper_pick_s3_2222_sol2535/pick/experiments/pickcube_fleet8_20261010/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n"
+  },
+  "host": "2222",
+  "started": "2026-11-27T11:58:41.225185+08:00",
+  "finished": "2026-11-27T11:58:41.429531+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

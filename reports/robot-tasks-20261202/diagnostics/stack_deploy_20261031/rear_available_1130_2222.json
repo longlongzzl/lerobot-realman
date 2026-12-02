@@ -1,0 +1,102 @@
+{
+  "id": "rear_available_1130",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "cards": [
+      {
+        "i": 0,
+        "allowed": true,
+        "free": 13155,
+        "util": 46,
+        "admission": "(False, {'total': 24576, 'free': 13155, 'current_used': 11421, 'new_budget': 22528, 'peak_sum': 11031.0, 'existing': [{'lease': '/data4/py/claude_gpu_leases/gpu0_queue_hanger_v114_ours_s4_20261129_r1/"
+      },
+      {
+        "i": 1,
+        "allowed": false,
+        "free": 24251,
+        "util": 0,
+        "admission": "(False, {'reason': 'GPU1 reserved for <=1h short jobs; ops14c entries are long training'})"
+      },
+      {
+        "i": 2,
+        "allowed": true,
+        "free": 13849,
+        "util": 4,
+        "admission": "(False, {'total': 24576, 'free': 13849, 'current_used': 10727, 'new_budget': 22528, 'peak_sum': 10379.0, 'existing': [{'lease': '/data4/py/claude_gpu_leases/gpu2_queue_hanger_v114_ours_s5_20261129_r1/"
+      },
+      {
+        "i": 3,
+        "allowed": true,
+        "free": 15735,
+        "util": 0,
+        "admission": "(False, {'total': 24576, 'free': 15735, 'current_used': 8841, 'new_budget': 22528, 'peak_sum': 8495, 'existing': [{'lease': '/data4/py/claude_gpu_leases/gpu3_queue_hanger_v114_teacher_s5_20261129_r1/o"
+      },
+      {
+        "i": 4,
+        "allowed": true,
+        "free": 13772,
+        "util": 34,
+        "admission": "(False, {'total': 24576, 'free': 13772, 'current_used': 10804, 'new_budget': 22528, 'peak_sum': 10865.0, 'existing': [{'lease': '/data4/py/claude_gpu_leases/gpu4_queue_hanger_v114_squint_s5_20261129_r"
+      },
+      {
+        "i": 5,
+        "allowed": true,
+        "free": 15815,
+        "util": 27,
+        "admission": "(False, {'total': 24576, 'free': 15815, 'current_used': 8761, 'new_budget': 22528, 'peak_sum': 8543, 'existing': [{'lease': '/data4/py/claude_gpu_leases/gpu5_queue_hanger_v114_teacher_s4_20261129_r1/o"
+      },
+      {
+        "i": 6,
+        "allowed": true,
+        "free": 15759,
+        "util": 63,
+        "admission": "(False, {'total': 24576, 'free': 15759, 'current_used': 8817, 'new_budget': 22528, 'peak_sum': 8467.0, 'existing': [{'lease': '/data4/py/claude_gpu_leases/gpu6_queue_broom_rear_control_510_20261129_r1"
+      },
+      {
+        "i": 7,
+        "allowed": true,
+        "free": 13842,
+        "util": 50,
+        "admission": "(False, {'total': 24576, 'free': 13842, 'current_used': 10734, 'new_budget': 22528, 'peak_sum': 10737.0, 'existing': [{'lease': '/data4/py/claude_gpu_leases/gpu7_queue_hanger_v114_squint_s4_20261129_r"
+      }
+    ],
+    "running": [
+      [
+        "hanger_v114_ours_s4_20261129_r1",
+        0
+      ],
+      [
+        "hanger_v114_squint_s4_20261129_r1",
+        7
+      ],
+      [
+        "hanger_v114_teacher_s4_20261129_r1",
+        5
+      ],
+      [
+        "hanger_v114_ours_s5_20261129_r1",
+        2
+      ],
+      [
+        "hanger_v114_squint_s5_20261129_r1",
+        4
+      ],
+      [
+        "hanger_v114_teacher_s5_20261129_r1",
+        3
+      ],
+      [
+        "broom_rear_control_510_20261129_r1_from_1118",
+        6
+      ]
+    ],
+    "t": 1796025359.4216576,
+    "status": "running",
+    "verified": true
+  },
+  "host": "2222",
+  "started": "2026-11-30T15:55:55.749358+08:00",
+  "finished": "2026-11-30T15:55:59.488082+08:00",
+  "persistent_connection": true
+}

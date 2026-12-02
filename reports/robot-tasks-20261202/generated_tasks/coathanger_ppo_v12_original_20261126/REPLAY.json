@@ -1,0 +1,45 @@
+{
+  "source_sha256": "a7ee4ee187d0e1e2a104b7f1f4428cb33102fb1527462ac7af6d5ec2b1d24e04",
+  "core_sha256": "ea51c54562a60359c723fc2caec31fb1684f928dfd4e1c404a4b1cfca1b1d824",
+  "adapter_sha256": "80f53dcaa4a3ef95f7517d01b77545433245e33538978fb9473722ee7ca25cae",
+  "fixture": {
+    "action_order": {
+      "open": 0.445942223072052,
+      "neutral": 0.9279142618179321,
+      "close": 1.557725191116333
+    },
+    "grasp_table": 2.0,
+    "held_clear_by_height_m": {
+      "0.012": 5.300192832946777,
+      "0.032": 6.300706386566162,
+      "0.062": 7.5519490242004395
+    },
+    "tcp_offset_m": 0.000515,
+    "pad_offset_m": 0.004,
+    "episode_reset_passed": true
+  },
+  "replay": {
+    "source": "diagnostics\\hanger_ppo_scratch_20261113\\docking\\TRACE_RICH.json",
+    "source_sha256": "0a509905b8dd0e8b93be24407b370739e9b37131547c3c81d58d782a09a45bf7",
+    "frames": 800,
+    "episodes": 4,
+    "source_protocol": "archived delta commands and logged contemporary geometry; raw poses for full V12 geometry replay unavailable",
+    "raw_by_state": {
+      "before_grasp": {
+        "frames": 61,
+        "mean": 0.1498585858183806
+      },
+      "held_table": {
+        "frames": 8,
+        "mean": 1.5143049657344818
+      },
+      "held_clear_over_3cm": {
+        "frames": 357,
+        "mean": 8.144301960782176
+      }
+    },
+    "nearby_nonfully_closed_frames": 99,
+    "close_minus_open_mean": 0.4640068704582224
+  },
+  "passed": true
+}

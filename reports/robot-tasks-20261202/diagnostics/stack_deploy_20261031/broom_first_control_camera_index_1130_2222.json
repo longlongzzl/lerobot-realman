@@ -1,0 +1,152 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T20:28:03.466426+08:00",
+  "finished": "2026-11-30T20:28:04.424796+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "keys": [
+      "camera_fov",
+      "light_last",
+      "paper",
+      "pan",
+      "robot",
+      "diameter_m",
+      "rgb_sha256"
+    ],
+    "other": [
+      "seed",
+      "scope",
+      "initial",
+      "episodes",
+      "successes",
+      "landed"
+    ],
+    "cam": {
+      "camera_fov": 0.7786656795874484
+    },
+    "layout": {
+      "desk_center": [
+        0.1,
+        0.2,
+        0
+      ],
+      "desk_half_xy": [
+        0.2150001794874668,
+        0.11999993766546249
+      ],
+      "desk_top_z": 0.09999992361411451,
+      "stand_origin": [
+        0.16,
+        -0.38,
+        0.01
+      ],
+      "broom_origin": [
+        0.16,
+        -0.38,
+        0.01
+      ],
+      "paper_origin": [
+        0.06,
+        -0.075,
+        0.11399992361411451
+      ],
+      "pan_origin": [
+        0.06,
+        -0.13,
+        0.061999923614114515
+      ],
+      "sweep_direction": [
+        0,
+        -1,
+        0
+      ],
+      "roi_order": [
+        "broom",
+        "paper",
+        "gripper"
+      ],
+      "broom_mass_kg": 0.035,
+      "grip_z": 0.095,
+      "paper_mass_kg": 0.0015
+    },
+    "s": {
+      "RM75_sweep_table_v37.py": [
+        [
+          18,
+          "        self._roi_registry = {}\n        self._segmentation_ids_by_roi = {}\n        self.register_roi('dustpan', self.pan)\n        self.register_roi('paper', self.paper)\n        self.register_roi_links('gripper', self.gripper_links)\n        assert tuple(self._roi_registry) == ROI_KEYS"
+        ],
+        [
+          23,
+          "        assert tuple(self._roi_registry) == ROI_KEYS"
+        ]
+      ],
+      "RM75_sweep_table.py": [
+        [
+          49,
+          "    def _default_sensor_configs(self):\n        return [CameraConfig('base_camera',pose=sapien.Pose(),width=128,height=128,\n            fov=self.base_camera_settings['fov'],near=.01,far=100,mount=self.camera_mount)]\n\n    @property\n    def _default_human_render_camera_configs(self):\n        cfg=self.base_camera_settings\n        # Keep evaluation viewpoint and image size identical to actual policy input.\n        return CameraConfig('render_camera',pose=sapien_utils.look_at(eye=cfg['pos'],target=cfg['target']),\n            width=128,height=128,fov=cfg['fov'],near=.01,far=100)"
+        ],
+        [
+          54,
+          "    def _default_human_render_camera_configs(self):\n        cfg=self.base_camera_settings\n        # Keep evaluation viewpoint and image size identical to actual policy input.\n        return CameraConfig('render_camera',pose=sapien_utils.look_at(eye=cfg['pos'],target=cfg['target']),\n            width=128,height=128,fov=cfg['fov'],near=.01,far=100)\n\n    def render(self):\n        # Return exactly the cached policy RGB, never a separate observer camera.\n        if hasattr(self,'_policy_rgb'):return self._policy_rgb\n        return super().render()"
+        ],
+        [
+          158,
+          "        self._roi_registry={}; self._segmentation_ids_by_roi={}\n        self.register_roi('broom',self.broom); self.register_roi('paper',self.paper); self.register_roi_links('gripper',self.gripper_links)\n        for v in [self.desk,self.stand,self.pan,self.broom,self.paper,self.table_scene.table]: self.remove_object_from_greenscreen(v)\n        self.remove_object_from_greenscreen_table(self.table_scene.table)\n        for name in ['brushed','crossed','direct_touch','success_once']:\n            setattr(self,name,torch.zeros(self.num_envs,dtype=torch.bool,device=self.device))\n        self.catch_steps=torch.zeros(self.num_envs,dtype=torch.long,device=self.device)\n        self.previous_p=torch.zeros((self.num_envs,3),device=self.device)\n        self.initial_p=torch.zeros_like(self.previous_p)\n        print('[sweep] scene complete',flush=True)"
+        ],
+        [
+          206,
+          "        self.camera_mount.set_pose(self.sample_camera_poses(n=self.num_envs))\n\n    def _before_control_step(self):\n        pass\n\n    def _broom_is_held(self, grasp, lift, stand_force):\n        return grasp & (lift > .04) & (stand_force < .02)\n\n    def _get_obs_sensor_data(self,apply_texture_transforms=True):\n        obs=super()._get_obs_sensor_data(apply_texture_transforms)"
+        ],
+        [
+          271,
+          "    def _get_obs_extra(self,info):\n        n=len(self.agent.arm_joint_names)\n        obs=dict(dist_to_rest_qpos=self.agent.robot.qpos[:,:n]-self.rest_qpos[:n])\n        if self.obs_mode_struct.state: obs.update(broom_pose=self.broom.pose.raw_pose,paper_pose=self.paper.pose.raw_pose,tcp_pos=self.agent.tcp_pos)\n        return obs\n\n    def compute_dense_reward(self,obs,action,info):\n        reach=1-torch.tanh(12*torch.linalg.vector_norm(info['tcp_pos']-info['grip_pos'],dim=-1))\n        approach=1-torch.tanh(12*torch.linalg.vector_norm(info['brush_pos']-info['paper_pos'],dim=-1))\n        progress=((self.initial_p[:,1]-info['paper_pos'][:,1])/.16).clamp(0,1)"
+        ]
+      ],
+      "RM75_sweep_table_v60std.py": [
+        [
+          74,
+          "    def _default_sensor_configs(self):\n        configs = super()._default_sensor_configs\n        if self.std_dr:\n            amplitude = float(_DR['camera_fov_noise'])\n            for cfg in configs:\n                if cfg.uid == 'base_camera':\n                    cfg.fov = float(STD['base_camera_settings']['fov']) + float(\n                        self._fov_rng.uniform(-amplitude, amplitude))\n                    self._fov_config_samples.append(float(cfg.fov))\n        return configs"
+        ],
+        [
+          86,
+          "    def _default_human_render_camera_configs(self):\n        # base_camera_settings['pos'/'target'] may be CUDA tensors after sample_camera_poses; move to CPU.\n        cfg = self.base_camera_settings\n        pos = cfg['pos'].detach().cpu() if torch.is_tensor(cfg['pos']) else cfg['pos']\n        target = cfg['target'].detach().cpu() if torch.is_tensor(cfg['target']) else cfg['target']\n        from mani_skill.sensors.camera import CameraConfig\n        from mani_skill.utils import sapien_utils\n        return CameraConfig('render_camera', pose=sapien_utils.look_at(eye=pos, target=target),\n                            width=128, height=128, fov=self.base_camera_settings['fov'], near=0.01, far=100)\n"
+        ],
+        [
+          87,
+          "        # base_camera_settings['pos'/'target'] may be CUDA tensors after sample_camera_poses; move to CPU.\n        cfg = self.base_camera_settings\n        pos = cfg['pos'].detach().cpu() if torch.is_tensor(cfg['pos']) else cfg['pos']\n        target = cfg['target'].detach().cpu() if torch.is_tensor(cfg['target']) else cfg['target']\n        from mani_skill.sensors.camera import CameraConfig\n        from mani_skill.utils import sapien_utils\n        return CameraConfig('render_camera', pose=sapien_utils.look_at(eye=pos, target=target),\n                            width=128, height=128, fov=self.base_camera_settings['fov'], near=0.01, far=100)\n\n    def _load_scene(self, options):"
+        ],
+        [
+          148,
+          "    def sample_camera_poses(self, n):\n        if not self.std_dr:\n            return super().sample_camera_poses(n)\n        # Partial reset: the inherited set_pose is masked to the resetting envs, so return exactly those rows\n        # (V56 sets _visual_reset_indices around every _initialize_episode; None = per-step full resample).\n        idx = getattr(self, '_visual_reset_indices', None)\n        if idx is not None:\n            n = len(idx)\n        seed = int(self._cam_rng.integers(0, 2**31 - 1))\n        devices = [self.device] if torch.device(self.device).type == 'cuda' else []"
+        ],
+        [
+          150,
+          "            return super().sample_camera_poses(n)\n        # Partial reset: the inherited set_pose is masked to the resetting envs, so return exactly those rows\n        # (V56 sets _visual_reset_indices around every _initialize_episode; None = per-step full resample).\n        idx = getattr(self, '_visual_reset_indices', None)\n        if idx is not None:\n            n = len(idx)\n        seed = int(self._cam_rng.integers(0, 2**31 - 1))\n        devices = [self.device] if torch.device(self.device).type == 'cuda' else []\n        with torch.random.fork_rng(devices=devices):\n            torch.manual_seed(seed)"
+        ],
+        [
+          160,
+          "            return RM75OpenDoorEnv.sample_camera_poses(self, n)\n\n    def _get_obs_sensor_data(self, apply_texture_transforms=True):\n        # Background pick (torch.randperm) and kornia augmentation draw from the GLOBAL torch RNG.\n        # Isolate them so the task's physical resets match the non-DR evaluator for the same seed.\n        if not self.std_dr:\n            return super()._get_obs_sensor_data(apply_texture_transforms)\n        seed = int(self._cam_rng.integers(0, 2**31 - 1))\n        devices = [self.device] if torch.device(self.device).type == 'cuda' else []\n        with torch.random.fork_rng(devices=devices):"
+        ],
+        [
+          220,
+          "            self.camera_mount.set_pose(self.sample_camera_poses(n=self.num_envs))\n            if self.gpu_sim_enabled:\n                self.scene.px.gpu_apply_rigid_dynamic_data()\n                self.scene.px.gpu_fetch_rigid_dynamic_data()\n            if not self._manifest_written and os.environ.get('BROOM_STD_MANIFEST'):\n                p = self.camera_mount.pose.p.detach().cpu().double()\n                nominal = torch.tensor(STD['base_camera_settings']['pos'], dtype=torch.float64)\n                d = p - nominal\n                if not hasattr(self, '_offset_min'):\n                    self._offset_min, self._offset_max, self._offset_frames = d.min(0).values, d.max(0).values, 0"
+        ],
+        [
+          276,
+          "            v56_procedural_recolor=bool(self.visual_randomization), camera_pose_shape=list(cam.get_model_matrix().shape)\n            if hasattr(cam, 'get_model_matrix') else None)\n        diffs = []\n        s = STD['base_camera_settings']\n        for k in ['pos', 'target']:\n            if not np.allclose(actual['base_camera_settings'][k], s[k], atol=1e-9):\n                diffs.append(k)\n        for k in ['width', 'height', 'near', 'far']:\n            if actual['base_camera_settings'][k] != s[k]:\n                diffs.append(k)"
+        ]
+      ],
+      "RM75_sweep_table_v56.py": [
+        [
+          55,
+          "    def sample_camera_poses(self,n):\n        if not self.visual_randomization or not hasattr(self,'_camera_eyes'):\n            return super().sample_camera_poses(n)\n        idx=self._visual_reset_indices\n        if idx is None:idx=torch.arange(self.num_envs,device=self.device)\n        # The inherited set_pose is masked by the scene's active reset indices.\n        return sapien_utils.look_at(eye=self._camera_eyes[idx],target=self._camera_targets[idx],device=self.device)\n\n    def _get_obs_sensor_data(self,apply_texture_transforms=True):\n        obs=super()._get_obs_sensor_data(apply_texture_transforms)"
+        ],
+        [
+          57,
+          "            return super().sample_camera_poses(n)\n        idx=self._visual_reset_indices\n        if idx is None:idx=torch.arange(self.num_envs,device=self.device)\n        # The inherited set_pose is masked by the scene's active reset indices.\n        return sapien_utils.look_at(eye=self._camera_eyes[idx],target=self._camera_targets[idx],device=self.device)\n\n    def _get_obs_sensor_data(self,apply_texture_transforms=True):\n        obs=super()._get_obs_sensor_data(apply_texture_transforms)\n        if not self.visual_randomization or not hasattr(self,'_visual_parameters'):return obs\n        d=obs['base_camera'];rgb=d['rgb'][...,:3];seg=d['segmentation'][...,0]"
+        ]
+      ]
+    }
+  }
+}

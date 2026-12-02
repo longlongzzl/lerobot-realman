@@ -1,0 +1,38 @@
+{
+  "host": "22",
+  "started": "2026-11-30T16:41:20.275210+08:00",
+  "finished": "2026-11-30T16:41:22.547415+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "trial": "centered_clean_freefall",
+    "initial_gap_mm": [
+      10.0,
+      15.0,
+      20.0,
+      30.0,
+      50.0
+    ],
+    "first_unheld_gap_mm": [
+      0.0,
+      2.73749977350235,
+      7.737499661743641,
+      17.737500369548798,
+      37.73749992251396
+    ],
+    "handoff": [
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "collision": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  }
+}

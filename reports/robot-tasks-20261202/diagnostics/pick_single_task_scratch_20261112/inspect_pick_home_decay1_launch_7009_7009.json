@@ -1,0 +1,26 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T16:09:26.681251+08:00",
+  "finished": "2026-12-01T16:09:27.302986+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "row": {
+      "id": "ours_pick_dense_home_decay1_finetune_7009_20261201_r1",
+      "status": "running",
+      "gpu": 1,
+      "reason": null,
+      "exit_code": null,
+      "released_at": 1796114935.249012,
+      "start_time": 1796114964.898916
+    },
+    ".launch.json": true,
+    ".result.json": false,
+    "tail": [
+      "eval step 224",
+      "eval step 225",
+      "eval step 226",
+      "eval step 227"
+    ]
+  }
+}

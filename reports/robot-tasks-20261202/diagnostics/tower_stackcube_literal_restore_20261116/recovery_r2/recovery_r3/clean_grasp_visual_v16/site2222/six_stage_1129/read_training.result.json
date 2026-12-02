@@ -1,0 +1,28 @@
+{
+  "id": "4c1f14ac44fa433d8bf4cd2c6315fd54",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "staged",
+    "gpu": null,
+    "rc": null,
+    "guard": {},
+    "init": {},
+    "home": {},
+    "steps": 0,
+    "adam": 0,
+    "phase_exposure": {},
+    "native_reward": {
+      "passed": null,
+      "version": null,
+      "max_error": null
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-30T15:48:59.924471+08:00",
+  "finished": "2026-11-30T15:49:00.113371+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "5d32181c0c89474795a130209fe7fa1e",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_pad_closure_s1_2222_20261201_r3",
+    "passed": true,
+    "ppo_numerics": {
+      "passed": true,
+      "CPU_only": true,
+      "effective_trainer": "7137385e91f772a78fe9160f85aaa9232ab43234d59266c6575a1f1b46ea8158",
+      "mask_order": [
+        "continue",
+        "terminated",
+        "truncated",
+        "both"
+      ],
+      "bootstrap": [
+        0.0,
+        0.0,
+        11.0,
+        0.0
+      ],
+      "td_targets": [
+        3.8499999046325684,
+        1.0,
+        11.449999809265137,
+        1.0
+      ],
+      "value_forward_lanes": [
+        [
+          2.0
+        ]
+      ],
+      "actor_gradient_separate": 0.25,
+      "actor_gradient_shared": 1.2499999924031613e-09,
+      "clipped_critic": 0.5,
+      "optimizer_updates": 0
+    },
+    "open_plateau": {
+      "passed": true,
+      "CPU_only": true,
+      "apertures": [
+        0.30000001192092896,
+        0.550000011920929,
+        0.699999988079071,
+        0.8500000238418579,
+        0.9900000095367432
+      ],
+      "approach_potential": [
+        0.5105594992637634,
+        0.699118435382843,
+        0.8122537732124329,
+        0.8122537732124329,
+        0.8122537732124329
+      ],
+      "aligned_close_rewards": [
+        0.06999999284744263,
+        0.04500000178813934,
+        0.030000001192092896,
+        0.015000000596046448,
+        0.0010000020265579224
+      ],
+      "equal_above_threshold": true,
+      "approaching_is_rewarded": true,
+      "premature_closure_debits": true
+    },
+    "six_stage": {
+      "passed": true,
+      "CPU_only": true,
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "lane_controls": 390,
+      "unordered_terminal_rejected": true,
+      "natural_contact_exempt": true,
+      "early_drop_rejected": true,
+      "pregrasp_wrong_contact_penalized": true,
+      "actual_aperture_used": true,
+      "partial_reset": true,
+      "repeated_reads": true,
+      "normalization_divisor": 8
+    },
+    "initial": {
+      "path": "/data4/py/codex_tower_pad_closure_s1_2222_20261201_r3/artifacts/inputs/phase_handoff_step0.pt",
+      "sha256": "8e9567013e3fe5a62d181503165eba01c898d621b1c252e691c843115fff43fe",
+      "bytes": 7762017,
+      "model_digest": "fca69146984fdbdcaa68d9aa255b1a59076b25d0413b2dda950f5d6d7c4aafd3",
+      "model_step": 0,
+      "optimizer_steps": 0,
+      "optimizer_states": 0,
+      "parent_checkpoint": null
+    },
+    "assets": {
+      "background_images_dir": 40670,
+      "table_texture_dir": 647
+    }
+  },
+  "host": "2222",
+  "started": "2026-12-01T15:32:51.864353+08:00",
+  "finished": "2026-12-01T15:33:20.727469+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

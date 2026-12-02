@@ -1,0 +1,21 @@
+{
+  "task": "PenInHolder",
+  "task_version": "Pen-V152-native800-truebox",
+  "method": "Frozen latest PPO and isolated reference arm and gripper swaps on paired ordinary resets",
+  "seed": 237011,
+  "checkpoint_sha256": "3395b2b0425410efde42111adf68b9d3fbf318cf4ce52b92a2e59483242fe223",
+  "evaluation_episodes": 64,
+  "max_episode_steps": 300,
+  "scene_seeds": [
+    237011
+  ],
+  "deterministic": true,
+  "success_metric": "native clean and end-held across labelled diagnostic arms",
+  "training_steps": 0,
+  "optimizer_steps": 0,
+  "episodes": 64,
+  "successes": 13,
+  "env_closed": true,
+  "cuda_synchronized": true,
+  "passed": true
+}

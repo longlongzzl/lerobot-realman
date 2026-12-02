@@ -1,0 +1,24 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T20:02:39.936875+08:00",
+  "finished": "2026-11-30T20:02:40.806970+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "files": [
+      "train.log"
+    ],
+    "train.log": [
+      "SEED_START ours__hanger_v114_ours_s4_20261129_r1__resume 930005",
+      "SEED_DONE ours__hanger_v114_ours_s4_20261129_r1__resume 930005 {\"episodes\": 32, \"success_once\": 0, \"success_at_end\": 0, \"stable10_at_end\": 0, \"grasp_once\": 32, \"lift_3cm_once\": 32, \"clearance_5mm_once\": 32, \"transport_5cm_once\": 32, \"release_once\": 0, \"open_after_release_once\": 0, \"support_once\": 0, \"static10_once\": 0, \"fell_after_lift_once\": 0, \"open_release_event\": 0, \"open_after_grasp_event\": 0, \"open_raw_event\": 32, \"physical_grasp_once\": 32, \"mean_return\": 188.78, \"mean_min_hook_distance\": 0.1078, \"episodes_min_hook_lt_5cm\": 0}",
+      "SEED_START ours__hanger_v114_ours_s4_20261129_r1__resume 930006",
+      "SEED_DONE ours__hanger_v114_ours_s4_20261129_r1__resume 930006 {\"episodes\": 32, \"success_once\": 0, \"success_at_end\": 0, \"stable10_at_end\": 0, \"grasp_once\": 32, \"lift_3cm_once\": 32, \"clearance_5mm_once\": 32, \"transport_5cm_once\": 32, \"release_once\": 0, \"open_after_release_once\": 0, \"support_once\": 0, \"static10_once\": 0, \"fell_after_lift_once\": 0, \"open_release_event\": 0, \"open_after_grasp_event\": 0, \"open_raw_event\": 32, \"physical_grasp_once\": 32, \"mean_return\": 183.13, \"mean_min_hook_distance\": 0.108, \"episodes_min_hook_lt_5cm\": 0}",
+      "SEED_START ours__hanger_v114_ours_s4_20261129_r1__resume 930007",
+      "SEED_DONE ours__hanger_v114_ours_s4_20261129_r1__resume 930007 {\"episodes\": 32, \"success_once\": 0, \"success_at_end\": 0, \"stable10_at_end\": 0, \"grasp_once\": 32, \"lift_3cm_once\": 32, \"clearance_5mm_once\": 32, \"transport_5cm_once\": 32, \"release_once\": 0, \"open_after_release_once\": 0, \"support_once\": 0, \"static10_once\": 0, \"fell_after_lift_once\": 0, \"open_release_event\": 0, \"open_after_grasp_event\": 0, \"open_raw_event\": 32, \"physical_grasp_once\": 32, \"mean_return\": 184.53, \"mean_min_hook_distance\": 0.1076, \"episodes_min_hook_lt_5cm\": 0}",
+      "SEED_START ours__hanger_v114_ours_s4_20261129_r1__resume 930008",
+      "SEED_DONE ours__hanger_v114_ours_s4_20261129_r1__resume 930008 {\"episodes\": 32, \"success_once\": 0, \"success_at_end\": 0, \"stable10_at_end\": 0, \"grasp_once\": 32, \"lift_3cm_once\": 32, \"clearance_5mm_once\": 32, \"transport_5cm_once\": 32, \"release_once\": 0, \"open_after_release_once\": 0, \"support_once\": 0, \"static10_once\": 0, \"fell_after_lift_once\": 0, \"open_release_event\": 0, \"open_after_grasp_event\": 0, \"open_raw_event\": 32, \"physical_grasp_once\": 32, \"mean_return\": 185.42, \"mean_min_hook_distance\": 0.1075, \"episodes_min_hook_lt_5cm\": 0}",
+      "UEVAL_RESULT {\"tag\": \"ours__hanger_v114_ours_s4_20261129_r1__resume\", \"sha256\": \"d9ac351755607218\", \"primary\": {\"episodes\": 256, \"success_once\": 0, \"success_at_end\": 0, \"stable10_at_end\": 0, \"grasp_once\": 256, \"lift_3cm_once\": 256, \"clearance_5mm_once\": 256, \"transport_5cm_once\": 256, \"release_once\": 0, \"open_after_release_once\": 0, \"support_once\": 0, \"static10_once\": 0, \"fell_after_lift_once\": 0, \"open_release_event\": 0, \"open_after_grasp_event\": 0, \"open_raw_event\": 256, \"physical_grasp_once\": 256, \"mean_return\": 184.49, \"mean_min_hook_distance\": 0.1079, \"episodes_min_hook_lt_5cm\": 0}, \"seed1001\": null, \"worst_seed\": {\"seed\": \"930001 x 32\", \"success_at_end\": 0, \"episodes\": 32}, \"per_seed_sae\": {\"930001 x 32\": 0, \"930002 x 32\": 0, \"930003 x 32\": 0, \"930004 x 32\": 0, \"930005 x 32\": 0, \"930006 x 32\": 0, \"930007 x 32\": 0, \"930008 x 32\": 0}, \"roi\": {\"iou_by_50step_bucket\": {\"gripper\": [0.9171, 0.5851, 0.0, 0.0], \"object\": [0.8656, 0.6764, 0.8272, 0.9258], \"hook\": [0.8603, 0.6372, 0.691, 0.4183]}, \"gt_visible_fraction\": {\"gripper\": 0.2855, \"object\": 1.0, \"hook\": 0.4855}, \"visibility_head_accuracy\": {\"gripper\": 0.9855, \"object\": 1.0, \"hook\": 0.9609}}}",
+      "UEVAL_DONE 483.4s"
+    ]
+  }
+}

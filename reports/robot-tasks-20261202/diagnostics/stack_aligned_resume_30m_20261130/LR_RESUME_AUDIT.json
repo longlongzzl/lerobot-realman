@@ -1,0 +1,80 @@
+{
+  "state_teacher": {
+    "rounds": 24414,
+    "final_steps": 49999872,
+    "actual_updates": 781248,
+    "planned_updates": 781248,
+    "full_rounds": 24414,
+    "restore": {
+      "source": "/home/lpy/claude_exp_queue_20261027/codex_teacher_reconcile_20261031/resume_stack/restart_input.pt",
+      "source_sha256": "0f14c50ffecc4492461a34823af073501c8540fe5d88654bf7d8d5248f75689d",
+      "checks": {
+        "agent_exact": true,
+        "actor_optimizer_exact": true,
+        "critic_optimizer_exact": true,
+        "entry_iteration_exact": true,
+        "skip_initial_lr_scan": true,
+        "rng_python_exact": true,
+        "rng_numpy_exact": true,
+        "rng_torch_exact": true,
+        "rng_cuda_exact": true
+      },
+      "step": 8706048,
+      "iteration": 4251,
+      "actor_lr": 2.477635782747604e-05,
+      "critic_lr": 4.1293929712460066e-05,
+      "base_actor_lr": 3e-05,
+      "last_eval": 8531968,
+      "history_count": 18,
+      "best": 0.0,
+      "simulation_state_restored": false,
+      "simulation_reset": "new complete episode; reconfigure cadence measured from this reset",
+      "lr_scan_repeated": false,
+      "optimizer_reset": false
+    },
+    "first_after_restore": {
+      "iteration": 4252,
+      "zero_update_kl": -1.3969838619232178e-09,
+      "lr_scan_repeated": false
+    },
+    "post_fix_steps": 41293824
+  },
+  "vision_ppo": {
+    "checkpoint": {
+      "sha256": "775ce77ea68465d40a45378acb5403f81dc8fb03dec762acb43b2d08c53e9c48",
+      "step": 5357568,
+      "iteration": 436
+    },
+    "restore": {
+      "parent_checkpoint": "9ee2d0824fe46ca2a144130b22f2b8bb20f72514fb850fd1420995f3b4a529fb",
+      "seed": 20261125,
+      "scene_seed": 3182903829,
+      "scene_state_recreated": true,
+      "model_steps": 2998272,
+      "completed_iterations": 244,
+      "next_iteration": 245,
+      "optimizer_updates": 62464,
+      "model_tensors": 61,
+      "adam_states": 59,
+      "model_exact": true,
+      "adam_exact": true,
+      "rng_states_restored": 4
+    },
+    "actor_lr": 0.0003,
+    "critic_lr": 0.0003,
+    "anneal_lr": false,
+    "first_iteration": 245,
+    "last_iteration": 436,
+    "actual_new_updates": 47495,
+    "planned_new_updates": 49152,
+    "full_update_rounds": 180,
+    "latest_eval": {
+      "step": 5062656,
+      "episodes": 128,
+      "grasp5": 19,
+      "lift1cm": 1,
+      "lift4cm10": 0,
+      "home": 0
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "id": "34ab99672b444b59bc6d8c5059b1f1e4",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "gpu": 5,
+    "rc": 0,
+    "finished": true,
+    "scenes": 8,
+    "model": "d288d2539a4397b026854114698dae9ed884f050a4bbea290beb507e4434b3b3",
+    "same_home": 256,
+    "unmodified_lanes": 252,
+    "identical_unmodified_outcomes": 252,
+    "matched_layouts": 1,
+    "tested": 4,
+    "cases": [
+      {
+        "seed": 47281,
+        "lane": 30,
+        "mode": "new_upper",
+        "control": 120,
+        "initial_mm": 19.158,
+        "offset_xyz_mm": [
+          5.39,
+          12.2,
+          13.75
+        ],
+        "native_jaw": -0.8186,
+        "initial_jaw_rad": 0.0951,
+        "max_jaw_rad": 0.8781,
+        "contact_forces_N": {
+          "gripper_Left_Support_Link": 101.703,
+          "gripper_Right_Support_Link": 102.554
+        },
+        "table_ticks": 0,
+        "raw_grip_run": 8,
+        "clean_grip_run": 8,
+        "clean_grip_during_pulse": 8,
+        "lift_run": 0,
+        "max_green_bottom_mm": 3.47,
+        "base_end": true,
+        "full": false,
+        "immediate_reward_delta": 1.4001
+      },
+      {
+        "seed": 47281,
+        "lane": 30,
+        "mode": "sample_0",
+        "control": 154,
+        "initial_mm": 12.864,
+        "offset_xyz_mm": [
+          -6.99,
+          2.83,
+          10.42
+        ],
+        "native_jaw": -1.1325,
+        "initial_jaw_rad": 0.0401,
+        "max_jaw_rad": 0.9081,
+        "contact_forces_N": {
+          "gripper_Left_Support_Link": 23.08,
+          "gripper_Right_Support_Link": 22.252
+        },
+        "table_ticks": 0,
+        "raw_grip_run": 0,
+        "clean_grip_run": 0,
+        "clean_grip_during_pulse": 0,
+        "lift_run": 0,
+        "max_green_bottom_mm": 0.03,
+        "base_end": true,
+        "full": false,
+        "immediate_reward_delta": -0.3048
+      },
+      {
+        "seed": 47281,
+        "lane": 30,
+        "mode": "sample_1",
+        "control": 186,
+        "initial_mm": 5.911,
+        "offset_xyz_mm": [
+          -2.95,
+          -3.42,
+          3.81
+        ],
+        "native_jaw": -1.0967,
+        "initial_jaw_rad": 0.0972,
+        "max_jaw_rad": 0.7964,
+        "contact_forces_N": {
+          "gripper_Left_Support_Link": 87.419,
+          "gripper_Right_Support_Link": 84.898
+        },
+        "table_ticks": 5,
+        "raw_grip_run": 7,
+        "clean_grip_run": 9,
+        "clean_grip_during_pulse": 7,
+        "lift_run": 0,
+        "max_green_bottom_mm": 24.11,
+        "base_end": true,
+        "full": false,
+        "immediate_reward_delta": 1.5584
+      },
+      {
+        "seed": 47281,
+        "lane": 30,
+        "mode": "sample_2",
+        "control": 185,
+        "initial_mm": 13.024,
+        "offset_xyz_mm": [
+          -8.95,
+          0.07,
+          9.46
+        ],
+        "native_jaw": -0.8696,
+        "initial_jaw_rad": 0.0858,
+        "max_jaw_rad": 0.9093,
+        "contact_forces_N": {
+          "gripper_Left_Support_Link": 48.448,
+          "gripper_Right_Support_Link": 46.726
+        },
+        "table_ticks": 0,
+        "raw_grip_run": 1,
+        "clean_grip_run": 1,
+        "clean_grip_during_pulse": 1,
+        "lift_run": 0,
+        "max_green_bottom_mm": 3.39,
+        "base_end": true,
+        "full": false,
+        "immediate_reward_delta": -0.2768
+      }
+    ],
+    "log": "�加载 34000/40670 张图片...\n  已加载 35000/40670 张图片...\n  已加载 36000/40670 张图片...\n  已加载 37000/40670 张图片...\n  已加载 38000/40670 张图片...\n  已加载 39000/40670 张图片...\n  已加载 40000/40670 张图片...\n✓ 背景图片加载完成\n✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）\n/data4/py/codex_paper_pick_s3_2222_sol2535/pick/experiments/pickcube_fleet8_20261010/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n"
+  },
+  "host": "2222",
+  "started": "2026-11-26T02:55:00.984598+08:00",
+  "finished": "2026-11-26T02:55:01.453014+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

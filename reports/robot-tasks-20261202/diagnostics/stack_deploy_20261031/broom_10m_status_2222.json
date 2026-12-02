@@ -1,0 +1,91 @@
+{
+  "host": "2222",
+  "started": "2026-11-26T16:02:58.037015+08:00",
+  "finished": "2026-11-26T16:02:59.623687+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "now": 1795680178.9639063,
+    "jobs": {
+      "broom_original_10m_753_2222_20261125_r1": {
+        "status": "running",
+        "gpu": 6,
+        "reason": null,
+        "started_at": null,
+        "finished_at": null,
+        "rounds": 1221,
+        "updates": 136750,
+        "step": 10002432,
+        "eval_batches": 0,
+        "native": {
+          "at": 1795542701.9686537,
+          "gpu": "GPU-c51dd04f-0a37-7711-5512-c5f0ae460d2f",
+          "start": 754,
+          "end": 1974
+        },
+        "NATIVE_REWARD_PIPELINE.json": {
+          "passed": true,
+          "controls": 8192,
+          "candidate": false,
+          "affected_lane_controls": 0,
+          "before_first_ppo": true
+        },
+        "DETECTOR_FROZEN.json": {
+          "passed": true,
+          "detector": "old",
+          "roi_updates_during_PPO": 0
+        },
+        "training_sweep_observations": {
+          "first_miss": 552,
+          "retreat": 221,
+          "later_brush": 372,
+          "distinct_resweep": 51,
+          "later_success": 58,
+          "successful_distinct_resweep": 20
+        },
+        "scenes": 10896,
+        "tail": " \"cuda\", \"numpy\", \"python\"]}\n[sweep] build scene\n[sweep] base table built\n[sweep] desk built\n[sweep] pan built\n[sweep] broom built\n[sweep] paper built\n[sweep] scene complete\n/data4/py/broom_original_10m_753_2222_20261125_r1/runtime/RM75_sweep_table_v56.py:32: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).\n  self._camera_eyes=torch.tensor(self.base_camera_settings['pos'],device=self.device).float().repeat(self.num_envs,1)\n/data4/py/broom_original_10m_753_2222_20261125_r1/runtime/RM75_sweep_table_v56.py:33: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).\n  self._camera_targets=torch.tensor(self.base_camera_settings['target'],device=self.device).float().repeat(self.num_envs,1)\n[sweep] lighting\n/data4/py/broom_20261023/codex_stage19_20261025/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nV60STD_MANIFEST {\"mismatches\": [], \"fov\": 0.7786656795874484, \"textures\": 647, \"backgrounds\": 40670}\n"
+      },
+      "broom_terminal_10m_753_2222_20261125_r1": {
+        "status": "running",
+        "gpu": 7,
+        "reason": null,
+        "started_at": null,
+        "finished_at": null,
+        "rounds": 1221,
+        "updates": 139398,
+        "step": 10002432,
+        "eval_batches": 2,
+        "native": {
+          "at": 1795543040.6328993,
+          "gpu": "GPU-59740857-68b0-e9ff-82c0-197f564059a0",
+          "start": 754,
+          "end": 1974
+        },
+        "NATIVE_REWARD_PIPELINE.json": {
+          "passed": true,
+          "controls": 8192,
+          "candidate": false,
+          "affected_lane_controls": 0,
+          "before_first_ppo": true
+        },
+        "DETECTOR_FROZEN.json": {
+          "passed": true,
+          "detector": "old",
+          "roi_updates_during_PPO": 0
+        },
+        "training_sweep_observations": {
+          "first_miss": 676,
+          "retreat": 218,
+          "later_brush": 434,
+          "distinct_resweep": 0,
+          "later_success": 73,
+          "successful_distinct_resweep": 0
+        },
+        "scenes": 10912,
+        "tail": "e), rather than torch.tensor(sourceTensor).\n  self._camera_eyes=torch.tensor(self.base_camera_settings['pos'],device=self.device).float().repeat(self.num_envs,1)\n/data4/py/broom_terminal_10m_753_2222_20261125_r1/runtime/RM75_sweep_table_v56.py:33: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).\n  self._camera_targets=torch.tensor(self.base_camera_settings['target'],device=self.device).float().repeat(self.num_envs,1)\n[sweep] lighting\n/data4/py/broom_20261023/codex_stage19_20261025/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nV60STD_MANIFEST {\"mismatches\": [], \"fov\": 0.7786656795874484, \"textures\": 647, \"backgrounds\": 40670}\nABLATION_EVAL ORIGINAL_REWARD 1974 970001 4\n[sweep] build scene\n[sweep] base table built\n[sweep] desk built\n[sweep] pan built\n[sweep] broom built\n[sweep] paper built\n[sweep] scene complete\n[sweep] lighting\nABLATION_EVAL ORIGINAL_REWARD 1974 971001 5\n[sweep] build scene\n[sweep] base table built\n[sweep] desk built\n[sweep] pan built\n[sweep] broom built\n[sweep] paper built\n[sweep] scene complete\n[sweep] lighting\n"
+      }
+    },
+    "gpus": "0, 0 %, 31 MiB\n1, 0 %, 2 MiB\n2, 0 %, 2 MiB\n3, 0 %, 3 MiB\n4, 93 %, 5358 MiB\n5, 39 %, 7404 MiB\n6, 52 %, 10352 MiB\n7, 34 %, 13782 MiB"
+  }
+}

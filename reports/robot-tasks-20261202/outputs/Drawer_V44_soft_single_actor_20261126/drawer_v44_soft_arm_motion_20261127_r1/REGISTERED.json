@@ -1,0 +1,30 @@
+{
+  "job": "drawer_v44_soft_arm_motion_20261127_r1",
+  "preferred_gpu": 4,
+  "admissions": [
+    [
+      2,
+      false,
+      {
+        "reason": "shared needs budget+8GiB",
+        "free": 24651,
+        "budget": 17700
+      }
+    ],
+    [
+      4,
+      true,
+      {
+        "total": 81920,
+        "free": 32541,
+        "current_used": 49379,
+        "new_budget": 17700,
+        "peak_sum": 48572,
+        "existing": [],
+        "untracked": 48572
+      }
+    ]
+  ],
+  "serial_ready": true,
+  "at": 1795711424.4392016
+}

@@ -1,0 +1,38 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T23:33:02.310846+08:00",
+  "finished": "2026-12-01T23:33:03.252711+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "remote_dock_home_20261201_r2": {
+      "final_eval/result.json": {
+        "checkpoint": "runs/remote_dock_home_s2_120129/final_ckpt.pt",
+        "checkpoint_sha256": "dfd7b1ce7194a39e94b6f511449640ecf15cf164a71e2d0467a12d5ad06d26bb",
+        "episodes": 48,
+        "max_episode_steps": 300,
+        "deterministic": true,
+        "optimizer_steps": 0,
+        "training_steps": 0,
+        "passed": true,
+        "task": "RM75RemoteDockHome-v2",
+        "task_version": "RM75RemoteDockHome-v2",
+        "method": "frozen paper PPO",
+        "seed": 160401,
+        "evaluation_episodes": 48,
+        "success_metric": "success_at_end",
+        "successes": 0
+      },
+      "tail": [
+        "PAPER_PPO_UPDATE {\"steps\": 1032192, \"adam_updates_total\": 14217, \"metrics\": {\"losses/pos_sim_mean\": 0.4897429943084717, \"losses/hard_neg_sim\": 0.49073368310928345, \"losses/top1_acc_row\": 0.4296875, \"losses/top1_acc_col\": 0.37109375, \"losses/aw_sigma\": 0.20000000298023224, \"losses/aw_used\": 1.0, \"losses/logit_scale\": 3.417001962661743, \"losses/value_loss\": 2.98012901112088e-06, \"losses/roi_loss\": 0.21174779534339905, \"losses/vis_loss\": 0.06044770032167435, \"losses/alpha\": 1.0, \"losses/tcl_loss\": ",
+        "Epoch: 127, global_step=1032192",
+        "SPS: 285",
+        "PAPER_PPO_UPDATE {\"steps\": 1040384, \"adam_updates_total\": 14286, \"metrics\": {\"losses/pos_sim_mean\": 0.5218392610549927, \"losses/hard_neg_sim\": 0.5324646830558777, \"losses/top1_acc_row\": 0.41015625, \"losses/top1_acc_col\": 0.46484375, \"losses/aw_sigma\": 0.20000000298023224, \"losses/aw_used\": 1.0, \"losses/logit_scale\": 3.4077258110046387, \"losses/value_loss\": 1.3591513379651587e-05, \"losses/roi_loss\": 0.29952535033226013, \"losses/vis_loss\": 0.08439838886260986, \"losses/alpha\": 1.0, \"losses/tcl_loss",
+        "Epoch: 128, global_step=1040384",
+        "SPS: 285",
+        "PAPER_PPO_UPDATE {\"steps\": 1048576, \"adam_updates_total\": 14414, \"metrics\": {\"losses/pos_sim_mean\": 0.5256465673446655, \"losses/hard_neg_sim\": 0.5195169448852539, \"losses/top1_acc_row\": 0.51171875, \"losses/top1_acc_col\": 0.515625, \"losses/aw_sigma\": 0.20000000298023224, \"losses/aw_used\": 1.0, \"losses/logit_scale\": 3.416360855102539, \"losses/value_loss\": 2.9617913241963834e-06, \"losses/roi_loss\": 0.22905607521533966, \"losses/vis_loss\": 0.06980502605438232, \"losses/alpha\": 1.0, \"losses/tcl_loss\": ",
+        "model saved to runs/remote_dock_home_s2_120129/final_ckpt.pt"
+      ]
+    }
+  }
+}

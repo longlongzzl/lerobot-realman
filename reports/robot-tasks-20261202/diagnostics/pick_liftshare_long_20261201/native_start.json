@@ -1,0 +1,35 @@
+{
+  "pick_liftshare_physical_home_scratch_7009_20261201_r1": {
+    "INITIALIZATION.json": {
+      "checkpoint": null,
+      "fresh_adam": true,
+      "model_sha256": "49a3b7e0fd73dada9fcf5e7922749a4a161b299474696b6c1386716d75ec1092",
+      "planned_training_steps": 135864320,
+      "optimizer_groups": 1
+    },
+    "CPU_PREFLIGHT.json": 0,
+    "recent": "model saved to runs/ours_pick_liftshare_physical_home_scratch_7009_20261201_r1_1/ckpt_1_success0.000.pt",
+    "epoch": "Epoch: 1, global_step=0"
+  },
+  "pick_home_liftshare_7009_20261201_r1": {
+    "CPU_PREFLIGHT.json": 0,
+    "recent": "Epoch: 48, global_step=1925120",
+    "epoch": "Epoch: 48, global_step=1925120",
+    "update": {
+      "iteration": 47,
+      "step": 1925120,
+      "actual": 128,
+      "planned": 128,
+      "approx_kl": 0.020025430247187614,
+      "kl_limit": 0.05,
+      "learning_rate": 2E-05
+    }
+  },
+  "recent_queue_events": [
+    "{\"time\": 1796134756.9623532, \"event\": \"tick_error\", \"error\": \"TypeError('string indices must be integers')\"}",
+    "{\"time\": 1796134787.2239323, \"event\": \"tick_error\", \"error\": \"TypeError('string indices must be integers')\"}",
+    "{\"time\": 1796134817.4838986, \"event\": \"tick_error\", \"error\": \"TypeError('string indices must be integers')\"}",
+    "{\"time\": 1796134847.9286056, \"event\": \"dispatched\", \"id\": \"ours_pick_liftshare_physical_home_scratch_7009_20261201_r1\", \"gpu\": 0, \"pid\": 8967, \"log\": \"/myhome/lpy/claude_exp_queue_20261027/pick_liftshare_physical_home_scratch_7009_20261201_r1/train.log\"}",
+    "{\"time\": 1796134847.9288375, \"event\": \"dispatch_latency\", \"id\": \"ours_pick_liftshare_physical_home_scratch_7009_20261201_r1\", \"eligible_at\": 1796134847.922883, \"latency_seconds\": 0.0058422088623046875, \"order\": [3, 8, true, 86, \"ours_pick_liftshare_physical_home_scratch_7009_20261201_r1\"]}"
+  ]
+}

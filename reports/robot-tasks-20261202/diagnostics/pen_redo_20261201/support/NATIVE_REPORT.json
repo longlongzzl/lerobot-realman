@@ -1,0 +1,21 @@
+{
+  "task": "PenInHolder",
+  "task_version": "Pen-V152-native800-truebox",
+  "method": "Contact-free boundary starts and frozen PPO under deterministic paired exploration noise",
+  "seed": 237022,
+  "checkpoint_sha256": "3395b2b0425410efde42111adf68b9d3fbf318cf4ce52b92a2e59483242fe223",
+  "evaluation_episodes": 128,
+  "max_episode_steps": 300,
+  "scene_seeds": [
+    237022
+  ],
+  "deterministic": true,
+  "success_metric": "clean first grasp within 40 controls from each contact-free diagnostic start",
+  "training_steps": 0,
+  "optimizer_steps": 0,
+  "episodes": 128,
+  "successes": 10,
+  "env_closed": true,
+  "cuda_synchronized": true,
+  "passed": true
+}

@@ -1,0 +1,98 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T00:59:03.888774+08:00",
+  "finished": "2026-12-02T00:59:05.033588+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job": "pipeline_remote_dock_home_reach_20261201_r3",
+    "status": "completed",
+    "gpu": 2,
+    "native": true,
+    "rebuilds": 8,
+    "frames": 2048,
+    "tiles": [
+      "actor_0.png",
+      "actor_3.png",
+      "actor_7.png"
+    ],
+    "independent_resets": 640,
+    "home_error_rad": 4.371139006309477e-08,
+    "dock_error": 8.392333984419409e-07,
+    "worst_extrinsic_error": 7.229613507298005e-07,
+    "training_steps": 1048576,
+    "adam_updates": 15501,
+    "learned_eval": [
+      {
+        "train_steps": 917504,
+        "metric": "eval/success_at_end",
+        "value": 0.0
+      },
+      {
+        "train_steps": 983040,
+        "metric": "eval/success_at_end",
+        "value": 0.0
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "ckpt_121_success0.000.pt",
+        "bytes": 6886690
+      },
+      {
+        "name": "final_ckpt.pt",
+        "bytes": 6885986
+      }
+    ],
+    "final_counts": {
+      "first_grasp": 32,
+      "first_held_lift": 0,
+      "first_insert": 0,
+      "first_stable_seat": 0,
+      "success_at_end": 0
+    },
+    "stage_evaluations": [
+      {
+        "train_steps": 917504,
+        "episodes": 16,
+        "control_steps": 300,
+        "grasp": 9,
+        "held_lift": 0,
+        "insert": 0,
+        "stable_once": 0,
+        "stable_end": 0,
+        "median_closest_mm": 24.26284408569336
+      },
+      {
+        "train_steps": 983040,
+        "episodes": 16,
+        "control_steps": 300,
+        "grasp": 4,
+        "held_lift": 0,
+        "insert": 0,
+        "stable_once": 0,
+        "stable_end": 0,
+        "median_closest_mm": 38.175514221191406
+      }
+    ],
+    "logs": {
+      "pipeline.log": "REMOTE_DOCK_NATIVE_DR_PASS\n",
+      "audit.log": "uda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 7 fov 0.7271781427855883 mib 8955\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 8 fov 0.7767475703832017 mib 8955\n",
+      "train.log": "es/logit_scale\": 3.292327404022217, \"losses/value_loss\": 0.8990904688835144, \"losses/roi_loss\": 0.25392258167266846, \"losses/vis_loss\": 0.017140328884124756, \"losses/alpha\": 1.0, \"losses/tcl_loss\": 1.509169578552246, \"losses/policy_loss\": -0.00032035447657108307, \"losses/entropy\": 9.416558265686035, \"losses/old_approx_kl\": 0.04063321650028229, \"losses/approx_kl\": 0.0508781373500824, \"losses/clipfrac\": 0.29437640765765766, \"losses/explained_variance\": 0.6655315160751343}, \"time\": 1796144075.812948}\nmodel saved to runs/remote_dock_home_reach_s3_120129/final_ckpt.pt\n",
+      "final_eval.log": "\"checkpoint_sha256\": \"51ec4c43109f4a70be4c7f5ab83a0df32cd31ef9d934b38de2bcb00d9b1acbca\", \"episodes\": 48, \"scene_seeds\": [160401, 160402, 160403], \"max_episode_steps\": 300, \"deterministic\": true, \"optimizer_steps\": 0, \"training_steps\": 0, \"passed\": true, \"task\": \"RM75RemoteDockHome-v3\", \"task_version\": \"RM75RemoteDockHome-v3\", \"method\": \"frozen paper PPO\", \"seed\": 160401, \"evaluation_episodes\": 48, \"success_metric\": \"success_at_end\", \"successes\": 0, \"counts\": {\"first_grasp\": 32, \"first_held_lift\": 0, \"first_insert\": 0, \"first_stable_seat\": 0, \"success_at_end\": 0}}\n"
+    },
+    "x_range_m": [
+      0.16305017471313477,
+      0.24199312925338745
+    ],
+    "y_range_m": [
+      -0.07496228069067001,
+      0.007977485656738281
+    ],
+    "yaw_range_deg": [
+      -178.24119031654303,
+      178.27222669613158
+    ],
+    "min_initial_gap": 0.0063936784863471985
+  }
+}

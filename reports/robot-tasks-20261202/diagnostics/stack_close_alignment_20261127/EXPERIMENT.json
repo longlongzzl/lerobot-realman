@@ -1,0 +1,44 @@
+{
+  "initialization": "random_model_empty_adam",
+  "parent_checkpoint": null,
+  "training_seed": 20261125,
+  "authorized_model_step_cap": 3000000,
+  "batch": {
+    "num_envs": 128,
+    "rollout": 96,
+    "rounds": 244,
+    "planned_model_steps": 2998272,
+    "minibatch_size": 384,
+    "num_minibatches": 32,
+    "update_epochs": 8,
+    "max_optimizer_updates": 62464
+  },
+  "curriculum": {
+    "normal": 0.5,
+    "empty_closed": 0.3,
+    "placed_away_from_home": 0.2
+  },
+  "home": {
+    "actual_arm_l2_lt": 0.2,
+    "actual_arm_abs_velocity_max_lt": 0.2,
+    "consecutive_controls": 10,
+    "released_stable_stack_required": true,
+    "target": "actual seven-joint episode start or paired placed-source reset",
+    "shaped_term": "8 - mean absolute joint error - 2 * table contact",
+    "physical_hold_and_speed_acceptance": true
+  },
+  "episode_horizon": 320,
+  "control": "absolute gripper q=.455*(clip(a)+1); original delta arm unchanged",
+  "control_freq": 20,
+  "task_version": "RM75StackCaptureAlignedEpisodeHome-v1",
+  "reward_sha256": "fc0e36d440e46b5755f02d24a261321537e57d09df6521d9a854027b4fc0d90f",
+  "authorization": {
+    "authorized": true,
+    "user_instruction": "先把抓取改好，改完从头训，别续训",
+    "initial_training_cap": 3000000,
+    "reason": "Fresh matched 3M trial of the capture changes"
+  },
+  "experiment_design": "Alignment-gated physical closing/holding and direct predicted RGB boxes, over the pinned Stack absolute gripper and episode HOME task.",
+  "capture_credit_sha256": "6d508e5aa316e19d13faa9eae15b8121fe293e19bcad6a6678bbbd94fbd6de1c",
+  "actor_box_routes_sha256": "9d884560cc5475889590730308d25e6a36d5466576690e347cf27d4fc67edee2"
+}

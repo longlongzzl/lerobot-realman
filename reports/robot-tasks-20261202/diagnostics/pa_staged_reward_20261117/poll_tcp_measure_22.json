@@ -1,0 +1,1987 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:43:54.727844+08:00",
+  "finished": "2026-11-26T18:43:55.405198+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "exit": 0,
+    "ledger": {
+      "physical_attempted": 5120,
+      "physical_completed": 5120,
+      "evaluation_attempted": 5120,
+      "evaluation_completed": 5120,
+      "training_attempted": 0,
+      "training_completed": 0,
+      "optimizer_attempted": 0,
+      "optimizer_completed": 0,
+      "physical_cap": 5120,
+      "evaluation_cap": 5120,
+      "training_cap": 0,
+      "optimizer_cap": 0,
+      "phase": "evaluation",
+      "updated": 1795689879.214225
+    },
+    "log": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.\n  import pkg_resources\n\u001b[33;1m2026-11-26 18:43:48,043 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n{}\n✓ 已加载 647 个桌面纹理文件\nEXACT_BACKGROUND_CACHE_READY 448b511910d3afd916c654ab7be18d5626c7e7d15e5c9b4d579f632479535f5b 40670\n✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）\n/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nAPPROACH 80\nAPPROACH 160\nAPPROACH 240\nAPPROACH 320\n",
+    "APPROACH_RESULT": {
+      "lanes": [
+        {
+          "tile": 1,
+          "lift": true,
+          "attempt": 45,
+          "window": {
+            "0": {
+              "d_start": 0.1397750973701477,
+              "d_end": 0.06982012838125229,
+              "offset_cm": [
+                2.3305044174194336,
+                2.197817802429199,
+                -9.774105072021484
+              ],
+              "arm_command": 0.4264730215072632,
+              "arm_step_rad": 0.016172779724001884,
+              "tip_step_mm": 3.657390596345067,
+              "towards_mm": 3.1181194353848696,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.012335322797298431,
+              "neighbor_response": 0.014879158698022366,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.06715100258588791,
+              "d_end": 0.006754821632057428,
+              "offset_cm": [
+                -0.39599835872650146,
+                -0.00036098062992095947,
+                -0.5514305233955383
+              ],
+              "arm_command": 0.242471382021904,
+              "arm_step_rad": 0.009867926128208637,
+              "tip_step_mm": 2.6151989586651325,
+              "towards_mm": 0.3838556294795126,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.006755261216312647,
+              "d_end": 0.006751927547156811,
+              "offset_cm": [
+                -0.41428953409194946,
+                0.013011391274631023,
+                -0.5329352021217346
+              ],
+              "arm_command": 0.13759693503379822,
+              "arm_step_rad": 0.005572156049311161,
+              "tip_step_mm": 1.241945894435048,
+              "towards_mm": -0.11914422793779522,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.006752160843461752,
+              "d_end": 0.006755842361599207,
+              "offset_cm": [
+                -0.3646470606327057,
+                0.09009958803653717,
+                -0.5612805485725403
+              ],
+              "arm_command": 0.06761579215526581,
+              "arm_step_rad": 0.0025942744687199593,
+              "tip_step_mm": 0.4390206595417112,
+              "towards_mm": -0.20918887457810342,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 1.2405401095747948,
+            "min_tcp_tick": 47,
+            "finger_cm_at_min_tcp": 0.4130265209823847,
+            "tcp_cm_at_min_finger": 1.2405401095747948,
+            "max_gap_mm": 15.5028672888875,
+            "median_gap_mm": 15.501720830798149,
+            "mean_offset_at_stall_mm": [
+              1.5712559223175049,
+              0.6895303726196289,
+              15.404619216918945
+            ],
+            "max_distance_reward_delta": 0.07344217598438263
+          }
+        },
+        {
+          "tile": 2,
+          "lift": false,
+          "attempt": 109,
+          "window": {
+            "0": {
+              "d_start": 0.21568530797958374,
+              "d_end": 0.13024021685123444,
+              "offset_cm": [
+                11.739814758300781,
+                8.698299407958984,
+                -9.18801498413086
+              ],
+              "arm_command": 0.4163743555545807,
+              "arm_step_rad": 0.01584877260029316,
+              "tip_step_mm": 3.7909813690930605,
+              "towards_mm": 3.745637834072113,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.009727873839437962,
+              "neighbor_response": 0.012668496929109097,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.1272672563791275,
+              "d_end": 0.028719458729028702,
+              "offset_cm": [
+                5.600309371948242,
+                0.014569982886314392,
+                -3.798701763153076
+              ],
+              "arm_command": 0.19426457583904266,
+              "arm_step_rad": 0.007909364067018032,
+              "tip_step_mm": 2.1911035291850567,
+              "towards_mm": 1.7839213833212852,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.028033701702952385,
+              "d_end": 0.03495119512081146,
+              "offset_cm": [
+                -1.1971817016601562,
+                -0.005575269460678101,
+                -1.9467136859893799
+              ],
+              "arm_command": 0.16919651627540588,
+              "arm_step_rad": 0.006903464440256357,
+              "tip_step_mm": 1.7850775038823485,
+              "towards_mm": -0.3213844320271164,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.03489246591925621,
+              "d_end": 0.06982548534870148,
+              "offset_cm": [
+                1.7023279666900635,
+                -1.588149070739746,
+                -6.503652095794678
+              ],
+              "arm_command": 0.2034038007259369,
+              "arm_step_rad": 0.008208820596337318,
+              "tip_step_mm": 2.2905252408236265,
+              "towards_mm": 0.22261189587879926,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 2.094517834484577,
+            "min_tcp_tick": 96,
+            "finger_cm_at_min_tcp": 2.2234464064240456,
+            "tcp_cm_at_min_finger": 2.3759471252560616,
+            "max_gap_mm": 16.01520925760269,
+            "median_gap_mm": 3.3048016484826803,
+            "mean_offset_at_stall_mm": [
+              -0.8784621953964233,
+              -0.41231513023376465,
+              7.962782859802246
+            ],
+            "max_distance_reward_delta": 0.07072709500789642
+          }
+        },
+        {
+          "tile": 3,
+          "lift": false,
+          "attempt": null,
+          "window": {
+            "0": {
+              "d_start": 0.1315668523311615,
+              "d_end": 0.10106930136680603,
+              "offset_cm": [
+                -4.072173595428467,
+                -2.659731149673462,
+                -10.211694717407227
+              ],
+              "arm_command": 0.4324586093425751,
+              "arm_step_rad": 0.016517048701643944,
+              "tip_step_mm": 3.834313480183482,
+              "towards_mm": 1.4310531551018357,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.008810694329440594,
+              "neighbor_response": 0.015707440674304962,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.10058813542127609,
+              "d_end": 0.08578366041183472,
+              "offset_cm": [
+                -5.331938743591309,
+                -6.445991516113281,
+                -2.607982873916626
+              ],
+              "arm_command": 0.1012822613120079,
+              "arm_step_rad": 0.004181371536105871,
+              "tip_step_mm": 0.9726010612212121,
+              "towards_mm": 0.26820311904884875,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.08604998886585236,
+              "d_end": 0.0951593741774559,
+              "offset_cm": [
+                -5.780689239501953,
+                -6.5293684005737305,
+                -2.1323914527893066
+              ],
+              "arm_command": 0.04818612337112427,
+              "arm_step_rad": 0.0016591933090239763,
+              "tip_step_mm": 0.2534602244850248,
+              "towards_mm": -0.11819325300166383,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.09551781415939331,
+              "d_end": 0.15229906141757965,
+              "offset_cm": [
+                -9.062906265258789,
+                -8.78645133972168,
+                -1.9414644241333008
+              ],
+              "arm_command": 0.04623991250991821,
+              "arm_step_rad": 0.0016588649014011025,
+              "tip_step_mm": 0.4092571325600147,
+              "towards_mm": -0.356796634150669,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 8.432547003030777,
+            "min_tcp_tick": 98,
+            "finger_cm_at_min_tcp": 8.533790707588196,
+            "tcp_cm_at_min_finger": 8.433051407337189,
+            "max_gap_mm": 3.4849783405661583,
+            "median_gap_mm": 3.019376192241907,
+            "mean_offset_at_stall_mm": [
+              -0.29055625200271606,
+              -0.18591880798339844,
+              -3.034719228744507
+            ],
+            "max_distance_reward_delta": 0.011638879776000977
+          }
+        },
+        {
+          "tile": 4,
+          "lift": true,
+          "attempt": 78,
+          "window": {
+            "0": {
+              "d_start": 0.13801173865795135,
+              "d_end": 0.06040726229548454,
+              "offset_cm": [
+                2.9643774032592773,
+                -0.6974663138389587,
+                -9.144723892211914
+              ],
+              "arm_command": 0.46621036529541016,
+              "arm_step_rad": 0.017747974023222923,
+              "tip_step_mm": 4.122338257730007,
+              "towards_mm": 3.451855853199959,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.02285306341946125,
+              "neighbor_response": 0.015561309643089771,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.05751829594373703,
+              "d_end": 0.031134609133005142,
+              "offset_cm": [
+                0.08202195167541504,
+                -1.8938190937042236,
+                0.5675472021102905
+              ],
+              "arm_command": 0.1763010323047638,
+              "arm_step_rad": 0.0076047880575060844,
+              "tip_step_mm": 2.184562850743532,
+              "towards_mm": 0.42064202716574073,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.02753962203860283,
+              "d_end": 0.014531563967466354,
+              "offset_cm": [
+                -0.4024013876914978,
+                0.37998509407043457,
+                -0.319324791431427
+              ],
+              "arm_command": 0.11247600615024567,
+              "arm_step_rad": 0.005782948341220617,
+              "tip_step_mm": 3.4701251424849033,
+              "towards_mm": -0.06260069494601339,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.014293478801846504,
+              "d_end": 0.01580408215522766,
+              "offset_cm": [
+                -0.9026125073432922,
+                0.06555058062076569,
+                -1.2621755599975586
+              ],
+              "arm_command": 0.10356752574443817,
+              "arm_step_rad": 0.004102618899196386,
+              "tip_step_mm": 1.5227844705805182,
+              "towards_mm": 0.5645944620482624,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 0.41216560639441013,
+            "min_tcp_tick": 91,
+            "finger_cm_at_min_tcp": 1.3028870336711407,
+            "tcp_cm_at_min_finger": 0.49073616974055767,
+            "max_gap_mm": 15.658285468816757,
+            "median_gap_mm": 13.369507156312466,
+            "mean_offset_at_stall_mm": [
+              -0.26694536209106445,
+              1.1988639831542969,
+              9.909019470214844
+            ],
+            "max_distance_reward_delta": 0.0606837272644043
+          }
+        },
+        {
+          "tile": 5,
+          "lift": false,
+          "attempt": 78,
+          "window": {
+            "0": {
+              "d_start": 0.13140015304088593,
+              "d_end": 0.06961342692375183,
+              "offset_cm": [
+                1.11814284324646,
+                -0.6221020221710205,
+                -9.919797897338867
+              ],
+              "arm_command": 0.41225314140319824,
+              "arm_step_rad": 0.015679890289902687,
+              "tip_step_mm": 3.4118082839995623,
+              "towards_mm": 2.7843688149005175,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.0350341796875,
+              "neighbor_response": 0.0018499696161597967,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.06722362339496613,
+              "d_end": 0.013981335796415806,
+              "offset_cm": [
+                -0.3502257168292999,
+                -1.7634544372558594,
+                -2.381117343902588
+              ],
+              "arm_command": 0.11360447108745575,
+              "arm_step_rad": 0.004871109966188669,
+              "tip_step_mm": 1.3500516070052981,
+              "towards_mm": 0.9277482749894261,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.014627269469201565,
+              "d_end": 0.029274193570017815,
+              "offset_cm": [
+                1.934849500656128,
+                0.48147374391555786,
+                -1.6185212135314941
+              ],
+              "arm_command": 0.054231058806180954,
+              "arm_step_rad": 0.0017723459750413895,
+              "tip_step_mm": 0.6322810659185052,
+              "towards_mm": -0.19044197688344866,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.029474107548594475,
+              "d_end": 0.045560386031866074,
+              "offset_cm": [
+                3.089625358581543,
+                -0.9872177839279175,
+                -2.0403623580932617
+              ],
+              "arm_command": 0.048199817538261414,
+              "arm_step_rad": 0.0015840496635064483,
+              "tip_step_mm": 0.32409135019406676,
+              "towards_mm": -0.10008306708186865,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 0.6952236406505108,
+            "min_tcp_tick": 76,
+            "finger_cm_at_min_tcp": 0.8614446967840195,
+            "tcp_cm_at_min_finger": 0.6952236406505108,
+            "max_gap_mm": 3.4849559888243675,
+            "median_gap_mm": 1.3064838713034987,
+            "mean_offset_at_stall_mm": [
+              -0.19797682762145996,
+              -0.11132955551147461,
+              -0.783935546875
+            ],
+            "max_distance_reward_delta": 0.014189153909683228
+          }
+        },
+        {
+          "tile": 6,
+          "lift": true,
+          "attempt": 56,
+          "window": {
+            "0": {
+              "d_start": 0.17112557590007782,
+              "d_end": 0.0901840478181839,
+              "offset_cm": [
+                7.542207717895508,
+                -1.6573686599731445,
+                -10.138385772705078
+              ],
+              "arm_command": 0.42529964447021484,
+              "arm_step_rad": 0.016151094809174538,
+              "tip_step_mm": 3.8171547930687666,
+              "towards_mm": 3.560685319826007,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.010778229683637619,
+              "neighbor_response": 0.02705403044819832,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.08731662482023239,
+              "d_end": 0.011823475360870361,
+              "offset_cm": [
+                2.402693033218384,
+                -1.651707410812378,
+                -1.4808430671691895
+              ],
+              "arm_command": 0.22474749386310577,
+              "arm_step_rad": 0.009248477406799793,
+              "tip_step_mm": 2.4827325250953436,
+              "towards_mm": 2.1620341576635838,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.011825992725789547,
+              "d_end": 0.011817613616585732,
+              "offset_cm": [
+                0.9523734450340271,
+                -0.6653823256492615,
+                0.21523050963878632
+              ],
+              "arm_command": 0.2037976235151291,
+              "arm_step_rad": 0.007560444064438343,
+              "tip_step_mm": 1.6866896767169237,
+              "towards_mm": 1.160588813945651,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.011820041574537754,
+              "d_end": 0.011819940991699696,
+              "offset_cm": [
+                0.7080167531967163,
+                -0.937710702419281,
+                0.12813657522201538
+              ],
+              "arm_command": 0.11924295127391815,
+              "arm_step_rad": 0.004492808133363724,
+              "tip_step_mm": 1.462252577766776,
+              "towards_mm": -0.8654805715195835,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 1.4843422919511795,
+            "min_tcp_tick": 60,
+            "finger_cm_at_min_tcp": 1.2211401015520096,
+            "tcp_cm_at_min_finger": 1.6884228214621544,
+            "max_gap_mm": 13.916583731770515,
+            "median_gap_mm": 13.675876893103123,
+            "mean_offset_at_stall_mm": [
+              -1.2079447507858276,
+              -0.5567431449890137,
+              13.655987739562988
+            ],
+            "max_distance_reward_delta": 0.026987925171852112
+          }
+        },
+        {
+          "tile": 7,
+          "lift": false,
+          "attempt": null,
+          "window": {
+            "0": {
+              "d_start": 0.14332111179828644,
+              "d_end": 0.09935637563467026,
+              "offset_cm": [
+                -4.1071457862854,
+                2.407376289367676,
+                -11.04115104675293
+              ],
+              "arm_command": 0.43965843319892883,
+              "arm_step_rad": 0.016798608005046844,
+              "tip_step_mm": 3.853769274428487,
+              "towards_mm": 2.017883351072669,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.02192426472902298,
+              "neighbor_response": 0.033384840935468674,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.09813443571329117,
+              "d_end": 0.07449982315301895,
+              "offset_cm": [
+                -6.145637512207031,
+                -2.0224170684814453,
+                -4.024549961090088
+              ],
+              "arm_command": 0.11252991855144501,
+              "arm_step_rad": 0.0046205841936171055,
+              "tip_step_mm": 1.0688825277611613,
+              "towards_mm": 0.42547466000542045,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.07471462339162827,
+              "d_end": 0.12896111607551575,
+              "offset_cm": [
+                -8.295475006103516,
+                -3.937025547027588,
+                -3.495195150375366
+              ],
+              "arm_command": 0.07059203833341599,
+              "arm_step_rad": 0.002636067569255829,
+              "tip_step_mm": 0.7514824392274022,
+              "towards_mm": -0.6875612889416516,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.12975159287452698,
+              "d_end": 0.2081887573003769,
+              "offset_cm": [
+                -14.958953857421875,
+                -7.681580066680908,
+                -2.6797056198120117
+              ],
+              "arm_command": 0.05755838006734848,
+              "arm_step_rad": 0.002185520948842168,
+              "tip_step_mm": 0.5724013899452984,
+              "towards_mm": -0.49357482930645347,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 7.065002620220184,
+            "min_tcp_tick": 67,
+            "finger_cm_at_min_tcp": 7.234472036361694,
+            "tcp_cm_at_min_finger": 7.065002620220184,
+            "max_gap_mm": 3.4849748481065035,
+            "median_gap_mm": 2.9382994398474693,
+            "mean_offset_at_stall_mm": [
+              -0.2648696303367615,
+              0.016692280769348145,
+              -3.038577079772949
+            ],
+            "max_distance_reward_delta": 0.010825365781784058
+          }
+        },
+        {
+          "tile": 8,
+          "lift": false,
+          "attempt": 293,
+          "window": {
+            "0": {
+              "d_start": 0.16207963228225708,
+              "d_end": 0.11501099169254303,
+              "offset_cm": [
+                -6.085107803344727,
+                9.549264907836914,
+                -8.742652893066406
+              ],
+              "arm_command": 0.3846224248409271,
+              "arm_step_rad": 0.014699789695441723,
+              "tip_step_mm": 3.437548177316785,
+              "towards_mm": 2.140974858775735,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.021569104865193367,
+              "neighbor_response": 0.03680059686303139,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.11272729188203812,
+              "d_end": 0.051606759428977966,
+              "offset_cm": [
+                -4.437666416168213,
+                4.2519354820251465,
+                -1.9687244892120361
+              ],
+              "arm_command": 0.10328663885593414,
+              "arm_step_rad": 0.004213875625282526,
+              "tip_step_mm": 1.332624931819737,
+              "towards_mm": 1.2115228455513716,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.051465488970279694,
+              "d_end": 0.052877213805913925,
+              "offset_cm": [
+                -3.983762741088867,
+                3.1828715801239014,
+                -0.8995417356491089
+              ],
+              "arm_command": 0.04797808825969696,
+              "arm_step_rad": 0.0017804100643843412,
+              "tip_step_mm": 0.33977703424170613,
+              "towards_mm": 0.1521599479019642,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.05295369401574135,
+              "d_end": 0.04904148727655411,
+              "offset_cm": [
+                -4.533522129058838,
+                2.5550923347473145,
+                -1.4402167797088623
+              ],
+              "arm_command": 0.05090034753084183,
+              "arm_step_rad": 0.001829829066991806,
+              "tip_step_mm": 0.2732529828790575,
+              "towards_mm": 0.1350659877061844,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 4.837153851985931,
+            "min_tcp_tick": 319,
+            "finger_cm_at_min_tcp": 4.904148727655411,
+            "tcp_cm_at_min_finger": 4.837153851985931,
+            "max_gap_mm": 3.484960412606597,
+            "median_gap_mm": 1.9255172228440642,
+            "mean_offset_at_stall_mm": [
+              -0.48013925552368164,
+              -0.14314055442810059,
+              -1.8088393211364746
+            ],
+            "max_distance_reward_delta": 0.0069130659103393555
+          }
+        },
+        {
+          "tile": 9,
+          "lift": true,
+          "attempt": 69,
+          "window": {
+            "0": {
+              "d_start": 0.15996621549129486,
+              "d_end": 0.08334828168153763,
+              "offset_cm": [
+                6.480610370635986,
+                -2.8592004776000977,
+                -9.386533737182617
+              ],
+              "arm_command": 0.4294704496860504,
+              "arm_step_rad": 0.016314517706632614,
+              "tip_step_mm": 3.7924007046967745,
+              "towards_mm": 3.365597454831004,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.05751771107316017,
+              "neighbor_response": 0.050345126539468765,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.08097400516271591,
+              "d_end": 0.008667008951306343,
+              "offset_cm": [
+                2.4051413536071777,
+                -3.186708927154541,
+                -1.1009329557418823
+              ],
+              "arm_command": 0.164128378033638,
+              "arm_step_rad": 0.0068779997527599335,
+              "tip_step_mm": 1.998519990593195,
+              "towards_mm": 1.2397366808727384,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.009129493497312069,
+              "d_end": 0.008659036830067635,
+              "offset_cm": [
+                -0.044067203998565674,
+                0.07188599556684494,
+                0.8835054039955139
+              ],
+              "arm_command": 0.1351870596408844,
+              "arm_step_rad": 0.005029334221035242,
+              "tip_step_mm": 1.6366459894925356,
+              "towards_mm": 0.3058933652937412,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.00910318735986948,
+              "d_end": 0.00863613560795784,
+              "offset_cm": [
+                -0.10466724634170532,
+                0.12942850589752197,
+                0.8669495582580566
+              ],
+              "arm_command": 0.09544292837381363,
+              "arm_step_rad": 0.0032463460229337215,
+              "tip_step_mm": 0.9224314126186073,
+              "towards_mm": 0.364397099474445,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 0.11970845516771078,
+            "min_tcp_tick": 77,
+            "finger_cm_at_min_tcp": 1.0945472866296768,
+            "tcp_cm_at_min_finger": 0.7388512138277292,
+            "max_gap_mm": 13.840556144714355,
+            "median_gap_mm": 13.71033675968647,
+            "mean_offset_at_stall_mm": [
+              0.8313775062561035,
+              7.479732036590576,
+              11.440716743469238
+            ],
+            "max_distance_reward_delta": 0.048687439411878586
+          }
+        },
+        {
+          "tile": 10,
+          "lift": true,
+          "attempt": 56,
+          "window": {
+            "0": {
+              "d_start": 0.14897888898849487,
+              "d_end": 0.06837381422519684,
+              "offset_cm": [
+                3.547614812850952,
+                4.25445556640625,
+                -9.224668502807617
+              ],
+              "arm_command": 0.4288158416748047,
+              "arm_step_rad": 0.016336606815457344,
+              "tip_step_mm": 3.8692194502800703,
+              "towards_mm": 3.557646879926324,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.011207817122340202,
+              "neighbor_response": 0.028772935271263123,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.06556744128465652,
+              "d_end": 0.009204216301441193,
+              "offset_cm": [
+                0.5782082676887512,
+                -0.014144740998744965,
+                -0.7440896034240723
+              ],
+              "arm_command": 0.19209058582782745,
+              "arm_step_rad": 0.00817758310586214,
+              "tip_step_mm": 2.1250846330076456,
+              "towards_mm": 1.6116584884002805,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.009204952977597713,
+              "d_end": 0.009202063083648682,
+              "offset_cm": [
+                0.042326003313064575,
+                0.052761565893888474,
+                0.9175788760185242
+              ],
+              "arm_command": 0.15540814399719238,
+              "arm_step_rad": 0.0062495446763932705,
+              "tip_step_mm": 1.482925727032125,
+              "towards_mm": 0.8065800066106021,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.009201536886394024,
+              "d_end": 0.00919779110699892,
+              "offset_cm": [
+                -0.0038042664527893066,
+                0.04104962572455406,
+                0.9188778400421143
+              ],
+              "arm_command": 0.07311882078647614,
+              "arm_step_rad": 0.002853724407032132,
+              "tip_step_mm": 0.4757177666760981,
+              "towards_mm": 0.3710481687448919,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 0.30333963222801685,
+            "min_tcp_tick": 61,
+            "finger_cm_at_min_tcp": 1.058176252990961,
+            "tcp_cm_at_min_finger": 0.5756545811891556,
+            "max_gap_mm": 15.71534015238285,
+            "median_gap_mm": 15.683114528656006,
+            "mean_offset_at_stall_mm": [
+              1.6471952199935913,
+              -6.546749591827393,
+              14.147515296936035
+            ],
+            "max_distance_reward_delta": 0.037693679332733154
+          }
+        },
+        {
+          "tile": 11,
+          "lift": true,
+          "attempt": 58,
+          "window": {
+            "0": {
+              "d_start": 0.1465035378932953,
+              "d_end": 0.07947994023561478,
+              "offset_cm": [
+                -2.3182945251464844,
+                6.755251884460449,
+                -8.995231628417969
+              ],
+              "arm_command": 0.41691985726356506,
+              "arm_step_rad": 0.01587505452334881,
+              "tip_step_mm": 3.719536354765296,
+              "towards_mm": 2.992508700117469,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.04434018209576607,
+              "neighbor_response": 0.06556668877601624,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.07680944353342056,
+              "d_end": 0.0020305956713855267,
+              "offset_cm": [
+                -1.2760303020477295,
+                1.3297789096832275,
+                -1.3168429136276245
+              ],
+              "arm_command": 0.12752079963684082,
+              "arm_step_rad": 0.005353882908821106,
+              "tip_step_mm": 1.6836627619341016,
+              "towards_mm": 1.3223750283941627,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.0017394463066011667,
+              "d_end": 0.0031807355117052794,
+              "offset_cm": [
+                -0.20266026258468628,
+                0.0769931823015213,
+                -0.23238174617290497
+              ],
+              "arm_command": 0.17125459015369415,
+              "arm_step_rad": 0.00680353632196784,
+              "tip_step_mm": 1.5051750233396888,
+              "towards_mm": -0.45701992348767817,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.0031804272439330816,
+              "d_end": 0.003180679166689515,
+              "offset_cm": [
+                -0.2012070268392563,
+                0.06377212703227997,
+                -0.23823678493499756
+              ],
+              "arm_command": 0.07017368078231812,
+              "arm_step_rad": 0.0026551769115030766,
+              "tip_step_mm": 0.5032675107941031,
+              "towards_mm": -0.1421552151441574,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 0.48156273551285267,
+            "min_tcp_tick": 75,
+            "finger_cm_at_min_tcp": 0.5103481002151966,
+            "tcp_cm_at_min_finger": 1.4901434071362019,
+            "max_gap_mm": 20.16296610236168,
+            "median_gap_mm": 19.894080236554146,
+            "mean_offset_at_stall_mm": [
+              6.7599778175354,
+              -17.432979583740234,
+              6.367222309112549
+            ],
+            "max_distance_reward_delta": 0.09550575166940689
+          }
+        },
+        {
+          "tile": 12,
+          "lift": false,
+          "attempt": 129,
+          "window": {
+            "0": {
+              "d_start": 0.1388983428478241,
+              "d_end": 0.09656422585248947,
+              "offset_cm": [
+                -2.267733097076416,
+                -3.27780818939209,
+                -10.942983627319336
+              ],
+              "arm_command": 0.4053525924682617,
+              "arm_step_rad": 0.015499125234782696,
+              "tip_step_mm": 3.4323774743825197,
+              "towards_mm": 1.96982198394835,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.01228854339569807,
+              "neighbor_response": 0.016870969906449318,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.0948188453912735,
+              "d_end": 0.03664032742381096,
+              "offset_cm": [
+                -2.087775707244873,
+                -3.5247387886047363,
+                -3.4896152019500732
+              ],
+              "arm_command": 0.10644066333770752,
+              "arm_step_rad": 0.00425725569948554,
+              "tip_step_mm": 1.1914267670363188,
+              "towards_mm": 1.0478680487722158,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.036294061690568924,
+              "d_end": 0.05595811456441879,
+              "offset_cm": [
+                -1.7636969089508057,
+                -1.2567474842071533,
+                -2.0984907150268555
+              ],
+              "arm_command": 0.11546285450458527,
+              "arm_step_rad": 0.004688038025051355,
+              "tip_step_mm": 1.1701901676133275,
+              "towards_mm": -0.012075889571860898,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.05758066475391388,
+              "d_end": 0.035302676260471344,
+              "offset_cm": [
+                0.11003613471984863,
+                -1.7906315326690674,
+                -4.095929145812988
+              ],
+              "arm_command": 0.13271625339984894,
+              "arm_step_rad": 0.0050071487203240395,
+              "tip_step_mm": 1.2134530115872622,
+              "towards_mm": 0.1484268723288551,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 2.4009160697460175,
+            "min_tcp_tick": 131,
+            "finger_cm_at_min_tcp": 1.6945628449320793,
+            "tcp_cm_at_min_finger": 2.461271733045578,
+            "max_gap_mm": 15.518560074269772,
+            "median_gap_mm": 3.050144761800766,
+            "mean_offset_at_stall_mm": [
+              0.7316797971725464,
+              0.6061244010925293,
+              3.86470627784729
+            ],
+            "max_distance_reward_delta": 0.06252537667751312
+          }
+        },
+        {
+          "tile": 13,
+          "lift": false,
+          "attempt": null,
+          "window": {
+            "0": {
+              "d_start": 0.16765660047531128,
+              "d_end": 0.12751485407352448,
+              "offset_cm": [
+                -8.392626762390137,
+                9.379045486450195,
+                -8.361404418945312
+              ],
+              "arm_command": 0.39170339703559875,
+              "arm_step_rad": 0.014946340583264828,
+              "tip_step_mm": 3.36332805454731,
+              "towards_mm": 1.817327574826777,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.0060340482741594315,
+              "neighbor_response": 0.024148620665073395,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.12603764235973358,
+              "d_end": 0.07910559326410294,
+              "offset_cm": [
+                -7.637310981750488,
+                4.659483432769775,
+                -1.420576810836792
+              ],
+              "arm_command": 0.1122940257191658,
+              "arm_step_rad": 0.004594317637383938,
+              "tip_step_mm": 1.3086904073134065,
+              "towards_mm": 0.8498085662722588,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.0787254124879837,
+              "d_end": 0.11503708362579346,
+              "offset_cm": [
+                -9.101822853088379,
+                -0.3883499503135681,
+                -0.25330352783203125
+              ],
+              "arm_command": 0.08334489911794662,
+              "arm_step_rad": 0.003196845995262265,
+              "tip_step_mm": 0.855440623126924,
+              "towards_mm": -0.4639223334379494,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.11605703085660934,
+              "d_end": 0.1387912780046463,
+              "offset_cm": [
+                -13.821107864379883,
+                -3.6550543308258057,
+                0.5445163249969482
+              ],
+              "arm_command": 0.13568679988384247,
+              "arm_step_rad": 0.00528044393286109,
+              "tip_step_mm": 1.4470461755990982,
+              "towards_mm": -0.13556412886828184,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 7.7313438057899475,
+            "min_tcp_tick": 83,
+            "finger_cm_at_min_tcp": 7.7953048050403595,
+            "tcp_cm_at_min_finger": 7.7313438057899475,
+            "max_gap_mm": 14.093182049691677,
+            "median_gap_mm": 2.7732341550290585,
+            "mean_offset_at_stall_mm": [
+              -0.3175795078277588,
+              -0.034943222999572754,
+              -2.486605167388916
+            ],
+            "max_distance_reward_delta": 0.023251712322235107
+          }
+        },
+        {
+          "tile": 14,
+          "lift": true,
+          "attempt": 53,
+          "window": {
+            "0": {
+              "d_start": 0.1302291601896286,
+              "d_end": 0.07153673470020294,
+              "offset_cm": [
+                0.48915669322013855,
+                -2.7275266647338867,
+                -9.482084274291992
+              ],
+              "arm_command": 0.4309723675251007,
+              "arm_step_rad": 0.01646357960999012,
+              "tip_step_mm": 3.658408299088478,
+              "towards_mm": 2.659088699147105,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.008139541372656822,
+              "neighbor_response": 0.006091265473514795,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.069091796875,
+              "d_end": 0.011545060202479362,
+              "offset_cm": [
+                -0.18325746059417725,
+                -1.6730353832244873,
+                -1.0070066452026367
+              ],
+              "arm_command": 0.1640525907278061,
+              "arm_step_rad": 0.006892260164022446,
+              "tip_step_mm": 1.9447567174211144,
+              "towards_mm": 0.6833425140939653,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.012214639224112034,
+              "d_end": 0.012606891803443432,
+              "offset_cm": [
+                0.827459990978241,
+                0.5408360958099365,
+                -0.7880259156227112
+              ],
+              "arm_command": 0.1648254096508026,
+              "arm_step_rad": 0.0065224431455135345,
+              "tip_step_mm": 1.2178681790828705,
+              "towards_mm": -0.9941596072167158,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.012760726734995842,
+              "d_end": 0.012690886855125427,
+              "offset_cm": [
+                0.9358763694763184,
+                0.5027023553848267,
+                -0.699236273765564
+              ],
+              "arm_command": 0.07055393606424332,
+              "arm_step_rad": 0.0027226535603404045,
+              "tip_step_mm": 0.534027349203825,
+              "towards_mm": -0.13689704064745456,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 0.7103222422301769,
+            "min_tcp_tick": 59,
+            "finger_cm_at_min_tcp": 0.6715825293213129,
+            "tcp_cm_at_min_finger": 1.0525343008339405,
+            "max_gap_mm": 15.528601594269276,
+            "median_gap_mm": 15.420498326420784,
+            "mean_offset_at_stall_mm": [
+              2.213242769241333,
+              -3.565293550491333,
+              14.816948890686035
+            ],
+            "max_distance_reward_delta": 0.06294504553079605
+          }
+        },
+        {
+          "tile": 15,
+          "lift": false,
+          "attempt": 265,
+          "window": {
+            "0": {
+              "d_start": 0.12580420076847076,
+              "d_end": 0.08366286009550095,
+              "offset_cm": [
+                -5.412721633911133,
+                2.4430336952209473,
+                -8.850669860839844
+              ],
+              "arm_command": 0.3894974887371063,
+              "arm_step_rad": 0.014873035252094269,
+              "tip_step_mm": 3.139219479635358,
+              "towards_mm": 1.950812409631908,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.01947227492928505,
+              "neighbor_response": 0.03155002370476723,
+              "control_overlap": 0.0
+            },
+            "24": {
+              "d_start": 0.08177434653043747,
+              "d_end": 0.024421239271759987,
+              "offset_cm": [
+                -3.804987668991089,
+                0.6757080554962158,
+                -2.063429832458496
+              ],
+              "arm_command": 0.10379888862371445,
+              "arm_step_rad": 0.004220590926706791,
+              "tip_step_mm": 1.1624807957559824,
+              "towards_mm": 1.0316661791875958,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.02415953390300274,
+              "d_end": 0.019384821876883507,
+              "offset_cm": [
+                -1.0638580322265625,
+                0.1371217966079712,
+                -1.5964069366455078
+              ],
+              "arm_command": 0.05405982583761215,
+              "arm_step_rad": 0.0019126652041450143,
+              "tip_step_mm": 0.258875748841092,
+              "towards_mm": 0.061082522734068334,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.01937994919717312,
+              "d_end": 0.07113000005483627,
+              "offset_cm": [
+                0.011764466762542725,
+                0.6215277910232544,
+                -2.215465545654297
+              ],
+              "arm_command": 0.09322880208492279,
+              "arm_step_rad": 0.003536044154316187,
+              "tip_step_mm": 0.6230864091776311,
+              "towards_mm": -0.3260188386775553,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 1.6359370201826096,
+            "min_tcp_tick": 142,
+            "finger_cm_at_min_tcp": 1.8404880538582802,
+            "tcp_cm_at_min_finger": 1.6402529552578926,
+            "max_gap_mm": 14.116337522864342,
+            "median_gap_mm": 2.205611439421773,
+            "mean_offset_at_stall_mm": [
+              -0.5626959800720215,
+              -0.29425323009490967,
+              -1.9324005842208862
+            ],
+            "max_distance_reward_delta": 0.04795555770397186
+          }
+        },
+        {
+          "tile": 16,
+          "lift": false,
+          "attempt": 62,
+          "window": {
+            "0": {
+              "d_start": 0.19749392569065094,
+              "d_end": 0.10806891322135925,
+              "offset_cm": [
+                8.111221313476562,
+                7.108951091766357,
+                -10.864167213439941
+              ],
+              "arm_command": 0.45565149188041687,
+              "arm_step_rad": 0.017276214435696602,
+              "tip_step_mm": 4.307645373046398,
+              "towards_mm": 3.9168563671410084,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": 0.026719920337200165,
+              "neighbor_response": 0.03989855572581291,
+              "control_overlap": 0.025
+            },
+            "24": {
+              "d_start": 0.10470889508724213,
+              "d_end": 0.0038164558354765177,
+              "offset_cm": [
+                0.7191240787506104,
+                0.4632722735404968,
+                -3.087456703186035
+              ],
+              "arm_command": 0.19488146901130676,
+              "arm_step_rad": 0.00801809225231409,
+              "tip_step_mm": 2.20781029202044,
+              "towards_mm": 1.799185760319233,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "80": {
+              "d_start": 0.0037793214432895184,
+              "d_end": 0.005337213631719351,
+              "offset_cm": [
+                -0.06860345602035522,
+                -0.08150190114974976,
+                -0.427207350730896
+              ],
+              "arm_command": 0.1451219618320465,
+              "arm_step_rad": 0.005365725141018629,
+              "tip_step_mm": 1.6194113995879889,
+              "towards_mm": -0.10516995098441839,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            },
+            "160": {
+              "d_start": 0.005308274179697037,
+              "d_end": 0.013430635444819927,
+              "offset_cm": [
+                -0.006376206874847412,
+                -0.1160796731710434,
+                -1.3216087818145752
+              ],
+              "arm_command": 0.10408468544483185,
+              "arm_step_rad": 0.0038535811472684145,
+              "tip_step_mm": 1.0234302608296275,
+              "towards_mm": -0.1787890214473009,
+              "limit_frac": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "obj_response": null,
+              "neighbor_response": null,
+              "control_overlap": null
+            }
+          },
+          "tcp_check": {
+            "min_tcp_cm": 1.0679662227630615,
+            "min_tcp_tick": 68,
+            "finger_cm_at_min_tcp": 0.7192946970462799,
+            "tcp_cm_at_min_finger": 1.144427340477705,
+            "max_gap_mm": 11.494467966258526,
+            "median_gap_mm": 9.593108668923378,
+            "mean_offset_at_stall_mm": [
+              -0.8247166872024536,
+              1.1694997549057007,
+              8.936769485473633
+            ],
+            "max_distance_reward_delta": 0.056344904005527496
+          }
+        }
+      ],
+      "model_digest": "70c2e5c5bfd0f47f37af0a6d3d01e1aefe64024c0a883aee770feedf0a4bf768",
+      "matched_all_events": true,
+      "distance_check_m": 1.4901161193847656e-08,
+      "budget": {
+        "physical_attempted": 5120,
+        "physical_completed": 5120,
+        "evaluation_attempted": 5120,
+        "evaluation_completed": 5120,
+        "training_attempted": 0,
+        "training_completed": 0,
+        "optimizer_attempted": 0,
+        "optimizer_completed": 0,
+        "physical_cap": 5120,
+        "evaluation_cap": 5120,
+        "training_cap": 0,
+        "optimizer_cap": 0,
+        "phase": "evaluation",
+        "updated": 1795689879.214225
+      }
+    }
+  }
+}

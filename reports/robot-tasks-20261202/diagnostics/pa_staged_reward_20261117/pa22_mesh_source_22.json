@@ -1,0 +1,29 @@
+{
+  "host": "22",
+  "started": "2026-12-01T21:55:02.125587+08:00",
+  "finished": "2026-12-01T21:55:02.672496+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "runtime/pick_anything_v11_contact_approach_20261018/parent_v52.py": [
+      "ASSET_ROOT = Path(__file__).resolve().parent",
+      "VISDEX_URDF_ROOT = ASSET_ROOT / \"urdf\"",
+      "if not VISDEX_URDF_ROOT.exists():",
+      "f\"{VISDEX_URDF_ROOT}\"",
+      "for model_dir in VISDEX_URDF_ROOT.iterdir():",
+      "model_dir = VISDEX_URDF_ROOT / model_id",
+      "model_dir = VISDEX_URDF_ROOT / model_id",
+      "f\"Expected it under {VISDEX_URDF_ROOT}.\""
+    ],
+    "train.py": [
+      "SOURCE=ROOT/'runtime'",
+      "sys.path.insert(0,str(SOURCE));os.environ['STD_JSON_SHA256']='03e5d07d0ff61c835d843f5be514103df03ad83443fdb09cc9974f326cfa5c95'",
+      "import asset_cache,std_patch,importlib.util,runtime_audit",
+      "sys.path.insert(0,str(ROOT))"
+    ],
+    "runtime/runtime_audit.py": [
+      "m['material_runtime_readback']=readback(env.unwrapped)"
+    ],
+    "runtime/asset_cache.py": []
+  }
+}

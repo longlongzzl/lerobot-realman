@@ -1,0 +1,19 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T17:05:18.353931+08:00",
+  "finished": "2026-11-26T17:05:21.104944+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "replayed_same_grasps": 30,
+    "higher_revised_return": 30,
+    "median_base_held_return_advantage": 67.71478804551913,
+    "median_new_held_return_advantage": 138.08021666064053,
+    "direct_home_completion_bonuses": 0,
+    "held_home_completion_bonuses": 30,
+    "direct_strict_home_at_end": 0,
+    "held_strict_home_at_end": 30,
+    "reference_pose": "historical nominal HOME used to generate the recorded motion; new job captures the actual reset pose",
+    "optimizer_updates": 0
+  }
+}

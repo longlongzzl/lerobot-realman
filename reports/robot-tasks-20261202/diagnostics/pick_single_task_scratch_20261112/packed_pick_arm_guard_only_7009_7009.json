@@ -1,0 +1,23 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T16:32:07.612803+08:00",
+  "finished": "2026-11-26T16:32:09.210536+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_pick_reflong_arm_guard_only_7009_20261126_r1",
+    "gpu": 1,
+    "admission": {
+      "total": 24576,
+      "free": 24257,
+      "current_used": 319,
+      "new_budget": 10144,
+      "peak_sum": 0,
+      "existing": [],
+      "untracked": 0
+    },
+    "step": 77824000,
+    "total_controls": 10240,
+    "updates": 0
+  }
+}

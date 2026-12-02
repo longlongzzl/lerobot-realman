@@ -1,0 +1,121 @@
+
+import base64
+import hashlib
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+
+BASE=Path('/home/lpy/claude_exp')
+P=BASE/'pa_simple_grasp_102k_22_20261125_r1'
+R=BASE/'pa_cp3062_grasp_grid_22_20261126_r2'
+CP=P/'artifacts/resume.pt'
+Q=Path('/home/lpy/claude_exp_queue_20261027/claude_queue')
+SHA='2c93461dea626a2ed83ffbbce57f962e520f5d1a52b2c41fb9cad8839cdd2ca0'
+SEED=300104
+def read(p):return json.loads(Path(p).read_text())
+def save(p,x):p.write_text(json.dumps(x,indent=2))
+def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+
+assert sha(CP)==SHA and not (R/'INPUT_PINS.json').exists() and not (R/'artifacts/ONCE.json').exists()
+q=[json.loads(l) for l in (Q/'queue.jsonl').read_text().splitlines() if l.strip()]
+source=next(x for x in q if x['id']==P.name)
+assert source['status']=='completed' and source['exit_code']==0 and read(source['lease'])['status']=='idle'
+assert all(x['id']!=R.name for x in q)
+retired=BASE/'pa_cp3062_grasp_grid_22_20261126_r1'
+prev=next(x for x in q if x['id']==retired.name)
+assert prev['status']=='failed' and prev['exit_code']==1 and read(prev['lease'])['status']=='idle'
+cost=read(retired/'BUDGET.json')
+assert cost['evaluation_completed']==816 and cost['training_completed']==cost['optimizer_attempted']==0
+pinned=read(P/'INPUT_PINS.json')
+assert all(sha(path)==digest for path,digest in pinned.items())
+assert read(P/'artifacts/RESULT.json')['final']['label']=='grasp_retry_dev64'
+assert shutil.disk_usage(BASE).free>3*1024**3
+archive=P/'artifacts'/('trace_eval_grasp_retry_dev64_%d.json'%SEED)
+trace=read(archive)['trace']
+assert len(trace)==320
+reset=next(row for row in map(json.loads,(P/'artifacts/resets.jsonl').read_text().splitlines())
+           if (row['tag'],row['seed'])==('eval_grasp_retry_dev64',SEED))
+lanes=[x for x in read(P/'artifacts/GRASP_RETRY_EVAL_grasp_retry_dev64.json')['lanes'] if x['seed']==SEED]
+assert len(lanes)==16 and sum(x['ever_lift'] for x in lanes)==6
+assert [x['lane'] for x in lanes if x['stable_lift_after_retry']]==[13]
+R.mkdir(exist_ok=True);(R/'artifacts').mkdir(exist_ok=True);(R/'tmp').mkdir(exist_ok=True)
+for path in pinned:
+    f=Path(path)
+    if f.parent==P and (f.suffix=='.py' or f.name.startswith(('NATIVE_','REUSED_')) or f.name=='CPU_PREFLIGHT.json'):
+        shutil.copyfile(f,R/f.name)
+save(R/'ARCHIVED_SEED.json',dict(seed=SEED,trace=trace,lanes=lanes,reset=reset,trace_sha=sha(archive)))
+save(R/'PRIOR_RECORDING_COST.json',dict(earlier_replay=retired.name,eval_controls=816,optimizer_updates=0,
+    reason='The original recorder required bitwise agreement with old frame events; the video now reports this real rollout.'))
+(R/'record_cp3062_grasp_grid_video.py').write_bytes(base64.b64decode('IiIiUmVuZGVyIGFsbCBzaXh0ZWVuIG5hdGl2ZSBsYW5lcyBvZiBvbmUgbWF0Y2hlZCBDUDMwNjIgZXZhbHVhdGlvbi4iIiINCmltcG9ydCBqc29uDQppbXBvcnQgc3VicHJvY2Vzcw0KDQppbXBvcnQgaW1hZ2Vpb19mZm1wZWcNCmltcG9ydCBudW1weSBhcyBucA0KZnJvbSBQSUwgaW1wb3J0IEltYWdlLCBJbWFnZURyYXcsIEltYWdlRm9udA0KDQpmcm9tIHBhX2dyYXNwX3RyYWluaW5nIGltcG9ydCBjbGFzc2lmeV9yb2xsb3V0DQpmcm9tIHBhX2dyYXNwX2F0dGVtcHRzIGltcG9ydCBzdW1tYXJpemUNCg0KU0VFRCA9IDMwMDEwNA0KSE9SSVpPTiA9IDMyMA0KVElMRV9XSURUSCwgVElMRV9IRUlHSFQsIFNUUklQID0gNDQ4LCAzMzYsIDMyDQpNQVJHSU4sIEdBUCwgSEVBREVSID0gMTYsIDgsIDU2DQpTSVpFID0gKDIgKiBNQVJHSU4gKyA0ICogVElMRV9XSURUSCArIDMgKiBHQVAsDQogICAgICAgIEhFQURFUiArIDQgKiAoVElMRV9IRUlHSFQgKyBTVFJJUCkgKyAzICogR0FQICsgTUFSR0lOKQ0KRklOQUxfUEFVU0VfRlJBTUVTID0gMzANCg0KDQpkZWYgY2FtZXJhX2ltYWdlcyhlbnYpOg0KICAgIGhpZGRlbiA9IGxpc3QoZW52Ll9oaWRkZW5fb2JqZWN0cykNCiAgICB0cnk6DQogICAgICAgIHBpeGVscyA9IGVudi5yZW5kZXJfcmdiX2FycmF5KCkuZGV0YWNoKCkuY3B1KCkubnVtcHkoKQ0KICAgIGZpbmFsbHk6DQogICAgICAgIGZvciBvYmogaW4gaGlkZGVuOg0KICAgICAgICAgICAgb2JqLmhpZGVfdmlzdWFsKCkNCiAgICAgICAgZW52LnNjZW5lLnVwZGF0ZV9yZW5kZXIodXBkYXRlX3NlbnNvcnM9RmFsc2UsIHVwZGF0ZV9odW1hbl9yZW5kZXJfY2FtZXJhcz1GYWxzZSkNCiAgICBpZiBwaXhlbHMuZHR5cGUgIT0gbnAudWludDg6DQogICAgICAgIHBpeGVscyA9IG5wLmNsaXAocGl4ZWxzICogMjU1LCAwLCAyNTUpLmFzdHlwZShucC51aW50OCkNCiAgICBhc3NlcnQgcGl4ZWxzLnNoYXBlID09ICgxNiwgVElMRV9IRUlHSFQsIFRJTEVfV0lEVEgsIDMpLCBwaXhlbHMuc2hhcGUNCiAgICByZXR1cm4gcGl4ZWxzDQoNCg0KZGVmIGxhbmVfbGFiZWwoY2FzZSwgdGljaywgY3VycmVudF9ncmFzcCwgbGlmdGVkLCBoZWxkKToNCiAgICBhY3RpdmUgPSBbYSBmb3IgYSBpbiBjYXNlWyJhdHRlbXB0cyJdIGlmIGFbInN0YXJ0X3RpY2siXSA8PSB0aWNrXQ0KICAgIGF0dGVtcHQgPSBhY3RpdmVbLTFdWyJpbmRleCJdIGlmIGFjdGl2ZSBlbHNlIDANCiAgICBpZiBsaWZ0ZWQgYW5kIGhlbGQ6DQogICAgICAgIHRleHQgPSAiUmVncmFzcCBsaWZ0IiBpZiBjYXNlWyJzdGFibGVfbGlmdF9hZnRlcl9yZXRyeSJdIGVsc2UgIkxpZnRlZCINCiAgICAgICAgcmV0dXJuIHRleHQsICIjNzZlMGIwIg0KICAgIGlmIGxpZnRlZDoNCiAgICAgICAgcmV0dXJuICJMaWZ0ZWQgZWFybGllciIsICIjZWZjMThhIg0KICAgIGlmIGN1cnJlbnRfZ3Jhc3A6DQogICAgICAgIHRleHQgPSBmIlJlZ3Jhc3BlZCAgfCAgVHJ5IHthdHRlbXB0fSIgaWYgYXR0ZW1wdCA+IDEgZWxzZSAiR3Jhc3BlZCINCiAgICAgICAgcmV0dXJuIHRleHQsICIjOTljOWVmIg0KICAgIGlmIGFjdGl2ZSBhbmQgYWN0aXZlWy0xXVsiZmFpbHVyZV90aWNrIl0gaXMgbm90IE5vbmUgYW5kIGFjdGl2ZVstMV1bImZhaWx1cmVfdGljayJdIDw9IHRpY2s6DQogICAgICAgIHJldHVybiAiTWlzcyAgfCAgU2Vla2luZyBuZXh0IGdyaXAiLCAiI2ZmYzQ3ZiINCiAgICBpZiBhdHRlbXB0Og0KICAgICAgICByZXR1cm4gZiJUcnkge2F0dGVtcHR9IiwgIiNlYmVmZjYiDQogICAgcmV0dXJuICJBcHByb2FjaCIsICIjYThiNWM1Ig0KDQoNCmRlZiBjb21wb3NlKHBpeGVscywgY2FzZXMsIHRpY2ssIGZwcywgZ3Jhc3AsIGxpZnQsIGhlbGQsIGhlYWRlcl9mb250LCBsYWJlbF9mb250KToNCiAgICBib2FyZCA9IEltYWdlLm5ldygiUkdCIiwgU0laRSwgIiMxMDE3MjIiKQ0KICAgIGRyYXcgPSBJbWFnZURyYXcuRHJhdyhib2FyZCkNCiAgICByZWNvdmVyZWQgPSBzdW0obGlmdFtpXSBhbmQgY2FzZVsic3RhYmxlX2xpZnRfYWZ0ZXJfcmV0cnkiXSBmb3IgaSxjYXNlIGluIGVudW1lcmF0ZShjYXNlcykpDQogICAgdGl0bGUgPSAiUGlja0FueXRoaW5nICAgLyAgIENQMzA2MiAgIC8gICBGaXhlZCBzY2VuZSBncm91cCAzMDAxMDQiDQogICAgZHJhdy50ZXh0KChNQVJHSU4sMTQpLHRpdGxlLGZvbnQ9aGVhZGVyX2ZvbnQsZmlsbD0iI2YxZjVmYiIpDQogICAgc3RhdHVzID0gZiJ7dGljay9mcHM6MDUuMmZ9cyAgIHwgICB7dGljazowM2R9L3tIT1JJWk9OfSAgIHwgICBMaWZ0IHtzdW0obGlmdCl9LzE2ICAgfCAgIFJlZ3Jhc3Age3JlY292ZXJlZH0iDQogICAgcmlnaHQ9U0laRVswXS1NQVJHSU4NCiAgICBkcmF3LnRleHQoKHJpZ2h0LWRyYXcudGV4dGxlbmd0aChzdGF0dXMsZm9udD1oZWFkZXJfZm9udCksMTQpLHN0YXR1cyxmb250PWhlYWRlcl9mb250LGZpbGw9IiNiN2M3ZGIiKQ0KICAgIGZvciBsYW5lLGNhc2UgaW4gZW51bWVyYXRlKGNhc2VzKToNCiAgICAgICAgeCA9IE1BUkdJTiArIGxhbmUgJSA0ICogKFRJTEVfV0lEVEggKyBHQVApDQogICAgICAgIHkgPSBIRUFERVIgKyBsYW5lIC8vIDQgKiAoVElMRV9IRUlHSFQgKyBTVFJJUCArIEdBUCkNCiAgICAgICAgYm9hcmQucGFzdGUoSW1hZ2UuZnJvbWFycmF5KHBpeGVsc1tsYW5lXSksKHgseSkpDQogICAgICAgIHRleHQsY29sb3I9bGFuZV9sYWJlbChjYXNlLHRpY2ssZ3Jhc3BbbGFuZV0sbGlmdFtsYW5lXSxoZWxkW2xhbmVdKQ0KICAgICAgICBzeT15K1RJTEVfSEVJR0hUDQogICAgICAgIGRyYXcucmVjdGFuZ2xlKCh4LHN5LHgrVElMRV9XSURUSC0xLHN5K1NUUklQLTEpLGZpbGw9IiMxYjI4MzkiKQ0KICAgICAgICBkcmF3LnRleHQoKHgrOSxzeSs1KSxmIntsYW5lKzE6MDJkfSAgIHt0ZXh0fSIsZm9udD1sYWJlbF9mb250LGZpbGw9Y29sb3IpDQogICAgcmV0dXJuIGJvYXJkDQoNCg0KZGVmIHJlY29yZChyb290LCBlbnYsIGFnZW50LCBzYW1wbGUsIHJlc2V0LCBzdGVwLCBidWRnZXQsIHNhdmUsIHNvdXJjZV9kaWdlc3QsIHBoeXNpY2FsX2ZyYW1lcyk6DQogICAgYXJjaGl2ZT1qc29uLmxvYWRzKChyb290LyJBUkNISVZFRF9TRUVELmpzb24iKS5yZWFkX3RleHQoKSkNCiAgICBleHBlY3RlZD1hcmNoaXZlWyJ0cmFjZSJdDQogICAgYXJjaGl2ZWRfY2FzZXM9YXJjaGl2ZVsibGFuZXMiXQ0KICAgIGFzc2VydCBsZW4oZXhwZWN0ZWQpPT1IT1JJWk9OIGFuZCBsZW4oYXJjaGl2ZWRfY2FzZXMpPT0xNg0KICAgIGNhc2VzPVtkaWN0KGF0dGVtcHRzPVtdLHN0YWJsZV9saWZ0X2FmdGVyX3JldHJ5PUZhbHNlKSBmb3IgXyBpbiBhcmNoaXZlZF9jYXNlc10NCiAgICBhZ2VudC5ldmFsKCkNCiAgICBvYnMsaW5mbz1yZXNldChTRUVELFRydWUsImV2YWxfZ3JpZF92aWRlb18zMDYyIikNCiAgICBzZWVkX3Jlc2V0PWpzb24ubG9hZHMoKHJvb3QvImFydGlmYWN0cyIvIkxBVEVTVF9SRVNFVC5qc29uIikucmVhZF90ZXh0KCkpDQogICAgYXNzZXJ0IHNlZWRfcmVzZXRbIm1vZGVsX2lkcyJdPT1hcmNoaXZlWyJyZXNldCJdWyJtb2RlbF9pZHMiXQ0KICAgIGFzc2VydCBucC5hbGxjbG9zZShzZWVkX3Jlc2V0WyJzY2FsZSJdLGFyY2hpdmVbInJlc2V0Il1bInNjYWxlIl0sYXRvbD0xZS03LHJ0b2w9MCkNCg0KICAgIGZwcz1pbnQoZW52LmNvbnRyb2xfZnJlcSkNCiAgICBhc3NlcnQgZnBzPT0yMA0KICAgIGZvbnRzPSIvdXNyL3NoYXJlL2ZvbnRzL3RydWV0eXBlL2RlamF2dS8iDQogICAgaGVhZGVyX2ZvbnQ9SW1hZ2VGb250LnRydWV0eXBlKGZvbnRzKyJEZWphVnVTYW5zLUJvbGQudHRmIiwyMSkNCiAgICBsYWJlbF9mb250PUltYWdlRm9udC50cnVldHlwZShmb250cysiRGVqYVZ1U2Fucy50dGYiLDE3KQ0KICAgIG91dHB1dD1yb290LyJhcnRpZmFjdHMiLyJDUDMwNjJfZ3Jhc3BfZXZhbF80eDRfc2VlZDMwMDEwNC5tcDQiDQogICAgZW5jb2Rlcl9hcmdzPVtpbWFnZWlvX2ZmbXBlZy5nZXRfZmZtcGVnX2V4ZSgpLCItaGlkZV9iYW5uZXIiLCItbG9nbGV2ZWwiLCJlcnJvciIsIi1uIiwNCiAgICAgICAgIi1mIiwicmF3dmlkZW8iLCItcGl4X2ZtdCIsInJnYjI0IiwiLXMiLCIlZHglZCIlU0laRSwiLXIiLHN0cihmcHMpLCItaSIsInBpcGU6MCIsDQogICAgICAgICItYW4iLCItYzp2IiwibGlieDI2NCIsIi10aHJlYWRzIiwiMyIsIi1wcmVzZXQiLCJmYXN0IiwiLWNyZiIsIjIwIiwiLXBpeF9mbXQiLCJ5dXY0MjBwIiwNCiAgICAgICAgIi1tb3ZmbGFncyIsIitmYXN0c3RhcnQiLHN0cihvdXRwdXQpXQ0KICAgIG1heF9hY3Rpb25fZGlmZmVyZW5jZT0wLg0KICAgIG1hdGNoX2NvdW50PTANCiAgICBsaXZlX2ZsYWdzPVtdDQogICAgd2l0aCAocm9vdC8iYXJ0aWZhY3RzIi8iZW5jb2Rlci5sb2ciKS5vcGVuKCJ3YiIpIGFzIGxvZzoNCiAgICAgICAgd2l0aCBzdWJwcm9jZXNzLlBvcGVuKGVuY29kZXJfYXJncyxzdGRpbj1zdWJwcm9jZXNzLlBJUEUsc3Rkb3V0PXN1YnByb2Nlc3MuREVWTlVMTCxzdGRlcnI9bG9nKSBhcyBlbmNvZGVyOg0KICAgICAgICAgICAgZm9yIHRpY2sgaW4gcmFuZ2UoSE9SSVpPTisxKToNCiAgICAgICAgICAgICAgICBpZiB0aWNrOg0KICAgICAgICAgICAgICAgICAgICBhY3Rpb249c2FtcGxlKG9icyxpbmZvLFRydWUpWzBdDQogICAgICAgICAgICAgICAgICAgIG9icyxfLF8sXyxpbmZvPXN0ZXAoYWN0aW9uLCJldmFsdWF0aW9uIikNCiAgICAgICAgICAgICAgICAgICAgb2xkPWV4cGVjdGVkW3RpY2stMV0NCiAgICAgICAgICAgICAgICAgICAgZGlmZj1mbG9hdChucC5hYnMoYWN0aW9uLmRldGFjaCgpLmNwdSgpLm51bXB5KCktbnAuYXNhcnJheShvbGRbImFjdGlvbiJdKSkubWF4KCkpDQogICAgICAgICAgICAgICAgICAgIG1heF9hY3Rpb25fZGlmZmVyZW5jZT1tYXgobWF4X2FjdGlvbl9kaWZmZXJlbmNlLGRpZmYpDQogICAgICAgICAgICAgICAgICAgIGZsYWdzPXtrOmluZm9bbmFtZV0uZGV0YWNoKCkuY3B1KCkudG9saXN0KCkgZm9yIGssbmFtZSBpbiAoDQogICAgICAgICAgICAgICAgICAgICAgICAoImdyYXNwIiwiZ3Jhc3BfZXZlciIpLCgibGlmdCIsImxpZnRfZXZlciIpLCgiaGVsZCIsImhvbWVfdmFsaWRfaG9sZCIpKX0NCiAgICAgICAgICAgICAgICAgICAgbWF0Y2hfY291bnQrPXN1bShhY3R1YWw9PWFyY2hpdmVkIGZvciBrIGluIGZsYWdzIGZvciBhY3R1YWwsYXJjaGl2ZWQgaW4gemlwKGZsYWdzW2tdLG9sZFtrXSkpDQogICAgICAgICAgICAgICAgICAgIGxpdmVfZmxhZ3MuYXBwZW5kKGZsYWdzKQ0KICAgICAgICAgICAgICAgICAgICBjYXNlcyxfPWNsYXNzaWZ5X3JvbGxvdXQocGh5c2ljYWxfZnJhbWVzKQ0KICAgICAgICAgICAgICAgIGVsc2U6DQogICAgICAgICAgICAgICAgICAgIGZsYWdzPXtrOltGYWxzZV0qMTYgZm9yIGsgaW4gWyJncmFzcCIsImxpZnQiLCJoZWxkIl19DQogICAgICAgICAgICAgICAgZ3Jhc3A9KGluZm9bImdyYXNwX2hvbGRfc3RlcHMiXT49MykuZGV0YWNoKCkuY3B1KCkudG9saXN0KCkNCiAgICAgICAgICAgICAgICBib2FyZD1jb21wb3NlKGNhbWVyYV9pbWFnZXMoZW52KSxjYXNlcyx0aWNrLGZwcyxncmFzcCxmbGFnc1sibGlmdCJdLGZsYWdzWyJoZWxkIl0saGVhZGVyX2ZvbnQsbGFiZWxfZm9udCkNCiAgICAgICAgICAgICAgICBmcmFtZT1ib2FyZC50b2J5dGVzKCkNCiAgICAgICAgICAgICAgICBlbmNvZGVyLnN0ZGluLndyaXRlKGZyYW1lKQ0KICAgICAgICAgICAgICAgIGlmIHRpY2s9PUhPUklaT046DQogICAgICAgICAgICAgICAgICAgIGZvciBfIGluIHJhbmdlKEZJTkFMX1BBVVNFX0ZSQU1FUyk6DQogICAgICAgICAgICAgICAgICAgICAgICBlbmNvZGVyLnN0ZGluLndyaXRlKGZyYW1lKQ0KICAgICAgICAgICAgICAgIGlmIHRpY2sgYW5kIHRpY2slNDA9PTA6DQogICAgICAgICAgICAgICAgICAgIHNhdmUoIlZJREVPX1BST0dSRVNTLmpzb24iLGRpY3QoY29udHJvbD10aWNrLHRvdGFsPUhPUklaT04scGh5c2ljYWxfY29udHJvbHM9dGljayoxNikpDQogICAgICAgICAgICAgICAgICAgIHByaW50KCJHUklEX1ZJREVPIix0aWNrLEhPUklaT04sZmx1c2g9VHJ1ZSkNCiAgICAgICAgICAgIGVuY29kZXIuc3RkaW4uY2xvc2UoKQ0KICAgICAgICAgICAgYXNzZXJ0IGVuY29kZXIud2FpdCh0aW1lb3V0PTkwKT09MA0KDQogICAgYXNzZXJ0IGxlbihwaHlzaWNhbF9mcmFtZXMpPT1IT1JJWk9OKzEgYW5kIGxlbihsaXZlX2ZsYWdzKT09SE9SSVpPTg0KICAgIHZlcmlmaWVkLF89Y2xhc3NpZnlfcm9sbG91dChwaHlzaWNhbF9mcmFtZXMpDQogICAgYXNzZXJ0IHZlcmlmaWVkPT1jYXNlcw0KICAgIHN0YXRzPXN1bW1hcml6ZSh2ZXJpZmllZCkNCiAgICBhc3NlcnQgW3N0YXRzW2tdIGZvciBrIGluICgnZXZlcl9ncmFzcCcsJ2V2ZXJfbGlmdCcsJ2hvbGRfZW5kJyldPT1bc3VtKGxpdmVfZmxhZ3NbLTFdW2tdKSBmb3IgayBpbiAoJ2dyYXNwJywnbGlmdCcsJ2hlbGQnKV0NCiAgICBzYXZlKCdMSVZFX0dSSURfTEFORVMuanNvbicsZGljdChzZWVkPVNFRUQsbGFuZXM9dmVyaWZpZWQpKQ0KICAgIGxlZGdlcj1idWRnZXQucmVhZCgpDQogICAgYXNzZXJ0IGxlZGdlclsiZXZhbHVhdGlvbl9hdHRlbXB0ZWQiXT09bGVkZ2VyWyJldmFsdWF0aW9uX2NvbXBsZXRlZCJdPT0xNipIT1JJWk9ODQogICAgYXNzZXJ0IGxlZGdlclsidHJhaW5pbmdfYXR0ZW1wdGVkIl09PWxlZGdlclsib3B0aW1pemVyX2F0dGVtcHRlZCJdPT0wDQogICAgZW5jb2RlZD1qc29uLmxvYWRzKHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsiZmZwcm9iZSIsIi12IiwiZXJyb3IiLCItc2VsZWN0X3N0cmVhbXMiLCJ2OjAiLCItY291bnRfZnJhbWVzIiwNCiAgICAgICAgIi1zaG93X2VudHJpZXMiLCJzdHJlYW09d2lkdGgsaGVpZ2h0LGNvZGVjX25hbWUsbmJfcmVhZF9mcmFtZXMsYXZnX2ZyYW1lX3JhdGUiLCItb2YiLCJqc29uIixzdHIob3V0cHV0KV0sDQogICAgICAgIHVuaXZlcnNhbF9uZXdsaW5lcz1UcnVlKSlbInN0cmVhbXMiXVswXQ0KICAgIGFzc2VydCAoZW5jb2RlZFsid2lkdGgiXSxlbmNvZGVkWyJoZWlnaHQiXSk9PVNJWkUNCiAgICBmcmFtZV9jb3VudD1IT1JJWk9OKzErRklOQUxfUEFVU0VfRlJBTUVTDQogICAgYXNzZXJ0IGludChlbmNvZGVkWyJuYl9yZWFkX2ZyYW1lcyJdKT09ZnJhbWVfY291bnQgYW5kIGVuY29kZWRbImNvZGVjX25hbWUiXT09ImgyNjQiDQogICAgc2F2ZSgiVklERU9fUkVTVUxULmpzb24iLGRpY3Qoc3RhdHVzPSJjb21wbGV0ZWQiLHNlZWQ9U0VFRCxjaGVja3BvaW50X2l0ZXJhdGlvbj0zMDYyLGxhbmVzPTE2LA0KICAgICAgICBmaWxlbmFtZT1vdXRwdXQubmFtZSxieXRlcz1vdXRwdXQuc3RhdCgpLnN0X3NpemUsd2lkdGg9U0laRVswXSxoZWlnaHQ9U0laRVsxXSxmcHM9ZnBzLA0KICAgICAgICBmcmFtZXM9ZnJhbWVfY291bnQsc2ltdWxhdGlvbl9mcmFtZXM9SE9SSVpPTisxLG1vZGVsX2RpZ2VzdD1zb3VyY2VfZGlnZXN0LA0KICAgICAgICBtYXRjaGVkX2FyY2hpdmVkX2ZsYWdzPW1hdGNoX2NvdW50LG1heF9hYnNfYWN0aW9uX2RlbHRhPW1heF9hY3Rpb25fZGlmZmVyZW5jZSwNCiAgICAgICAgc3RhdHM9c3RhdHMscmV0cnlfbGlmdF90aWxlcz1baSsxIGZvciBpLHggaW4gZW51bWVyYXRlKHZlcmlmaWVkKSBpZiB4WyJzdGFibGVfbGlmdF9hZnRlcl9yZXRyeSJdXSwNCiAgICAgICAgZGV0ZXJtaW5pc3RpY19hY3Rvcj1UcnVlLGxhYmVsc19mcm9tX3ZpZGVvX3RyYWplY3Rvcnk9VHJ1ZSxpbnRlcnZlbnRpb25zPTAsbW9kZWxfaWRzX2FuZF9zY2FsZV9tYXRjaD1UcnVlLGJ1ZGdldD1sZWRnZXIpKQ0KDQo='))
+
+c=read(P/'CONTRACT.json')
+c.update(parent_iteration=3062,resume_checkpoint_sha256=SHA,checkpoint=str(CP),
+         wall_seconds=1200,output_cap_bytes=536870912,critic_stage_warmup_reset=False)
+save(R/'CONTRACT.json',c)
+w=(P/'continuation_worker.py').read_text().split(' def save_checkpoint(iteration):')[0]
+def patch(old,new):
+    global w
+    assert w.count(old)==1,old
+    w=w.replace(old,new)
+patch(' import gymnasium as gym',' import gymnasium as gym\n from mani_skill.utils import sapien_utils')
+patch(' **std_patch.config_from_v22()),rgb=True,depth=False,state=True)',
+      ' human_render_camera_configs=dict(pose=sapien_utils.look_at([1.0,-.9,.67],[.18,.0,.14]),width=448,height=336,fov=1.12),\n  render_mode="rgb_array",**std_patch.config_from_v22()),rgb=True,depth=False,state=True)')
+assert w.count("ROOT/'resume_parent.pt'")==4
+w=w.replace("ROOT/'resume_parent.pt'",'Path('+repr(str(CP))+')')
+patch(" bank=OwnGraspBank(ROOT,real_torch_load,np,torch)\n","")
+a=w.index(' clear_critic_first_moment(critic_optimizer)')
+b=w.index(' assert budget.read()',a)
+w=w[:a]+w[b:]
+w=''.join(line for line in w.splitlines(keepends=True) if not line.startswith(' assert budget.read()'))
+patch(" torch.load=forbid_load",""" torch.load=forbid_load
+ def deny_optimizer_updates(*args,**kwargs):
+  raise RuntimeError('Frozen evaluation forbids optimizer updates')
+ torch.optim.Adam.step=deny_optimizer_updates""")
+w+="""
+ from record_cp3062_grasp_grid_video import record
+ record(ROOT,u,agent,sample,reset,step,budget,save,parent['model_digest'],attempt_observation_frames)
+ assert model_digest(agent.state_dict())==parent['model_digest']
+ assert all(sha(p)==h for p,h in pins.items())
+ env.close();torch.cuda.synchronize()
+
+if __name__=='__main__':
+ try:main();sys.stdout.flush();sys.stderr.flush();os._exit(0)
+ except BaseException:
+  save('FAILURE.json',dict(traceback=traceback.format_exc()))
+  traceback.print_exc();sys.stdout.flush();sys.stderr.flush();os._exit(1)
+"""
+compile(w,str(R/'replay_worker.py'),'exec')
+(R/'replay_worker.py').write_text(w)
+save(R/'BUDGET.json',dict(physical_attempted=0,physical_completed=0,evaluation_attempted=0,evaluation_completed=0,
+    training_attempted=0,training_completed=0,optimizer_attempted=0,optimizer_completed=0,
+    physical_cap=5120,evaluation_cap=5120,training_cap=0,optimizer_cap=0))
+check=r"""
+import json,sys
+from pathlib import Path
+import imageio_ffmpeg
+import torch
+from PIL import Image,ImageDraw,ImageFont
+cp=torch.load(sys.argv[1],map_location='cpu',weights_only=False)
+assert cp['iteration']==3062 and cp['reward_version']=='v12_simple_physical_grasp'
+assert cp['model_digest']=='70c2e5c5bfd0f47f37af0a6d3d01e1aefe64024c0a883aee770feedf0a4bf768'
+assert all(bool(v.isfinite().all()) for v in cp['model'].values())
+canvas=Image.new('RGB',(1848,1568))
+font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',17)
+assert ImageDraw.Draw(canvas).textlength('Regrasp',font=font)>0
+assert Path(imageio_ffmpeg.get_ffmpeg_exe()).is_file() and not torch.cuda.is_initialized()
+print(json.dumps(dict(model_digest=cp['model_digest'],checkpoint_iteration=cp['iteration'])))
+"""
+p=subprocess.run(['/home/lpy/anaconda3/envs/maniskill3/bin/python','-B','-c',check,str(CP)],
+    stdout=subprocess.PIPE,stderr=subprocess.PIPE,universal_newlines=True,timeout=90,
+    env=dict(os.environ,CUDA_VISIBLE_DEVICES='',OPENBLAS_NUM_THREADS='1',PYTHONNOUSERSITE='1',TMPDIR=str(R/'tmp')))
+assert p.returncode==0,p.stderr[-4500:]
+cpu=json.loads(p.stdout.splitlines()[-1])
+save(R/'VIDEO_PREFLIGHT.json',dict(passed=True,seed=SEED,checkpoint_sha256=SHA,lanes=16,**cpu))
+pins={str(p):sha(p) for p in R.iterdir() if p.is_file() and p.name not in {'INPUT_PINS.json','BUDGET.json'}}
+pins[str(CP)]=SHA
+for path in (archive,P/'artifacts/GRASP_RETRY_EVAL_grasp_retry_dev64.json'):
+    pins[str(path)]=sha(path)
+save(R/'INPUT_PINS.json',pins)
+print(json.dumps(dict(staged=True,root=str(R),pins=len(pins),checkpoint=cpu,evaluation_only=True)))

@@ -1,0 +1,44 @@
+{
+  "host": "zz",
+  "started": "2026-11-30T15:57:03.938465+08:00",
+  "finished": "2026-11-30T15:57:04.631950+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "config": {
+      "host": "zz",
+      "max_jobs_per_gpu": 3
+    },
+    "code": {
+      "admission": "def admission(job, gpu, uuid, total, free, others, *, worker_launch=None):\n    if not allocator_requires_empty_gpu(job):\n        return _allocator_previous_admission(job, gpu, uuid, total, free, others)\n    idle, evidence = allocator_check_empty_gpu(gpu, uuid, others, job, worker_launch)\n    if not idle:\n        return False, evidence\n    accepted, evidence = _allocator_previous_admission(job, gpu, uuid, total, free, others)\n    if accepted and job.get(\"a6_card_class\") != \"empty\":\n        return False, {\"reason\": \"original dispatcher did not grant empty-card admission\"}\n    return accepted, evidence\n",
+      "active_leases": "def active_leases(gpu,uuid):\n result=[]\n for root in C['lease_roots']:\n  for p in pathlib.Path(root).rglob('*.json'):\n   if p.name!='owner.json' and p.parent!=pathlib.Path(root):continue\n   if any(x.startswith(('released_','idle_')) for x in p.parts):continue\n   try:d=json.loads(p.read_text())\n   except Exception:continue\n   if not isinstance(d,dict):continue\n   if str(d.get('status','')).lower().startswith(('idle','released','finished','complete','paused','failed','stopped')):continue\n   match=d.get('gpu_uuid')==uuid or str(d.get('gpu_index',d.get('gpu','')))==str(gpu) or bool(re.match(r'gpu'+str(gpu)+r'[_\\.]',p.parent.name if p.name=='owner.json' else p.name))\n   if not match:continue\n   # An active record without trustworthy PID evidence remains reserved.\n   pids=[v for k,v in d.items() if 'pid' in k and isinstance(v,int)]\n   if pids and not any(live(v) for v in pids):continue\n   result.append((p,d))\n return result\n",
+      "zz_gate": "def zz_gate():\n try:\n  gate=json.loads((pathlib.Path(C['data_root'])/'evidence/ACCEPTED.json').read_text())\n  if gate.get('passed') is not True:return False\n  for name,digest in gate['required_sha256'].items():\n   p=pathlib.Path(C['data_root'])/name\n   if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=digest:return False\n  return True\n except Exception:return False\n",
+      "serial_ready": "    def serial(rows):\n        try:\n            q = ns['R']\n            marker = q / 'serial_start.json'\n            if not marker.is_file() or json.loads(marker.read_bytes()).get('id') != ID:\n                return previous(rows)\n            raw = (q / REVIEW_DIR / 'REVIEW.json').read_bytes()\n            if sha(raw) != REVIEW_SHA:\n                return False\n            r = json.loads(raw)\n            if r.get('authorized') is not True or sha((q / REVIEW_DIR / 'ROOT_AUDIT.json').read_bytes()) != r['root_audit_sha256']:\n                return False\n            matches = [x for x in rows if x.get('id') == ID]\n            if len(matches) != 1 or matches[0].get('status') != 'failed' or sha(json.dumps(matches[0], sort_keys=True, separators=(',', ':')).encode()) != r['row_sha256']:\n                return False\n            if any((sha(review_bound_bytes(p)) != v for p, v in r['evidence'].items() if p not in {str(q / 'queue.jsonl'), str(q / 'output_reservations.json')})):\n                return False\n            if sha(Path('/data-training/zz/claude_robot_rl/out/close_s2_postsuccess_native6400_r3_20261109/frozen_close_s2.pt').read_bytes()) != 'fbc4f08fd7ea2adc0518d32a9d83fc9377308cf8136fb717214df0142067649a':\n                return False\n            if sha(Path('/data-training/zz/claude_robot_rl/claude_gpu_leases/gpu4_queue_close_s2_passive_exactref400x2_20261111/owner.json').read_bytes()) != '0a78899b19581e0bf9f14242bd3a083f9ff0c883fd38d21fa144184f2823de19':\n                return False\n            w = q.parent / ID\n            paths = list(w.rglob('*'))\n            if w.is_symlink() or any((p.is_symlink() for p in paths)):\n                return False\n            if {str(p.relative_to(w)): sha(p.read_bytes()) for p in paths if p.is_file()} != r['work_inventory']:\n                return False\n            if any(((w / n).exists() for n in ['native_report.json', 'evaluation_receipt.json', 'NO_TRAINING_CHECKPOINT'])):\n                return False\n            for identity in r['terminal_processes']:\n                p = Path('/proc') / str(identity['pid']) / 'stat'\n                if p.exists():\n                    fields = p.read_text().rsplit(')', 1)[1].split()\n                    if fields[19] == str(identity['birth']) and fields[0] != 'Z':\n                        return False\n            if any((v.get('task') == ID for g in range(8) for _, v in ns['active_leases'](g, ''))):\n                return False\n            result = json.loads((q / (ID + '.result.json')).read_bytes())\n            if result.get('status') != 'failed' or result.get('exit_code') != -15 or result.get('worker_pid') != 4109805 or (result.get('no_automatic_retry') is not True):\n                return False\n            if sha(review_bound_bytes(q / 'unified_dispatcher.py')[:r['source_prefix_bytes']]) != r['source_prefix_sha256']:\n                return False\n            if (w / 'FINAL_STATE.json').exists() or (w / 'stop_request.json').exists() or (w / 'SAFE_PAUSED.json').exists():\n                return False\n            if result.get('reason') != 'short evaluation interrupted; no replay':\n                return False\n            yielded = json.loads((q / (ID + '.yield.json')).read_bytes())\n            if yielded.get('reason') != 'nonproject user needs GPU' or {x['pid'] for x in yielded.get('external', [])} != set(range(4110900, 4110906)) or any((x['used_mib'] <= 2048 for x in yielded['external'])):\n                return False\n            import zlib\n\n            def prefix_records(name):\n                decoder = zlib.decompressobj(31)\n                blob = decoder.decompress((w / 'native' / name).read_bytes())\n                if decoder.eof or decoder.unused_data or (blob and (not blob.endswith(b'\\n'))):\n                    raise ValueError('expected exact interrupted gzip prefix')\n                return [json.loads(x) for x in blob.splitlines()]\n            ledger = prefix_records('BUDGET.jsonl.gz')\n            physics = prefix_records('PHYSICS.jsonl.gz')\n            trace = prefix_records('TRACE_INDEX.jsonl.gz')\n            repeat = prefix_records('REPEATABILITY.jsonl.gz')\n            if [len(ledger), len(physics), len(trace), len(repeat)] != [90, 277, 26, 0]:\n                return False\n            if max((x.get('attempted', 0) for x in ledger)) != 864 or max((x.get('completed', 0) for x in ledger)) != 864:\n                return False\n            if sum((x.get('event') == 'attempted' for x in ledger)) != 27 or sum((x.get('event') == 'native_returned_before_validation' for x in ledger)) != 27 or sum((x.get('event') == 'returned' for x in ledger)) != 26:\n                return False\n            attempts = [x for x in physics if x.get('event') == 'attempt']\n            returns = [x for x in physics if x.get('event') == 'returned']\n            if len(attempts) != 135 or len(returns) != 135 or max((x['attempt'] for x in attempts)) != 135 or (max((x['completed'] for x in returns)) != 135):\n                return False\n            if [x['step'] for x in trace] != list(range(1, 27)) or trace[-1]['completed'] != 832:\n                return False\n            events = [x.get('event') for x in ledger]\n            if [events.count(n) for n in ['constructor_attempt', 'constructor_returned', 'scene_reset_attempt', 'priming_reset_returned_no_actions', 'scene_reset_returned', 'scene_setup_attempt', 'scene_setup_returned']] != [1, 1, 2, 1, 1, 2, 2]:\n                return False\n            return True\n        except (OSError, ValueError, TypeError, KeyError, IndexError):\n            return False\n"
+    },
+    "funcs": [
+      "_allocator_empty_gpu_jobs",
+      "_allocator_previous_admission",
+      "_ops13_admission",
+      "_prior_admission",
+      "active_leases",
+      "admission",
+      "allocator_check_empty_gpu",
+      "allocator_requires_empty_gpu",
+      "host_admission",
+      "install_pick10240",
+      "install_pick_final1220",
+      "job_order",
+      "output_admission",
+      "pa_trial_eligible",
+      "save_queue"
+    ],
+    "jobs": [
+      {
+        "id": "drawer_timing_motion_eval_20261130_r1",
+        "status": "running",
+        "gpu": 4
+      }
+    ],
+    "own": "/data-training/zz/claude_robot_rl/out/dispatcher_ops16"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "host": "7001",
+  "started": "2026-12-01T21:38:23.109014+08:00",
+  "finished": "2026-12-01T21:39:13.180817+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_red_center_distance_s1_7001_20261201_r1",
+    "passed": true,
+    "ppo_numerics": {
+      "passed": true,
+      "CPU_only": true,
+      "effective_trainer": "7137385e91f772a78fe9160f85aaa9232ab43234d59266c6575a1f1b46ea8158",
+      "mask_order": [
+        "continue",
+        "terminated",
+        "truncated",
+        "both"
+      ],
+      "bootstrap": [
+        0.0,
+        0.0,
+        11.0,
+        0.0
+      ],
+      "td_targets": [
+        3.8499999046325684,
+        1.0,
+        11.449999809265137,
+        1.0
+      ],
+      "value_forward_lanes": [
+        [
+          2.0
+        ]
+      ],
+      "actor_gradient_separate": 0.25,
+      "actor_gradient_shared": 1.2499999924031613e-09,
+      "clipped_critic": 0.5,
+      "optimizer_updates": 0
+    },
+    "red_distance": {
+      "passed": true,
+      "CPU_only": true,
+      "raw_at_40mm": -0.04,
+      "raw_at_20mm": -0.02,
+      "repeated_controls": true,
+      "aligned_until_physical_grasp": true,
+      "retry": true,
+      "partial_reset": true,
+      "aperture_independent_distance": true
+    },
+    "pad_geometry": {
+      "passed": true,
+      "CPU_only": true,
+      "centered_red": true,
+      "one_sided_rejected": true,
+      "beside_rejected": true,
+      "high_rejected": true,
+      "width_sensitive": true,
+      "rotated_cube_checked": true,
+      "world_rotation_equivariant": true
+    },
+    "six_stage": {
+      "passed": true,
+      "CPU_only": true,
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "lane_controls": 420,
+      "off_center_compensation": true,
+      "wrist_turn": true,
+      "lost_support_cancels_release": true,
+      "slip_cannot_replace_cube_progress": true,
+      "regrasp_recaptured": true,
+      "unordered_terminal_rejected": true,
+      "natural_contact_exempt": true,
+      "early_drop_rejected": true,
+      "pregrasp_wrong_contact_penalized": true,
+      "actual_aperture_used": true,
+      "partial_reset": true,
+      "repeated_reads": true,
+      "normalization_divisor": 8
+    },
+    "initial": {
+      "path": "/myhome/lpy/claude_exp_7001/ours_tower_red_center_distance_s1_7001_20261201_r1/artifacts/inputs/phase_handoff_step0.pt",
+      "sha256": "8e9567013e3fe5a62d181503165eba01c898d621b1c252e691c843115fff43fe",
+      "bytes": 7762017,
+      "model_digest": "fca69146984fdbdcaa68d9aa255b1a59076b25d0413b2dda950f5d6d7c4aafd3",
+      "model_step": 0,
+      "optimizer_steps": 0,
+      "optimizer_states": 0,
+      "parent_checkpoint": null
+    },
+    "assets": {
+      "background_images_dir": 40670,
+      "table_texture_dir": 647
+    }
+  }
+}

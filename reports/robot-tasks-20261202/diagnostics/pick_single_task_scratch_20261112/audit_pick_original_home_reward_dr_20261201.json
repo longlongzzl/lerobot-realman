@@ -1,0 +1,846 @@
+{
+  "runs": {
+    "signed": {
+      "flags": [
+        "--ppo.reconfiguration-freq=10",
+        "--ppo.eval-reconfiguration-freq=1",
+        "--env-kwargs-json-path=/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/env_config.json",
+        "--ppo.exp-name=ESigned320_long_20261012"
+      ],
+      "config_sha256": "7f940f02bea5dd062211ce7b45a0203b91c8124c9cbcb725a9a9c0141d3cd7ea",
+      "config": {
+        "base_camera_settings": {
+          "pos": [
+            0.7035496563941342,
+            -0.3293347125034253,
+            0.483487136398154
+          ],
+          "target": [
+            -0.62,
+            0.415,
+            -0.205
+          ],
+          "fov": 0.7557
+        },
+        "background_images_dir": "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/data/wood_texture_650",
+        "greenscreen_overlay_path": "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/data/greenscreen.png",
+        "table_texture_dir": "",
+        "spawn_box_pos": [
+          0.25,
+          0.05
+        ],
+        "spawn_box_half_size": 0.1,
+        "domain_randomization_config": {
+          "robot_color": null,
+          "use_background_randomlization": true,
+          "cube_a_friction_range": [
+            0.3,
+            0.9
+          ],
+          "joint_observation_noise": false
+        },
+        "max_episode_steps": 320,
+        "arm_action_scale": 1,
+        "gripper_action_delay_max_steps": 0
+      }
+    },
+    "dense": {
+      "flags": [
+        "--ppo.reconfiguration-freq=10",
+        "--ppo.eval-reconfiguration-freq=1",
+        "--env-kwargs-json-path=/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/env_config.json",
+        "--ppo.exp-name=EHomeLong320_dense_long_20261014"
+      ],
+      "config_sha256": "7f940f02bea5dd062211ce7b45a0203b91c8124c9cbcb725a9a9c0141d3cd7ea",
+      "config": {
+        "base_camera_settings": {
+          "pos": [
+            0.7035496563941342,
+            -0.3293347125034253,
+            0.483487136398154
+          ],
+          "target": [
+            -0.62,
+            0.415,
+            -0.205
+          ],
+          "fov": 0.7557
+        },
+        "background_images_dir": "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/data/wood_texture_650",
+        "greenscreen_overlay_path": "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/data/greenscreen.png",
+        "table_texture_dir": "",
+        "spawn_box_pos": [
+          0.25,
+          0.05
+        ],
+        "spawn_box_half_size": 0.1,
+        "domain_randomization_config": {
+          "robot_color": null,
+          "use_background_randomlization": true,
+          "cube_a_friction_range": [
+            0.3,
+            0.9
+          ],
+          "joint_observation_noise": false
+        },
+        "max_episode_steps": 320,
+        "arm_action_scale": 1,
+        "gripper_action_delay_max_steps": 0
+      }
+    }
+  },
+  "files": {
+    "/home/lpy/lerobot-sim2real/experiments/pickcube_E_home_pair_20261012/home_task.py": {
+      "sha256": "c2675836cb885080203590c17d5d6d2c1d5c806072b4aff0de317f4b12b4f0df",
+      "lines": [
+        [
+          1,
+          "\"\"\"E-only reward changes. Observation, controller, sampling and PPO remain unchanged.\"\"\""
+        ],
+        [
+          2,
+          "import os,torch"
+        ],
+        [
+          3,
+          "import task as original"
+        ],
+        [
+          4,
+          "from mani_skill.utils.registration import register_env"
+        ],
+        [
+          5,
+          "from logic import RetryTracker,empty_cost"
+        ],
+        [
+          6,
+          "from home_logic import HomeTracker,components,VARIANTS"
+        ],
+        [
+          7,
+          "VARIANT=os.environ['HOME_VARIANT'];assert VARIANT in VARIANTS"
+        ],
+        [
+          8,
+          "assert original.CONTROL=='absolute' and original.REWARD=='events'"
+        ],
+        [
+          9,
+          ""
+        ],
+        [
+          10,
+          "@register_env('RM75EHome6-v1',max_episode_steps=320)"
+        ],
+        [
+          11,
+          "class EHome(original.PickCubeFleet8):"
+        ],
+        [
+          12,
+          " def _reset_release_state(self,ids):"
+        ],
+        [
+          13,
+          "  super()._reset_release_state(ids)"
+        ],
+        [
+          14,
+          "  if hasattr(self,'_physical_retry'):self._physical_retry.reset(ids);self._home_tracker.reset(ids)"
+        ],
+        [
+          15,
+          " def evaluate(self):"
+        ],
+        [
+          16,
+          "  info=super().evaluate()"
+        ],
+        [
+          17,
+          "  if not hasattr(self,'_physical_retry'):"
+        ],
+        [
+          18,
+          "   self._physical_retry=RetryTracker(self.num_envs,self.device);self._home_tracker=HomeTracker(self.num_envs,self.device)"
+        ],
+        [
+          19,
+          "  g=self.agent.controller.controllers['gripper']"
+        ],
+        [
+          20,
+          "  closed=(g.qpos[:,g.control_joint_indices].flatten()/.91).clamp(0,1)"
+        ],
+        [
+          21,
+          "  center=(self.agent.finger1_pad.pose.p+self.agent.finger2_pad.pose.p)*.5"
+        ],
+        [
+          22,
+          "  d=torch.linalg.norm(center-self.cube_a.pose.p,dim=-1);h=self.cube_a.pose.p[:,2]-self.cube_half_sizes"
+        ],
+        [
+          23,
+          "  lf=torch.linalg.norm(self.scene.get_pairwise_contact_forces(self.agent.finger1_link,self.cube_a),dim=-1)"
+        ],
+        [
+          24,
+          "  rf=torch.linalg.norm(self.scene.get_pairwise_contact_forces(self.agent.finger2_link,self.cube_a),dim=-1)"
+        ],
+        [
+          25,
+          "  pair=info['grasp_bilateral_contact'];tick=self._elapsed_steps"
+        ],
+        [
+          26,
+          "  info.update(self._physical_retry.update(tick,closed,lf,rf,h,d,pair,info['touching_table'],info['lift_ever']))"
+        ],
+        [
+          27,
+          "  arm=self.agent.robot.get_qpos()[:,:7];error=torch.linalg.norm(arm-self.rest_qpos[:7],dim=-1)"
+        ],
+        [
+          28,
+          "  speed=self.agent.robot.get_qvel()[:,:7].abs().amax(dim=-1)"
+        ],
+        [
+          29,
+          "  valid=pair & (h>.04) & (info['grasp_lift_hold_steps']>=10) & ~info['touching_table']"
+        ],
+        [
+          30,
+          "  info.update(self._home_tracker.update(tick,valid,error,speed,(lf>=.05)|(rf>=.05),info['lift_ever']))"
+        ],
+        [
+          31,
+          "  info.update(diag_closed=closed,diag_left_force=lf,diag_right_force=rf,diag_distance=d,diag_height=h,"
+        ],
+        [
+          32,
+          "   diag_tcp_distance=torch.linalg.norm(self.agent.tcp.pose.p-self.cube_a.pose.p,dim=-1))"
+        ],
+        [
+          33,
+          "  return info"
+        ],
+        [
+          34,
+          " def compute_dense_reward(self,obs,action,info):"
+        ],
+        [
+          35,
+          "  base=super().compute_dense_reward(obs,action,info)"
+        ],
+        [
+          36,
+          "  self.reward_terms=components(VARIANT,info,empty_cost(info['diag_closed'],info['empty_penalty_eligible']))"
+        ],
+        [
+          37,
+          "  self.reward_terms['base']=base"
+        ],
+        [
+          38,
+          "  return sum(self.reward_terms.values())"
+        ],
+        [
+          39,
+          " def compute_normalized_dense_reward(self,obs,action,info):return self.compute_dense_reward(obs,action,info)/6."
+        ]
+      ]
+    },
+    "/home/lpy/lerobot-sim2real/experiments/pickcube_E_home_pair_20261012/home_logic.py": {
+      "sha256": "3f362dd187eebfbd5963350268ddec1e603d4e86020364c3859882594f3b8965",
+      "lines": [
+        [
+          1,
+          "import torch"
+        ],
+        [
+          2,
+          ""
+        ],
+        [
+          3,
+          "VARIANTS={"
+        ],
+        [
+          4,
+          " 'R1':dict(home=0.,progress=0.,empty=0.,drop=0.),"
+        ],
+        [
+          5,
+          " 'R2':dict(home=2.,progress=0.,empty=0.,drop=0.),"
+        ],
+        [
+          6,
+          " 'R3':dict(home=4.,progress=0.,empty=0.,drop=0.),"
+        ],
+        [
+          7,
+          " 'R4':dict(home=2.,progress=10.,empty=0.,drop=0.),"
+        ],
+        [
+          8,
+          " 'R5':dict(home=2.,progress=0.,empty=1.,drop=0.),"
+        ],
+        [
+          9,
+          " 'R6':dict(home=2.,progress=0.,empty=0.,drop=2.),"
+        ],
+        [
+          10,
+          "}"
+        ],
+        [
+          11,
+          ""
+        ],
+        [
+          12,
+          "class HomeTracker:"
+        ],
+        [
+          13,
+          " def __init__(self,n,device):"
+        ],
+        [
+          14,
+          "  self.last=torch.zeros(n,dtype=torch.long,device=device)"
+        ],
+        [
+          15,
+          "  self.home_steps=self.last.clone();self.no_contact=self.last.clone()"
+        ],
+        [
+          16,
+          "  self.best=torch.full((n,),float('inf'),device=device)"
+        ],
+        [
+          17,
+          "  self.home_ever=self.last.bool();self.drop_armed=self.last.bool()"
+        ],
+        [
+          18,
+          "  self.progress=torch.zeros(n,device=device);self.event=self.last.bool()"
+        ],
+        [
+          19,
+          " def reset(self,ids):"
+        ],
+        [
+          20,
+          "  for k,v in vars(self).items():v[ids]=float('inf') if k=='best' else 0"
+        ],
+        [
+          21,
+          " def update(self,tick,valid_hold,error,speed,contact,lift_ever):"
+        ],
+        [
+          22,
+          "  fresh=tick>self.last;consecutive=tick==self.last+1"
+        ],
+        [
+          23,
+          "  valid=valid_hold & torch.isfinite(error) & torch.isfinite(speed)"
+        ],
+        [
+          24,
+          "  gain=torch.where(valid & torch.isfinite(self.best),(self.best-error).clamp(0,.1),torch.zeros_like(error))"
+        ],
+        [
+          25,
+          "  self.progress=torch.where(fresh,gain,self.progress)"
+        ],
+        [
+          26,
+          "  self.best=torch.where(fresh & valid,torch.minimum(self.best,error),self.best)"
+        ],
+        [
+          27,
+          "  home=valid & (error<.20) & (speed<.20)"
+        ],
+        [
+          28,
+          "  prior=torch.where(consecutive,self.home_steps,0)"
+        ],
+        [
+          29,
+          "  self.home_steps=torch.where(fresh,torch.where(home,prior+1,0),self.home_steps)"
+        ],
+        [
+          30,
+          "  self.home_ever |= fresh & (self.home_steps>=10)"
+        ],
+        [
+          31,
+          "  self.drop_armed |= fresh & valid"
+        ],
+        [
+          32,
+          "  prior=torch.where(consecutive,self.no_contact,0)"
+        ],
+        [
+          33,
+          "  self.no_contact=torch.where(fresh,torch.where(~contact,prior+1,0),self.no_contact)"
+        ],
+        [
+          34,
+          "  event=fresh & self.drop_armed & lift_ever & (self.no_contact>=3)"
+        ],
+        [
+          35,
+          "  self.event=torch.where(fresh,event,self.event)"
+        ],
+        [
+          36,
+          "  self.drop_armed &= ~event"
+        ],
+        [
+          37,
+          "  self.last=torch.where(fresh,tick,self.last)"
+        ],
+        [
+          38,
+          "  return dict(home_valid_hold=valid,home_error=error,home_speed=speed,"
+        ],
+        [
+          39,
+          "   home_progress=self.progress.clone(),home_success_ever=self.home_ever.clone(),"
+        ],
+        [
+          40,
+          "   home_current=self.home_steps>=10,physical_drop_event=self.event.clone())"
+        ],
+        [
+          41,
+          ""
+        ],
+        [
+          42,
+          "def components(variant,info,empty_cost):"
+        ],
+        [
+          43,
+          " c=VARIANTS[variant];valid=info['home_valid_hold']"
+        ],
+        [
+          44,
+          " # A historical lift or a closed command alone can never earn home reward."
+        ],
+        [
+          45,
+          " home=c['home']*torch.where(valid,torch.exp(-info['home_error']),torch.zeros_like(info['home_error']))"
+        ],
+        [
+          46,
+          " progress=c['progress']*torch.where(valid,info['home_progress'],torch.zeros_like(home))"
+        ],
+        [
+          47,
+          " empty=c['empty']*empty_cost"
+        ],
+        [
+          48,
+          " drop=-c['drop']*info['physical_drop_event'].float()"
+        ],
+        [
+          49,
+          " return dict(home=home,progress=progress,empty=empty,drop=drop)"
+        ]
+      ]
+    },
+    "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/task.py": {
+      "sha256": "ee55dde9df11ca22085555bc7ac6b52bf5f04a832f63787f1f2fc6392062e057",
+      "lines": [
+        [
+          2,
+          "import os"
+        ],
+        [
+          3,
+          "import torch"
+        ],
+        [
+          4,
+          "from mani_skill.utils.registration import register_env"
+        ],
+        [
+          5,
+          "from mani_skill.agents.robots.realman.realman_with_gripper import RM75Robot"
+        ],
+        [
+          6,
+          "from grasp_only import RM75GraspOnlyEnv"
+        ],
+        [
+          15,
+          "def controller_configs(self):"
+        ],
+        [
+          22,
+          "    return configs"
+        ],
+        [
+          30,
+          "    def _ensure_retry(self):"
+        ],
+        [
+          32,
+          "            return"
+        ],
+        [
+          41,
+          "    def _reset_release_state(self, env_idx):"
+        ],
+        [
+          48,
+          "    def evaluate(self):"
+        ],
+        [
+          70,
+          "        return info"
+        ],
+        [
+          72,
+          "    def compute_dense_reward(self, obs, action, info):"
+        ],
+        [
+          77,
+          "            return reward"
+        ],
+        [
+          87,
+          "        reward -= 2 * info['touching_table'].float()"
+        ],
+        [
+          95,
+          "            align = torch.exp(-(d / .045).square())"
+        ],
+        [
+          96,
+          "            capture = torch.exp(-(d / .022).square())"
+        ],
+        [
+          104,
+          "        return reward"
+        ],
+        [
+          106,
+          "    def compute_normalized_dense_reward(self, obs, action, info):"
+        ],
+        [
+          108,
+          "        return self.compute_dense_reward(obs, action, info) / denominator"
+        ]
+      ]
+    },
+    "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_short_20261012/phase_task.py": {
+      "sha256": "949cd7967a31da269383ab5a12e0fbbf98d7da4ce7de876f7878c80930f162b1",
+      "lines": [
+        [
+          1,
+          "import os"
+        ],
+        [
+          2,
+          "import torch"
+        ],
+        [
+          3,
+          "from mani_skill.utils.registration import register_env"
+        ],
+        [
+          4,
+          "from home_task import EHome"
+        ],
+        [
+          6,
+          "    from best_logic import PhaseTracker, components"
+        ],
+        [
+          8,
+          "    from phase_logic import PhaseTracker, components"
+        ],
+        [
+          16,
+          "    def _reset_release_state(self, ids):"
+        ],
+        [
+          21,
+          "    def evaluate(self):"
+        ],
+        [
+          26,
+          "                (info['diag_height'] > .001) & ~info['touching_table'])"
+        ],
+        [
+          30,
+          "        return info"
+        ],
+        [
+          32,
+          "    def compute_dense_reward(self, obs, action, info):"
+        ],
+        [
+          35,
+          "        return sum(self.reward_terms.values())"
+        ],
+        [
+          37,
+          "    def compute_normalized_dense_reward(self, obs, action, info):"
+        ],
+        [
+          38,
+          "        return self.compute_dense_reward(obs, action, info) / 6."
+        ]
+      ]
+    },
+    "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_short_20261012/best_logic.py": {
+      "sha256": "b5cacabf04a7570cdbf8c82a120e9a90c71f888b6e24bf5315b08ae3812771c8",
+      "lines": [
+        [
+          2,
+          "import torch"
+        ],
+        [
+          6,
+          "    def __init__(self, n, device):"
+        ],
+        [
+          14,
+          "    def reset(self, ids):"
+        ],
+        [
+          18,
+          "    def update(self, tick, valid, error, home_success):"
+        ],
+        [
+          32,
+          "        return dict(phase_progress=self.progress.clone(), phase_home_event=self.home_event.clone())"
+        ],
+        [
+          35,
+          "def components(info):"
+        ],
+        [
+          46,
+          "    base = reaching + holding + events - 2 * info['touching_table'].float()"
+        ],
+        [
+          48,
+          "            (info['diag_height'] > .001) & ~info['touching_table'].bool())"
+        ],
+        [
+          50,
+          "    home = torch.where(held, weight * torch.exp(-info['home_error']), torch.zeros_like(reach))"
+        ],
+        [
+          53,
+          "    return dict(base=base, home=home, progress=progress, complete=complete)"
+        ]
+      ]
+    }
+  },
+  "scored_reward": {
+    "dense": {
+      "trace": "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_long_20261014/jobs/dense/final_fixed/evaluations_trace_1.json",
+      "n_controls": 10240,
+      "frames": 320,
+      "n_lanes": 32,
+      "max_total_difference": 2.384185791015625E-07,
+      "max_home_difference": 7.52005409943024E-07,
+      "max_progress_abs": 0.0,
+      "positive_home_frames": 9070,
+      "positive_before_lift_ever": 311,
+      "once_only_complete_count": 30,
+      "completion_positive_values": [
+        8.0
+      ],
+      "completion_max_count_per_lane": 1
+    },
+    "signed": {
+      "trace": "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/final_fixed/evaluations_trace_1.json",
+      "n_controls": 10240,
+      "frames": 320,
+      "n_lanes": 32,
+      "max_total_difference": 1.5894571947505653E-07,
+      "max_home_difference": null,
+      "max_progress_abs": null,
+      "positive_home_frames": 9055,
+      "positive_before_lift_ever": 325,
+      "once_only_complete_count": 0,
+      "completion_positive_values": [],
+      "completion_max_count_per_lane": 0
+    }
+  },
+  "dr_source": {
+    "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/grasp_only.py": {
+      "sha256": "375a3d9f8d327017b646279aaa476a7f25cfc8e7b13c5f2e5fc99786628f0e61",
+      "lines": [
+        "5 from mani_skill.utils.registration import register_env",
+        "6 from mani_skill.utils.structs.actor import Actor",
+        "8 from parent_v35 import RM75StackCubeEnv as BaseStackCubeEnv",
+        "12 class RM75GraspOnlyEnv(BaseStackCubeEnv):"
+      ],
+      "import_paths": [
+        "from parent_v35 import RM75StackCubeEnv as BaseStackCubeEnv"
+      ]
+    },
+    "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/parent_v35.py": {
+      "sha256": "1b8c5ad1cb2ca2e79d433089a2a2f17766e597fa9ebbf52c9115ac9c101586f2",
+      "lines": [
+        "1 from __future__ import annotations",
+        "3 from dataclasses import asdict, dataclass",
+        "6 from typing import Any, Dict, List, Optional, Sequence, Union",
+        "12 from sapien.render import RenderBodyComponent",
+        "13 from transforms3d.euler import euler2quat",
+        "15 import mani_skill.envs.utils.randomization as randomization",
+        "16 from mani_skill.agents.robots.realman import RM75Robot",
+        "17 from mani_skill.envs.tasks.digital_twins.base_env import BaseDigitalTwinEnv",
+        "18 from mani_skill.sensors.camera import CameraConfig",
+        "19 from mani_skill.utils import common, sapien_utils",
+        "20 from mani_skill.utils.logging_utils import logger",
+        "21 from mani_skill.utils.registration import register_env",
+        "22 from mani_skill.utils.scene_builder.table import TableSceneBuilder",
+        "23 from mani_skill.utils.structs.actor import Actor",
+        "24 from mani_skill.utils.structs.articulation import Articulation",
+        "25 from mani_skill.utils.structs.link import Link",
+        "26 from mani_skill.utils.structs.pose import Pose",
+        "27 from mani_skill.utils.structs.types import GPUMemoryConfig, SimConfig",
+        "92 class RM75StackCubeDomainRandomizationConfig:",
+        "94     robot_color: Optional[Union[str, Sequence[float]]] = None",
+        "95     randomize_lighting: bool = True",
+        "100     max_camera_offset: Sequence[float] = (0.025, 0.025, 0.025)",
+        "101     camera_target_noise: float = 1e-3",
+        "102     camera_view_rot_noise: float = 5e-3",
+        "103     camera_fov_noise: float = np.deg2rad(2)",
+        "104     lighting_groups: int = 8",
+        "105     cube_half_size_range: Sequence[float] = (0.02 / 2, 0.04 / 2)",
+        "106     # Physical friction randomization for the object being grasped only.",
+        "108     cube_a_friction_range: Sequence[float] = (0.3, 0.9)",
+        "119     # presented to the policy when domain randomization is enabled.",
+        "134 class RM75StackCubeEnv(BaseDigitalTwinEnv):",
+        "146         background_images_dir=None,",
+        "147         domain_randomization_config: Union[",
+        "150         domain_randomization: bool = True,",
+        "165         table_texture_dir: str = \"\",",
+        "183         self.use_table_texture_randomization = bool(table_texture_dir)",
+        "184         self.table_texture_dir = table_texture_dir if table_texture_dir else \"\"",
+        "185         self.domain_randomization = bool(domain_randomization)",
+        "186         self.background_images_dir = background_images_dir if background_images_dir else None",
+        "210         self.domain_randomization_config = RM75StackCubeDomainRandomizationConfig()",
+        "211         merged_cfg = self.domain_randomization_config.dict()",
+        "213             domain_randomization_config, RM75StackCubeDomainRandomizationConfig",
+        "215             self.domain_randomization_config = domain_randomization_config",
+        "216         elif isinstance(domain_randomization_config, dict):",
+        "217             common.dict_merge(merged_cfg, domain_randomization_config)",
+        "218             self.domain_randomization_config = dacite.from_dict(",
+        "225             self.domain_randomization_config.use_background_randomlization",
+        "288         if self.domain_randomization:",
+        "291                     -self.domain_randomization_config.camera_fov_noise,",
+        "292                     self.domain_randomization_config.camera_fov_noise,",
+        "321                 self.domain_randomization",
+        "322                 and self.domain_randomization_config.robot_color == \"random\"",
+        "345     def _apply_robot_visual_randomization(self) -> None:",
+        "347         if self.domain_randomization:",
+        "349                 self.domain_randomization_config.robot_roughness_range",
+        "352                 self.domain_randomization_config.robot_metallic_range",
+        "355                 self.domain_randomization_config.robot_specular_range",
+        "363         robot_color = self.domain_randomization_config.robot_color",
+        "376                         if robot_color is not None:",
+        "377                             if self.domain_randomization and robot_color == \"random\":",
+        "386                                 part.material.set_base_color(list(robot_color) + [1.0])",
+        "443     def _load_lighting(self, options: dict):",
+        "446         if self.domain_randomization is False:",
+        "476         if self.domain_randomization:",
+        "479             max_camera_offset = common.to_tensor(",
+        "480                 self.domain_randomization_config.max_camera_offset,",
+        "483             eyes = randomization.camera.make_camera_rectangular_prism(",
+        "485                 scale=max_camera_offset,",
+        "490             return randomization.camera.noised_look_at(",
+        "640         if self.domain_randomization:",
+        "680         if not self.domain_randomization:",
+        "716             self.domain_randomization_config.target_wood_color_probability",
+        "719             self.domain_randomization_config.target_green_color_probability",
+        "730         if not self.domain_randomization:",
+        "736             self.domain_randomization_config.target_wood_color_probability",
+        "739             self.domain_randomization_config.target_green_color_probability",
+        "758     def _apply_cube_visual_randomization(self, env_idx: torch.Tensor) -> None:",
+        "840         if self.domain_randomization:",
+        "842                 low=self.domain_randomization_config.cube_half_size_range[0],",
+        "843                 high=self.domain_randomization_config.cube_half_size_range[1],",
+        "847             low, high = self.domain_randomization_config.cube_half_size_range",
+        "858             float(v) for v in self.domain_randomization_config.cube_a_friction_range",
+        "862                 \"cube_a_friction_range must satisfy 0 <= low <= high, got \"",
+        "863                 f\"{self.domain_randomization_config.cube_a_friction_range}\"",
+        "865         if self.domain_randomization:",
+        "920         self._apply_robot_visual_randomization()",
+        "922         self.rest_qpos = torch.tensor(DEFAULT_REST_QPOS, device=self.device)",
+        "926         if self.domain_randomization:",
+        "933             self.domain_randomization",
+        "934             and self.domain_randomization_config.joint_observation_noise",
+        "968                     self.domain_randomization_config.arm_qpos_observation_noise_std",
+        "972                 self.domain_randomization_config.gripper_qpos_observation_noise_std",
+        "985                     self.domain_randomization_config.controller_target_observation_noise_std,",
+        "1210     def _initialize_episode(self, env_idx: torch.Tensor, options: dict):",
+        "1241                     self.rest_qpos.unsqueeze(0).expand(random_batch, -1).clone()",
+        "1244                     self.domain_randomization_config.initial_qpos_noise_scale",
+        "1245                     if self.domain_randomization",
+        "1347             self._apply_cube_visual_randomization(env_idx)",
+        "1384                 self.domain_randomization",
+        "1636         rest_arm = self.rest_qpos[: arm_target_qpos.shape[-1]]",
+        "1637         distance_to_rest_qpos = torch.linalg.norm(arm_target_qpos - rest_arm, dim=-1)",
+        "1647         return_complete = (actual_distance_to_rest < 0.20) & (distance_to_rest_qpos < 0.20)",
+        "1667             \"actual_distance_to_rest_qpos\": actual_distance_to_rest,",
+        "1669             \"distance_to_rest_qpos\": distance_to_rest_qpos,",
+        "1677         rest_arm = self.rest_qpos[: arm_target_qpos.shape[-1]]",
+        "1678         dist_to_rest_qpos = arm_target_qpos - rest_arm",
+        "1680             dist_to_rest_qpos = dist_to_rest_qpos + torch.randn_like(",
+        "1681                 dist_to_rest_qpos",
+        "1683                 self.domain_randomization_config.rest_delta_observation_noise_std",
+        "1685         obs = dict(dist_to_rest_qpos=dist_to_rest_qpos)",
+        "1748         actual_error = info[\"actual_distance_to_rest_qpos\"]",
+        "1749         target_error = info[\"distance_to_rest_qpos\"]",
+        "1762         # Immediate, bounded support for opening commands bridges randomized"
+      ]
+    },
+    "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/runtime/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_stack_cube.py": null,
+    "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/reward.py": {
+      "sha256": "1b325dc4151e3b37a3cf0259e804240fe7e38a1a9f96fe37d4485f95fa425790",
+      "lines": [
+        "3 from phase_logic import components as signed_components"
+      ]
+    },
+    "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/task_home.py": {
+      "sha256": "c8363a4e664d74e841e5818521223e7b2642468f147f5f26c2215ede079b7b6c",
+      "lines": [
+        "3 from mani_skill.utils.registration import register_env",
+        "4 from phase_task import EPhaseShort",
+        "5 from reward import components",
+        "11 class EHomeReference(EPhaseShort):"
+      ]
+    },
+    "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_long_20261014/preflight.json": {
+      "sha256": "f9f2f2c200a79d71c76a13a6b04b181f4e7a63df5acc01a88b989742d10c93ab",
+      "protected": {
+        "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/grasp_only.py": "375a3d9f8d327017b646279aaa476a7f25cfc8e7b13c5f2e5fc99786628f0e61",
+        "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_short_20261012/phase_logic.py": "be28b2e4cec33791f8039eaa363d1d9459a06a888177925931cdad1ae3483cec",
+        "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_short_20261012/best_logic.py": "b5cacabf04a7570cdbf8c82a120e9a90c71f888b6e24bf5315b08ae3812771c8",
+        "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/reward.py": "1b325dc4151e3b37a3cf0259e804240fe7e38a1a9f96fe37d4485f95fa425790",
+        "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/task_home.py": "c8363a4e664d74e841e5818521223e7b2642468f147f5f26c2215ede079b7b6c",
+        "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/env_config.json": "7f940f02bea5dd062211ce7b45a0203b91c8124c9cbcb725a9a9c0141d3cd7ea"
+      }
+    },
+    "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/jobs/E/status.json": {
+      "sha256": "85683f184b27b388890ca364042dca8a0357dc45b5b1d33ef7fc98413dc51e0e",
+      "flags": [
+        "--ppo.reconfiguration-freq=10",
+        "--ppo.eval-reconfiguration-freq=1",
+        "--env-kwargs-json-path=/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/jobs/E/env_config.json"
+      ]
+    }
+  }
+}

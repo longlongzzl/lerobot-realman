@@ -1,0 +1,139 @@
+{
+  "host": "22",
+  "started": "2026-11-30T21:19:56.023784+08:00",
+  "finished": "2026-11-30T21:19:56.630207+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_episode_home_step_progress_22_20261130_r1",
+    "status": "running",
+    "gpu": 0,
+    "reason": null,
+    "exit_code": null,
+    "model_training_cap": 125829120,
+    "peak_mib": 26547,
+    "lease": {
+      "status": "running",
+      "peak_mib": 21269,
+      "guard_mib": 26547
+    },
+    "INITIALIZATION.json": {
+      "checkpoint": null,
+      "fresh_adam": true,
+      "model_sha256": "c104582be5b80deb4ae5008d4517db1206f2e7eae822cd8e9f1a5b370d17d81b",
+      "planned_training_steps": 125829120,
+      "optimizer_groups": 1
+    },
+    "RECIPE.json": {
+      "single_task": true,
+      "model_input": null,
+      "episode_reward": "12 * (previous - current) joint mean absolute error",
+      "active_only_for_continuous_stable_grasp": true,
+      "terminal_lift_and_home_criteria_unchanged": true,
+      "original_acquisition_reward_unchanged": true,
+      "controller_observation_and_PPO_recipe_unchanged": true,
+      "preflight": {
+        "synthetic": {
+          "cancels_equal_reverse_motion": true,
+          "no_drop_or_regrasp_bonus": true,
+          "progresses_from_inside_previous_dead_zone": true,
+          "repeated_step_idempotent": true,
+          "independent_partial_reset": true,
+          "original_grasp_reward_and_hold_success": true
+        },
+        "replay": {
+          "controls": 10240,
+          "positive_toward": 2098,
+          "negative_away": 6088,
+          "recovered_old_zero": 2032,
+          "positive_without_continuous_grasp": 0,
+          "mean_positive_raw": 0.005861004814505577,
+          "mean_positive_normalized": 0.0009768340969458222,
+          "q95_absolute_raw": 0.05673397704958916,
+          "max_absolute_raw": 0.13410043716430664,
+          "median_grasp_raw": 3.1586484909057617
+        }
+      },
+      "training_steps": 125829120,
+      "simulation_trace_sha256": "2b8b84ce73ea45b4e2bd6907bb84c54219f92a572d01cd4018d8767a0533cdc4"
+    },
+    "CPU_PREFLIGHT.json": {
+      "exit_code": 0,
+      "output": "{\"synthetic\": {\"cancels_equal_reverse_motion\": true, \"no_drop_or_regrasp_bonus\": true, \"progresses_from_inside_previous_dead_zone\": true, \"repeated_step_idempotent\": true, \"independent_partial_reset\": true, \"original_grasp_reward_and_hold_success\": true}, \"replay\": {\"controls\": 10240, \"positive_toward\": 2098, \"negative_away\": 6088, \"recovered_old_zero\": 2032, \"positive_without_continuous_grasp\": 0, \"mean_positive_raw\": 0.005861004814505577, \"mean_positive_normalized\": 0.0009768340969458222, \"q95_absolute_raw\": 0.05673397704958916, \"max_absolute_raw\": 0.13410043716430664, \"median_grasp_raw\": 3.1586484909057617}}\n",
+      "error": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.\n  import pkg_resources\n\u001b[33;1m2026-11-30 15:53:20,423 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n"
+    },
+    "progress": "Epoch: 292, global_step=11919360",
+    "native_gate": "REFLONG_GRASP_NATIVE_PREFLIGHT_PASS 204800 640 0.0001",
+    "tail": [
+      "SPS: 608",
+      "Epoch: 290, global_step=11837440",
+      "SPS: 607",
+      "Epoch: 291, global_step=11878400",
+      "SPS: 607",
+      "Epoch: 292, global_step=11919360"
+    ],
+    "PPO_UPDATES.jsonl": {
+      "iteration": 291,
+      "step": 11919360,
+      "actual": 128,
+      "planned": 128,
+      "approx_kl": 0.01944223791360855,
+      "kl_limit": 0.05,
+      "learning_rate": 0.0001
+    },
+    "fleet_metrics.jsonl": {
+      "control": "absolute",
+      "reward": "reflong_full_hold",
+      "phase": "formal_scratch",
+      "evaluation": 6,
+      "n": 32,
+      "seed": 20261010,
+      "checkpoint_iteration": 251,
+      "ever": {
+        "retry_failed_close": 0,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 0,
+        "lift_ever": 0,
+        "current_lift_hold": 0,
+        "verified_failed": 0,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0,
+        "home_success_ever": 0,
+        "home_current": 0
+      },
+      "at_end": {
+        "retry_failed_close": 0,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 0,
+        "lift_ever": 0,
+        "current_lift_hold": 0,
+        "verified_failed": 0,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0,
+        "home_success_ever": 0,
+        "home_current": 0
+      },
+      "mean": {
+        "action": -1.321306824684143,
+        "close_saturated": 0.0,
+        "open_command": 0.988574206829071,
+        "closed_fraction": 0.0055171349085867405,
+        "pair": 0.0,
+        "home_active": 0.0,
+        "home_reward_raw": 0.0,
+        "home_toward_fraction": 0.0,
+        "home_away_fraction": 0.0,
+        "mean_abs_home_progress_rad": 0.0,
+        "touch_table": 0.0,
+        "tcp_distance": 0.033339470624923706
+      },
+      "reopen_given_failed": null,
+      "regrasp_given_reopened": null,
+      "time_unix": 1796042011.2997231
+    }
+  }
+}

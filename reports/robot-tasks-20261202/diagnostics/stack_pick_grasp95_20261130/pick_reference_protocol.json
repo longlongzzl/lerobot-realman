@@ -1,0 +1,20 @@
+{
+  "experiment": "PickCube absolute-gripper eight-way scratch long training",
+  "version": "20261010",
+  "control": "20Hz; arm target delta unchanged; gripper true absolute normalized [-1,1] -> [0,0.91] rad; no artificial gripper delay",
+  "source": "Frozen server22 RGB PPO/net-type4 and ManiSkill; no installed task replacements",
+  "training": {"steps": 120012800, "updates": 2930, "num_envs": 128, "rollout": 320, "num_minibatches": 16, "epochs": 8, "lr": 0.0001, "seed": 1},
+  "evaluation": {"n": 32, "steps": 320, "every_updates": 50, "seed": 20261010, "heldout_seeds": [20261021, 20261022, 20261023, 20261024]},
+  "success": "Reference latched bilateral lift above 4cm for 10 consecutive control steps; separately record end-frame physical hold and conditional empty-close -> open -> grasp",
+  "limits": ["Single training seed per variant, not proof of significance", "Repeated fixed-scene evaluations are not independent samples", "7001 torch2.8/cu128 and Sapien3.0.1; 7009 and22 torch2.6/cu124 and Sapien3.0.0b1; same architecture source but numerical/hardware/physics-binary confounds remain", "Natural retries may be rare; no failed attempt means conditional retry rate is undefined, not zero", "No deployment or overwrite of installed tasks"],
+  "variants": [
+    {"id":"A", "reward":"reference", "port":7001, "gpu":1, "description":"Exact recorded GraspOnly969 reward, normalization12"},
+    {"id":"B", "reward":"reference_noloss", "port":7001, "gpu":2, "description":"A minus persistent lost-before-lift penalty; other terms identical"},
+    {"id":"C", "reward":"simple_pad", "port":7009, "gpu":0, "description":"Earlier simple reward using moving finger-pad center, extended scratch budget"},
+    {"id":"D", "reward":"simple", "port":7009, "gpu":1, "description":"C with fixed TCP reaching distance, no open/close/history shaping"},
+    {"id":"E", "reward":"events", "port":22, "gpu":0, "description":"D plus first stable grasp +4 and first stable lift +8"},
+    {"id":"F", "reward":"guided", "port":22, "gpu":1, "description":"D plus tapered open-outside-capture, close-in-capture and empty-close penalty"},
+    {"id":"G", "reward":"open_guided", "port":7001, "gpu":3, "description":"F without explicit in-capture close reward; physical contact/lift motivates closure"},
+    {"id":"H", "reward":"contact_heavy", "port":7001, "gpu":0, "wait_for_idle":true, "description":"D doubles physical grasp/lift weights and normalizes by11; queue without touching sweep jobs"}
+  ]
+}

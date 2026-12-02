@@ -1,0 +1,11 @@
+{
+  "training_cap_per_arm": 0,
+  "checkpoint": "/data-training/zz/claude_robot_rl/out/drawer_fresh_train_20261129_r1/runs/fresh_clean_drawer_714302/final_ckpt.pt",
+  "sha256": "f138c0351a8275e2ac13fd0f36579896c6bdb1abfdd91e11ed9a6022e4654ed4",
+  "evaluation_steps": 30720,
+  "seeds": [
+    741913,
+    741914,
+    741915
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "host": "22",
+  "started": "2026-12-01T16:14:43.387529+08:00",
+  "finished": "2026-12-01T16:14:44.414625+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_carry_pad_target_s1_22_20261201_r1",
+    "result": "queued",
+    "priority": 90,
+    "site": "22",
+    "gpu": 0,
+    "eligible": [
+      0,
+      1
+    ]
+  }
+}

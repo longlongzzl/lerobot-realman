@@ -1,0 +1,239 @@
+{
+  "id": "e8d6f516a17d4b27b9b22eca0f177c21",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "rc": 0,
+    "gpu": 5,
+    "groups": 8,
+    "model": "d288d2539a4397b026854114698dae9ed884f050a4bbea290beb507e4434b3b3",
+    "seeds": [
+      839117,
+      593471,
+      713923,
+      427661
+    ],
+    "matched_prefixes": 128,
+    "unmodified_layouts": 102,
+    "modes": {
+      "new_upper": {
+        "lower": 26,
+        "end_base_after": 26,
+        "grip3": 0,
+        "lift10": 0,
+        "near25": 0,
+        "within20_held": 0,
+        "top": 0,
+        "top_released": 0,
+        "full20": 0,
+        "full": 0
+      },
+      "roles_lower_phase": {
+        "lower": 26,
+        "end_base_after": 15,
+        "grip3": 2,
+        "lift10": 1,
+        "near25": 6,
+        "within20_held": 0,
+        "top": 0,
+        "top_released": 0,
+        "full20": 0,
+        "full": 0
+      }
+    },
+    "by_seed": {
+      "new_upper": {
+        "839117": {
+          "lower": 7,
+          "end_base_after": 7,
+          "grip3": 0,
+          "lift10": 0,
+          "near25": 0,
+          "within20_held": 0,
+          "top": 0,
+          "top_released": 0,
+          "full20": 0,
+          "full": 0
+        },
+        "593471": {
+          "lower": 9,
+          "end_base_after": 9,
+          "grip3": 0,
+          "lift10": 0,
+          "near25": 0,
+          "within20_held": 0,
+          "top": 0,
+          "top_released": 0,
+          "full20": 0,
+          "full": 0
+        },
+        "713923": {
+          "lower": 6,
+          "end_base_after": 6,
+          "grip3": 0,
+          "lift10": 0,
+          "near25": 0,
+          "within20_held": 0,
+          "top": 0,
+          "top_released": 0,
+          "full20": 0,
+          "full": 0
+        },
+        "427661": {
+          "lower": 4,
+          "end_base_after": 4,
+          "grip3": 0,
+          "lift10": 0,
+          "near25": 0,
+          "within20_held": 0,
+          "top": 0,
+          "top_released": 0,
+          "full20": 0,
+          "full": 0
+        }
+      },
+      "roles_lower_phase": {
+        "839117": {
+          "lower": 7,
+          "end_base_after": 4,
+          "grip3": 1,
+          "lift10": 0,
+          "near25": 1,
+          "within20_held": 0,
+          "top": 0,
+          "top_released": 0,
+          "full20": 0,
+          "full": 0
+        },
+        "593471": {
+          "lower": 9,
+          "end_base_after": 5,
+          "grip3": 0,
+          "lift10": 0,
+          "near25": 1,
+          "within20_held": 0,
+          "top": 0,
+          "top_released": 0,
+          "full20": 0,
+          "full": 0
+        },
+        "713923": {
+          "lower": 6,
+          "end_base_after": 2,
+          "grip3": 0,
+          "lift10": 0,
+          "near25": 3,
+          "within20_held": 0,
+          "top": 0,
+          "top_released": 0,
+          "full20": 0,
+          "full": 0
+        },
+        "427661": {
+          "lower": 4,
+          "end_base_after": 4,
+          "grip3": 1,
+          "lift10": 1,
+          "near25": 1,
+          "within20_held": 0,
+          "top": 0,
+          "top_released": 0,
+          "full20": 0,
+          "full": 0
+        }
+      }
+    },
+    "upper_cases": [
+      {
+        "seed": 839117,
+        "lane": 17,
+        "lower": true,
+        "base_end": false,
+        "grip3": true,
+        "lift10": false,
+        "near25": true,
+        "full": false,
+        "top": false,
+        "top_released": false,
+        "full20": false,
+        "within20_held": false,
+        "best_xy_while_held_mm": 65.79,
+        "both_fingers_base": true,
+        "first": {
+          "base": 79,
+          "grip3": 278,
+          "lift10": 0,
+          "full20": 0,
+          "near25": 274,
+          "contact": 275,
+          "lost": 0,
+          "top": 0
+        },
+        "episode_end": 300,
+        "end_base_after": false
+      },
+      {
+        "seed": 427661,
+        "lane": 30,
+        "lower": true,
+        "base_end": true,
+        "grip3": true,
+        "lift10": true,
+        "near25": true,
+        "full": false,
+        "top": false,
+        "top_released": false,
+        "full20": false,
+        "within20_held": false,
+        "best_xy_while_held_mm": 60.17,
+        "both_fingers_base": false,
+        "first": {
+          "base": 79,
+          "grip3": 184,
+          "lift10": 195,
+          "full20": 0,
+          "near25": 177,
+          "contact": 170,
+          "lost": 0,
+          "top": 0
+        },
+        "episode_end": 300,
+        "end_base_after": true
+      }
+    ],
+    "clips": [
+      {
+        "seed": 839117,
+        "lane": 17,
+        "file": "roles_lower_phase_839117_lane17.mp4",
+        "sha": "8b748c88ebb1a6246f18102ac3d5e9937526a6168fa13dc006058f03974b80d0"
+      },
+      {
+        "seed": 593471,
+        "lane": 11,
+        "file": "roles_lower_phase_593471_lane11.mp4",
+        "sha": "6f38af22006514cd25f9890cf731070eca41bbacba7db629424301e17b42ce5d"
+      },
+      {
+        "seed": 713923,
+        "lane": 0,
+        "file": "roles_lower_phase_713923_lane00.mp4",
+        "sha": "c25e9a84c2f2ceb04cd80465c326f627e66257799e308f86129270424f4d9554"
+      },
+      {
+        "seed": 427661,
+        "lane": 30,
+        "file": "roles_lower_phase_427661_lane30.mp4",
+        "sha": "0643fdb86d58f0e218df72236436e224ecd96affadabf74f509eff6078af995d"
+      }
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T03:49:34.416737+08:00",
+  "finished": "2026-11-26T03:49:34.850560+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

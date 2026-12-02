@@ -1,0 +1,50 @@
+{
+  "actual_traces": {
+    "home_0": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5275621823654981
+    },
+    "home_90": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5301604866225976
+    },
+    "home_minus90": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5262189044063625
+    },
+    "no_grasp": {
+      "phase": 0,
+      "success": false,
+      "end": 0.011131821561412916,
+      "mean": 0.0701729772994927
+    },
+    "no_release": {
+      "phase": 3,
+      "success": false,
+      "end": 0.6494885964123638,
+      "mean": 0.4853680952916351
+    },
+    "early_release": {
+      "phase": 2,
+      "success": false,
+      "end": 0.00780353618553233,
+      "mean": 0.10609788945944093
+    },
+    "rim": {
+      "phase": 2,
+      "success": false,
+      "end": 0.1745326399334397,
+      "mean": 0.34083642962437666
+    }
+  },
+  "ungrasped_contrast": {
+    "home": 0.04246312355491147,
+    "far": -0.09545748166866874
+  }
+}

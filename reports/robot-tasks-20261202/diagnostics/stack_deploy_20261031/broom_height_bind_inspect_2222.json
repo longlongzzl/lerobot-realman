@@ -1,0 +1,59 @@
+{
+  "host": "2222",
+  "started": "2026-11-29T23:12:14.109395+08:00",
+  "finished": "2026-11-29T23:12:15.186121+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "preflight": "import json\nfrom pathlib import Path\nimport torch\ndef check_reward(root,stats,terms,returned,enabled):\n    if stats['controls']>=64:return\n    dense=(terms['positive_total']-terms['paper']+terms['v60_progress']+terms['reaim_shaping']\n           -terms['v60_soft_charge']-terms['failure_cost']-terms['direct_touch_cost']+terms['v60_success_bonus']+terms['stop14_reward'])\n    dense = terms['v60_success_bonus'] - terms['failure_cost']\n    assert torch.equal(dense,terms['terminal_only_reward'])\n    assert torch.allclose(dense.reshape(-1)/20,returned.reshape(-1),atol=1e-5,rtol=1e-5)\n    assert ('retry_shaping_delta' in terms)==enabled\n    if enabled:\n        delta=terms['retry_shaping_delta']\n        assert torch.isfinite(delta).all()\n        stats['retry_changed']=stats.get('retry_changed',0)+int((delta.abs()>1e-5).sum())\n    if stats['controls']==63:\n        assert not enabled or stats['retry_changed']>0\n        with (root/'NATIVE_REWARD_PIPELINE.json').open('x') as f:\n            json.dump(dict(passed=True,controls=8192,candidate=enabled,affected_lane_controls=stats.get('retry_changed',0),before_first_ppo=True),f)\n\ndef check(training_env,evaluation_env,plan):\n    b=training_env.unwrapped;e=evaluation_env.unwrapped\n    flags=[bool(getattr(x.reward_ledger,'_retry_reaim_enabled',False)) for x in (b,e)]\n    assert [b.num_envs,e.num_envs]==[128,8] and flags==[plan['retry_reaim'],False]\n    if flags[0]:\n        from broom_retry_reaim import physical_geometry,telemetry\n        with torch.no_grad():\n            g=physical_geometry(b)\n            assert all(torch.isfinite(a).all() and a.shape[0]==128 for a in g.values())\n            assert torch.equal(g['original_score'],b._first_pass_geometry()['first_pass_score'])\n            assert telemetry(b)['enabled'] and not telemetry(e)['enabled']\n    with (Path(__file__).resolve().parent/'NATIVE_RETRY_BINDING.json').open('x') as f:\n        json.dump(dict(train_eval_enabled=flags,env_counts=[128,8],real_geometry_finite=bool(flags[0])),f)\n",
+    "checks": [
+      "                   qualified_brushed=bool(brushed[i]),qualified_crossed=bool(crossed[i]),direct_touch=bool(touch[i]),progress_credit=float(credit[i])) for i in range(8)]",
+      "                dense=t['v60_success_bonus']-t['failure_cost']",
+      "                assert torch.equal(out[1].reshape(-1)*20,dense.reshape(-1))"
+    ],
+    "cases": {
+      "ablation_hooks.py": [
+        "                  success=sum(x['successes'] for x in results),reward_repair=PLAN['reward_repair'],"
+      ],
+      "verify_size_profile.py": [
+        "                source_reward=plan['reward_repair'],physics_rollouts=0,ppo_updates=0)"
+      ],
+      "terminal_sweep_reward.py": [
+        "        t['terminal_only_reward'] = self._terminal_reward.clone()"
+      ],
+      "train.py": [
+        "print('ABLATION_PHASE',json.dumps({k:PLAN[k] for k in ['arm','arm_training_cap','parent_iteration','reward_repair','detector']}),flush=True)"
+      ],
+      "trial_geometry_preflight.py": [
+        "    assert torch.equal(dense,terms['terminal_only_reward'])"
+      ]
+    },
+    "ver": "import torch\nfrom terminal_sweep_reward import install\n\nclass Fixture:\n    device='cpu'\n    num_envs=4\n    def _initialize_episode(self,idx,options):\n        self.elapsed_steps[idx]=0\n    def compute_dense_reward(self,obs,action,info):\n        self.reward_terms={'qualified_success':info[0],'failed':info[1]}\n        return torch.full((4,),123.0)\n    def step(self,success,fail):\n        return self.compute_dense_reward(None,None,(torch.tensor(success,dtype=torch.bool),torch.tensor(fail,dtype=torch.bool))).tolist()\ninstall(Fixture)\nf=Fixture()\nf.elapsed_steps=torch.zeros(4,dtype=torch.long)\nf._initialize_episode(torch.arange(4),{})\nf.elapsed_steps+=1\nassert f.step([1,0,0,0],[0,1,0,0])==[50,-5,0,0]\nassert f.step([1,0,0,0],[0,1,0,0])==[50,-5,0,0]\nf.elapsed_steps+=1\nassert f.step([1,0,0,1],[0,1,0,1])==[0,0,0,-5]\nf._initialize_episode(torch.tensor([0,3]),{})\nf.elapsed_steps+=1\nassert f.step([0,0,0,1],[1,1,0,0])==[-5,0,0,50]\n\n",
+    "plan": {
+      "keep_original_reward_action_PPO": true,
+      "group_root": "/data4/py/broom_size_profile_5to10_20261126/broom_terminal_5to10",
+      "reward_repair": "terminal",
+      "reward_profile": "C",
+      "near_highwater_reward_protocol": "first_approach_prefix_release_on_qualifiedbrush_v1",
+      "control_has_no_new_reward_helper": true
+    },
+    "manifest": [
+      "ASSET_PREFLIGHT.json",
+      "CPU_STAGE.json",
+      "HWM_TRAINING_CONFIGURATION.json",
+      "LONG_CPU_STAGE_RESULT.json",
+      "LONG_NATIVE_REVIEW.json",
+      "NATIVE_2222_ENV.json",
+      "PARTIAL_TARGET_INSTALL.json",
+      "PARTIAL_TARGET_TRAINING_BINDING.json",
+      "RECOVERY_SCENE_PRECHARGES.json",
+      "RELEASE.json",
+      "RESET_BINDING_PREINSTALL.json",
+      "STAGING_ONLY.json",
+      "TAIL_HISTORICAL_COSTS.json",
+      "TRAINING_PLAN.json",
+      "original_ARM_COMPLETED.json",
+      "original_EVAL_RESULT.json"
+    ]
+  }
+}

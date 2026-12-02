@@ -1,0 +1,34 @@
+{
+  "gpu_index": 3,
+  "gpu_uuid": "GPU-f440fbb2-7aac-3a52-d9de-65eaf6c4800c",
+  "shared_with": [
+    {
+      "pid": 2299766,
+      "mib": "2203",
+      "process": "/data/fhb/LeRobot-src/.venv/bin/python"
+    },
+    {
+      "pid": 2299758,
+      "mib": "2303",
+      "process": "/data/fhb/LeRobot-src/.venv/bin/python"
+    },
+    {
+      "pid": 2299762,
+      "mib": "1766",
+      "process": "/data/fhb/LeRobot-src/.venv/bin/python"
+    },
+    {
+      "pid": 2299754,
+      "mib": "1772",
+      "process": "/data/fhb/LeRobot-src/.venv/bin/python"
+    }
+  ],
+  "initial_free_mib": 16477,
+  "budget_mib": 9500,
+  "status": "completed",
+  "pid": 2484452,
+  "task": "full table readout initialization comparison",
+  "run": "/myhome/lpy/claude_exp_7001/pour_home_full_20261201/out/readout_48",
+  "worker_pid": null,
+  "peak_mib": 8081
+}

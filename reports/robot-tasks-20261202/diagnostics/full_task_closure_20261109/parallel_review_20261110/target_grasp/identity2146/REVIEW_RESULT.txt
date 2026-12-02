@@ -1,0 +1,19 @@
+Target Grasp identity2146 — 冻结交付（CPU/只读远端）
+
+保留：Target 累计451/560，109未分配；Pick指定ckpt276为31/32=96.875%；Place32/32只属于421轮，不能赋给434轮final。R7的49步pickfreeze+18步goalplacefreeze仍只是人工单物/目标条件。所有已消费尝试和缺失证据保持，不更改队列、STATE、RUNBOOK或训练。
+
+新增真实资料：从pc248既存物理相机multi_roi捕获只读导出64个policy前RGB128，以及5张原始640x480相机帧；原NPZ与RGB逐帧SHA在read_real_capture_rgb_pc248.json。此捕获是20260925的其他checkpoint1326，与受保护Target checkpoint不同，不可借用成功率。原manifest宣告same async_read frame before policy preprocessing。原始64帧没有现成同色干扰基准。
+
+机制：人工首帧点[112,82]选定外观；之后只读同帧RGB、首帧颜色/面积与上次锚点。object/goal分别保存角色、scene/epoch/连续frame和选择ID。无模型ROI、GT坐标、动作或状态作为追踪输入。不是自动语义检测器；所有输出action_authorized=false。
+
+真实64帧：首帧连通分量83像素，0–13共14帧接受；frame14可见候选41像素=49.3976%，低于冻结55%面积门限，拒绝并锁止；余49帧不重关联。图像中夹爪部分遮挡与面积下降相符，但没有独立分割GT，不能把遮挡因果当已量化真值。CPU本次总0.135994秒/max0.039079秒仅一次本机运行统计，非性能基准。阈值在看过序列后设定，非held-out成绩。fresh replay 64/64逐字段相同。
+
+旧R7颜色扰动67帧：同版首帧人工点[112,113]，0选定、1跟踪、2首次拒绝、其后64帧锁止。颜色DR域不能稳定工作；没有调参追分。原67帧SHA逐帧复核，原策略成功不意味着此新机制成功。
+
+另40帧人工CPU像素夹具（不是真实相机/原生渲染）：5类各8帧。运动持续跟踪；同色双候选、完全遮挡、颜色改变从frame3拒绝并锁止；goal角色保持。刻意将目标换成同外观单个替身时，frame3–7误接收5/5，像素不可区分，这直接否定通用实例身份解决声明。不能把夹具结果写成真实同色遮挡成绩。
+
+可执行下一步：render_identity_native.py + guard/cases/tracker，以及CPU独立score_render_identity.py。新独立场景4类x8帧=32次update_render与take_picture；只构造RenderSystem，不构造PhysX/env，不调用Scene.step，不加载策略/权重；0控制/0更新。实际SAPIEN源码/类型定义来自22只读读回，render_api/INDEX.json绑定5份源SHA。入口未执行，scorer仅语法检查，不能声称已原生验证。
+
+原生候选仍待root准入集成：ADMISSION模板authorized=false，原22队列/guard/claim/schema/lease、实际渲染设备PCI、runtime二进制/着色器pins和输出quota均需root绑定。8GiB只是未实测冷启动预留建议；20%RAM、32MiB含4MiBreserve、300秒总时限/120秒首帧人工审图、完整计数和外层清理计划见RENDER32_PROTOCOL.json。无远端写入、派发或新预算分配。此新render研究资源须独立审定，不从109控制步自动扣用或授权。
+
+验收优先顺序：核manifest和64真实RGB及R7负例；看real_tracking_contact_sheet.png；审read_real_capture_rgb_pc248.json原出处/非Targetcheckpoint；审native入口及未测限制。root独立接手之后，若批准原生诊断，必须先真正完成队列/guard字段适配与源/资源gate，不能直接把模板改true运行。

@@ -1,0 +1,39 @@
+{
+  "status": "completed",
+  "job": "eval_tower_sixstage_home_2441_baseline_fixed_22_20261130",
+  "iteration": 2441,
+  "group": "baseline_fixed",
+  "gpu": 1,
+  "episodes": 256,
+  "counters": {
+    "green_search": 35,
+    "finger_hit_before_grip": 4,
+    "arm_hit_before_grip": 0,
+    "topple_before_grip": 2,
+    "base_unseated_before_grip": 4,
+    "green_grasp": 20,
+    "green_release": 0,
+    "first_green_grip_controls": 20,
+    "full_ordered": 0,
+    "strict_before_grip": 35,
+    "strict_finger_hit": 4,
+    "strict_hit_red": 3,
+    "strict_hit_blue": 2,
+    "red_grasp": 244,
+    "red_lift10": 236,
+    "carried_lower10": 156,
+    "carried_green_grasp3": 16,
+    "carried_green_lift10": 13,
+    "carried_full20": 0,
+    "success": 0
+  },
+  "model": "90d9fe4b7552ae90589568c872735a38986755c5c435ec69f80f4ccc541947f2",
+  "video": {
+    "sha": "c75abbed2dcec5ee42b37656ea7855ff317095c67b6baf1a5eb0655ac11606a7",
+    "seed": 30004,
+    "lane": 20,
+    "full": false,
+    "frames": 75,
+    "path": "D:\\codex_project\\机器人\\outputs\\Tower_六阶段奖励_20261129\\Tower_HOME_29995008_baseline_fixed_30004_lane20.mp4"
+  }
+}

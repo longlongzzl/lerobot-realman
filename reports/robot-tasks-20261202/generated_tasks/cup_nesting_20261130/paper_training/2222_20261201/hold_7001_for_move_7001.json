@@ -1,0 +1,13 @@
+{
+  "host": "7001",
+  "started": "2026-12-01T14:20:54.045395+08:00",
+  "finished": "2026-12-01T14:20:54.787346+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "pipeline_cup_nesting_paper_s1_7001_20261130_r1",
+    "status": "held",
+    "native_started": false,
+    "other_rows_unchanged": true
+  }
+}

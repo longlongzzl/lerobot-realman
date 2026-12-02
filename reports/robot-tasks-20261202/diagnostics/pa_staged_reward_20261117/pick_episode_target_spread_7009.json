@@ -1,0 +1,14 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T21:57:25.278041+08:00",
+  "finished": "2026-12-01T21:57:25.797427+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "n": 32,
+    "distance_to_batch_median_rad": 0.050609162825400004,
+    "max_to_batch_median_rad": 0.07921163626523745,
+    "n_distinct": 32,
+    "wrappers": {}
+  }
+}

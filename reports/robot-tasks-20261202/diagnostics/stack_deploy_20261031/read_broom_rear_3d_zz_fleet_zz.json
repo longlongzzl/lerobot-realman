@@ -1,0 +1,32 @@
+{
+  "host": "zz",
+  "started": "2026-12-02T11:03:35.682365+08:00",
+  "finished": "2026-12-02T11:03:36.172411+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "COMPLETED.json": {
+      "success": 0,
+      "episodes": 64,
+      "new_policy_controls": 10002432,
+      "optimizer_updates": 145697
+    },
+    "MISS_RECOVERY_RESULT.json": {
+      "episodes": 64,
+      "success": 0,
+      "first_miss": 8,
+      "distinct_resweep": 0,
+      "successful_distinct_resweep": 0,
+      "later_brush": 0,
+      "later_success": 0
+    },
+    "TRAINING_GUARD.json": {
+      "exit_code": 0,
+      "child_exit_code": 0,
+      "started": 1796047864.1239114,
+      "finished": 1796180171.9417171,
+      "automatic_retry": false,
+      "resource_or_monitoring_errors_not_ignored": true
+    }
+  }
+}

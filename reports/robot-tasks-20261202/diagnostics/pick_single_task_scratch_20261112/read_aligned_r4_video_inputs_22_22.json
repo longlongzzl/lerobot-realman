@@ -1,0 +1,97 @@
+{
+  "host": "22",
+  "started": "2026-11-27T23:21:35.573013+08:00",
+  "finished": "2026-11-27T23:21:36.253339+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "workdir": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r4",
+    "argv": [
+      "/home/lpy/anaconda3/envs/maniskill3/bin/python",
+      "-u",
+      "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r4/train.py",
+      "--net-type=4",
+      "--ppo.alpha=0.2",
+      "--ppo.end_alpha=0.4",
+      "--ppo.sigma=0.2",
+      "--ppo.tcl_weight=1.0",
+      "--ppo.tcl_choice=5",
+      "--ppo.search_entropy=1",
+      "--ppo.ent_coef=0.0",
+      "--ppo.target_kl=0.05",
+      "--ppo.act_type=1",
+      "--ppo.no-partial-reset",
+      "--choice=10",
+      "--z_detach=0",
+      "--use_attn=1",
+      "--critic_use_pi=1",
+      "--ppo.reconfiguration-freq=10",
+      "--ppo.eval-reconfiguration-freq=1",
+      "--env-id=RM75StackCube-v1",
+      "--ppo.gamma=0.99",
+      "--ppo.gae_lambda=0.95",
+      "--env-kwargs-json-path=/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r4/env_config.json",
+      "--ppo.seed=1",
+      "--ppo.num_envs=128",
+      "--ppo.num-steps=320",
+      "--ppo.update_epochs=8",
+      "--ppo.num_minibatches=16",
+      "--ppo.learning-rate=0.0001",
+      "--ppo.total_timesteps=125829120",
+      "--ppo.num_eval_envs=32",
+      "--ppo.num-eval-steps=320",
+      "--ppo.eval-freq=50",
+      "--ppo.exp-name=ours_pick_aligned_home_22_20261127_r4",
+      "--ppo.control_mode=pd_joint_target_delta_pos",
+      "--ppo.no-capture-video"
+    ],
+    "env": {
+      "PYTHONPATH": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r4/runtime:/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r4",
+      "XDG_CACHE_HOME": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r4/cache"
+    },
+    "gpus": [
+      "0, Tesla V100S-PCIE-32GB, 32768, 11189, 67",
+      "1, Tesla V100S-PCIE-32GB, 32768, 11204, 70"
+    ],
+    "apps": [
+      "GPU-31cfeec2-d467-3b7a-1ad4-f29cd58de446, 33759, 21269",
+      "GPU-592c719b-f855-a49d-9a83-25d5d3e9163a, 28315, 21263"
+    ],
+    "active": [
+      [
+        "ours_pick_aligned_home_22_20261127_r3",
+        1
+      ],
+      [
+        "ours_pick_aligned_home_22_20261127_r4",
+        0
+      ]
+    ],
+    "files": [
+      "reflong_grasp_reward.py",
+      "CPU_PREFLIGHT.json",
+      "grasp_only.py",
+      "reflong_retry_tracker.py",
+      "EXPERIMENT.json",
+      "NATIVE_HOME_RESET.json",
+      "env_config.json",
+      "pick_carry_home_reward.py",
+      "task.py",
+      "train.py",
+      "benchmark_trace.py",
+      "INITIALIZATION.json",
+      "parent_v35.py",
+      "protocol.json"
+    ],
+    "clips": [],
+    "checkpoint": [
+      [
+        "runs/ours_pick_aligned_home_22_20261127_r4_1/ckpt_2201_success0.000.pt",
+        6886818
+      ]
+    ],
+    "views": {
+      "train.py": "\"\"\"Registration, runtime checks and telemetry around UNMODIFIED RGB PPO.\"\"\"\nimport os\nimport sys\nimport json\nimport runpy\nimport time\nfrom pathlib import Path\nimport gymnasium as gym\nimport torch\nimport mani_skill\nimport task\nfrom benchmark_trace import BenchmarkTrace, SCENE_SEEDS\nfrom reflong_retry_tracker import RetryTracker\nassert '--ppo.evaluate' not in sys.argv\nassert not any('checkpoint' in arg.lower() for arg in sys.argv[1:])\n\ndef forbid_model_load(*args, **kwargs):\n    raise RuntimeError('Fresh Pick grasp training forbids checkpoint inputs')\ntorch.load = forbid_model_load\nfrom mani_skill.vector.wrappers import gymnasium as vm\n\nHERE = Path(__file__).resolve().parent\nassert Path(mani_skill.__file__).resolve().is_relative_to(HERE / 'runtime')\noriginal_make = gym.make\noriginal_infos = vm.get_infos\nvm.get_infos = lambda id, info: original_infos('RM75StackCube-v1' if id == 'RM75PickCubeFleet8-v1' else id, info)\nEVAL_ENVS = int(os.environ['FLEET_EVAL_ENVS'])\nEVAL_SEED = int(os.environ.get('FLEET_EVAL_SEED', '20261010'))\nEVAL_FREQ = int(os.environ['FLEET_EVAL_FREQ'])\nPHASE = os.environ['FLEET_PHASE']\n\n\ndef make(id, *a, **kw):\n    env = original_make('RM75PickCubeFleet8-v1' if id == 'RM75StackCube-v1' else id, *a, **kw)\n    if id != 'RM75StackCube-v1':\n        return env\n    u = env.unwrapped\n    def assert_controller():\n        g = u.agent.controller.controllers['gripper']\n        arm = u.agent.controller.controllers['arm']\n        assert g.config.use_delta == (task.CONTROL == 'delta') and not g.config.use_target\n        assert arm.config.use_delta and arm.config.use_target\n        assert u.control_freq == 20\n        if task.CONTROL == 'absolute':\n            assert g.config.lower == 0. and g.config.upper == .91\n        return g\n    g = assert_controller()\n    print('FLEET_CONTROLLER_VERIFIED', task.CONTROL, task.REWARD, u.num_envs, str(g.config), flush=True)\n    if u.num_envs != EVAL_ENVS:\n        return env\n    trace = BenchmarkTrace(u, HERE / \"GRASP_BENCHMARK.jsonl\")\n    tracker = RetryTracker(u.num_envs, u.device)\n    original_reset = env.reset\n    def reset(**kwargs):\n        seed = kwargs.get('seed')\n        trace.reset(seed if seed in SCENE_SEEDS else EVAL_SEED)\n        kwargs['seed'] = trace.seed\n        result = original_reset(**kwargs)\n        assert_controller()\n        tracker.reset(slice(None))\n        assert not u._pending_home.any()\n        init_actual=u.agent.robot.get_qpos()[:,:7]\n        assert torch.allclose(u._episode_home,init_actual,rtol=0,atol=2e-5)\n        if not (HERE/'NATIVE_HOME_RESET.json').exists():\n            (HERE/'NATIVE_HOME_RESET.json').write_text(json.dumps(dict(\n                goal_is_actual_reset=True,episodes=u.num_envs,max_error=float((u._episode_home-init_actual).abs().max()))))\n        return result\n    env.reset = reset\n    original_step = env.step\n    count = 0\n    ever = {}\n    metrics = {}\n    def step(action):\n        nonlocal count, ever, metrics\n        out = original_step(action)\n        info = out[-1]\n        count += 1\n        current_g = u.agent.controller.controllers['gripper']\n        closed = (current_g.qpos[:, current_g.control_joint_indices].flatten() / .91).clamp(0, 1)\n        center = (u.agent.finger1_pad.pose.p + u.agent.finger2_pad.pose.p) * .5\n        left = u.scene.get_pairwise_contact_forces(u.agent.finger1_link, u.cube_a).norm(dim=-1)\n        right = u.scene.get_pairwise_contact_forces(u.agent.finger2_link, u.cube_a).norm(dim=-1)\n        height = u.cube_a.pose.p[:, 2] - u.cube_half_sizes\n        distance = (center - u.cube_a.pose.p).norm(dim=-1)\n        historic = tracker.update(u._elapsed_steps, closed, left, right, height, distance,\n                                  info['grasp_bilateral_contact'], info['touching_table'], info['lift_ever'])\n        info.update({name: value for name, value in historic.items() if name.startswith('verified_')})\n        if count==1:\n            from mani_skill.agents.controllers.pd_joint_pos import PDJointPosController\n            arm=u.agent.controller.controllers['arm']\n            assert type(arm) is PDJointPosController\n            assert arm.config.use_delta and arm.config.use_target\n            print(\"PICK_NATIVE_ARM_MATCHES_PURE_GRASP\", type(arm).__name__, flush=True)\n        trace.step(info)\n        keys = ('retry_failed_close', 'retry_opened', 'retry_regrasped', 'grasp_ever', 'lift_ever', 'current_lift_hold', 'verified_failed', 'verified_opened', 'verified_regrasped', 'verified_recovered', 'home_success_ever', 'home_current')\n        for k in keys:\n            ever[k] = ever.get(k, torch.zeros_like(info[k])) | info[k]\n        # Reset can replace controller objects; always read the current one.\n        current_g = u.agent.controller.controllers['gripper']\n        q = current_g.qpos[:, current_g.control_joint_indices].flatten() / .91\n        vals = {'action': action[:, -1], 'close_saturated': (action[:, -1] >= 1).float(),\n                'open_command': (action[:, -1] < -.5).float(), 'closed_fraction': q,\n                'pair': info['grasp_bilateral_contact'].float(),\n                'home_error_l2': info['home_error_l2'],\n                'touch_table': info['touching_table'].float(),\n                'tcp_distance': torch.linalg.norm(u.agent.tcp.pose.p - u.cube_a.pose.p, dim=-1)}\n        for k, v in vals.items():\n            metrics[k] = metrics.get(k, torch.zeros((), device=u.device)) + v.float().mean()\n        if count % 320 == 0:\n            nfailed = int(ever['retry_failed_close'].sum())\n            nopened = int(ever['retry_opened'].sum())\n            row = {'control': task.CONTROL, 'reward': task.REWARD, 'phase': PHASE,\n                   'evaluation': count // 320, 'n': u.num_envs, 'seed': trace.seed,\n                   'checkpoint_iteration': None if trace.seed in SCENE_SEEDS else (count // 320 - 1) * EVAL_FREQ + 1,\n                   'ever': {k: int(v.sum()) for k, v in ever.items()},\n                   'at_end': {k: int(info[k].sum()) for k in keys},\n                   'mean': {k: float(v / 320) for k, v in metrics.items()},\n                   'reopen_given_failed': nopened / nfailed if nfailed else None,\n                   'regrasp_given_reopened': int(ever['retry_regrasped'].sum()) / nopened if nopened else None,\n                   'time_unix': time.time()}\n            with Path(os.environ['FLEET_METRICS']).open('a') as f:\n                f.write(json.dumps(row) + '\\n')\n            print('FLEET_EVALUATION', json.dumps(row), flush=True)\n            ever, metrics = {}, {}\n        return out\n    env.step = step\n    return env\n\n\ngym.make = make\nif PHASE != 'heldout':\n    assert not any(a.startswith('--ppo.checkpoint') for a in sys.argv)\nrunpy.run_module('lerobot_sim2real.scripts.train_ppo_rgb', run_name='__main__')\nprint('FLEET_PPO_RETURNED_SUCCESSFULLY', PHASE, task.CONTROL, task.REWARD, flush=True)\nsys.stdout.flush()\nsys.stderr.flush()\nos._exit(0)\n"
+    }
+  }
+}

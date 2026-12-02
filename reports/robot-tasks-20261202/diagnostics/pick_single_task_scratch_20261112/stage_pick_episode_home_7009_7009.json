@@ -1,0 +1,22 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T22:48:53.394438+08:00",
+  "finished": "2026-11-29T22:49:04.104942+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_full_hold_episode_home_7009_20261129_r1",
+    "status": "queued",
+    "gpu": 0,
+    "budget": 125829120,
+    "cpu": {
+      "independent_lanes": true,
+      "exact_base_until_stable": true,
+      "moves_home_before_lift": true,
+      "lift_priority": true,
+      "no_reward_after_drop": true,
+      "settles_at_actual_reset": true,
+      "partial_reset": true
+    }
+  }
+}

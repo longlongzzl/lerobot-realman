@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-29T22:56:46.011287+08:00",
+  "finished": "2026-11-29T22:56:47.005895+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "{\n  \"PYTHONPATH\": \"/data-training/zz/claude_robot_rl/out/pa_grasp_fresh50m_zz_20261126_r1:/data-training/zz/claude_robot_rl/out/pa_grasp_fresh50m_zz_20261126_r1/runtime:/data-training/zz/claude_robot_rl/out/pa_grasp_fresh50m_zz_20261126_r1/runtime/pick_anything_v11_contact_approach_20261018:/data-training/zz/claude_robot_rl/code/zz_env:/data-training/zz/claude_robot_rl/out/ops18/sapien301_from7001:/data-training/zz/claude_robot_rl/assets/reference7009/lerobot-sim2real:/data-training/zz/claude_robot_rl/code/reference7009/Task-Studio\",\n  \"PYTHONNOUSERSITE\": \"1\",\n  \"LD_PRELOAD\": \"/usr/lib/x86_64-linux-gnu/libstdc++.so.6\",\n  \"VK_ICD_FILENAMES\": \"/etc/vulkan/icd.d/nvidia_icd.json\",\n  \"MS_ASSET_DIR\": \"/data-training/zz/claude_robot_rl/assets/reference7009/.maniskill\",\n  \"MANISKILL_ASSET_DIR\": \"/data-training/zz/claude_robot_rl/assets/reference7009/.maniskill/data\",\n  \"SAPIEN_ASSET_DIR\": \"/data-training/zz/claude_robot_rl/assets/reference7009/.sapien\",\n  \"PYTHONDONTWRITEBYTECODE\": \"1\",\n  \"NO_ALBUMENTATIONS_UPDATE\": \"1\",\n  \"SETUPTOOLS_USE_DISTUTILS\": \"local\",\n  \"TMPDIR\": \"/data-training/zz/claude_robot_rl/out/pa_grasp_fresh50m_zz_20261126_r1/tmp\",\n  \"XDG_CACHE_HOME\": \"/data-training/zz/claude_robot_rl/out/pa_grasp_fresh50m_zz_20261126_r1/cache\",\n  \"MPLCONFIGDIR\": \"/data-training/zz/claude_robot_rl/out/pa_grasp_fresh50m_zz_20261126_r1/cache/mpl\",\n  \"OPENBLAS_NUM_THREADS\": \"4\",\n  \"OMP_NUM_THREADS\": \"4\",\n  \"WANDB_MODE\": \"disabled\"\n}\n['from mani_skill.agents.robots.realman import RM75Robot', '    agent: RM75Robot']\n"
+}

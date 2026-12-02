@@ -1,0 +1,189 @@
+{
+  "ready": {
+    "id": "ours_tower_open_plateau_s1_7001_20261130_r1",
+    "passed": true,
+    "open_plateau": {
+      "passed": true,
+      "CPU_only": true,
+      "apertures": [
+        0.30000001192092896,
+        0.550000011920929,
+        0.699999988079071,
+        0.8500000238418579,
+        0.9900000095367432
+      ],
+      "approach_potential": [
+        0.5105594992637634,
+        0.699118435382843,
+        0.8122537732124329,
+        0.8122537732124329,
+        0.8122537732124329
+      ],
+      "aligned_close_rewards": [
+        0.06999999284744263,
+        0.04500000178813934,
+        0.030000001192092896,
+        0.015000000596046448,
+        0.0010000020265579224
+      ],
+      "equal_above_threshold": true,
+      "approaching_is_rewarded": true,
+      "premature_closure_debits": true
+    },
+    "six_stage": {
+      "passed": true,
+      "CPU_only": true,
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "lane_controls": 285,
+      "natural_contact_exempt": true,
+      "early_drop_rejected": true,
+      "pregrasp_wrong_contact_penalized": true,
+      "actual_aperture_used": true,
+      "partial_reset": true,
+      "repeated_reads": true,
+      "normalization_divisor": 8
+    },
+    "initial": {
+      "path": "/myhome/lpy/claude_exp_7001/ours_tower_open_plateau_s1_7001_20261130_r1/artifacts/inputs/phase_handoff_step0.pt",
+      "sha256": "8e9567013e3fe5a62d181503165eba01c898d621b1c252e691c843115fff43fe",
+      "bytes": 7762017,
+      "model_digest": "fca69146984fdbdcaa68d9aa255b1a59076b25d0413b2dda950f5d6d7c4aafd3",
+      "model_step": 0,
+      "optimizer_steps": 0,
+      "optimizer_states": 0,
+      "parent_checkpoint": null
+    },
+    "assets": {
+      "background_images_dir": 40670,
+      "table_texture_dir": 647
+    }
+  },
+  "normalized_action_comparison": {
+    "previous82": {
+      "deterministic_command_percentiles": [
+        -0.13620974123477936,
+        0.280772465467453,
+        0.42488712072372437,
+        0.5370129883289337,
+        0.6738016605377197
+      ],
+      "gripper_effective_std": 0.889154314994812,
+      "controls": 38272,
+      "aligned_lanes_all_ticks_range": [
+        -0.11857961863279343,
+        0.6232465505599976
+      ],
+      "close_side_mean_fraction": 0.9968906772575251,
+      "finger_aperture_median": 0.2896119952201843,
+      "expected_fraction_sampled_above_zero_if_replaying_these_observations": 0.678156620217104
+    },
+    "first82": {
+      "deterministic_command_percentiles": [
+        -1.0,
+        -0.9999504089355469,
+        -0.9997895061969757,
+        -0.9987890183925628,
+        -0.9970275163650513
+      ],
+      "gripper_effective_std": 0.4063025116920471,
+      "controls": 38272,
+      "aligned_lanes_all_ticks_range": null,
+      "close_side_mean_fraction": 0.0,
+      "finger_aperture_median": 0.9994925856590271,
+      "expected_fraction_sampled_above_zero_if_replaying_these_observations": 0.006943740263468971
+    },
+    "new164": {
+      "deterministic_command_percentiles": [
+        -0.9999960064888,
+        -0.9972274601459503,
+        -0.9940950274467468,
+        -0.9831521809101105,
+        -0.9470801949501038
+      ],
+      "gripper_effective_std": 0.4,
+      "controls": 19136,
+      "aligned_lanes_all_ticks_range": [
+        -0.9999833703041077,
+        -0.9567338824272156
+      ],
+      "close_side_mean_fraction": 0.0,
+      "finger_aperture_median": 0.9970474541187286,
+      "expected_fraction_sampled_above_zero_if_replaying_these_observations": 0.006579180780300482
+    }
+  },
+  "reward_sha256": "991fc3e6cf8da48627308cd7349363bfd8fb2b8f7f04201e3edd2aefe1eecacf",
+  "release_comparison": {
+    "status": "completed",
+    "episodes_completed": 256,
+    "gpu": 1,
+    "rc": 0,
+    "totals": {
+      "original": 28,
+      "proposed": 40,
+      "physical_clean10": 155,
+      "original_tower": 0,
+      "proposed_tower": 0,
+      "centered_path": 68
+    },
+    "added": [
+      [
+        30001,
+        25
+      ],
+      [
+        30002,
+        11
+      ],
+      [
+        30003,
+        1
+      ],
+      [
+        30004,
+        15
+      ],
+      [
+        30004,
+        19
+      ],
+      [
+        30005,
+        9
+      ],
+      [
+        30006,
+        16
+      ],
+      [
+        30006,
+        24
+      ],
+      [
+        30006,
+        27
+      ],
+      [
+        30007,
+        25
+      ],
+      [
+        30007,
+        27
+      ],
+      [
+        30008,
+        3
+      ]
+    ],
+    "lost": [],
+    "model": "90d9fe4b7552ae90589568c872735a38986755c5c435ec69f80f4ccc541947f2",
+    "passed": true
+  }
+}

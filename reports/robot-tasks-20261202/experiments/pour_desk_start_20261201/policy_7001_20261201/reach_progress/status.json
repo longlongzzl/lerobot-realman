@@ -1,0 +1,13 @@
+{
+  "gpu_index": 0,
+  "gpu_uuid": "GPU-2a1e9bd5-bd46-9e58-d901-5a95262f7c98",
+  "shared_with": [],
+  "initial_free_mib": 24563,
+  "budget_mib": 9500,
+  "status": "completed",
+  "pid": 2884143,
+  "task": "full table reach reward comparison",
+  "run": "/myhome/lpy/claude_exp_7001/pour_home_full_20261201/out/reach_progress_48",
+  "worker_pid": null,
+  "peak_mib": 8088
+}

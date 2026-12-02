@@ -1,0 +1,15 @@
+{
+  "host": "zz",
+  "started": "2026-12-02T15:05:06.428326+08:00",
+  "finished": "2026-12-02T15:05:07.861879+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "queued": "eval_broom_route_ten_straight_path_1476_r1_1604",
+    "serial_ready": true,
+    "archive": "/data-training/zz/claude_robot_rl/out/eval_broom_route_ten_straight_path_1476_r1_1604/prelaunch_failure_dec2",
+    "checkpoint": "5a3ce3f7861d36f42e16daad6b2702025ea0b8e5a8da7b8bb1feb7e9334f22d5",
+    "training_steps": 0,
+    "episodes": 32
+  }
+}

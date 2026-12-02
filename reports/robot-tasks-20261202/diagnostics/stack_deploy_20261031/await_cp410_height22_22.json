@@ -1,0 +1,34 @@
+{
+  "host": "22",
+  "started": "2026-12-01T20:51:19.876675+08:00",
+  "finished": "2026-12-01T20:51:26.585311+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "receipt": false,
+    "geometry": true,
+    "scenes": [
+      {
+        "seed": 30001,
+        "episodes": 32,
+        "success": 0,
+        "match": {}
+      },
+      {
+        "seed": 30002,
+        "episodes": 32,
+        "success": 0,
+        "match": {
+          "rgb_exact_frames": 75,
+          "rgb_mean_abs_diff": 0.0,
+          "first_rgb_mean_abs_diff": 0.0,
+          "qpos_max_abs_diff": 0.0,
+          "first_arm_max_abs_diff": 0.0,
+          "action_max_abs_diff": 0.0,
+          "frames": 75
+        }
+      }
+    ]
+  }
+}

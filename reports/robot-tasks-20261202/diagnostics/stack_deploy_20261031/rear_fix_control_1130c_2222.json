@@ -1,0 +1,26 @@
+{
+  "id": "rear_fix_control_1130c",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "archived_rebuild_error": 0.24235814809799194,
+    "fixed_passed": true,
+    "root": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1_from_1118",
+    "parent": 1118,
+    "passed": true,
+    "actual_dry": true,
+    "full_sha256": "4c57eda9c4adaad0dd6d8f4cdcb3583959446857b5484975d265f8ded2b13694",
+    "roi_adam_states": 18,
+    "main_adam_states": 40,
+    "train_build_offset": 22,
+    "remaining_policy_controls": 7012352,
+    "uncommitted_round": 1119,
+    "queued": true,
+    "preferred": 7,
+    "free": []
+  },
+  "host": "2222",
+  "started": "2026-11-30T15:41:58.939726+08:00",
+  "finished": "2026-11-30T15:42:13.162385+08:00",
+  "persistent_connection": true
+}

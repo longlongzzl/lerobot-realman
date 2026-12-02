@@ -1,0 +1,35 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T16:08:11.766505+08:00",
+  "finished": "2026-12-01T16:08:18.853432+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_dense_home_decay1_finetune_7009_20261201_r1",
+    "status": "queued",
+    "gpu": 1,
+    "budget": 2048000,
+    "matched_files": {
+      "train.py": true,
+      "task.py": true,
+      "grasp_only.py": true,
+      "parent_v35.py": true,
+      "env_config.json": true,
+      "benchmark_trace.py": true,
+      "reflong_retry_tracker.py": true,
+      "reflong_grasp_reward.py": true,
+      "pick_carry_home_reward.py": true,
+      "parent_model.pt": true
+    },
+    "matched_runtime_python_files": 593,
+    "control": "ours_pick_dense_home_finetune_7009_20261201_r1",
+    "cpu": {
+      "far_signal_gain_for_point1_rad": 6.928222868104763,
+      "old_increment_normalized": 0.0010407935780709261,
+      "new_increment_normalized": 0.00721084986856757,
+      "same_peak": true,
+      "gates_tested": true,
+      "task": "reflong_full_hold"
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "host": "2222",
+  "started": "2026-11-29T22:49:48.296831+08:00",
+  "finished": "2026-11-29T22:49:49.213775+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "runtime/RM75_sweep_table_v44.py": [
+      [
+        9,
+        "EXIT_HALF_WIDTH = .06799979 - .013770552240088267 * 1.2 - .002"
+      ],
+      [
+        14,
+        "lateral = (torch.abs(p[:, 0] - pan_x) - EXIT_HALF_WIDTH).clamp_min(0)"
+      ],
+      [
+        63,
+        "info['paper_exit_half_width'] = torch.full_like(pan_x, EXIT_HALF_WIDTH)"
+      ]
+    ],
+    "runtime/RM75_sweep_table_v38.py": [
+      [
+        106,
+        "brush = (force > .001) & self.sweep_geometry.bristle_region(local) & held"
+      ],
+      [
+        109,
+        "crossing = (previous_p[:, 1] >= edge) & (p[:, 1] < edge) & lane"
+      ]
+    ],
+    "runtime/RM75_sweep_table_v52.py": [
+      [
+        6,
+        "SHAPING_GAMMA, SHAPING_LIMIT, PoseWindow, EXIT_HALF_WIDTH, ROI_KEYS, CONTACT_KEYS, WEIGHTS)"
+      ]
+    ],
+    "runtime/RM75_sweep_table_v49.py": [
+      [
+        12,
+        "PoseWindow,directed_progress,EXIT_HALF_WIDTH)"
+      ]
+    ],
+    "runtime/RM75_sweep_table_v46.py": [
+      [
+        10,
+        "PoseWindow, directed_progress, EXIT_HALF_WIDTH)"
+      ]
+    ],
+    "runtime/sweep_motion_v40.py": [
+      [
+        42,
+        "contact = (force > .001) & self.sweep_geometry.bristle_region(local)"
+      ]
+    ],
+    "runtime/RM75_sweep_table_v50.py": [
+      [
+        12,
+        "PoseWindow, EXIT_HALF_WIDTH)"
+      ]
+    ],
+    "runtime/RM75_sweep_table_v18.py": [
+      [
+        135,
+        "self._paper_crossing = torch.zeros_like(self._bristle_contact)"
+      ],
+      [
+        142,
+        "crossing = (self.previous_p[:, 1] >= edge) & (p[:, 1] < edge) & lane"
+      ]
+    ],
+    "runtime/sweep_geometry_v38.py": [
+      [
+        50,
+        "def bristle_region(self, vertices):"
+      ],
+      [
+        57,
+        "below_head = upper[:, 2] < self.head_bottom-.0005"
+      ],
+      [
+        58,
+        "return overlap & below_head"
+      ]
+    ],
+    "runtime/RM75_sweep_table.py": [
+      [
+        233,
+        "bristle_region=(local[:,0].abs()<.070)&(local[:,1].abs()<.020)&(local[:,2]<.021)&(local[:,2]>-.015)"
+      ],
+      [
+        234,
+        "self.brushed |= (force>.001)&held&bristle_region"
+      ]
+    ],
+    "runtime/RM75_sweep_table_v47.py": [
+      [
+        6,
+        "PoseWindow, directed_progress, EXIT_HALF_WIDTH, PENDING_COST)"
+      ]
+    ],
+    "runtime/RM75_sweep_table_v45.py": [
+      [
+        9,
+        "PoseWindow, directed_progress, EXIT_HALF_WIDTH)"
+      ]
+    ],
+    "runtime/RM75_sweep_table_v21.py": [
+      [
+        82,
+        "crossing = (self.previous_p[:, 1] >= edge) & (p[:, 1] < edge) & lane"
+      ]
+    ]
+  }
+}

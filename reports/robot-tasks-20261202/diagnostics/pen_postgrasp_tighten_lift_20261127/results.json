@@ -1,0 +1,278 @@
+{
+  "1": {
+    "replay_until_stable": {
+      "seed": 223011,
+      "lane": 0,
+      "first_contact_step": 227,
+      "first_grasp": {
+        "t": 229,
+        "pen_pose": [
+          0.23173904418945312,
+          -0.06495952606201172,
+          0.00833295937627554,
+          0.9930152893066406,
+          -0.013710590079426765,
+          0.039723556488752365,
+          0.11024824529886246
+        ],
+        "reference_pen_pose": [
+          0.23180484771728516,
+          -0.06512928009033203,
+          0.008332056924700737,
+          0.9912018775939941,
+          -0.014390859752893448,
+          0.04014179855585098,
+          0.12530046701431274
+        ],
+        "translation_xyz_m": [
+          -6.580352783203125e-05,
+          0.0001697540283203125,
+          9.024515748023987e-07
+        ],
+        "translation_xy_m": 0.00018206189718366215,
+        "translation_m": 0.00018206413382365906,
+        "rotation_rad": 0.030364451785367286,
+        "down": 0.9995894432067871,
+        "perp": 0.9948474764823914,
+        "closed": 0.8360784649848938
+      },
+      "first_narrow": {
+        "t": 196,
+        "distance_m": 0.0027281739749014378,
+        "down": 0.999146580696106,
+        "perp": 0.9937853813171387
+      },
+      "pregrasp_early_narrow_frames": 0,
+      "pregrasp_collision": false,
+      "clean_first_grasp": true,
+      "stable10": true,
+      "strict_lift10": true,
+      "endheld": true,
+      "task_success": false,
+      "loss_after_stable": false,
+      "clean_stable_lift": true,
+      "retained_or_completed": true,
+      "clean_stable_lift_retained": true,
+      "samples": 430,
+      "first": 229,
+      "lift": 245,
+      "longest_hold": 194,
+      "longest_held_airborne": 184,
+      "first_held_airborne": 246,
+      "longest_strict_lift": 129,
+      "end_strict": true,
+      "max_rise_mm": 73.0228271484375,
+      "end_rise_mm": 73.01947021484375,
+      "end_table": false,
+      "max_jaw_command": 0.8690784573554993,
+      "prehold_push_mm": 0.18206413382365905,
+      "actual_jaw": 0.8557573556900024
+    },
+    "hold_pose_on_grasp": {
+      "seed": 223011,
+      "lane": 0,
+      "first_contact_step": 227,
+      "first_grasp": {
+        "t": 229,
+        "pen_pose": [
+          0.23173904418945312,
+          -0.06495952606201172,
+          0.00833295937627554,
+          0.9930152893066406,
+          -0.013710590079426765,
+          0.039723556488752365,
+          0.11024824529886246
+        ],
+        "reference_pen_pose": [
+          0.23180484771728516,
+          -0.06512928009033203,
+          0.008332056924700737,
+          0.9912018775939941,
+          -0.014390859752893448,
+          0.04014179855585098,
+          0.12530046701431274
+        ],
+        "translation_xyz_m": [
+          -6.580352783203125e-05,
+          0.0001697540283203125,
+          9.024515748023987e-07
+        ],
+        "translation_xy_m": 0.00018206189718366215,
+        "translation_m": 0.00018206413382365906,
+        "rotation_rad": 0.030364451785367286,
+        "down": 0.9995894432067871,
+        "perp": 0.9948474764823914,
+        "closed": 0.8360784649848938
+      },
+      "first_narrow": {
+        "t": 196,
+        "distance_m": 0.0027281739749014378,
+        "down": 0.999146580696106,
+        "perp": 0.9937853813171387
+      },
+      "pregrasp_early_narrow_frames": 0,
+      "pregrasp_collision": false,
+      "clean_first_grasp": true,
+      "stable10": true,
+      "strict_lift10": true,
+      "endheld": true,
+      "task_success": false,
+      "loss_after_stable": false,
+      "clean_stable_lift": true,
+      "retained_or_completed": true,
+      "clean_stable_lift_retained": true,
+      "samples": 430,
+      "first": 229,
+      "lift": 245,
+      "longest_hold": 194,
+      "longest_held_airborne": 183,
+      "first_held_airborne": 247,
+      "longest_strict_lift": 129,
+      "end_strict": true,
+      "max_rise_mm": 72.98505401611328,
+      "end_rise_mm": 72.98094940185547,
+      "end_table": false,
+      "max_jaw_command": 0.8690784573554993,
+      "prehold_push_mm": 0.18206413382365905,
+      "actual_jaw": 0.8560638427734375
+    }
+  },
+  "2": {
+    "replay_until_stable": {
+      "seed": 223011,
+      "lane": 1,
+      "first_contact_step": 214,
+      "first_grasp": {
+        "t": 237,
+        "pen_pose": [
+          0.23429393768310547,
+          -0.07987308502197266,
+          0.008317681029438972,
+          0.9864206314086914,
+          -0.0017346072709187865,
+          -0.04783784970641136,
+          0.15710757672786713
+        ],
+        "reference_pen_pose": [
+          0.2319502830505371,
+          -0.0802774429321289,
+          0.008358056657016277,
+          0.9831972122192383,
+          -0.009116245433688164,
+          -0.0016647378215566278,
+          0.18231074512004852
+        ],
+        "translation_xyz_m": [
+          0.0023436546325683594,
+          0.00040435791015625,
+          -4.037562757730484e-05
+        ],
+        "translation_xy_m": 0.0023782813871081492,
+        "translation_m": 0.002378624087065319,
+        "rotation_rad": 0.10644630431903881,
+        "down": 0.9991771578788757,
+        "perp": 0.9768993854522705,
+        "closed": 0.8161022067070007
+      },
+      "first_narrow": {
+        "t": 212,
+        "distance_m": 0.0034961167257279158,
+        "down": 0.9986204504966736,
+        "perp": 0.9447608590126038
+      },
+      "pregrasp_early_narrow_frames": 0,
+      "pregrasp_collision": false,
+      "clean_first_grasp": false,
+      "stable10": true,
+      "strict_lift10": false,
+      "endheld": false,
+      "task_success": false,
+      "loss_after_stable": true,
+      "clean_stable_lift": false,
+      "retained_or_completed": false,
+      "clean_stable_lift_retained": false,
+      "samples": 430,
+      "first": 237,
+      "lift": 258,
+      "longest_hold": 11,
+      "longest_held_airborne": 1,
+      "first_held_airborne": 240,
+      "longest_strict_lift": 0,
+      "end_strict": false,
+      "max_rise_mm": 0.016012229025363922,
+      "end_rise_mm": -0.0007702037692070007,
+      "end_table": true,
+      "max_jaw_command": 0.8491021990776062,
+      "prehold_push_mm": 2.3786240870653192,
+      "actual_jaw": 0.8491007089614868
+    },
+    "hold_pose_on_grasp": {
+      "seed": 223011,
+      "lane": 1,
+      "first_contact_step": 214,
+      "first_grasp": {
+        "t": 237,
+        "pen_pose": [
+          0.23429393768310547,
+          -0.07987308502197266,
+          0.008317681029438972,
+          0.9864206314086914,
+          -0.0017346072709187865,
+          -0.04783784970641136,
+          0.15710757672786713
+        ],
+        "reference_pen_pose": [
+          0.2319502830505371,
+          -0.0802774429321289,
+          0.008358056657016277,
+          0.9831972122192383,
+          -0.009116245433688164,
+          -0.0016647378215566278,
+          0.18231074512004852
+        ],
+        "translation_xyz_m": [
+          0.0023436546325683594,
+          0.00040435791015625,
+          -4.037562757730484e-05
+        ],
+        "translation_xy_m": 0.0023782813871081492,
+        "translation_m": 0.002378624087065319,
+        "rotation_rad": 0.10644630431903881,
+        "down": 0.9991771578788757,
+        "perp": 0.9768993854522705,
+        "closed": 0.8161022067070007
+      },
+      "first_narrow": {
+        "t": 212,
+        "distance_m": 0.0034961167257279158,
+        "down": 0.9986204504966736,
+        "perp": 0.9447608590126038
+      },
+      "pregrasp_early_narrow_frames": 0,
+      "pregrasp_collision": false,
+      "clean_first_grasp": false,
+      "stable10": true,
+      "strict_lift10": false,
+      "endheld": false,
+      "task_success": false,
+      "loss_after_stable": true,
+      "clean_stable_lift": false,
+      "retained_or_completed": false,
+      "clean_stable_lift_retained": false,
+      "samples": 430,
+      "first": 237,
+      "lift": 257,
+      "longest_hold": 11,
+      "longest_held_airborne": 1,
+      "first_held_airborne": 242,
+      "longest_strict_lift": 0,
+      "end_strict": false,
+      "max_rise_mm": 0.018713995814323425,
+      "end_rise_mm": -0.0007655471563339233,
+      "end_table": true,
+      "max_jaw_command": 0.8491021990776062,
+      "prehold_push_mm": 2.3786240870653192,
+      "actual_jaw": 0.8491005301475525
+    }
+  }
+}

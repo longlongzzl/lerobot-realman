@@ -1,0 +1,240 @@
+{
+  "checked_at": 1795680427.7717388,
+  "students": [
+    {
+      "id": "doorclose_paper_bc_s4_20261125_r1",
+      "status": "completed",
+      "gpu": 2,
+      "reason": null,
+      "exit_code": 0,
+      "start_time": 1795598159.5734048,
+      "finished": 1795641023.2349248,
+      "teacher_qualified": true,
+      "lease": {
+        "status": "idle",
+        "updated": 1795641018.2306514,
+        "peak_mib": 6675,
+        "worker_pid": 2151973
+      },
+      "result": {
+        "status": "completed",
+        "worker_pid": 2151973,
+        "exit_code": 0,
+        "reason": null,
+        "observed_peak_mib": 6675,
+        "finished": 1795641023.2349248
+      },
+      "log_tail": [
+        "         [158, 163, 154]]], device='cuda:0', dtype=torch.uint8)}",
+        "✓ 已加载 647 个桌面纹理文件",
+        "✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）",
+        "{\"stage\": \"dextrah_rgb_behavior_cloning\", \"task\": \"closedoor\", \"qualified_teacher\": true, \"teacher_evaluation\": {\"episodes\": 64, \"success_once\": 0.984375, \"return\": 109.38441467285156, \"episode_len\": 400.0, \"reward\": 0.2734610438346863, \"success_at_end\": 0.96875, \"successes\": 63, \"trials\": 64, \"success_rate\": 0.984375}, \"teacher_steps\": 13213696, \"demonstration_steps\": 800000, \"requested_demonstra",
+        "BASELINE_PROCESS_COMPLETED"
+      ],
+      "logged_evaluations": [],
+      "runs": [
+        {
+          "name": "doorclose_paper_bc_s4_20261125_r1_student",
+          "metrics": {
+            "metrics.jsonl": [
+              {
+                "environment_steps": 14013696,
+                "success_rate": 0.546875,
+                "success_once": 0.546875,
+                "success_at_end": 0.546875,
+                "successes": 35,
+                "trials": 64,
+                "elapsed_seconds": 42790.09862399101
+              }
+            ]
+          },
+          "validation": {
+            "stage": "dextrah_rgb_behavior_cloning",
+            "task": "closedoor",
+            "qualified_teacher": true,
+            "teacher_evaluation": {
+              "episodes": 64,
+              "success_once": 0.984375,
+              "return": 109.38441467285156,
+              "episode_len": 400.0,
+              "reward": 0.2734610438346863,
+              "success_at_end": 0.96875,
+              "successes": 63,
+              "trials": 64,
+              "success_rate": 0.984375
+            },
+            "teacher_steps": 13213696,
+            "demonstration_steps": 800000,
+            "requested_demonstration_steps": 1000000,
+            "rollout_policy": "teacher_only_offline_distribution",
+            "distribution_shift_control": "student_actions_never_control_demonstration_rollouts",
+            "streaming_memory_policy": "20-step BPTT only; RGB demonstrations not retained in RAM",
+            "best_step": 600000,
+            "best_validation_success": 0.796875,
+            "best_test_evaluation": {
+              "episodes": 64,
+              "success_once": 0.734375,
+              "return": 85.40888977050781,
+              "episode_len": 400.0,
+              "reward": 0.21352224051952362,
+              "success_at_end": 0.734375,
+              "successes": 47,
+              "trials": 64,
+              "success_rate": 0.734375
+            },
+            "stop_reason": "validation_success_plateau",
+            "elapsed_seconds": 42843.89271950722,
+            "formal_baseline_ready": true,
+            "diagnostic_v6": false,
+            "teacher_revision": "v6_rm75_adaptation"
+          },
+          "teacher_quality": {
+            "evaluation": {
+              "episodes": 64,
+              "success_once": 0.984375,
+              "return": 109.38441467285156,
+              "episode_len": 400.0,
+              "reward": 0.2734610438346863,
+              "success_at_end": 0.96875,
+              "successes": 63,
+              "trials": 64,
+              "success_rate": 0.984375
+            },
+            "qualified": true,
+            "threshold": 0.8,
+            "selected_teacher": "/data4/py/doorclose_external_students_20261125/teacher_seed4_qualification/teacher.pt"
+          },
+          "checkpoints": [
+            "best_student.pt",
+            "student.pt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doorclose_paper_dagger_s4_20261125_r1",
+      "status": "failed",
+      "gpu": 4,
+      "reason": null,
+      "exit_code": 1,
+      "start_time": 1795598839.4748,
+      "finished": 1795598845.3215559,
+      "teacher_qualified": true,
+      "lease": {
+        "status": "idle",
+        "updated": 1795598840.3159966,
+        "peak_mib": 0,
+        "worker_pid": 2212101
+      },
+      "result": {
+        "status": "failed",
+        "worker_pid": 2212101,
+        "exit_code": 1,
+        "reason": null,
+        "observed_peak_mib": 0,
+        "finished": 1795598845.3215559
+      },
+      "log_tail": [
+        "Traceback (most recent call last):",
+        "  File \"/data4/py/doorclose_external_students_20261125/doorclose_paper_dagger_s4_20261125_r1/student_driver.py\", line 21, in <module>",
+        "    raise RuntimeError(\"GPU outside the assigned 2222 pool\")",
+        "RuntimeError: GPU outside the assigned 2222 pool"
+      ],
+      "logged_evaluations": [],
+      "runs": []
+    },
+    {
+      "id": "doorclose_paper_bc_s5_20261125_r1",
+      "status": "queued",
+      "gpu": null,
+      "reason": null,
+      "exit_code": null,
+      "start_time": null,
+      "finished": null,
+      "teacher_qualified": false,
+      "runs": []
+    },
+    {
+      "id": "doorclose_paper_dagger_s5_20261125_r1",
+      "status": "queued",
+      "gpu": null,
+      "reason": null,
+      "exit_code": null,
+      "start_time": null,
+      "finished": null,
+      "teacher_qualified": false,
+      "runs": []
+    },
+    {
+      "id": "doorclose_paper_dagger_s4_20261126_r2",
+      "status": "running",
+      "gpu": 2,
+      "reason": null,
+      "exit_code": null,
+      "start_time": 1795680325.0599377,
+      "finished": null,
+      "teacher_qualified": true,
+      "lease": {
+        "status": "running",
+        "updated": 1795680428.981885,
+        "peak_mib": 5833,
+        "worker_pid": 1914189
+      },
+      "log_tail": [
+        "         [159, 165, 157],",
+        "         [158, 164, 155],",
+        "         [158, 163, 154]]], device='cuda:0', dtype=torch.uint8)}",
+        "✓ 已加载 647 个桌面纹理文件",
+        "✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）"
+      ],
+      "logged_evaluations": [],
+      "runs": [
+        {
+          "name": "doorclose_paper_dagger_s4_20261126_r2_student",
+          "metrics": {
+            "metrics.jsonl": [
+              {
+                "iteration": 200,
+                "environment_steps": 13214096
+              }
+            ]
+          },
+          "validation": null,
+          "teacher_quality": {
+            "evaluation": {
+              "episodes": 64,
+              "success_once": 0.984375,
+              "return": 109.38441467285156,
+              "episode_len": 400.0,
+              "reward": 0.2734610438346863,
+              "success_at_end": 0.96875,
+              "successes": 63,
+              "trials": 64,
+              "success_rate": 0.984375
+            },
+            "qualified": true,
+            "metric": "success_once",
+            "threshold": 0.8,
+            "selected_teacher": "/data4/py/doorclose_external_students_20261125/teacher_seed4_qualification/teacher.pt"
+          },
+          "checkpoints": []
+        }
+      ]
+    }
+  ],
+  "seed5_teachers": [
+    {
+      "id": "doorclose_paper_v6_teacher_s5_20261124_r1",
+      "status": "completed",
+      "gpu": 3,
+      "reason": null,
+      "exit_code": 0,
+      "training_seed": 5,
+      "training_budget": 49995776,
+      "finished": 1795572371.2981927
+    }
+  ],
+  "other_relevant": [
+    "doorclose_paper_v6_teacher_s5_20261124_r1"
+  ]
+}

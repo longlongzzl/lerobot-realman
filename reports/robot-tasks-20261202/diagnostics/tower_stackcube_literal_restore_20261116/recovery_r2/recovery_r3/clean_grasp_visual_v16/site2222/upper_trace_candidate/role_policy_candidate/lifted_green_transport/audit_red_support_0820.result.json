@@ -1,0 +1,491 @@
+{
+  "id": "9dbb17a050a64f26a4606e9bece30063",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "sources": {
+      "green_carry_reward.py": "16752f9c8d8171667e6293caf44c27714b0e0f9d2ba44ce87db26dd41c6b399e",
+      "lower_support_credit.py": "88a237c8bd9ba87842117ec8d46ffea63ffca44e6c542446d9bb68c0bd859ab2",
+      "literal_two_placements.py": "5bf7110647cc075b9ad00c369dc8bc726cdeb56ccceb13c57f0ceba4a0f2f5f3",
+      "literal_stackcube_pair.py": "51317cc2470d7efb6b7a73500597401db3d29d046d5bbe9cb7155816507af6bd",
+      "clean_grasp_reward.py": "2f5c1bcbd35642481d931cb17d6ddb2597cb4ab9f81592383a763e43c302cf0d",
+      "original_red_release_score.py": "7b41d60aa9f667d3e9db27bb063d6f9656d95efd701e737b1359ba0a22f5cbdc",
+      "runtime_stackcube_reward.py": "8a94bdad018cce77307829ca253b60b42b4609395dd127ada222be55757b2a77",
+      "full_task_contract.py": "b1cf007f075dab75fc57e4d0b2a400c3dd1ef389177a33b43ebc76fd3ec0169d",
+      "full_task_factory.py": "d58b6bb000e563cd47cccb80eab39f83372ad689e9aae9314b1afbd9bc4bafdf",
+      "reference/runtime_compute_dense_reward.py": "76f57f0b3470910409369fd567262cb7743844d0cc4f1e8705bac409e35701f0",
+      "reference/task_source.py": "7303c897eec9de8639cd6dce43559f978f4e9099b6c118667cd617815e2ff5a1"
+    },
+    "trace": {
+      "rows": [
+        {
+          "t": 173,
+          "ab_pose": true,
+          "phase": true,
+          "supported": true,
+          "red_blue_N": 0.5209,
+          "red_blue_xy_mm": 17.58,
+          "red_blue_zerr_mm": -0.02,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": false,
+          "held": true,
+          "xy_mm": 84.12,
+          "z_mm": -27.46,
+          "clearance_mm": 57.28,
+          "ca_formula": null,
+          "supported_bonus_total": 1.0
+        },
+        {
+          "t": 174,
+          "ab_pose": true,
+          "phase": true,
+          "supported": true,
+          "red_blue_N": 0.484,
+          "red_blue_xy_mm": 17.58,
+          "red_blue_zerr_mm": -0.01,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": false,
+          "held": true,
+          "xy_mm": 80.77,
+          "z_mm": -28.41,
+          "clearance_mm": 56.41,
+          "ca_formula": 4.078286,
+          "supported_bonus_total": 1.0
+        },
+        {
+          "t": 195,
+          "ab_pose": true,
+          "phase": true,
+          "supported": true,
+          "red_blue_N": 0.5207,
+          "red_blue_xy_mm": 17.58,
+          "red_blue_zerr_mm": -0.02,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": false,
+          "held": true,
+          "xy_mm": 55.14,
+          "z_mm": -26.86,
+          "clearance_mm": 58.91,
+          "ca_formula": 4.246941,
+          "supported_bonus_total": 1.0
+        },
+        {
+          "t": 205,
+          "ab_pose": true,
+          "phase": true,
+          "supported": true,
+          "red_blue_N": 0.5206,
+          "red_blue_xy_mm": 17.58,
+          "red_blue_zerr_mm": -0.02,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": false,
+          "held": true,
+          "xy_mm": 47.4,
+          "z_mm": -26.21,
+          "clearance_mm": 59.73,
+          "ca_formula": 4.296134,
+          "supported_bonus_total": 1.0
+        },
+        {
+          "t": 208,
+          "ab_pose": true,
+          "phase": true,
+          "supported": true,
+          "red_blue_N": 0.484,
+          "red_blue_xy_mm": 17.58,
+          "red_blue_zerr_mm": -0.01,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": false,
+          "held": true,
+          "xy_mm": 44.11,
+          "z_mm": -26.02,
+          "clearance_mm": 59.94,
+          "ca_formula": 4.315729,
+          "supported_bonus_total": 1.0
+        },
+        {
+          "t": 209,
+          "ab_pose": true,
+          "phase": true,
+          "supported": true,
+          "red_blue_N": 0.5208,
+          "red_blue_xy_mm": 17.58,
+          "red_blue_zerr_mm": -0.02,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": false,
+          "held": true,
+          "xy_mm": 42.84,
+          "z_mm": -26.26,
+          "clearance_mm": 59.72,
+          "ca_formula": 4.320938,
+          "supported_bonus_total": 1.0
+        },
+        {
+          "t": 210,
+          "ab_pose": true,
+          "phase": true,
+          "supported": true,
+          "red_blue_N": 0.4841,
+          "red_blue_xy_mm": 17.58,
+          "red_blue_zerr_mm": -0.01,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": false,
+          "held": true,
+          "xy_mm": 41.75,
+          "z_mm": -26.11,
+          "clearance_mm": 59.9,
+          "ca_formula": 4.327779,
+          "supported_bonus_total": 1.0
+        },
+        {
+          "t": 211,
+          "ab_pose": true,
+          "phase": false,
+          "supported": false,
+          "red_blue_N": 0.3249,
+          "red_blue_xy_mm": 17.37,
+          "red_blue_zerr_mm": 0.02,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": false,
+          "held": true,
+          "xy_mm": 40.96,
+          "z_mm": -25.73,
+          "clearance_mm": 60.14,
+          "ca_formula": 0.0,
+          "supported_bonus_total": null
+        },
+        {
+          "t": 212,
+          "ab_pose": true,
+          "phase": false,
+          "supported": false,
+          "red_blue_N": 0.3649,
+          "red_blue_xy_mm": 16.5,
+          "red_blue_zerr_mm": 0.15,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": false,
+          "held": true,
+          "xy_mm": 40.84,
+          "z_mm": -25.6,
+          "clearance_mm": 60.44,
+          "ca_formula": 0.0,
+          "supported_bonus_total": null
+        },
+        {
+          "t": 213,
+          "ab_pose": true,
+          "phase": false,
+          "supported": false,
+          "red_blue_N": 0.4333,
+          "red_blue_xy_mm": 14.99,
+          "red_blue_zerr_mm": 0.23,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": true,
+          "held": true,
+          "xy_mm": 40.68,
+          "z_mm": -25.6,
+          "clearance_mm": 60.53,
+          "ca_formula": 0.0,
+          "supported_bonus_total": null
+        },
+        {
+          "t": 214,
+          "ab_pose": true,
+          "phase": false,
+          "supported": false,
+          "red_blue_N": 0.4134,
+          "red_blue_xy_mm": 13.72,
+          "red_blue_zerr_mm": 0.3,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": true,
+          "held": true,
+          "xy_mm": 40.38,
+          "z_mm": -25.59,
+          "clearance_mm": 60.7,
+          "ca_formula": 0.0,
+          "supported_bonus_total": null
+        },
+        {
+          "t": 215,
+          "ab_pose": true,
+          "phase": false,
+          "supported": false,
+          "red_blue_N": 0.4322,
+          "red_blue_xy_mm": 12.32,
+          "red_blue_zerr_mm": 0.46,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": true,
+          "held": true,
+          "xy_mm": 39.88,
+          "z_mm": -25.43,
+          "clearance_mm": 61.13,
+          "ca_formula": 0.0,
+          "supported_bonus_total": null
+        },
+        {
+          "t": 218,
+          "ab_pose": true,
+          "phase": false,
+          "supported": false,
+          "red_blue_N": 0.4563,
+          "red_blue_xy_mm": 1.73,
+          "red_blue_zerr_mm": 0.19,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": true,
+          "held": true,
+          "xy_mm": 35.57,
+          "z_mm": -25.84,
+          "clearance_mm": 61.76,
+          "ca_formula": 0.0,
+          "supported_bonus_total": null
+        },
+        {
+          "t": 220,
+          "ab_pose": true,
+          "phase": false,
+          "supported": false,
+          "red_blue_N": 1.0101,
+          "red_blue_xy_mm": 3.73,
+          "red_blue_zerr_mm": -0.14,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": true,
+          "held": true,
+          "xy_mm": 36.11,
+          "z_mm": -27.38,
+          "clearance_mm": 61.09,
+          "ca_formula": 0.0,
+          "supported_bonus_total": null
+        },
+        {
+          "t": 225,
+          "ab_pose": true,
+          "phase": false,
+          "supported": false,
+          "red_blue_N": 0.9025,
+          "red_blue_xy_mm": 11.9,
+          "red_blue_zerr_mm": -0.94,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": true,
+          "held": true,
+          "xy_mm": 37.22,
+          "z_mm": -32.07,
+          "clearance_mm": 54.29,
+          "ca_formula": 0.0,
+          "supported_bonus_total": null
+        },
+        {
+          "t": 240,
+          "ab_pose": true,
+          "phase": false,
+          "supported": false,
+          "red_blue_N": 0.7951,
+          "red_blue_xy_mm": 14.31,
+          "red_blue_zerr_mm": -0.09,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": true,
+          "held": true,
+          "xy_mm": 38.09,
+          "z_mm": -37.21,
+          "clearance_mm": 47.41,
+          "ca_formula": 0.0,
+          "supported_bonus_total": null
+        },
+        {
+          "t": 270,
+          "ab_pose": true,
+          "phase": true,
+          "supported": true,
+          "red_blue_N": 0.509,
+          "red_blue_xy_mm": 12.21,
+          "red_blue_zerr_mm": -0.0,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": false,
+          "held": false,
+          "xy_mm": 63.38,
+          "z_mm": -90.0,
+          "clearance_mm": -0.0,
+          "ca_formula": null,
+          "supported_bonus_total": 1.0
+        },
+        {
+          "t": 294,
+          "ab_pose": true,
+          "phase": false,
+          "supported": false,
+          "red_blue_N": 0.419,
+          "red_blue_xy_mm": 19.69,
+          "red_blue_zerr_mm": -2.42,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": false,
+          "held": false,
+          "xy_mm": 72.31,
+          "z_mm": -91.3,
+          "clearance_mm": -0.0,
+          "ca_formula": 0.0,
+          "supported_bonus_total": null
+        },
+        {
+          "t": 295,
+          "ab_pose": false,
+          "phase": false,
+          "supported": false,
+          "red_blue_N": 1.3283,
+          "red_blue_xy_mm": 20.09,
+          "red_blue_zerr_mm": -2.82,
+          "robot_red": true,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": false,
+          "held": false,
+          "xy_mm": 73.05,
+          "z_mm": -91.09,
+          "clearance_mm": -0.0,
+          "ca_formula": 0.0,
+          "supported_bonus_total": null
+        },
+        {
+          "t": 299,
+          "ab_pose": false,
+          "phase": false,
+          "supported": false,
+          "red_blue_N": 0.4074,
+          "red_blue_xy_mm": 22.72,
+          "red_blue_zerr_mm": -4.04,
+          "robot_red": false,
+          "robot_blue": false,
+          "table": false,
+          "green_red_contact_force_over_005": false,
+          "held": false,
+          "xy_mm": 76.87,
+          "z_mm": -91.06,
+          "clearance_mm": -0.0,
+          "ca_formula": 0.0,
+          "supported_bonus_total": null
+        }
+      ],
+      "runs": {
+        "ab_pose": [
+          [
+            173,
+            294
+          ]
+        ],
+        "phase": [
+          [
+            173,
+            210
+          ],
+          [
+            259,
+            281
+          ]
+        ],
+        "supported": [
+          [
+            173,
+            210
+          ],
+          [
+            259,
+            281
+          ]
+        ],
+        "held": [
+          [
+            173,
+            241
+          ],
+          [
+            243,
+            256
+          ]
+        ],
+        "robot_red": [
+          [
+            282,
+            283
+          ],
+          [
+            287,
+            293
+          ],
+          [
+            295,
+            295
+          ],
+          [
+            297,
+            298
+          ]
+        ],
+        "robot_blue": [],
+        "green_red_contact_force_over_005": [
+          [
+            213,
+            226
+          ],
+          [
+            234,
+            236
+          ],
+          [
+            239,
+            241
+          ],
+          [
+            245,
+            245
+          ],
+          [
+            254,
+            254
+          ]
+        ],
+        "table": []
+      }
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-27T00:46:09.771510+08:00",
+  "finished": "2026-11-27T00:46:09.974036+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

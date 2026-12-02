@@ -1,0 +1,239 @@
+{
+  "host": "22",
+  "started": "2026-12-01T14:30:49.600746+08:00",
+  "finished": "2026-12-01T14:30:50.138894+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "pickcube_home_reference_short_20261014": {
+      "exists": true,
+      "top": [
+        "attempt2",
+        "before_probe_pointer_fix",
+        "finalize.py",
+        "jobs",
+        "launch.json",
+        "protocol.json",
+        "reward.py",
+        "status.json",
+        "task_home.py",
+        "train.py",
+        "unit.log",
+        "unit_test.py",
+        "uploaded_hashes.json",
+        "worker.log",
+        "worker.py"
+      ],
+      "jobs": [
+        {
+          "path": "attempt2/jobs/dense/final_fixed/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=655360",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/dense/short/runs/EHomeRef16_dense_short_20261014_1/final_ckpt.pt"
+          ],
+          "label": null
+        },
+        {
+          "path": "attempt2/jobs/dense/short/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=655360",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/long/runs/ESigned320_long_20261012_1/final_ckpt.pt"
+          ],
+          "label": null
+        },
+        {
+          "path": "attempt2/jobs/dense/final_fresh/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=655360",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/dense/short/runs/EHomeRef16_dense_short_20261014_1/final_ckpt.pt"
+          ],
+          "label": null
+        },
+        {
+          "path": "attempt2/jobs/control/servo_probe/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=655360",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/long/runs/ESigned320_long_20261012_1/final_ckpt.pt"
+          ],
+          "label": null
+        },
+        {
+          "path": "attempt2/jobs/control/final_fixed/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=655360",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/control/short/runs/EHomeRef16_control_short_20261014_1/final_ckpt.pt"
+          ],
+          "label": null
+        },
+        {
+          "path": "attempt2/jobs/control/short/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=655360",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/long/runs/ESigned320_long_20261012_1/final_ckpt.pt"
+          ],
+          "label": null
+        },
+        {
+          "path": "attempt2/jobs/control/final_fresh/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=655360",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/control/short/runs/EHomeRef16_control_short_20261014_1/final_ckpt.pt"
+          ],
+          "label": null
+        },
+        {
+          "path": "attempt2/jobs/control/initial/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=655360",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/long/runs/ESigned320_long_20261012_1/final_ckpt.pt"
+          ],
+          "label": null
+        },
+        {
+          "path": "jobs/control/servo_probe/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=655360",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/long/runs/ESigned320_long_20261012_1/final_ckpt.pt"
+          ],
+          "label": null
+        },
+        {
+          "path": "jobs/control/initial/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=655360",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/long/runs/ESigned320_long_20261012_1/final_ckpt.pt"
+          ],
+          "label": null
+        }
+      ],
+      "traces": [
+        "attempt2/jobs/control/final_fixed/evaluations_trace_1.json",
+        "attempt2/jobs/control/final_fresh/evaluations_trace_1.json",
+        "attempt2/jobs/control/initial/evaluations_trace_1.json",
+        "attempt2/jobs/control/servo_probe/evaluations_trace_1.json",
+        "attempt2/jobs/control/short/evaluations_trace_1.json",
+        "attempt2/jobs/dense/final_fixed/evaluations_trace_1.json",
+        "attempt2/jobs/dense/final_fresh/evaluations_trace_1.json",
+        "attempt2/jobs/dense/short/evaluations_trace_1.json",
+        "jobs/control/initial/evaluations_trace_1.json",
+        "jobs/control/servo_probe/evaluations_trace_1.json"
+      ],
+      "reward_files": {
+        "reward.py": "\"\"\"Only the home terms change; acquisition, controller and learner are frozen.\"\"\"\nimport torch\nfrom phase_logic import components as signed_components\n\n\ndef components(info, variant):\n    result = signed_components(info)\n    if variant == 'control':\n        return result\n    assert variant == 'dense'\n    # Historical PickCube used current physical grasp * exp(-2*home_error).\n    # Preserve current E acquisition/events and /6 normalization, not old /3.\n    # Six is an explicit new scale (not claimed identical to historical reward).\n    held = (info['grasp_bilateral_contact'].bool() &\n            (info['grasp_hold_steps'] >= 3) & (info['diag_height'] > .001) &\n            ~info['touching_table'].bool() & torch.isfinite(info['home_error']))\n    error = torch.nan_to_num(info['home_error'], nan=100., posinf=100., neginf=100.)\n    result['home'] = torch.where(held, 6 * torch.exp(-2 * error), torch.zeros_like(error))\n    # No negative progress after a loss: releasing to retry must remain possible.\n    result['progress'] = torch.zeros_like(error)\n    return result\n"
+      }
+    },
+    "pickcube_home_reference_long_20261014": {
+      "exists": true,
+      "top": [
+        "cancel_control.py",
+        "control_cancellation.json",
+        "jobs",
+        "launch.json",
+        "observer.log",
+        "preflight.json",
+        "protocol.json",
+        "scheduler.log",
+        "status.json",
+        "status_before_control_cancellation.json",
+        "train.py",
+        "unit.log",
+        "uploaded_hashes.json",
+        "worker.py"
+      ],
+      "jobs": [
+        {
+          "path": "jobs/dense/long/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=13107200",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/dense/short/runs/EHomeRef16_dense_short_20261014_1/final_ckpt.pt"
+          ],
+          "label": null
+        },
+        {
+          "path": "jobs/dense/initial_fixed/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=13107200",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/dense/short/runs/EHomeRef16_dense_short_20261014_1/final_ckpt.pt"
+          ],
+          "label": null
+        },
+        {
+          "path": "jobs/dense/final_fixed/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=13107200",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_long_20261014/jobs/dense/long/runs/EHomeLong320_dense_long_20261014_1/final_ckpt.pt"
+          ],
+          "label": null
+        },
+        {
+          "path": "jobs/dense/final_fresh1/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=13107200",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_long_20261014/jobs/dense/long/runs/EHomeLong320_dense_long_20261014_1/final_ckpt.pt"
+          ],
+          "label": null
+        },
+        {
+          "path": "jobs/dense/final_fresh2/job.json",
+          "command": [
+            "--ppo.learning-rate=0.00002",
+            "--ppo.total_timesteps=13107200",
+            "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_long_20261014/jobs/dense/long/runs/EHomeLong320_dense_long_20261014_1/final_ckpt.pt"
+          ],
+          "label": null
+        }
+      ],
+      "traces": [
+        "jobs/dense/final_fixed/evaluations_trace_1.json",
+        "jobs/dense/final_fresh1/evaluations_trace_1.json",
+        "jobs/dense/final_fresh2/evaluations_trace_1.json",
+        "jobs/dense/initial_fixed/evaluations_trace_1.json",
+        "jobs/dense/long/evaluations_trace_1.json"
+      ],
+      "reward_files": {}
+    },
+    "pickcube_E_signed_home_long_20261012": {
+      "exists": true,
+      "top": [
+        "attn_lowres_debug.png",
+        "env_config.json",
+        "input_signed8.pt",
+        "jobs",
+        "launch.json",
+        "protocol.json",
+        "roi_and_mask.png",
+        "roi_bboxes_gt.png",
+        "roi_bboxes_pred.png",
+        "status.json",
+        "train.py",
+        "unit.log",
+        "uploaded_hashes.json",
+        "worker.log",
+        "worker.py"
+      ],
+      "jobs": [],
+      "traces": [
+        "jobs/phased/final_fixed/evaluations_trace_1.json",
+        "jobs/phased/final_fresh/evaluations_trace_1.json",
+        "jobs/phased/final_heldout/evaluations_trace_1.json",
+        "jobs/phased/initial_fixed/evaluations_trace_1.json",
+        "jobs/phased/long/evaluations_trace_1.json"
+      ],
+      "reward_files": {}
+    }
+  }
+}

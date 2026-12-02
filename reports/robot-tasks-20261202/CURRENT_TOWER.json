@@ -1,0 +1,22 @@
+{
+  "selected_on": "2026-12-01T14:28:55.545141+08:00",
+  "task": "Tower",
+  "version": "2026-11-27 red topple",
+  "site": "2222",
+  "workdir": "/data4/py/codex_tower_current",
+  "resolved_workdir": "/data4/py/codex_tower_green_postlift_red_topple_s1_2222_20261127_r1",
+  "checkpoint": "/data4/py/codex_tower_current/artifacts/native/milestone_2441.pt",
+  "checkpoint_sha256": "b924dc09ee06c826e8c45f3037584660635068f7826a448f3ed4a3cbebe3afd8",
+  "model_digest": "90d9fe4b7552ae90589568c872735a38986755c5c435ec69f80f4ccc541947f2",
+  "step": 29995008,
+  "local_inference_weights": "D:\\codex_project\\机器人\\outputs\\Tower_三木块_红块碰倒惩罚_20261127\\Tower_1127_CP2441_policy.pt",
+  "local_inference_weights_sha256": "8b85f8c4814b15053b9d831abd225a9a36d9b46c97c5f19bb8e9c844fe1b0e19",
+  "reward": "tower_green_postlift_red_topple_v1",
+  "reward_source": "/data4/py/codex_tower_current/literal_two_placements.py",
+  "reward_source_sha256": "68befbe184dc44876b842a3f63d16d84963aa390a44dcafe49c9499f56d75797",
+  "entry": "/data4/py/codex_tower_current/green_carry_training.py",
+  "ppo": "original_R3",
+  "trainer_sha256": "8b1b1197ebe92ed7c5492b1b18bd87ec248b917606d56367b356d05cb8b1af96",
+  "verification": "D:\\codex_project\\机器人\\diagnostics\\tower_stackcube_literal_restore_20261116\\recovery_r2\\recovery_r3\\clean_grasp_visual_v16\\site2222\\six_stage_1129\\select_1127_baseline.result.json",
+  "evaluation": "D:\\codex_project\\机器人\\diagnostics\\tower_stackcube_literal_restore_20261116\\recovery_r2\\recovery_r3\\clean_grasp_visual_v16\\site2222\\red_topple_1127\\verify_carry_finished.result.json"
+}

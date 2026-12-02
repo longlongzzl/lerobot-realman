@@ -1,0 +1,126 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T00:30:50.692286+08:00",
+  "finished": "2026-12-02T00:30:51.891943+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "exit_code": 0,
+    "gpu": 2,
+    "at_closest_quartiles": {
+      "reach_m": [
+        24.548,
+        32.856,
+        44.187
+      ],
+      "along_long_m": [
+        -38.867,
+        -28.838,
+        -15.596
+      ],
+      "across_m": [
+        -9.098,
+        -1.206,
+        7.431
+      ],
+      "above_grip_m": [
+        13.044,
+        14.731,
+        15.999
+      ],
+      "jaw_alignment": [
+        0.278,
+        0.576,
+        0.862
+      ],
+      "span_m": [
+        46.658,
+        48.145,
+        49.893
+      ],
+      "gripper_command": [
+        0.219,
+        0.254,
+        0.285
+      ]
+    },
+    "within_25mm": 14,
+    "one_or_both_contact": 40,
+    "both_contact": 13,
+    "gripped": [
+      {
+        "seed": 160401,
+        "lane": 11,
+        "first_step": 11,
+        "longest_pair_s": 0.3,
+        "last_pair_step": 264,
+        "held_at_end": false,
+        "max_held_rise_mm": 0.2
+      },
+      {
+        "seed": 160401,
+        "lane": 12,
+        "first_step": 19,
+        "longest_pair_s": 0.65,
+        "last_pair_step": 29,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.0
+      },
+      {
+        "seed": 160403,
+        "lane": 0,
+        "first_step": 11,
+        "longest_pair_s": 1.0,
+        "last_pair_step": 28,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.0
+      },
+      {
+        "seed": 160403,
+        "lane": 7,
+        "first_step": 11,
+        "longest_pair_s": 0.35,
+        "last_pair_step": 15,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.1
+      },
+      {
+        "seed": 160403,
+        "lane": 8,
+        "first_step": 27,
+        "longest_pair_s": 0.95,
+        "last_pair_step": 43,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.1
+      },
+      {
+        "seed": 160403,
+        "lane": 12,
+        "first_step": 14,
+        "longest_pair_s": 0.9,
+        "last_pair_step": 222,
+        "held_at_end": false,
+        "max_held_rise_mm": 1.0
+      },
+      {
+        "seed": 160403,
+        "lane": 15,
+        "first_step": 24,
+        "longest_pair_s": 0.75,
+        "last_pair_step": 36,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.0
+      }
+    ],
+    "episodes": 48,
+    "counts": {
+      "first_grasp": 7,
+      "first_held_lift": 0,
+      "first_insert": 0,
+      "first_stable_seat": 0,
+      "success_at_end": 0
+    },
+    "checkpoint_sha256": "a89657fc4e5602d3b230b03c4682dc8dac19a7bff5b8f1a8c417b9ddee03fe06"
+  }
+}

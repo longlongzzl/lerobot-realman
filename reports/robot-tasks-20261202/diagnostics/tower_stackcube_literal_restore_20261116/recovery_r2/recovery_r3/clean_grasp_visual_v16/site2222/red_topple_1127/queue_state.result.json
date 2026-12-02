@@ -1,0 +1,104 @@
+{
+  "id": "bf057367708048f78b18b48bb6754427",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job": {
+      "id": "ours_tower_green_postlift_red_topple_s1_2222_20261127_r1",
+      "status": "running",
+      "gpu": 3,
+      "preferred_gpu": 3,
+      "allowed_gpus": [
+        3
+      ],
+      "priority": 90,
+      "hold_reason": "",
+      "started_at": null,
+      "exit_code": null,
+      "outcome": null,
+      "last_error": null,
+      "pid": null
+    },
+    "gpus": [
+      "0, 38, 0",
+      "1, 2, 0",
+      "2, 8503, 20",
+      "3, 5, 0",
+      "4, 4544, 91",
+      "5, 10403, 38",
+      "6, 8790, 26",
+      "7, 10512, 62"
+    ],
+    "running": [
+      [
+        "broom_original_5to10",
+        6
+      ],
+      [
+        "broom_terminal_5to10",
+        7
+      ],
+      [
+        "hanger_v114_ours_s1_repeat_20261126_r1",
+        5
+      ],
+      [
+        "hanger_v114_priv_teacher_20261126_r1",
+        2
+      ],
+      [
+        "pen_aligned_slowjaw_20261127_r1",
+        4
+      ],
+      [
+        "ours_tower_green_postlift_red_topple_s1_2222_20261127_r1",
+        3
+      ]
+    ],
+    "queued": [
+      [
+        "doorclose_paper_bc_s5_20261125_r1",
+        90
+      ],
+      [
+        "doorclose_paper_dagger_s5_20261125_r1",
+        90
+      ],
+      [
+        "hanger_v114_bc_s1_20261126_r1",
+        90
+      ],
+      [
+        "hanger_v114_bc_s2_20261126_r1",
+        90
+      ],
+      [
+        "hanger_v114_bc_s3_20261126_r1",
+        90
+      ],
+      [
+        "hanger_v114_dagger_s1_20261126_r1",
+        90
+      ],
+      [
+        "hanger_v114_dagger_s2_20261126_r1",
+        90
+      ],
+      [
+        "hanger_v114_dagger_s3_20261126_r1",
+        90
+      ],
+      [
+        "eval_stack_close_alignment_2222_20261127_r1",
+        30
+      ]
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-27T12:51:06.026211+08:00",
+  "finished": "2026-11-27T12:51:06.462726+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

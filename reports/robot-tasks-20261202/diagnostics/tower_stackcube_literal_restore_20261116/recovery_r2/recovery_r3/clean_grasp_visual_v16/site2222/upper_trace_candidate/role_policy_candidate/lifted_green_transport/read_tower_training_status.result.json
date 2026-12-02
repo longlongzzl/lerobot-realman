@@ -1,0 +1,29 @@
+{
+  "id": "d658243fd88944e4a129cf86f5ae4977",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "previous": {
+      "id": "ours_tower_green_postlift_stack_s1_2222_20261126_r1",
+      "status": "completed",
+      "gpu": 3,
+      "exit_code": 0
+    },
+    "active": [
+      {
+        "id": "ours_tower_lightonly_zeroopt_20261111_r2",
+        "status": "held",
+        "gpu": null,
+        "exit_code": null
+      }
+    ],
+    "newer": []
+  },
+  "host": "2222",
+  "started": "2026-11-27T12:37:00.390652+08:00",
+  "finished": "2026-11-27T12:37:00.639257+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

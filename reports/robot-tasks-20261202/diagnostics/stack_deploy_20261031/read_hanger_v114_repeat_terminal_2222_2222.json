@@ -1,0 +1,35 @@
+{
+  "host": "2222",
+  "started": "2026-11-27T18:34:11.041595+08:00",
+  "finished": "2026-11-27T18:34:11.982400+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "COMPLETE.json": {
+      "iterations": 1954,
+      "global_step": 30013440,
+      "healthy_consecutive": 9,
+      "training_elapsed_seconds": 12258.129744695965,
+      "sampled_peaks_mib": {
+        "training": 10377,
+        "rebuild": 10377,
+        "evaluation": 10313
+      },
+      "peak_scope": "formal"
+    },
+    "RERUN_HELDOUT.json": [
+      {
+        "checkpoint": "best.pt",
+        "success_at_end": 0,
+        "episodes": 256,
+        "sha256": "3000ae514cd1adb43145ec1fb5ae596a9dd06482f517f436734684269b7d4752"
+      },
+      {
+        "checkpoint": "resume.pt",
+        "success_at_end": 0,
+        "episodes": 256,
+        "sha256": "de82caaf638ca3e3ec57a68776735650ce1bce9000c47261311014150e7f5d5e"
+      }
+    ]
+  }
+}

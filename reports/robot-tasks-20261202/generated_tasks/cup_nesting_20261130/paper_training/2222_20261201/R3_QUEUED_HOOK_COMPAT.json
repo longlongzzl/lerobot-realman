@@ -1,0 +1,22 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T14:41:44.359212+08:00",
+  "finished": "2026-12-01T14:41:48.080377+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "updated": true,
+    "status": "queued",
+    "job": "pipeline_cup_nesting_paper_s1_2222_20261201_r3",
+    "files": [
+      "first_update_probe.py",
+      "paper_entry.py"
+    ],
+    "cpu_hook_import_passed": true,
+    "before_hashes": {
+      "paper_entry.py": "28c82895da5356620e97abcbb5224167d3c21b7c0e1ade3449861794185c18e4",
+      "first_update_probe.py": "f212889ef0581e75c7d498dd361c7cd5926edbeaeda2f9c72a07be51a877ee5e"
+    },
+    "unchanged_audit_and_ppo_source": true
+  }
+}

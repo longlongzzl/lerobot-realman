@@ -1,0 +1,43 @@
+{
+  "host": "7009",
+  "started": "2026-12-02T07:03:42.525739+08:00",
+  "finished": "2026-12-02T07:03:43.164755+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "queue": {
+      "status": "completed",
+      "reason": null,
+      "lease": "/myhome/lpy/claude_gpu_leases/gpu1_queue_ours_pick_exact320_from_liftshare10m_7009_20261202_r1/owner.json",
+      "gpu": 1
+    },
+    "worker_alive": false,
+    "final": [
+      "runs/ours_pick_exact320_from_liftshare10m_7009_20261202_r1_1/final_ckpt.pt"
+    ],
+    "result": [
+      "  \"reason\": null,",
+      "  \"observed_peak_mib\": 15493,",
+      "  \"finished\": 1796168608.9842813",
+      "}"
+    ],
+    "lease": [
+      "  \"reason\": null,",
+      "  \"observed_peak_mib\": 15493,",
+      "  \"finished\": 1796168608.9842813",
+      "}"
+    ],
+    "update": [
+      "{\"iteration\": 333, \"step\": 13639680, \"actual\": 128, \"planned\": 128, \"approx_kl\": 0.022078262642025948, \"kl_limit\": 0.05, \"learning_rate\": 2e-05}",
+      "{\"iteration\": 334, \"step\": 13680640, \"actual\": 128, \"planned\": 128, \"approx_kl\": 0.020317791029810905, \"kl_limit\": 0.05, \"learning_rate\": 2e-05}",
+      "{\"iteration\": 335, \"step\": 13721600, \"actual\": 128, \"planned\": 128, \"approx_kl\": 0.019218415021896362, \"kl_limit\": 0.05, \"learning_rate\": 2e-05}",
+      "{\"iteration\": 336, \"step\": 13762560, \"actual\": 128, \"planned\": 128, \"approx_kl\": 0.021645156666636467, \"kl_limit\": 0.05, \"learning_rate\": 2e-05}"
+    ],
+    "log": [
+      "FLEET_EVALUATION {\"control\": \"absolute\", \"reward\": \"reflong_full_hold\", \"phase\": \"finetune_dense_home\", \"evaluation\": 17, \"n\": 32, \"seed\": 941216, \"checkpoint_iteration\": null, \"ever\": {\"retry_failed_close\": 6, \"retry_opened\": 1, \"retry_regrasped\": 1, \"grasp_ever\": 32, \"lift_ever\": 29, \"current_lift_hold\": 30, \"verified_failed\": 2, \"verified_opened\": 2, \"verified_regrasped\": 2, \"verified_recovered\": 2, \"home_success_ever\": 0, \"home_current\": 0}, \"at_end\": {\"retry_failed_close\": 6, \"retry_opened\": 1, \"retry_regrasped\": 1, \"grasp_ever\": 32, \"lift_ever\": 29, \"current_lift_hold\": 28, \"verified_failed\": 2, \"verified_opened\": 2, \"verified_regrasped\": 2, \"verified_recovered\": 2, \"home_success_ever\": 0, \"home_current\": 0}, \"mean\": {\"action\": 1.259935736656189, \"close_saturated\": 0.870898425579071, \"open_command\": 0.08535156399011612, \"closed_fraction\": 0.7536646723747253, \"pair\": 0.7989258170127869, \"home_active\": 0.790332019329071, \"home_reward_raw\": 0.20225735008716583, \"home_dense_raw\": 0.20225735008716583, \"home_error_l2\": 1.5152963399887085, \"held_lift_fraction\": 0.756152331829071, \"touch_table\": 0.01376953162252903, \"tcp_distance\": 0.03277873620390892}, \"reopen_given_failed\": 0.16666666666666666, \"regrasp_given_reopened\": 1.0, \"time_unix\": 1796168601.1914666}",
+      "GRASP99_HELDOUT_SCENE_COMPLETE 941216",
+      "model saved to runs/ours_pick_exact320_from_liftshare10m_7009_20261202_r1_1/final_ckpt.pt",
+      "FLEET_PPO_RETURNED_SUCCESSFULLY finetune_dense_home absolute reflong_full_hold"
+    ]
+  }
+}

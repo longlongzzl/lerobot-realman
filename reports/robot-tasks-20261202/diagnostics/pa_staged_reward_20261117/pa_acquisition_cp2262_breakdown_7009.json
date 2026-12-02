@@ -1,0 +1,22 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T22:10:32.913306+08:00",
+  "finished": "2026-12-01T22:10:33.655188+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "n": 64,
+    "no_pair": 24,
+    "brief_only": 3,
+    "grasp": 37,
+    "lift": 11,
+    "nonlift_grasps": {
+      "n": 26,
+      "best_streak_median": 58.0,
+      "max_height_m_median": 0.01167740486562252,
+      "ever_1cm": 14,
+      "ever_4cm": 2
+    },
+    "nongrasp_touch_table": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T15:16:29.685989+08:00",
+  "finished": "2026-12-01T15:16:53.861072+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "registered": [
+      [
+        "broom_front2cm_edge_1201_r1",
+        2
+      ],
+      [
+        "broom_front2cm_control_1201_r1",
+        6
+      ]
+    ],
+    "parent": 1348,
+    "end": 1364,
+    "steps": 131072
+  }
+}

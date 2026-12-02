@@ -1,0 +1,35 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T16:00:12.536124+08:00",
+  "finished": "2026-12-01T16:00:13.509447+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "edge": {
+      "status": "running",
+      "gpu": 2,
+      "rounds": 16,
+      "updates": 1789,
+      "latest": 1364,
+      "first_touches": 2,
+      "output": false,
+      "eval": null,
+      "restore": true,
+      "log": "r, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).\n  self._camera_targets=torch.tensor(self.base_camera_settings['target'],device=self.device).float().repeat(self.num_envs,1)\n[sweep] lighting\n/data-training/zz/claude_robot_rl/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nV60STD_MANIFEST {\"mismatches\": [], \"fov\": 0.7786656795874484, \"textures\": 647, \"backgrounds\": 40670}\n",
+      "guard": null
+    },
+    "control": {
+      "status": "running",
+      "gpu": 6,
+      "rounds": 16,
+      "updates": 1792,
+      "latest": 1364,
+      "first_touches": 3,
+      "output": false,
+      "eval": null,
+      "restore": true,
+      "log": "r, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).\n  self._camera_targets=torch.tensor(self.base_camera_settings['target'],device=self.device).float().repeat(self.num_envs,1)\n[sweep] lighting\n/data-training/zz/claude_robot_rl/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nV60STD_MANIFEST {\"mismatches\": [], \"fov\": 0.7786656795874484, \"textures\": 647, \"backgrounds\": 40670}\n",
+      "guard": null
+    }
+  }
+}

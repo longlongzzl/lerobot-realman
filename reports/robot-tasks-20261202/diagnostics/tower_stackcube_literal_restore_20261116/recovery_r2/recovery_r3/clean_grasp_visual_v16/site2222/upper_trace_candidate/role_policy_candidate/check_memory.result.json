@@ -1,0 +1,45 @@
+{
+  "id": "d39e26e0f4f24f54b5eb06da88ab0a98",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "gpu": 5,
+    "rc": 0,
+    "measure": {
+      "passed": true,
+      "resident_physics": [
+        128,
+        32
+      ],
+      "sampled_controls": 0,
+      "optimizer_updates": 0,
+      "input": "128 rendered HOME states repeated to size 384 with the recorded handoff field set low or high",
+      "native_Adam_moment_tensors": 128,
+      "additional_scratch_mib": 8,
+      "readings": {
+        "all_lower": {
+          "device_used_mib": 6548,
+          "device_total_mib": 24252,
+          "torch_peak_allocated_mib": 817,
+          "torch_peak_reserved_mib": 906
+        },
+        "all_upper": {
+          "device_used_mib": 6898,
+          "device_total_mib": 24252,
+          "torch_peak_allocated_mib": 991,
+          "torch_peak_reserved_mib": 1254
+        }
+      },
+      "elapsed": 520.335835351143,
+      "model": "d288d2539a4397b026854114698dae9ed884f050a4bbea290beb507e4434b3b3"
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-26T05:13:41.536317+08:00",
+  "finished": "2026-11-26T05:13:41.692495+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

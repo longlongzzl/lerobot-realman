@@ -1,0 +1,676 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T15:43:32.568691+08:00",
+  "finished": "2026-12-01T15:43:33.247913+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "command": [
+      "/home/lpy/anaconda3/envs/maniskill3/bin/python",
+      "-u",
+      "/myhome/lpy/claude_exp_queue_20261027/pick_dense_home_finetune_7009_20261201_r1/train.py",
+      "--net-type=4",
+      "--ppo.alpha=0.2",
+      "--ppo.end_alpha=0.4",
+      "--ppo.sigma=0.2",
+      "--ppo.tcl_weight=1.0",
+      "--ppo.tcl_choice=5",
+      "--ppo.search_entropy=1",
+      "--ppo.ent_coef=0.0",
+      "--ppo.target_kl=0.05",
+      "--ppo.act_type=1",
+      "--ppo.no-partial-reset",
+      "--choice=10",
+      "--z_detach=0",
+      "--use_attn=1",
+      "--critic_use_pi=1",
+      "--ppo.reconfiguration-freq=10",
+      "--ppo.eval-reconfiguration-freq=1",
+      "--env-id=RM75StackCube-v1",
+      "--ppo.gamma=0.99",
+      "--ppo.gae_lambda=0.95",
+      "--env-kwargs-json-path=/myhome/lpy/claude_exp_queue_20261027/pick_dense_home_finetune_7009_20261201_r1/env_config.json",
+      "--ppo.seed=1",
+      "--ppo.num_envs=128",
+      "--ppo.num-steps=320",
+      "--ppo.update_epochs=8",
+      "--ppo.num_minibatches=16",
+      "--ppo.learning-rate=0.00002",
+      "--ppo.total_timesteps=2048000",
+      "--ppo.num_eval_envs=32",
+      "--ppo.num-eval-steps=320",
+      "--ppo.eval-freq=5",
+      "--ppo.exp-name=ours_pick_dense_home_finetune_7009_20261201_r1",
+      "--ppo.control_mode=pd_joint_target_delta_pos",
+      "--ppo.no-capture-video",
+      "--ppo.checkpoint=/myhome/lpy/claude_exp_queue_20261027/pick_dense_home_finetune_7009_20261201_r1/parent_model.pt"
+    ],
+    "files": [
+      [
+        "env_config.json",
+        895
+      ],
+      [
+        "FINETUNE_PLAN.json",
+        999
+      ],
+      [
+        "dense_episode_home.py",
+        353
+      ],
+      [
+        "reflong_retry_tracker.py",
+        3728
+      ],
+      [
+        "benchmark_trace.py",
+        2801
+      ],
+      [
+        "GRASP_BENCHMARK.jsonl",
+        8352
+      ],
+      [
+        "pick_carry_home_reward.py",
+        1376
+      ],
+      [
+        "train.log",
+        68562
+      ],
+      [
+        "FINETUNE_INITIALIZATION.json",
+        298
+      ],
+      [
+        "parent_model.pt",
+        6885986
+      ],
+      [
+        "grasp_only.py",
+        6173
+      ],
+      [
+        "fleet_metrics.jsonl",
+        16179
+      ],
+      [
+        "reflong_grasp_reward.py",
+        525
+      ],
+      [
+        "CPU_PREFLIGHT.json",
+        355
+      ],
+      [
+        "train.py",
+        7012
+      ],
+      [
+        "supervisor.log",
+        0
+      ],
+      [
+        "task.py",
+        7619
+      ],
+      [
+        "PPO_UPDATES.jsonl",
+        7101
+      ],
+      [
+        "HOME_EVAL_LANES.jsonl",
+        19907
+      ],
+      [
+        "parent_v35.py",
+        84882
+      ],
+      [
+        "runs/ours_pick_dense_home_finetune_7009_20261201_r1_1/final_ckpt.pt",
+        6885986
+      ],
+      [
+        "runs/ours_pick_dense_home_finetune_7009_20261201_r1_1/ckpt_26_success0.000.pt",
+        6886626
+      ],
+      [
+        "runs/ours_pick_dense_home_finetune_7009_20261201_r1_1/ckpt_16_success0.000.pt",
+        6886626
+      ],
+      [
+        "runs/ours_pick_dense_home_finetune_7009_20261201_r1_1/ckpt_11_success0.000.pt",
+        6886626
+      ],
+      [
+        "runs/ours_pick_dense_home_finetune_7009_20261201_r1_1/ckpt_1_success0.000.pt",
+        6886562
+      ],
+      [
+        "runs/ours_pick_dense_home_finetune_7009_20261201_r1_1/ckpt_41_success0.000.pt",
+        6886626
+      ],
+      [
+        "runs/ours_pick_dense_home_finetune_7009_20261201_r1_1/ckpt_6_success0.000.pt",
+        6886562
+      ],
+      [
+        "runs/ours_pick_dense_home_finetune_7009_20261201_r1_1/ckpt_31_success0.000.pt",
+        6886626
+      ],
+      [
+        "runs/ours_pick_dense_home_finetune_7009_20261201_r1_1/ckpt_36_success0.000.pt",
+        6886626
+      ],
+      [
+        "runs/ours_pick_dense_home_finetune_7009_20261201_r1_1/ckpt_46_success0.000.pt",
+        6886626
+      ],
+      [
+        "runs/ours_pick_dense_home_finetune_7009_20261201_r1_1/events.out.tfevents.1796109602.ubuntu.28072.0",
+        100021
+      ],
+      [
+        "runs/ours_pick_dense_home_finetune_7009_20261201_r1_1/ckpt_21_success0.000.pt",
+        6886626
+      ]
+    ],
+    "task": [
+      [
+        45,
+        ""
+      ],
+      [
+        46,
+        "        error = q - self._q_home"
+      ],
+      [
+        47,
+        "        error_l2 = error.norm(dim=-1)"
+      ],
+      [
+        48,
+        "        stable = (info['grasp_bilateral_contact'] & (info['grasp_hold_steps'] >= 3)"
+      ],
+      [
+        49,
+        "                  & ~info['touching_table'])"
+      ],
+      [
+        50,
+        "        height = self.cube_a.pose.p[:, 2] - self.cube_half_sizes"
+      ],
+      [
+        51,
+        "        carry_reward = dense_held_home(stable, height, error_l2)"
+      ],
+      [
+        52,
+        ""
+      ],
+      [
+        53,
+        "        speed = self.agent.robot.get_qvel()[:, :7].abs().amax(dim=-1)"
+      ],
+      [
+        54,
+        "        settled = (stable & (height > .04) & (info['grasp_lift_hold_steps'] >= 10)"
+      ],
+      [
+        55,
+        "                   & (error_l2 < .20) & (speed < .20))"
+      ],
+      [
+        56,
+        "        current, ever, event = self._home_tracker.update(self._elapsed_steps, settled)"
+      ],
+      [
+        57,
+        "        reward = carry_reward + current.float() + 8. * event.float()"
+      ],
+      [
+        58,
+        "        info.update(success=current, home_current=current, home_success_ever=ever,"
+      ],
+      [
+        59,
+        "                    home_stable_grasp=stable, home_dense_raw=carry_reward, home_reward=reward,"
+      ],
+      [
+        60,
+        "                     home_error_l2=error_l2, home_held_lift=stable & (height > .04)"
+      ],
+      [
+        61,
+        "                     & (info['grasp_lift_hold_steps'] >= 10))"
+      ],
+      [
+        62,
+        ""
+      ],
+      [
+        111,
+        "            distance = (self.agent.tcp.pose.p - self.cube_a.pose.p).norm(dim=-1)"
+      ],
+      [
+        112,
+        "            height = self.cube_a.pose.p[:, 2] - self.cube_half_sizes"
+      ],
+      [
+        113,
+        "            return grasp_reward(info, distance, height) + info['home_reward']"
+      ],
+      [
+        114,
+        "        if REWARD in ('reference', 'reference_noloss'):"
+      ],
+      [
+        115,
+        "            reward = RM75GraspOnlyEnv.compute_dense_reward(self, obs, action, info)"
+      ],
+      [
+        146,
+        ""
+      ],
+      [
+        147,
+        "    def compute_normalized_dense_reward(self, obs, action, info):"
+      ],
+      [
+        148,
+        "        denominator = 12. if REWARD in ('reference', 'reference_noloss') else 11. if REWARD == 'contact_heavy' else 6."
+      ],
+      [
+        149,
+        "        return self.compute_dense_reward(obs, action, info) / denominator"
+      ]
+    ],
+    "dense": [
+      [
+        2,
+        "import torch"
+      ],
+      [
+        3,
+        ""
+      ],
+      [
+        4,
+        ""
+      ],
+      [
+        5,
+        "def dense_held_home(stable, height, error_l2):"
+      ],
+      [
+        6,
+        "    eligible = stable & (height > .001) & torch.isfinite(error_l2)"
+      ],
+      [
+        7,
+        "    error = torch.nan_to_num(error_l2, nan=100., posinf=100., neginf=100.)"
+      ],
+      [
+        8,
+        "    return torch.where(eligible, 6. * torch.exp(-2. * error), 0.)"
+      ]
+    ],
+    "base": [
+      [
+        2,
+        "import torch"
+      ],
+      [
+        3,
+        ""
+      ],
+      [
+        4,
+        ""
+      ],
+      [
+        5,
+        "def grasp_reward(info, tcp_distance, cube_height):"
+      ],
+      [
+        6,
+        "    pair = info['grasp_bilateral_contact'].float()"
+      ],
+      [
+        7,
+        "    lift = (cube_height / .04).clamp(0, 1)"
+      ],
+      [
+        8,
+        "    reach = 1 - torch.tanh(5 * tcp_distance)"
+      ],
+      [
+        9,
+        "    holding = pair * (2 + 3 * lift)"
+      ],
+      [
+        10,
+        "    events = 4 * info['grasp_event'].float() + 8 * info['lift_event'].float()"
+      ],
+      [
+        11,
+        "    base = reach + holding + events - 2 * info['touching_table'].float()"
+      ],
+      [
+        12,
+        "    return torch.nan_to_num(base, nan=0., posinf=0., neginf=0.)"
+      ]
+    ],
+    "trainer": [
+      [
+        46,
+        "    print('FLEET_CONTROLLER_VERIFIED', task.CONTROL, task.REWARD, u.num_envs, str(g.config), flush=True)"
+      ],
+      [
+        47,
+        "    if u.num_envs != EVAL_ENVS:"
+      ],
+      [
+        48,
+        "        return env"
+      ],
+      [
+        91,
+        "                'home_active': info['home_stable_grasp'].float(),"
+      ],
+      [
+        92,
+        "                'home_reward_raw': info['home_reward'],"
+      ],
+      [
+        93,
+        "                'home_dense_raw': info['home_dense_raw'],"
+      ],
+      [
+        94,
+        "                'home_error_l2': info['home_error_l2'],"
+      ],
+      [
+        95,
+        "                'held_lift_fraction': info['home_held_lift'].float(),"
+      ],
+      [
+        96,
+        "                'touch_table': info['touching_table'].float(),"
+      ],
+      [
+        98,
+        "        for k, v in vals.items():"
+      ],
+      [
+        99,
+        "            metrics[k] = metrics.get(k, torch.zeros((), device=u.device)) + v.float().mean()"
+      ],
+      [
+        100,
+        "        if count % 320 == 0:"
+      ],
+      [
+        107,
+        "                   'at_end': {k: int(info[k].sum()) for k in keys},"
+      ],
+      [
+        108,
+        "                   'mean': {k: float(v / 320) for k, v in metrics.items()},"
+      ],
+      [
+        109,
+        "                   'reopen_given_failed': nopened / nfailed if nfailed else None,"
+      ],
+      [
+        113,
+        "                f.write(json.dumps(row) + '\\n')"
+      ],
+      [
+        114,
+        "            print('FLEET_EVALUATION', json.dumps(row), flush=True)"
+      ],
+      [
+        115,
+        "            per_scene = dict(eval_iteration=row['checkpoint_iteration'], seed=trace.seed,"
+      ],
+      [
+        116,
+        "                             errors=info['home_error_l2'].detach().cpu().tolist(),"
+      ]
+    ],
+    "ppo": [
+      [
+        266,
+        "    \"\"\"Toggles advantages normalization\"\"\""
+      ],
+      [
+        279,
+        "    reward_scale: float = 1.0"
+      ],
+      [
+        323,
+        "    normalize: bool = True,"
+      ],
+      [
+        330,
+        "    if normalize:"
+      ],
+      [
+        331,
+        "        z = F.normalize(z, dim=1)"
+      ],
+      [
+        332,
+        "        s = F.normalize(s, dim=1)"
+      ],
+      [
+        1119,
+        "        q = F.normalize(q, dim=1, eps=1e-8)"
+      ],
+      [
+        1120,
+        "        k = F.normalize(k, dim=1, eps=1e-8)"
+      ],
+      [
+        1158,
+        "        q = F.normalize(q, dim=1, eps=1e-8)"
+      ],
+      [
+        1159,
+        "        k = F.normalize(k, dim=1, eps=1e-8)"
+      ],
+      [
+        1202,
+        "        q = F.normalize(q, dim=1, eps=1e-8)"
+      ],
+      [
+        1203,
+        "        k = F.normalize(k, dim=1, eps=1e-8)"
+      ],
+      [
+        1250,
+        "        adv: [B]   (per-sample advantages; unnormalized is fine)"
+      ],
+      [
+        1253,
+        "        # 1) normalize features"
+      ],
+      [
+        1254,
+        "        q = F.normalize(q, dim=1, eps=1e-8)"
+      ],
+      [
+        1255,
+        "        k = F.normalize(k, dim=1, eps=1e-8)"
+      ],
+      [
+        1328,
+        "        # 1) normalize features"
+      ],
+      [
+        1329,
+        "        q = F.normalize(q, dim=1, eps=1e-8)"
+      ],
+      [
+        1330,
+        "        k = F.normalize(k, dim=1, eps=1e-8)"
+      ],
+      [
+        1457,
+        "        adv: [B]   (per-sample advantages; unnormalized is fine)"
+      ],
+      [
+        1460,
+        "        # 1) normalize features"
+      ],
+      [
+        1461,
+        "        q = F.normalize(q, dim=1, eps=1e-8)"
+      ],
+      [
+        1462,
+        "        k = F.normalize(k, dim=1, eps=1e-8)"
+      ],
+      [
+        1571,
+        "        q = F.normalize(q, dim=1, eps=1e-8)"
+      ],
+      [
+        1572,
+        "        k = F.normalize(k, dim=1, eps=1e-8)"
+      ],
+      [
+        1664,
+        "        x = F.normalize(private_obs, dim=1, eps=eps)  # 逐样本 L2 归一化"
+      ],
+      [
+        1683,
+        "        q = F.normalize(q, dim=1, eps=1e-8)"
+      ],
+      [
+        1684,
+        "        k = F.normalize(k, dim=1, eps=1e-8)"
+      ],
+      [
+        1749,
+        "    #     q = F.normalize(q, dim=1, eps=1e-8)"
+      ],
+      [
+        1750,
+        "    #     k = F.normalize(k, dim=1, eps=1e-8)"
+      ],
+      [
+        2142,
+        "            config[\"env_cfg\"] = dict(**env_kwargs, num_envs=args.num_envs, env_id=args.env_id, reward_mode=\"normalized_dense\", env_horizon=max_episode_steps, partial_reset=args.partial_reset)"
+      ],
+      [
+        2143,
+        "            config[\"eval_env_cfg\"] = dict(**env_kwargs, num_envs=args.num_eval_envs, env_id=args.env_id, reward_mode=\"normalized_dense\", env_horizon=max_episode_steps, partial_reset=args.partial_reset)"
+      ],
+      [
+        2269,
+        "    private_info = get_infos(args.env_id, infos)"
+      ],
+      [
+        2410,
+        "                    private_info = get_infos(args.env_id, eval_infos)"
+      ],
+      [
+        2643,
+        "            private_obs[step] = private_info = get_infos(args.env_id, infos)"
+      ],
+      [
+        2691,
+        "            rewards[step] = reward.view(-1) * args.reward_scale"
+      ],
+      [
+        2693,
+        "            next_private_state = get_infos(args.env_id, infos)"
+      ],
+      [
+        2745,
+        "                    We then normalize it by the sum of the lambda^i (instead of 1-lambda)"
+      ],
+      [
+        2759,
+        "                    advantages[t] = (reward_term_sum + value_term_sum) / lam_coef_sum - values[t]"
+      ],
+      [
+        2761,
+        "                    delta = rewards[t] + args.gamma * real_next_values - values[t]"
+      ],
+      [
+        2762,
+        "                    advantages[t] = lastgaelam = delta + args.gamma * args.gae_lambda * next_not_done * lastgaelam # Here actually we should use next_not_terminated, but we don't have lastgamlam if terminated"
+      ],
+      [
+        2763,
+        "            returns = advantages + values"
+      ],
+      [
+        2991,
+        "                action = agent.get_action(eval_obs, private_state=get_infos(args.env_id, eval_infos),"
+      ]
+    ],
+    "env": [
+      [
+        642,
+        "        \"\"\""
+      ],
+      [
+        643,
+        "        if self._reward_mode == \"sparse\":"
+      ],
+      [
+        644,
+        "            reward = self.compute_sparse_reward(obs=obs, action=action, info=info)"
+      ],
+      [
+        645,
+        "        elif self._reward_mode == \"dense\":"
+      ],
+      [
+        646,
+        "            reward = self.compute_dense_reward(obs=obs, action=action, info=info)"
+      ],
+      [
+        647,
+        "        elif self._reward_mode == \"normalized_dense\":"
+      ],
+      [
+        648,
+        "            reward = self.compute_normalized_dense_reward("
+      ],
+      [
+        649,
+        "                obs=obs, action=action, info=info"
+      ],
+      [
+        650,
+        "            )"
+      ],
+      [
+        651,
+        "        elif self._reward_mode == \"none\":"
+      ],
+      [
+        652,
+        "            reward = torch.zeros((self.num_envs, ), dtype=torch.float, device=self.device)"
+      ],
+      [
+        693,
+        ""
+      ],
+      [
+        694,
+        "    def compute_normalized_dense_reward("
+      ],
+      [
+        695,
+        "        self, obs: Any, action: torch.Tensor, info: Dict"
+      ]
+    ]
+  }
+}

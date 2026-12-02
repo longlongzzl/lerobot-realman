@@ -1,0 +1,49 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T22:01:13.607966+08:00",
+  "finished": "2026-12-01T22:01:14.932690+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "work_exists": true,
+    "row": {
+      "id": "pipeline_remote_dock_paper_20261201_r1",
+      "status": "running",
+      "gpu": 2,
+      "pid": null,
+      "peak_mib": 22528
+    },
+    "logs": {
+      "audit.log": "me/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 7 fov 0.7651740370886103 mib 8943\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 8 fov 0.7361588564530998 mib 8943\n",
+      "train.log": "4\neval step 275\neval step 276\neval step 277\neval step 278\neval step 279\neval step 280\neval step 281\neval step 282\neval step 283\neval step 284\neval step 285\neval step 286\neval step 287\neval step 288\neval step 289\neval step 290\neval step 291\neval step 292\neval step 293\neval step 294\neval step 295\neval step 296\neval step 297\neval step 298\neval step 299\nEvaluated 4800 steps per rank resulting in 16 episodes on rank 0\neval_success_once_mean=0.0\neval_return_mean=-0.21146290004253387\neval_episode_len_mean=300.0\neval_reward_mean=-0.0007048762636259198\neval_success_at_end_mean=0.0\nmodel saved to runs/remote_dock_paper_s1_120117/ckpt_9_success0.000.pt\n",
+      "pipeline.log": "REMOTE_DOCK_NATIVE_DR_PASS\n"
+    },
+    "native": {
+      "passed": true,
+      "bg_count": 40670,
+      "table_count": 647,
+      "visibility_pixel_min_max": {
+        "gripper": [
+          232,
+          366
+        ],
+        "remote": [
+          270,
+          493
+        ],
+        "dock": [
+          244,
+          509
+        ]
+      },
+      "camera_offset_frames": 2048,
+      "rebuilds": 8,
+      "max_extrinsic_error": 6.632605720757745e-07
+    },
+    "optimizer": {
+      "steps": 65536,
+      "adam_updates_total": 1024
+    },
+    "final_counts": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T21:02:44.549045+08:00",
+  "finished": "2026-11-30T21:02:45.477838+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "files": [
+      "train.log"
+    ],
+    "train.log": [
+      "SEED_START ours__hanger_v114_ours_s5_20261129_r1__resume 930005",
+      "SEED_DONE ours__hanger_v114_ours_s5_20261129_r1__resume 930005 {\"episodes\": 32, \"success_once\": 0, \"success_at_end\": 0, \"stable10_at_end\": 0, \"grasp_once\": 32, \"lift_3cm_once\": 32, \"clearance_5mm_once\": 32, \"transport_5cm_once\": 32, \"release_once\": 31, \"open_after_release_once\": 0, \"support_once\": 0, \"static10_once\": 1, \"fell_after_lift_once\": 3, \"open_release_event\": 0, \"open_after_grasp_event\": 0, \"open_raw_event\": 32, \"physical_grasp_once\": 32, \"mean_return\": 362.35, \"mean_min_hook_distance\": 0.0102, \"episodes_min_hook_lt_5cm\": 32}",
+      "SEED_START ours__hanger_v114_ours_s5_20261129_r1__resume 930006",
+      "SEED_DONE ours__hanger_v114_ours_s5_20261129_r1__resume 930006 {\"episodes\": 32, \"success_once\": 0, \"success_at_end\": 0, \"stable10_at_end\": 0, \"grasp_once\": 31, \"lift_3cm_once\": 31, \"clearance_5mm_once\": 31, \"transport_5cm_once\": 31, \"release_once\": 31, \"open_after_release_once\": 0, \"support_once\": 0, \"static10_once\": 0, \"fell_after_lift_once\": 5, \"open_release_event\": 0, \"open_after_grasp_event\": 0, \"open_raw_event\": 32, \"physical_grasp_once\": 31, \"mean_return\": 330.95, \"mean_min_hook_distance\": 0.02, \"episodes_min_hook_lt_5cm\": 31}",
+      "SEED_START ours__hanger_v114_ours_s5_20261129_r1__resume 930007",
+      "SEED_DONE ours__hanger_v114_ours_s5_20261129_r1__resume 930007 {\"episodes\": 32, \"success_once\": 0, \"success_at_end\": 0, \"stable10_at_end\": 0, \"grasp_once\": 32, \"lift_3cm_once\": 32, \"clearance_5mm_once\": 32, \"transport_5cm_once\": 32, \"release_once\": 32, \"open_after_release_once\": 0, \"support_once\": 0, \"static10_once\": 0, \"fell_after_lift_once\": 4, \"open_release_event\": 0, \"open_after_grasp_event\": 0, \"open_raw_event\": 32, \"physical_grasp_once\": 32, \"mean_return\": 360.24, \"mean_min_hook_distance\": 0.01, \"episodes_min_hook_lt_5cm\": 32}",
+      "SEED_START ours__hanger_v114_ours_s5_20261129_r1__resume 930008",
+      "SEED_DONE ours__hanger_v114_ours_s5_20261129_r1__resume 930008 {\"episodes\": 32, \"success_once\": 0, \"success_at_end\": 0, \"stable10_at_end\": 0, \"grasp_once\": 32, \"lift_3cm_once\": 32, \"clearance_5mm_once\": 32, \"transport_5cm_once\": 32, \"release_once\": 30, \"open_after_release_once\": 1, \"support_once\": 0, \"static10_once\": 2, \"fell_after_lift_once\": 3, \"open_release_event\": 1, \"open_after_grasp_event\": 1, \"open_raw_event\": 32, \"physical_grasp_once\": 32, \"mean_return\": 352.09, \"mean_min_hook_distance\": 0.0106, \"episodes_min_hook_lt_5cm\": 32}",
+      "UEVAL_RESULT {\"tag\": \"ours__hanger_v114_ours_s5_20261129_r1__resume\", \"sha256\": \"09461c1baf3967d2\", \"primary\": {\"episodes\": 256, \"success_once\": 0, \"success_at_end\": 0, \"stable10_at_end\": 0, \"grasp_once\": 255, \"lift_3cm_once\": 255, \"clearance_5mm_once\": 255, \"transport_5cm_once\": 255, \"release_once\": 248, \"open_after_release_once\": 1, \"support_once\": 0, \"static10_once\": 12, \"fell_after_lift_once\": 27, \"open_release_event\": 1, \"open_after_grasp_event\": 1, \"open_raw_event\": 256, \"physical_grasp_once\": 255, \"mean_return\": 355.1, \"mean_min_hook_distance\": 0.0113, \"episodes_min_hook_lt_5cm\": 255}, \"seed1001\": null, \"worst_seed\": {\"seed\": \"930001 x 32\", \"success_at_end\": 0, \"episodes\": 32}, \"per_seed_sae\": {\"930001 x 32\": 0, \"930002 x 32\": 0, \"930003 x 32\": 0, \"930004 x 32\": 0, \"930005 x 32\": 0, \"930006 x 32\": 0, \"930007 x 32\": 0, \"930008 x 32\": 0}, \"roi\": {\"iou_by_50step_bucket\": {\"gripper\": [0.912, 0.7496, 0.8277, 0.8018], \"object\": [0.9093, 0.7696, 0.8152, 0.8318], \"hook\": [0.9259, 0.9099, 0.8992, 0.9149]}, \"gt_visible_fraction\": {\"gripper\": 1.0, \"object\": 0.9861, \"hook\": 1.0}, \"visibility_head_accuracy\": {\"gripper\": 1.0, \"object\": 0.9861, \"hook\": 1.0}}}",
+      "UEVAL_DONE 484.5s"
+    ]
+  }
+}

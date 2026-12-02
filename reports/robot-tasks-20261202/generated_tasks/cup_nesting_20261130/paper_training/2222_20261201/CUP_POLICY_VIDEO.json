@@ -1,0 +1,40 @@
+{
+  "id": "eval_cup_nesting_video_2222_20261201_r2",
+  "status": "completed",
+  "gpu": 1,
+  "exit_code": 0,
+  "reason": null,
+  "start_time": 1796128771.3096263,
+  "finished": 1796128836.3756213,
+  "bytes": 4286678,
+  "media": "/data4/py/cup_nesting_video_2222_20261201_r2/artifacts/stages/cup_policy_rollout.mp4",
+  "video": {
+    "file": "cup_policy_rollout.mp4",
+    "control_fps": 20,
+    "frames": 300,
+    "lane": 0,
+    "scene_seed": 160401,
+    "sha256": "d263b963a12bef267ccf387ed543ec9b427830b13862966ba1e8364a406e2826",
+    "episode": {
+      "seed": 160401,
+      "lane": 0,
+      "first_within_25mm": null,
+      "first_bilateral_contact": null,
+      "first_sustained_grasp": null,
+      "first_held_lift": null,
+      "first_insert_geometry": null,
+      "first_insert_after_lift": null,
+      "first_released_seat": null,
+      "first_stable_success": null,
+      "success_at_end": false,
+      "longest_hold": 0,
+      "min_reach_m": 0.03266971930861473,
+      "max_height_m": 1.3615936040878296e-06,
+      "min_gripper_command": -0.14987006783485413,
+      "max_gripper_command": -0.0699055939912796,
+      "gripper_table_contact_steps": 0,
+      "gripper_receiver_contact_steps": 0,
+      "return_sum": 14.378276824951172
+    }
+  }
+}

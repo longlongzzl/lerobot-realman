@@ -1,0 +1,22 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T17:25:36.062871+08:00",
+  "finished": "2026-12-01T17:26:00.668704+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "registered": [
+      [
+        "broom_route_safe_path_1348_1201_r1",
+        2
+      ],
+      [
+        "broom_route_straight_path_1348_1201_r1",
+        6
+      ]
+    ],
+    "parent": 1348,
+    "end": 1476,
+    "steps": 1048576
+  }
+}

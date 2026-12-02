@@ -1,0 +1,228 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T15:34:51.317964+08:00",
+  "finished": "2026-12-01T15:34:51.835855+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "pick_episode_home_step_progress_7009_20261130_r1": {
+      "default_pose": [
+        "DEFAULT_REST_QPOS = np.array(",
+        "    [",
+        "        np.pi / 2,",
+        "        0.0,",
+        "        0.0,",
+        "        -np.pi / 2,",
+        "        0.0,",
+        "        -np.pi / 2,",
+        "        np.pi / 3,",
+        "        0.0,",
+        "        0.0,",
+        "        0.0,",
+        "        0.0,",
+        "        0.0,",
+        "        0.0,",
+        "    ],",
+        "    dtype=np.float32,"
+      ],
+      "after_initialize_calls": [
+        [
+          1239,
+          "qpos_all = self.agent.robot.get_qpos().clone().to(self.device)"
+        ],
+        [
+          1240,
+          "qpos_all[random_env_idx] = ("
+        ],
+        [
+          1241,
+          "self.rest_qpos.unsqueeze(0).expand(random_batch, -1).clone()"
+        ],
+        [
+          1243,
+          "noise_scale = ("
+        ],
+        [
+          1244,
+          "self.domain_randomization_config.initial_qpos_noise_scale"
+        ],
+        [
+          1246,
+          "else self.robot_init_qpos_noise"
+        ],
+        [
+          1248,
+          "qpos_all[random_env_idx] += ("
+        ],
+        [
+          1249,
+          "torch.randn_like(qpos_all[random_env_idx]) * float(noise_scale)"
+        ],
+        [
+          1251,
+          "self.agent.robot.set_qpos(qpos_all)"
+        ],
+        [
+          1370,
+          "self._reset_release_state(env_idx)"
+        ]
+      ],
+      "qpos_defaults": [
+        [
+          170,
+          "reset_state_ratio: float = 0.0,"
+        ],
+        [
+          194,
+          "self.reset_state_ratio = float(reset_state_ratio)"
+        ]
+      ],
+      "reward_binding": [
+        [
+          47,
+          "error = q - self._q_home"
+        ],
+        [
+          52,
+          "carry_reward = PROGRESS_REWARD_PER_RAD * progress"
+        ],
+        [
+          57,
+          "& (error.norm(dim=-1) < .20) & (speed < .20))"
+        ],
+        [
+          59,
+          "reward = carry_reward + current.float() + 8. * event.float()"
+        ]
+      ],
+      "parent_type": "class RM75GraspOnlyEnv(BaseStackCubeEnv):",
+      "python": [
+        "reflong_retry_tracker.py",
+        "benchmark_trace.py",
+        "pick_carry_home_reward.py",
+        "grasp_only.py",
+        "reflong_grasp_reward.py",
+        "train.py",
+        "task.py",
+        "parent_v35.py",
+        "episode_home_progress.py",
+        "verify_pick_home_step_progress.py"
+      ]
+    },
+    "pick_dense_home_finetune_7009_20261201_r1": {
+      "default_pose": [
+        "DEFAULT_REST_QPOS = np.array(",
+        "    [",
+        "        np.pi / 2,",
+        "        0.0,",
+        "        0.0,",
+        "        -np.pi / 2,",
+        "        0.0,",
+        "        -np.pi / 2,",
+        "        np.pi / 3,",
+        "        0.0,",
+        "        0.0,",
+        "        0.0,",
+        "        0.0,",
+        "        0.0,",
+        "        0.0,",
+        "    ],",
+        "    dtype=np.float32,"
+      ],
+      "after_initialize_calls": [
+        [
+          1239,
+          "qpos_all = self.agent.robot.get_qpos().clone().to(self.device)"
+        ],
+        [
+          1240,
+          "qpos_all[random_env_idx] = ("
+        ],
+        [
+          1241,
+          "self.rest_qpos.unsqueeze(0).expand(random_batch, -1).clone()"
+        ],
+        [
+          1243,
+          "noise_scale = ("
+        ],
+        [
+          1244,
+          "self.domain_randomization_config.initial_qpos_noise_scale"
+        ],
+        [
+          1246,
+          "else self.robot_init_qpos_noise"
+        ],
+        [
+          1248,
+          "qpos_all[random_env_idx] += ("
+        ],
+        [
+          1249,
+          "torch.randn_like(qpos_all[random_env_idx]) * float(noise_scale)"
+        ],
+        [
+          1251,
+          "self.agent.robot.set_qpos(qpos_all)"
+        ],
+        [
+          1370,
+          "self._reset_release_state(env_idx)"
+        ]
+      ],
+      "qpos_defaults": [
+        [
+          170,
+          "reset_state_ratio: float = 0.0,"
+        ],
+        [
+          194,
+          "self.reset_state_ratio = float(reset_state_ratio)"
+        ]
+      ],
+      "reward_binding": [
+        [
+          46,
+          "error = q - self._q_home"
+        ],
+        [
+          47,
+          "error_l2 = error.norm(dim=-1)"
+        ],
+        [
+          51,
+          "carry_reward = dense_held_home(stable, height, error_l2)"
+        ],
+        [
+          55,
+          "& (error_l2 < .20) & (speed < .20))"
+        ],
+        [
+          57,
+          "reward = carry_reward + current.float() + 8. * event.float()"
+        ],
+        [
+          59,
+          "home_stable_grasp=stable, home_dense_raw=carry_reward, home_reward=reward,"
+        ],
+        [
+          60,
+          "home_error_l2=error_l2, home_held_lift=stable & (height > .04)"
+        ]
+      ],
+      "parent_type": "class RM75GraspOnlyEnv(BaseStackCubeEnv):",
+      "python": [
+        "dense_episode_home.py",
+        "reflong_retry_tracker.py",
+        "benchmark_trace.py",
+        "pick_carry_home_reward.py",
+        "grasp_only.py",
+        "reflong_grasp_reward.py",
+        "train.py",
+        "task.py",
+        "parent_v35.py"
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T02:22:09.771878+08:00",
+  "finished": "2026-12-02T02:22:11.727000+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "gpu": 3,
+    "native_passed": true,
+    "rebuilds": 8,
+    "black": 333,
+    "white": 307,
+    "dock_parts": 640,
+    "dock_scale": [
+      0.9010764956474304,
+      1.0998467206954956
+    ],
+    "remote_scale": [
+      0.8999999761581421,
+      1.100000023841858
+    ],
+    "min_clearance_mm": [
+      4.017066955566406,
+      7.271537780761719
+    ],
+    "dock_roughness": [
+      0.300656259059906,
+      0.8988648056983948
+    ],
+    "dock_specular": [
+      0.0010997437639161944,
+      0.9966646432876587
+    ],
+    "paired_counterfactual_lanes": 16,
+    "paired_raw_luma_delta": 115.5,
+    "paired_actor_luma_delta": 114.148,
+    "same_pose_camera": true,
+    "camera_frames": 2048,
+    "backgrounds": 40670,
+    "table_textures": 647,
+    "training_steps": 16384,
+    "adam_updates": 256
+  }
+}

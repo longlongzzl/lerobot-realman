@@ -1,0 +1,31 @@
+{
+  "pid": 2222666,
+  "gpu": 3,
+  "experiment": "OpenUpperDrawer_v42_dense_release_pilot_gpu3",
+  "command": [
+    "/home/lpy/.conda/envs/maniskill3/bin/python",
+    "-u",
+    "/myhome/lpy/lerobot-sim2real/.codex_stage/drawer_v42_dense_release_pilot/train_drawer_v24.py",
+    "--env-kwargs-json-path=/myhome/lpy/lerobot-sim2real/.codex_stage/drawer_v42_dense_release_pilot/pilot_env_config.json",
+    "--ppo.exp-name=OpenUpperDrawer_v42_dense_release_pilot_gpu3",
+    "--ppo.control-mode=pd_joint_target_delta_pos",
+    "--ppo.learning-rate=0.0001",
+    "--ppo.target-kl=0.05",
+    "--ppo.total-timesteps=409600",
+    "--ppo.eval-freq=5",
+    "--ppo.num-eval-envs=4",
+    "--ppo.no-capture-video",
+    "--ppo.checkpoint=/myhome/lpy/lerobot-sim2real/runs/OpenUpperDrawer_v41_release_reflex_pilot_retry2_gpu3_1/final_ckpt.pt"
+  ],
+  "run": "/myhome/lpy/lerobot-sim2real/runs/OpenUpperDrawer_v42_dense_release_pilot_gpu3_1",
+  "log": "/myhome/lpy/lerobot-sim2real/logs/OpenUpperDrawer_v42_dense_release_pilot_gpu3.log",
+  "checkpoint": "/myhome/lpy/lerobot-sim2real/runs/OpenUpperDrawer_v41_release_reflex_pilot_retry2_gpu3_1/final_ckpt.pt",
+  "checkpoint_sha256": "8e3a0768460ae96279ffaafb7bd9e8f71fdb853243adc992259b4711da61d510",
+  "pilot_timesteps": 409600,
+  "pilot_iterations": 10,
+  "eval_freq": 5,
+  "num_eval_envs": 4,
+  "capture_video": false,
+  "background_pool": "drawer_v9/512",
+  "started_at": "2026-09-16 22:02:04 +0800"
+}

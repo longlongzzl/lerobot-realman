@@ -1,0 +1,25 @@
+{
+  "host": "22",
+  "started": "2026-11-26T22:37:38.862656+08:00",
+  "finished": "2026-11-26T22:37:53.308111+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_aligned_home_22_20261126_r1",
+    "status": "queued",
+    "preferred_gpu": 1,
+    "admitted": [
+      [
+        32492,
+        0
+      ],
+      [
+        32493,
+        1
+      ]
+    ],
+    "training_steps": 125829120,
+    "background_images": 647,
+    "cpu": "{\"pure_grasp_arm_method\": true, \"pure_grasp_observation_method\": true, \"held_home_reward_verified\": true, \"checkpoint\": null, \"updates\": 0}\n"
+  }
+}

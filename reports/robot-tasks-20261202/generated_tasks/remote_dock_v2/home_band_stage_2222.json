@@ -1,0 +1,13 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T01:01:08.514174+08:00",
+  "finished": "2026-12-02T01:01:17.872559+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "cpu_rc": 0,
+    "files": 62,
+    "stdout": "STACK_GRIPPER_INSTALLED mode=abs agent=RM75Robot q=0.455(a+1)\n{\"task\": \"RM75RemoteDockHome-v4\", \"backgrounds\": 40670, \"table_textures\": 647, \"urdf\": \"/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.urdf\", \"cuda_initialized\": false}\n",
+    "stderr": "\u001b[33;1m2026-12-01 17:01:16,539 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n"
+  }
+}

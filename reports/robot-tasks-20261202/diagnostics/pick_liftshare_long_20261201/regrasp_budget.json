@@ -1,0 +1,73 @@
+{
+  "original_id": "ours_pick_reflong_full_hold_7009_20261125_r1",
+  "training_steps": 125829120,
+  "rollout": 40960,
+  "first_fixed_verified_regrasp_and_lift": {
+    "step": 83968000,
+    "failed": 9,
+    "opened": 1,
+    "regrasped": 1,
+    "recovered": 1,
+    "grasp": 30,
+    "n": 32
+  },
+  "preceding_fixed_eval": {
+    "step": 81920000,
+    "failed": 4,
+    "opened": 0,
+    "regrasped": 0,
+    "recovered": 0,
+    "grasp": 31,
+    "n": 32
+  },
+  "first_five_fixed_recoveries": [
+    {
+      "step": 83968000,
+      "failed": 9,
+      "opened": 1,
+      "regrasped": 1,
+      "recovered": 1,
+      "grasp": 30,
+      "n": 32
+    },
+    {
+      "step": 90112000,
+      "failed": 6,
+      "opened": 2,
+      "regrasped": 2,
+      "recovered": 1,
+      "grasp": 27,
+      "n": 32
+    },
+    {
+      "step": 94208000,
+      "failed": 6,
+      "opened": 4,
+      "regrasped": 4,
+      "recovered": 4,
+      "grasp": 26,
+      "n": 32
+    },
+    {
+      "step": 96256000,
+      "failed": 5,
+      "opened": 4,
+      "regrasped": 4,
+      "recovered": 3,
+      "grasp": 30,
+      "n": 32
+    },
+    {
+      "step": 98304000,
+      "failed": 5,
+      "opened": 3,
+      "regrasped": 3,
+      "recovered": 1,
+      "grasp": 28,
+      "n": 32
+    }
+  ],
+  "heldout_audit": "D:/codex_project/机器人/diagnostics/pick_single_task_scratch_20261112/audit_pick_gated_home_final_7009_7009.json",
+  "target_scratch": 135864320,
+  "target_continued_liftshare": 10035200
+}

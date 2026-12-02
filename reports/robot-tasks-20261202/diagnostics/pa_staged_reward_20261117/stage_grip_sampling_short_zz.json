@@ -1,0 +1,11 @@
+{
+  "host": "zz",
+  "started": "2026-11-28T00:06:06.109974+08:00",
+  "finished": "2026-11-28T00:06:07.296881+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "registered": "pa_retry_grip_sampling_20261128_r1",
+    "weights": "6459fc08f5528616e7e08406f416d7236a0996884072dc08946e22722c3a6d3e"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "host": "7009",
+  "started": "2026-11-30T20:27:39.456188+08:00",
+  "finished": "2026-11-30T20:27:45.537147+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "cases": 512,
+    "full_chain_max_error": 7.152557373046875e-07,
+    "home_invariance_error": 3.5762786865234375e-06,
+    "imports": {
+      "grasp_logic": "/myhome/lpy/pa_relocated_acquire_first_20261117_r1/mirror/pa_cp2262_recipe_closed20_scratch50m_7009_20261129_r2/runtime/pick_anything_v11_contact_approach_20261018/grasp_logic.py",
+      "fresh_home_patch": "/myhome/lpy/pa_relocated_acquire_first_20261117_r1/mirror/pa_closed20_batched_ledger_7009_20261130_r1/home_task.py",
+      "std_patch": "/myhome/lpy/pa_relocated_acquire_first_20261117_r1/mirror/pa_cp2262_recipe_closed20_scratch50m_7009_20261129_r2/runtime/std_patch.py"
+    },
+    "table_1000N": 47.02585220336914,
+    "note": "CPU reward composition test with finite synthetic inputs; no policy rollout"
+  }
+}

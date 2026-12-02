@@ -1,0 +1,44 @@
+{
+  "host": "7001",
+  "started": "2026-12-02T02:11:46.286546+08:00",
+  "finished": "2026-12-02T02:11:47.419869+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_red_center_distance_s1_7001_20261201_r2",
+    "status": "running",
+    "gpu": 2,
+    "priority": 90,
+    "training_steps": 29995008,
+    "reward_version": "tower_six_stage_red_center_distance_v5",
+    "exit_code": null,
+    "guard": {
+      "id": "ours_tower_red_center_distance_s1_7001_20261201_r2",
+      "at": 1796133478.441092,
+      "pid": 2273020,
+      "gpu": 2,
+      "uuid": "GPU-cbb7e193-f4cf-0fe1-83a3-fec765571eb9",
+      "prior_used_mib": 1,
+      "prior_util": 0
+    },
+    "initial_model_step": 0,
+    "initial_optimizer_steps": 0,
+    "parent": null,
+    "actual_reward_version": "tower_six_stage_red_center_distance_v5",
+    "native_reward_passed": true,
+    "model_step": 208896,
+    "optimizer_updates": 4352,
+    "iteration": 17,
+    "result": {
+      "status": "failed",
+      "worker_pid": 2273020,
+      "exit_code": -15,
+      "reason": "ram",
+      "observed_peak_mib": 6799,
+      "finished": 1796134853.0451343
+    },
+    "runtime_fresh": true,
+    "home_checked": true,
+    "runtime_pid_live": false
+  }
+}

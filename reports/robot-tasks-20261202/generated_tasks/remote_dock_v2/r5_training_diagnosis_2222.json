@@ -1,0 +1,139 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T15:41:02.934549+08:00",
+  "finished": "2026-12-02T15:41:05.552896+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "curve": [
+      {
+        "step": 0,
+        "bilateral": 15,
+        "side": 2,
+        "lift": 0,
+        "avg_return": -31.62
+      },
+      {
+        "step": 65536,
+        "bilateral": 15,
+        "side": 0,
+        "lift": 0,
+        "avg_return": -5.2
+      },
+      {
+        "step": 131072,
+        "bilateral": 11,
+        "side": 0,
+        "lift": 0,
+        "avg_return": 11.56
+      },
+      {
+        "step": 196608,
+        "bilateral": 3,
+        "side": 0,
+        "lift": 0,
+        "avg_return": 25.05
+      },
+      {
+        "step": 262144,
+        "bilateral": 1,
+        "side": 0,
+        "lift": 0,
+        "avg_return": 27.52
+      },
+      {
+        "step": 327680,
+        "bilateral": 0,
+        "side": 0,
+        "lift": 0,
+        "avg_return": 30.25
+      },
+      {
+        "step": 393216,
+        "bilateral": 0,
+        "side": 0,
+        "lift": 0,
+        "avg_return": 30.95
+      },
+      {
+        "step": 458752,
+        "bilateral": 0,
+        "side": 0,
+        "lift": 0,
+        "avg_return": 34.94
+      },
+      {
+        "step": 524288,
+        "bilateral": 0,
+        "side": 0,
+        "lift": 0,
+        "avg_return": 33.76
+      },
+      {
+        "step": 589824,
+        "bilateral": 0,
+        "side": 0,
+        "lift": 0,
+        "avg_return": 34.29
+      },
+      {
+        "step": 655360,
+        "bilateral": 0,
+        "side": 0,
+        "lift": 0,
+        "avg_return": 34.7
+      },
+      {
+        "step": 720896,
+        "bilateral": 0,
+        "side": 0,
+        "lift": 0,
+        "avg_return": 33.32
+      },
+      {
+        "step": 786432,
+        "bilateral": 0,
+        "side": 0,
+        "lift": 0,
+        "avg_return": 34.8
+      },
+      {
+        "step": 851968,
+        "bilateral": 0,
+        "side": 0,
+        "lift": 0,
+        "avg_return": 35.15
+      },
+      {
+        "step": 917504,
+        "bilateral": 0,
+        "side": 0,
+        "lift": 0,
+        "avg_return": 34.53
+      },
+      {
+        "step": 983040,
+        "bilateral": 0,
+        "side": 0,
+        "lift": 0,
+        "avg_return": 35.73
+      }
+    ],
+    "matched_frames": {
+      "pressure": {
+        "frames": 5278,
+        "episodes": 41,
+        "r4_median": 0.2617647051811218,
+        "r5_median": -0.19491411745548248,
+        "penalty_median": 0.2927742898464203
+      },
+      "light_side_contact": {
+        "frames": 34,
+        "episodes": 2,
+        "r4_median": 0.412401020526886,
+        "r5_median": 0.34329694509506226,
+        "penalty_median": 0.0
+      }
+    }
+  }
+}

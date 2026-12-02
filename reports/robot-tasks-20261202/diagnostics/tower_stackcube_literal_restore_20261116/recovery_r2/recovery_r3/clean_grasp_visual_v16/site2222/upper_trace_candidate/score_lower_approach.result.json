@@ -1,0 +1,70 @@
+{
+  "id": "b49cd8dd4f554b13b7b082cb5c835417",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "replays": [
+      {
+        "iteration": 574,
+        "model": "c44d8fa9894c69fcda90e6a49a9bc7974193771471b08867511dccec8b59c0b8",
+        "counts": {
+          "episodes": 256,
+          "red_lift10": 234,
+          "any_held_within_20mm_xy": 185,
+          "any_ready_held": 49,
+          "within_20mm_without_ready": 135,
+          "never_within_20mm": 49,
+          "missed_after_ready": 47,
+          "missed_all_ready_commands_at_least_half_close": 46,
+          "missed_loaded_close10": 14,
+          "placed10": 3
+        },
+        "median_best_held_xy_mm": 7.6886327266693115,
+        "median_held_xy_improvement_mm": 108.00461056828499
+      },
+      {
+        "iteration": 820,
+        "model": "d909589e6a0be59d8b53457d995830a5fc5fb3407b8f894b7fbe0a1c0bd8533d",
+        "counts": {
+          "episodes": 256,
+          "red_lift10": 235,
+          "any_held_within_20mm_xy": 172,
+          "any_ready_held": 91,
+          "never_within_20mm": 63,
+          "missed_after_ready": 89,
+          "missed_all_ready_commands_at_least_half_close": 76,
+          "missed_loaded_close10": 59,
+          "within_20mm_without_ready": 81,
+          "placed10": 2
+        },
+        "median_best_held_xy_mm": 13.16705322265625,
+        "median_held_xy_improvement_mm": 97.9566163122654
+      },
+      {
+        "iteration": 1312,
+        "model": "b19f1d051125d7aa3b6a6f9a75ff0d32ec300cc6ed2ae9efd1d2c30166d54149",
+        "counts": {
+          "episodes": 256,
+          "red_lift10": 220,
+          "any_held_within_20mm_xy": 172,
+          "any_ready_held": 112,
+          "never_within_20mm": 46,
+          "within_20mm_without_ready": 48,
+          "missed_after_ready": 77,
+          "missed_all_ready_commands_at_least_half_close": 21,
+          "missed_loaded_close10": 18,
+          "placed10": 49
+        },
+        "median_best_held_xy_mm": 8.449720859527588,
+        "median_held_xy_improvement_mm": 112.04633140563965
+      }
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T00:25:36.417050+08:00",
+  "finished": "2026-11-26T00:25:36.709693+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

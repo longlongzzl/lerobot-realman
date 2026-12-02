@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-29T22:57:36.372335+08:00",
+  "finished": "2026-11-29T22:57:36.984090+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "False\n{\n  \"id\": \"pa_retry_paired_20261127_r1\",\n  \"started\": 1795793502.3965375,\n  \"workdir\": \"/data-training/zz/claude_robot_rl/out/pa_retry_paired_20261127_r1\"\n}\n"
+}

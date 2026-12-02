@@ -1,0 +1,1251 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:33:09.018843+08:00",
+  "finished": "2026-11-26T18:33:09.653558+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "pa_cp3062_roi_diagnostic_22_20261126_r1",
+    "status": "failed",
+    "exit_code": 1,
+    "gpu": 1,
+    "reason": null,
+    "lease_status": "idle",
+    "budget": {
+      "physical_attempted": 5120,
+      "physical_completed": 5120,
+      "evaluation_attempted": 5120,
+      "evaluation_completed": 5120,
+      "training_attempted": 0,
+      "training_completed": 0,
+      "optimizer_attempted": 0,
+      "optimizer_completed": 0,
+      "physical_cap": 15360,
+      "evaluation_cap": 15360,
+      "training_cap": 0,
+      "optimizer_cap": 0,
+      "phase": "evaluation",
+      "updated": 1795689241.0576217
+    },
+    "ROI_PROGRESS.json": {
+      "mode": "original",
+      "step": 320,
+      "horizon": 320,
+      "completed_modes": [],
+      "ledger": {
+        "physical_attempted": 5120,
+        "physical_completed": 5120,
+        "evaluation_attempted": 5120,
+        "evaluation_completed": 5120,
+        "training_attempted": 0,
+        "training_completed": 0,
+        "optimizer_attempted": 0,
+        "optimizer_completed": 0,
+        "physical_cap": 15360,
+        "evaluation_cap": 15360,
+        "training_cap": 0,
+        "optimizer_cap": 0,
+        "phase": "evaluation",
+        "updated": 1795689241.0576217
+      }
+    },
+    "FAILURE.json": {
+      "traceback": "Traceback (most recent call last):\n  File \"/home/lpy/claude_exp/pa_cp3062_roi_diagnostic_22_20261126_r1/replay_worker.py\", line 212, in <module>\n    try:main();sys.stdout.flush();sys.stderr.flush();os._exit(0)\n  File \"/home/lpy/claude_exp/pa_cp3062_roi_diagnostic_22_20261126_r1/replay_worker.py\", line 205, in main\n    run(ROOT,u,agent,sample,reset,step,budget,save,parent['model_digest'],attempt_observation_frames,\n  File \"/home/lpy/claude_exp/pa_cp3062_roi_diagnostic_22_20261126_r1/cp3062_roi_diagnostic.py\", line 98, in run\n    obs, info = reset(SEED, True, \"eval_roi_diagnostic_\" + mode)\n  File \"/home/lpy/claude_exp/pa_cp3062_roi_diagnostic_22_20261126_r1/replay_worker.py\", line 185, in reset\n    else:runtime_audit.capture(env)\n  File \"/home/lpy/claude_exp/pa_home_splitclip_20261101/runtime_audit.py\", line 10, in capture\n    if v and k in history[-1]['materials']:assert v!=history[-1]['materials'][k],('unchanged material',k)\nAssertionError: ('unchanged material', 'robot/0:base_link')\n"
+    },
+    "results": {
+      "modes": {
+        "original": {
+          "initial": {
+            "seed": 300104,
+            "rgb_sha256": "a8ab91a397ac4f3cd067bbe339af38ecc1e3e2ce720ceede9f4524ae308f1cfb",
+            "same_model_ids": true,
+            "max_scale_delta": 0.0,
+            "exact_rgb": true,
+            "initial_rgb_lanes_matching": 16,
+            "max_actor_state_delta": 0.0,
+            "max_object_pose_delta": 0.0
+          },
+          "stats": {
+            "ever_grasp": 9.0,
+            "ever_lift": 8.0,
+            "hold_end": 8.0,
+            "first_attempt_lift": 8,
+            "verified_first_failure": 2,
+            "reopened_after_failure": 0,
+            "reclosed_after_failure": 0,
+            "regrasped_after_failure": 0,
+            "stable_lift_after_retry": 0,
+            "episodes": 16,
+            "no_monitored_attempt": 6,
+            "first_attempt_unresolved": 0,
+            "first_failure_by_reason": {
+              "empty_close": 1,
+              "lost_before_lift": 1,
+              "abandoned_before_lift": 0
+            },
+            "median_retry_success_tick": null
+          },
+          "lanes": [
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 45,
+                  "reopened_tick": null,
+                  "grasp_tick": 51,
+                  "lift_tick": 87,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 87,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 1,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.9886869788169861,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9847798943519592,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9989436268806458,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9952638745307922,
+                "shift_px_median": 0.6528869271278381
+              },
+              "before_attempt": {
+                "steps": 45,
+                "visible": 45,
+                "object_cover": {
+                  "mean": 0.997183084487915,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9987480044364929,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.997183084487915,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9953131675720215,
+                "shift_px_median": 0.6537468433380127
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 104,
+                  "reopened_tick": null,
+                  "grasp_tick": 119,
+                  "lift_tick": 155,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 155,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 2,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.6708154082298279,
+                  "below_10pct": 27,
+                  "completely_missing": 23
+                },
+                "center_only_cover": {
+                  "mean": 0.6980092525482178,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "base_cover": {
+                  "mean": 0.6708154082298279,
+                  "below_10pct": 27,
+                  "completely_missing": 23
+                },
+                "context_cover": {
+                  "mean": 0.9897404909133911,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9926984310150146,
+                "shift_px_median": 1.1311633586883545
+              },
+              "before_attempt": {
+                "steps": 104,
+                "visible": 104,
+                "object_cover": {
+                  "mean": 0.6367124319076538,
+                  "below_10pct": 27,
+                  "completely_missing": 23
+                },
+                "center_only_cover": {
+                  "mean": 0.6615638732910156,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "base_cover": {
+                  "mean": 0.6367124319076538,
+                  "below_10pct": 27,
+                  "completely_missing": 23
+                },
+                "context_cover": {
+                  "mean": 0.988162100315094,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9930006265640259,
+                "shift_px_median": 1.0584478378295898
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 3,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.9448731541633606,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8979029059410095,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9455534815788269,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9912649393081665,
+                "shift_px_median": 1.1850254535675049
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "object_cover": {
+                  "mean": 0.6227198839187622,
+                  "below_10pct": 79,
+                  "completely_missing": 55
+                },
+                "center_only_cover": {
+                  "mean": 0.5552693605422974,
+                  "below_10pct": 86,
+                  "completely_missing": 63
+                },
+                "base_cover": {
+                  "mean": 0.6229749917984009,
+                  "below_10pct": 79,
+                  "completely_missing": 55
+                },
+                "context_cover": {
+                  "mean": 0.9874526858329773,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9888695478439331,
+                "shift_px_median": 1.5044028759002686
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 78,
+                  "reopened_tick": null,
+                  "grasp_tick": 91,
+                  "lift_tick": 154,
+                  "failure_tick": 104,
+                  "failure": "lost_before_lift"
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 154,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 4,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.8628126978874207,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8272840976715088,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9777606725692749,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9937366247177124,
+                "shift_px_median": 0.9054139852523804
+              },
+              "before_attempt": {
+                "steps": 78,
+                "visible": 78,
+                "object_cover": {
+                  "mean": 0.868162989616394,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8407309055328369,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9673823714256287,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9942631721496582,
+                "shift_px_median": 0.808617353439331
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 5,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.8186070919036865,
+                  "below_10pct": 2,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.7758682370185852,
+                  "below_10pct": 2,
+                  "completely_missing": 2
+                },
+                "base_cover": {
+                  "mean": 0.8889610171318054,
+                  "below_10pct": 1,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9932792782783508,
+                "shift_px_median": 0.9504752159118652
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "object_cover": {
+                  "mean": 0.6028434634208679,
+                  "below_10pct": 47,
+                  "completely_missing": 29
+                },
+                "center_only_cover": {
+                  "mean": 0.5422056913375854,
+                  "below_10pct": 69,
+                  "completely_missing": 42
+                },
+                "base_cover": {
+                  "mean": 0.6452505588531494,
+                  "below_10pct": 46,
+                  "completely_missing": 29
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9917882680892944,
+                "shift_px_median": 1.165569543838501
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 56,
+                  "reopened_tick": null,
+                  "grasp_tick": 63,
+                  "lift_tick": 145,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 145,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 6,
+              "first120": {
+                "steps": 120,
+                "visible": 111,
+                "object_cover": {
+                  "mean": 0.6215726733207703,
+                  "below_10pct": 25,
+                  "completely_missing": 21
+                },
+                "center_only_cover": {
+                  "mean": 0.7582095265388489,
+                  "below_10pct": 20,
+                  "completely_missing": 17
+                },
+                "base_cover": {
+                  "mean": 0.7290515899658203,
+                  "below_10pct": 22,
+                  "completely_missing": 18
+                },
+                "context_cover": {
+                  "mean": 0.9981837868690491,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.994878888130188,
+                "shift_px_median": 0.7112256288528442
+              },
+              "before_attempt": {
+                "steps": 56,
+                "visible": 56,
+                "object_cover": {
+                  "mean": 0.5031314492225647,
+                  "below_10pct": 22,
+                  "completely_missing": 18
+                },
+                "center_only_cover": {
+                  "mean": 0.5213318467140198,
+                  "below_10pct": 20,
+                  "completely_missing": 17
+                },
+                "base_cover": {
+                  "mean": 0.5031314492225647,
+                  "below_10pct": 22,
+                  "completely_missing": 18
+                },
+                "context_cover": {
+                  "mean": 0.996399998664856,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9956466555595398,
+                "shift_px_median": 0.6118906140327454
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 7,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.9412685632705688,
+                  "below_10pct": 2,
+                  "completely_missing": 2
+                },
+                "center_only_cover": {
+                  "mean": 0.8974431753158569,
+                  "below_10pct": 3,
+                  "completely_missing": 3
+                },
+                "base_cover": {
+                  "mean": 0.9416308999061584,
+                  "below_10pct": 2,
+                  "completely_missing": 2
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9926835298538208,
+                "shift_px_median": 0.9867433905601501
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "object_cover": {
+                  "mean": 0.3749794661998749,
+                  "below_10pct": 186,
+                  "completely_missing": 183
+                },
+                "center_only_cover": {
+                  "mean": 0.3485342562198639,
+                  "below_10pct": 192,
+                  "completely_missing": 192
+                },
+                "base_cover": {
+                  "mean": 0.37511536478996277,
+                  "below_10pct": 186,
+                  "completely_missing": 183
+                },
+                "context_cover": {
+                  "mean": 0.9858818054199219,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9888441562652588,
+                "shift_px_median": 1.6568691730499268
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 8,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.9534341096878052,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9471280574798584,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9908972382545471,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9957368969917297,
+                "shift_px_median": 0.5407954454421997
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "object_cover": {
+                  "mean": 0.9019985198974609,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8871345520019531,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9938703775405884,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9958266019821167,
+                "shift_px_median": 0.516633152961731
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 68,
+                  "reopened_tick": null,
+                  "grasp_tick": 82,
+                  "lift_tick": null,
+                  "failure_tick": 112,
+                  "failure": "lost_before_lift"
+                }
+              ],
+              "first_attempt_lift": false,
+              "verified_first_failure": true,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 1.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 9,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.6805070042610168,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "center_only_cover": {
+                  "mean": 0.7405970692634583,
+                  "below_10pct": 22,
+                  "completely_missing": 19
+                },
+                "base_cover": {
+                  "mean": 0.7113877534866333,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "context_cover": {
+                  "mean": 0.9720518589019775,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.994763970375061,
+                "shift_px_median": 0.7497486472129822
+              },
+              "before_attempt": {
+                "steps": 68,
+                "visible": 68,
+                "object_cover": {
+                  "mean": 0.5148975253105164,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "center_only_cover": {
+                  "mean": 0.5425156950950623,
+                  "below_10pct": 22,
+                  "completely_missing": 19
+                },
+                "base_cover": {
+                  "mean": 0.5148975253105164,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "context_cover": {
+                  "mean": 0.9506796598434448,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.995415985584259,
+                "shift_px_median": 0.6184101104736328
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 55,
+                  "reopened_tick": null,
+                  "grasp_tick": 62,
+                  "lift_tick": 96,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 96,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 10,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.896517813205719,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "center_only_cover": {
+                  "mean": 0.8878899812698364,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "base_cover": {
+                  "mean": 0.9404734373092651,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9951528906822205,
+                "shift_px_median": 0.6605418920516968
+              },
+              "before_attempt": {
+                "steps": 55,
+                "visible": 55,
+                "object_cover": {
+                  "mean": 0.8701238036155701,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "center_only_cover": {
+                  "mean": 0.8723982572555542,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "base_cover": {
+                  "mean": 0.8701238036155701,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9947187900543213,
+                "shift_px_median": 0.7401232123374939
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 57,
+                  "reopened_tick": null,
+                  "grasp_tick": 80,
+                  "lift_tick": 120,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 120,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 11,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.9334434270858765,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9282634258270264,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9765374064445496,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9944932460784912,
+                "shift_px_median": 0.7318551540374756
+              },
+              "before_attempt": {
+                "steps": 57,
+                "visible": 57,
+                "object_cover": {
+                  "mean": 0.9480602741241455,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9530487060546875,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9506049156188965,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9948025941848755,
+                "shift_px_median": 0.6857360005378723
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 12,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.8577936887741089,
+                  "below_10pct": 1,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8509798645973206,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.8981335163116455,
+                  "below_10pct": 1,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9955936670303345,
+                "shift_px_median": 0.5804888606071472
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "object_cover": {
+                  "mean": 0.6576152443885803,
+                  "below_10pct": 13,
+                  "completely_missing": 2
+                },
+                "center_only_cover": {
+                  "mean": 0.6297242045402527,
+                  "below_10pct": 18,
+                  "completely_missing": 6
+                },
+                "base_cover": {
+                  "mean": 0.8466759920120239,
+                  "below_10pct": 3,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9949087500572205,
+                "shift_px_median": 0.7104581594467163
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 13,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.6698154211044312,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.6254158020019531,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9825109839439392,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9945055842399597,
+                "shift_px_median": 0.713910698890686
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "object_cover": {
+                  "mean": 0.4918748438358307,
+                  "below_10pct": 39,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.4441836476325989,
+                  "below_10pct": 62,
+                  "completely_missing": 2
+                },
+                "base_cover": {
+                  "mean": 0.7146456837654114,
+                  "below_10pct": 8,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9933619499206543,
+                "shift_px_median": 0.9015240669250488
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 49,
+                  "reopened_tick": null,
+                  "grasp_tick": 100,
+                  "lift_tick": 140,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 140,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 14,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.9513038396835327,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9384634494781494,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9899617433547974,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.994131326675415,
+                "shift_px_median": 0.7615357041358948
+              },
+              "before_attempt": {
+                "steps": 49,
+                "visible": 49,
+                "object_cover": {
+                  "mean": 0.9777976870536804,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9661594033241272,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9784836769104004,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9942401647567749,
+                "shift_px_median": 0.7601752877235413
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 245,
+                  "reopened_tick": null,
+                  "grasp_tick": null,
+                  "lift_tick": null,
+                  "failure_tick": 298,
+                  "failure": "empty_close"
+                }
+              ],
+              "first_attempt_lift": false,
+              "verified_first_failure": true,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 15,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.9872491359710693,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9772735238075256,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9957312941551208,
+                "shift_px_median": 0.5498323440551758
+              },
+              "before_attempt": {
+                "steps": 245,
+                "visible": 245,
+                "object_cover": {
+                  "mean": 0.9930682182312012,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9870365858078003,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9956294298171997,
+                "shift_px_median": 0.5514751076698303
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 62,
+                  "reopened_tick": null,
+                  "grasp_tick": 71,
+                  "lift_tick": 224,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 224,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 16,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "object_cover": {
+                  "mean": 0.7278319001197815,
+                  "below_10pct": 19,
+                  "completely_missing": 11
+                },
+                "center_only_cover": {
+                  "mean": 0.7381798028945923,
+                  "below_10pct": 19,
+                  "completely_missing": 10
+                },
+                "base_cover": {
+                  "mean": 0.7333356142044067,
+                  "below_10pct": 19,
+                  "completely_missing": 11
+                },
+                "context_cover": {
+                  "mean": 0.9818578362464905,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9920896291732788,
+                "shift_px_median": 1.2617290019989014
+              },
+              "before_attempt": {
+                "steps": 62,
+                "visible": 62,
+                "object_cover": {
+                  "mean": 0.5183131098747253,
+                  "below_10pct": 19,
+                  "completely_missing": 11
+                },
+                "center_only_cover": {
+                  "mean": 0.5393313765525818,
+                  "below_10pct": 19,
+                  "completely_missing": 10
+                },
+                "base_cover": {
+                  "mean": 0.5201614499092102,
+                  "below_10pct": 19,
+                  "completely_missing": 11
+                },
+                "context_cover": {
+                  "mean": 0.9648860692977905,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "visibility_median": 0.9942306280136108,
+                "shift_px_median": 0.7722834348678589
+              }
+            }
+          ]
+        }
+      }
+    },
+    "log_tail": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.\n  import pkg_resources\n\u001b[33;1m2026-11-26 18:33:12,490 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n{}\n✓ 已加载 647 个桌面纹理文件\nEXACT_BACKGROUND_CACHE_READY 448b511910d3afd916c654ab7be18d5626c7e7d15e5c9b4d579f632479535f5b 40670\n✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）\n/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nROI_RESET original {\"seed\": 300104, \"rgb_sha256\": \"a8ab91a397ac4f3cd067bbe339af38ecc1e3e2ce720ceede9f4524ae308f1cfb\", \"same_model_ids\": true, \"max_scale_delta\": 0.0, \"exact_rgb\": true, \"initial_rgb_lanes_matching\": 16, \"max_actor_state_delta\": 0.0, \"max_object_pose_delta\": 0.0}\nROI_PROGRESS original 40 320\nROI_PROGRESS original 80 320\nROI_PROGRESS original 120 320\nROI_PROGRESS original 160 320\nROI_PROGRESS original 200 320\nROI_PROGRESS original 240 320\nROI_PROGRESS original 280 320\nROI_PROGRESS original 320 320\nTraceback (most recent call last):\n  File \"/home/lpy/claude_exp/pa_cp3062_roi_diagnostic_22_20261126_r1/replay_worker.py\", line 212, in <module>\n    try:main();sys.stdout.flush();sys.stderr.flush();os._exit(0)\n  File \"/home/lpy/claude_exp/pa_cp3062_roi_diagnostic_22_20261126_r1/replay_worker.py\", line 205, in main\n    run(ROOT,u,agent,sample,reset,step,budget,save,parent['model_digest'],attempt_observation_frames,\n  File \"/home/lpy/claude_exp/pa_cp3062_roi_diagnostic_22_20261126_r1/cp3062_roi_diagnostic.py\", line 98, in run\n    obs, info = reset(SEED, True, \"eval_roi_diagnostic_\" + mode)\n  File \"/home/lpy/claude_exp/pa_cp3062_roi_diagnostic_22_20261126_r1/replay_worker.py\", line 185, in reset\n    else:runtime_audit.capture(env)\n  File \"/home/lpy/claude_exp/pa_home_splitclip_20261101/runtime_audit.py\", line 10, in capture\n    if v and k in history[-1]['materials']:assert v!=history[-1]['materials'][k],('unchanged material',k)\nAssertionError: ('unchanged material', 'robot/0:base_link')\n"
+  }
+}

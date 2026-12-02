@@ -1,0 +1,23 @@
+{
+  "id": "6d5e90e135cf4805b362f6be9a092550",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "diag_tower_lifted_transport_parity_1640_2222_20261126",
+    "result": "queued",
+    "priority": 90,
+    "site": "2222",
+    "gpu": 6,
+    "eligible": [
+      6,
+      7
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T17:45:50.968934+08:00",
+  "finished": "2026-11-26T17:45:52.647551+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

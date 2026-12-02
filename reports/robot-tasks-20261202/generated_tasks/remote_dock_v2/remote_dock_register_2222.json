@@ -1,0 +1,26 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T21:53:10.842841+08:00",
+  "finished": "2026-12-01T21:53:12.701169+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "pipeline_remote_dock_paper_20261201_r1",
+    "status": "queued",
+    "added": true,
+    "preferred_gpu": 2,
+    "mem": 0.41430661812296976,
+    "eligible_now": true,
+    "admission_evidence": {
+      "total": 24576,
+      "free": 24251,
+      "current_used": 325,
+      "new_budget": 22528,
+      "peak_sum": 0,
+      "existing": [],
+      "untracked": 0
+    },
+    "canonical_pid": 3809934,
+    "time": 1796133193.1945775
+  }
+}

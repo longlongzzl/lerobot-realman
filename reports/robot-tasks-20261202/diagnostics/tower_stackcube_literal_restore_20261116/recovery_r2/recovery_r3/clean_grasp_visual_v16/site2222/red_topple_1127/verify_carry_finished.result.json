@@ -1,0 +1,156 @@
+{
+  "id": "d025992e6b994bf79dcd4c56f6fe5f2d",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job_status": "completed",
+    "exit_code": 0,
+    "checkpoint": "/data4/py/codex_tower_green_postlift_red_topple_s1_2222_20261127_r1/artifacts/native/milestone_2441.pt",
+    "learner": {
+      "model": "90d9fe4b7552ae90589568c872735a38986755c5c435ec69f80f4ccc541947f2",
+      "sha256": "b924dc09ee06c826e8c45f3037584660635068f7826a448f3ed4a3cbebe3afd8",
+      "step": 29995008,
+      "adam": 382758,
+      "optimizer_states": 64,
+      "items": 66,
+      "optimizer_moments_finite": true,
+      "history": [
+        82,
+        164,
+        246,
+        328,
+        410,
+        492,
+        574,
+        656,
+        738,
+        820,
+        902,
+        984,
+        1066,
+        1148,
+        1230,
+        1312,
+        1394,
+        1476,
+        1558,
+        1640,
+        1722,
+        1804,
+        1886,
+        1968,
+        2050,
+        2132,
+        2214,
+        2296,
+        2378,
+        2441
+      ]
+    },
+    "formals": 30,
+    "total_formal_episodes": 7680,
+    "final": {
+      "success": 0,
+      "quality": {
+        "end_held4cm_counts": [
+          24,
+          23
+        ],
+        "grasp3_counts": [
+          245,
+          78
+        ],
+        "stable_lift4cm10_counts": [
+          237,
+          59
+        ]
+      },
+      "placement": {
+        "ab_pose_ready_ever": 79,
+        "ab_released_stable10": 156,
+        "ab_released_stable_end": 128,
+        "ab_support_force_seen": 157,
+        "both_released_good10": 0,
+        "both_released_good_end": 0,
+        "ca_pose_ready_ever": 0,
+        "ca_support_force_seen": 0,
+        "red_toppled_after_stable10": 21
+      }
+    },
+    "max_success": 0,
+    "gate": {
+      "gae_lambda": 0.95,
+      "gamma": 0.95,
+      "iteration": 2441,
+      "latched_and_still_supported": 4654442,
+      "latched_post_control_steps": 5079643,
+      "model_step": 29995008,
+      "observed_post_control_steps": 29995008
+    },
+    "upper_exposure": {
+      "counts": {
+        "after_lower_release": 5079643,
+        "clean_carry": 45596,
+        "held_top_pose": 1,
+        "post_lift": 236845,
+        "red_toppled": 303060,
+        "released_top_pose": 0,
+        "stable_tower": 0,
+        "within_xy20": 43
+      },
+      "iteration": 2441,
+      "model_step": 29995008,
+      "observed_controls": 29995008
+    },
+    "baseline_final": {
+      "episodes": 256,
+      "success": 0,
+      "placement": {
+        "ab_pose_ready_ever": 51,
+        "ab_released_stable10": 185,
+        "ab_released_stable_end": 163,
+        "ab_support_force_seen": 185,
+        "both_released_good10": 0,
+        "both_released_good_end": 0,
+        "ca_pose_ready_ever": 0,
+        "ca_support_force_seen": 0
+      },
+      "quality": {
+        "end_held4cm_counts": [
+          9,
+          22
+        ],
+        "grasp3_counts": [
+          248,
+          67
+        ],
+        "stable_lift4cm10_counts": [
+          234,
+          48
+        ]
+      }
+    },
+    "actual_controls": {
+      "eval": {
+        "lane_controls": 2227200,
+        "reconfigurations": 234,
+        "reset_once": 234,
+        "scene_steps": 371400
+      },
+      "train": {
+        "lane_controls": 29995008,
+        "reconfigurations": 157,
+        "reset_once": 802,
+        "scene_steps": 1251918
+      }
+    },
+    "charged": 29995008
+  },
+  "host": "2222",
+  "started": "2026-11-28T05:15:42.929090+08:00",
+  "finished": "2026-11-28T05:15:44.939759+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,54 @@
+{
+  "01_cabinet_back_down": {
+    "filament_g": 999.90380859375,
+    "estimated_s": 57799.17578125,
+    "bounds_mm": {
+      "depth": 192.0,
+      "height": 252.0,
+      "width": 310.0,
+      "x": 10.000009536743164,
+      "y": 64.0,
+      "z": 0.0
+    },
+    "profile": "H3C 0.4 / 0.20 Standard / Bambu PLA Basic"
+  },
+  "02_lower_tray": {
+    "filament_g": 418.6298828125,
+    "estimated_s": 24245.81640625,
+    "bounds_mm": {
+      "depth": 247.0,
+      "height": 87.0,
+      "width": 300.3999938964844,
+      "x": 14.800000190734863,
+      "y": 36.5000114440918,
+      "z": 0.0
+    },
+    "profile": "H3C 0.4 / 0.20 Standard / Bambu PLA Basic"
+  },
+  "03_upper_tray": {
+    "filament_g": 418.6194763183594,
+    "estimated_s": 24444.94140625,
+    "bounds_mm": {
+      "depth": 247.0,
+      "height": 87.0,
+      "width": 300.3999938964844,
+      "x": 14.800000190734863,
+      "y": 36.5000114440918,
+      "z": 0.0
+    },
+    "profile": "H3C 0.4 / 0.20 Standard / Bambu PLA Basic"
+  },
+  "04_bridge_handle": {
+    "filament_g": 19.842439651489258,
+    "estimated_s": 1810.4498291015625,
+    "bounds_mm": {
+      "depth": 48.0,
+      "height": 16.0,
+      "width": 128.0,
+      "x": 101.0,
+      "y": 136.0,
+      "z": 0.0
+    },
+    "profile": "H3C 0.4 / 0.20 Standard / Bambu PLA Basic"
+  }
+}

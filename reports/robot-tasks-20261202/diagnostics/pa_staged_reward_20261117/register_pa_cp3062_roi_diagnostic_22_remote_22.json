@@ -1,0 +1,16 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:33:54.744376+08:00",
+  "finished": "2026-11-26T18:33:55.776800+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "pa_cp3062_roi_diagnostic_22_20261126_r2",
+    "status": "queued",
+    "admitted_gpu_candidates": [
+      0,
+      1
+    ],
+    "at": 1795689295.6366243
+  }
+}

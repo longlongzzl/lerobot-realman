@@ -1,0 +1,38 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T20:57:07.451419+08:00",
+  "finished": "2026-11-30T20:57:08.587825+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "staged",
+    "gpu": null,
+    "rc": null,
+    "guard": {},
+    "init": {},
+    "home": {},
+    "steps": 0,
+    "adam": 0,
+    "phase_exposure": {},
+    "native_reward": {
+      "passed": null,
+      "version": null,
+      "max_error": null
+    },
+    "site": "2222",
+    "job": "ours_tower_open_plateau_ppo_s1_2222_20261130_r2",
+    "eval_count": 0,
+    "ppo_numerics": {
+      "iteration": null,
+      "terminated_count": null,
+      "timeout_only_count": null,
+      "rollout_value_absmax": null,
+      "return_absmax": null,
+      "final_bootstrap_absmax": null,
+      "grad_actor": null,
+      "grad_critic": null,
+      "actor_clip_coef_mean": null,
+      "critic_clip_coef_mean": null
+    }
+  }
+}

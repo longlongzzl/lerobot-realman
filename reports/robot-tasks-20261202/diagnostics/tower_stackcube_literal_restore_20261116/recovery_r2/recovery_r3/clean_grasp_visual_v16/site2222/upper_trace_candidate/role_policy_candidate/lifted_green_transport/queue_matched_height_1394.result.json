@@ -1,0 +1,19 @@
+{
+  "id": "6c45c28a8f5c45df96d8b07fe2791830",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_tower_height_contact_1394_2222_20261127",
+    "status": "queued",
+    "priority": 90,
+    "gpu": 1,
+    "episodes": 512
+  },
+  "host": "2222",
+  "started": "2026-11-27T04:32:41.680750+08:00",
+  "finished": "2026-11-27T04:32:44.770586+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

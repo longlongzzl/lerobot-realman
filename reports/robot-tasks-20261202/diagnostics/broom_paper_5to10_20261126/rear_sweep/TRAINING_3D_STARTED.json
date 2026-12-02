@@ -1,0 +1,90 @@
+{
+  "checked_at": "2026-11-30T22:18:34+08:00",
+  "job": "broom_rear_3d_510_zz_1130_r1",
+  "host": "zz",
+  "card": "NVIDIA A800-SXM4-80GB",
+  "gpu_index": 7,
+  "started_at": "2026-11-30T22:11:04+08:00",
+  "gpu_uuid": "GPU-b8329079-b7eb-db97-10f9-10579c408705",
+  "shared": true,
+  "remote_root": "/data-training/zz/claude_robot_rl/out/broom_rear_3d_510_zz_1130_r1",
+  "parent_iteration": 753,
+  "parent_full_sha256": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3",
+  "plan_steps": 10002432,
+  "end_iteration": 1974,
+  "diameter_cm": [
+    5,
+    10
+  ],
+  "detector": "frozen legacy",
+  "manual_resweep": false,
+  "reward_sha256": "cbf28caecbe0bcb28d7290c22ff43fd623c53e9b3c9379f9b636b4c329c5954e",
+  "height_sha256": "4c42ed2952dd7af8829a5a6bdb16a77cb4a957282aadbb27941f14a2cf59187a",
+  "native_reward_check": {
+    "passed": true,
+    "controls": 8192,
+    "candidate": false,
+    "affected_lane_controls": 0,
+    "before_first_ppo": true
+  },
+  "restore": {
+    "model": true,
+    "main_adam": true,
+    "roi_pending": true,
+    "parent_iteration": 753,
+    "new_phase_model_step": 6168576,
+    "optimizer_updates": 0,
+    "parent_sha256": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3"
+  },
+  "last_iteration": 755,
+  "completed_rounds": 2,
+  "new_policy_steps": 16384,
+  "main_optimizer_updates": 256,
+  "last_completed_rounds": [
+    [
+      754,
+      128
+    ],
+    [
+      755,
+      128
+    ]
+  ],
+  "queue_recovery": {
+    "archived": "/data-training/zz/claude_robot_rl/out/dispatcher_ops16/drawer_fresh_train_20261130_r3.serial_archived_for_broom_3d_1130.json",
+    "terminal": "failed",
+    "exit_code": 1,
+    "lease_status": "idle",
+    "original_gate_ready": true
+  },
+  "control_hz": 20,
+  "final_eval_episodes": 64,
+  "native_receipt": {
+    "at": 1796048332.9634845,
+    "status": "running",
+    "gpu": "7, NVIDIA A800-SXM4-80GB, GPU-b8329079-b7eb-db97-10f9-10579c408705",
+    "stage_3d": true,
+    "checkpoint_754_verified": "17d9809ef03df3e6f53719040ed6305793c4854a4ce6f3bca2c5906adda6eab8",
+    "model_changed_from_753": true,
+    "positive_approach_lane_steps": 2847,
+    "positive_push_lane_steps": 7,
+    "logged_controls": 16384,
+    "detector": {
+      "passed": true,
+      "detector": "old",
+      "roi_updates_during_PPO": 0
+    },
+    "last": [
+      [
+        754,
+        128
+      ],
+      [
+        755,
+        128
+      ]
+    ],
+    "steps": 16384,
+    "updates": 256
+  }
+}

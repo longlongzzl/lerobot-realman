@@ -1,0 +1,22 @@
+{
+  "id": "fe053b7feff74755a9a7271ef0f3fdb9",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "diag_tower_stage_matched_role_inputs_1640_2222_20261126",
+    "result": "queued",
+    "priority": 90,
+    "site": "2222",
+    "gpu": 5,
+    "eligible": [
+      5
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T03:26:52.046027+08:00",
+  "finished": "2026-11-26T03:26:53.268750+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

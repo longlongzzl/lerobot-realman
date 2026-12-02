@@ -1,0 +1,304 @@
+{
+  "host": "22",
+  "started": "2026-11-27T00:35:15.631295+08:00",
+  "finished": "2026-11-27T00:35:16.237618+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "train.py": [
+      [
+        15,
+        "assert not any('checkpoint' in arg.lower() for arg in sys.argv[1:])"
+      ],
+      [
+        18,
+        "    raise RuntimeError('Fresh Pick grasp training forbids checkpoint inputs')"
+      ],
+      [
+        27,
+        "EVAL_ENVS = int(os.environ['FLEET_EVAL_ENVS'])"
+      ],
+      [
+        49,
+        "    if u.num_envs != EVAL_ENVS:"
+      ],
+      [
+        114,
+        "                   'checkpoint_iteration': None if trace.seed in SCENE_SEEDS else (count // 320 - 1) * EVAL_FREQ + 1,"
+      ],
+      [
+        132,
+        "    assert not any(a.startswith('--ppo.checkpoint') for a in sys.argv)"
+      ]
+    ],
+    "runtime/lerobot_sim2real/rl/ppo_rgb.py": [
+      [
+        211,
+        "    \"\"\"if toggled, only runs evaluation with the given model checkpoint and saves the evaluation trajectories\"\"\""
+      ],
+      [
+        212,
+        "    checkpoint: Optional[str] = None"
+      ],
+      [
+        213,
+        "    \"\"\"path to a pretrained checkpoint file to start evaluation/training from\"\"\""
+      ],
+      [
+        239,
+        "    num_eval_envs: int = 8"
+      ],
+      [
+        2112,
+        "    eval_envs = gym.make(args.env_id, num_envs=args.num_eval_envs, reconfiguration_freq=args.eval_reconfiguration_freq, **env_kwargs)"
+      ],
+      [
+        2117,
+        "    eval_envs = Flatten_Multi_RGBDObservationWrapper(eval_envs, rgb=True, depth=False, state=args.include_state)"
+      ],
+      [
+        2121,
+        "        eval_envs = FlattenActionSpaceWrapper(eval_envs)"
+      ],
+      [
+        2125,
+        "            eval_output_dir = f\"{os.path.dirname(args.checkpoint)}/test_videos\""
+      ],
+      [
+        2129,
+        "            envs = RecordEpisode(envs, output_dir=f\"runs/{run_name}/train_videos\", save_trajectory=False, save_video_trigger=save_video_trigger, max_steps_per_video=args.num_steps, video_fps=eval_envs.unwrapped.control_freq)"
+      ],
+      [
+        2130,
+        "        eval_envs = RecordEpisode(eval_envs, output_dir=eval_output_dir, save_trajectory=args.evaluate, trajectory_name=\"trajectory\", max_steps_per_video=args.num_eval_steps, video_fps=eval_envs.unwrapped.control_freq, info_on_video=True)"
+      ],
+      [
+        2132,
+        "    eval_envs = ManiSkillVectorEnv(eval_envs, args.num_eval_envs, ignore_terminations=not args.eval_partial_reset, record_metrics=True)"
+      ],
+      [
+        2143,
+        "            config[\"eval_env_cfg\"] = dict(**env_kwargs, num_envs=args.num_eval_envs, env_id=args.env_id, reward_mode=\"normalized_dense\", env_horizon=max_episode_steps, partial_reset=args.partial_reset)"
+      ],
+      [
+        2282,
+        "    eval_obs, _ = eval_envs.reset(seed=args.seed)"
+      ],
+      [
+        2286,
+        "    print(f\"args.num_iterations={args.num_iterations} args.num_envs={args.num_envs} args.num_eval_envs={args.num_eval_envs}\")"
+      ],
+      [
+        2306,
+        "    assert args.checkpoint is None and not optimizer.state"
+      ],
+      [
+        2314,
+        "        json.dump(dict(checkpoint=None, fresh_adam=True, model_sha256=tensor_hash.hexdigest(),"
+      ],
+      [
+        2375,
+        "            fps_guess = int(eval_envs.unwrapped.control_freq)"
+      ],
+      [
+        2384,
+        "    if args.checkpoint:"
+      ],
+      [
+        2385,
+        "        agent.load_state_dict(torch.load(args.checkpoint))"
+      ],
+      [
+        2403,
+        "            eval_obs, eval_infos = eval_envs.reset()"
+      ],
+      [
+        2416,
+        "                        roi_debug_dir = os.path.dirname(args.checkpoint) if args.checkpoint else \"runs/roi_debug\""
+      ],
+      [
+        2562,
+        "                    eval_obs, eval_rew, eval_terminations, eval_truncations, eval_infos = eval_envs.step(action)"
+      ],
+      [
+        2570,
+        "            print(f\"Evaluated {args.num_eval_steps * args.num_eval_envs} steps resulting in {num_episodes} episodes\")"
+      ],
+      [
+        2596,
+        "                torch.save(agent.state_dict(), model_path)"
+      ],
+      [
+        2989,
+        "        torch.save(agent.state_dict(), model_path)"
+      ],
+      [
+        2997,
+        "            eval_obs, eval_infos = eval_envs.reset(seed=scene_seed)"
+      ],
+      [
+        3001,
+        "                eval_obs, _, _, _, eval_infos = eval_envs.step(action)"
+      ]
+    ],
+    "dispatch": [
+      [
+        39,
+        " vals=[d.get(k) for k in (['peak_budget_mib'] if isinstance(d.get('peak_budget_mib'),(int,float)) else ['guard_mib','expected_peak_mib','expected_mib','budget_mib'])]"
+      ],
+      [
+        68,
+        " j.update(status='starting',gpu=gpu,gpu_uuid=uuid,guard_mib=guard,lease=str(lease/'owner.json'),shared_with=shared,start_time=time.time())"
+      ],
+      [
+        69,
+        " atomic(lease/'owner.json',dict(status='starting',task=j['id'],priority_tier=j.get('priority_tier_requested',3),peak_budget_mib=j['peak_mib'],gpu_index=gpu,gpu_uuid=uuid,expected_peak_mib=j['peak_mib'],guard_mib=guard,shared_with=shared,dispatcher_pid=os.getpid(),owner='ops13',started=time.time()))"
+      ],
+      [
+        156,
+        " resume=bool(j.get('resume_checkpoint') and pathlib.Path(j['resume_checkpoint']).is_file())"
+      ],
+      [
+        171,
+        " checkpoint=pathlib.Path(j['resume_checkpoint'])"
+      ],
+      [
+        192,
+        "    atomic(request,dict(requested=time.time(),reason='higher priority needs card',checkpoint=j.get('resume_checkpoint')))"
+      ],
+      [
+        197,
+        " d=json.loads(lease.read_text());d.update(supervisor_pid=os.getpid(),priority_tier=j.get('priority_tier_requested',3),peak_budget_mib=j['peak_mib'],expected_peak_mib=j['peak_mib'],guard_mib=j['guard_mib'])"
+      ],
+      [
+        224,
+        "  checkpoint=pathlib.Path(j.get('resume_checkpoint','/nonexistent'));yield_seen=None;baseline=None"
+      ],
+      [
+        257,
+        "   if stopping[0] or used>j['guard_mib'] or mem()<.15:"
+      ],
+      [
+        258,
+        "    reason='owner_stop' if stopping[0] else 'vram' if used>j['guard_mib'] else 'ram';break"
+      ],
+      [
+        276,
+        "    prepare_resume(j);j.update(guard_retry=True,peak_mib=revised,guard_mib=revised);j.pop('adopt_worker_pid',None)"
+      ],
+      [
+        277,
+        "    atomic(pathlib.Path(path),j);emit('guard_resume_once',id=j['id'],budget_mib=revised)"
+      ]
+    ],
+    "env": {
+      "PYTHONPATH": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261126_r1/runtime:/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261126_r1",
+      "TMPDIR": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261126_r1/tmp",
+      "TMP": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261126_r1/tmp",
+      "TEMP": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261126_r1/tmp",
+      "XDG_CACHE_HOME": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261126_r1/cache",
+      "NO_ALBUMENTATIONS_UPDATE": "1",
+      "FLEET_EVAL_ENVS": "32",
+      "FLEET_EVAL_SEED": "20261010",
+      "FLEET_EVAL_FREQ": "50",
+      "FLEET_PHASE": "formal_scratch",
+      "FLEET_CONTROL": "absolute",
+      "FLEET_REWARD": "pick_carry_home",
+      "FLEET_METRICS": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261126_r1/fleet_metrics.jsonl"
+    },
+    "links": [
+      [
+        "train.log",
+        false
+      ],
+      [
+        "reflong_grasp_reward.py",
+        false
+      ],
+      [
+        "supervisor.log",
+        false
+      ],
+      [
+        "CPU_PREFLIGHT.json",
+        false
+      ],
+      [
+        "grasp_only.py",
+        false
+      ],
+      [
+        "reflong_retry_tracker.py",
+        false
+      ],
+      [
+        "tmp",
+        false
+      ],
+      [
+        "EXPERIMENT.json",
+        false
+      ],
+      [
+        "NATIVE_HOME_RESET.json",
+        false
+      ],
+      [
+        "env_config.json",
+        false
+      ],
+      [
+        "fleet_metrics.jsonl",
+        false
+      ],
+      [
+        "cache",
+        false
+      ],
+      [
+        "manifest",
+        false
+      ],
+      [
+        "pick_carry_home_reward.py",
+        false
+      ],
+      [
+        "task.py",
+        false
+      ],
+      [
+        "runs",
+        false
+      ],
+      [
+        "runtime",
+        false
+      ],
+      [
+        "PPO_UPDATES.jsonl",
+        false
+      ],
+      [
+        "train.py",
+        false
+      ],
+      [
+        "benchmark_trace.py",
+        false
+      ],
+      [
+        "INITIALIZATION.json",
+        false
+      ],
+      [
+        "parent_v35.py",
+        false
+      ],
+      [
+        "protocol.json",
+        false
+      ]
+    ]
+  }
+}

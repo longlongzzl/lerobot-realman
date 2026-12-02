@@ -1,0 +1,153 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T14:50:08.494222+08:00",
+  "finished": "2026-12-01T14:50:34.487037+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "time": 1796107834.8398285,
+    "row": {
+      "id": "pipeline_cup_nesting_paper_s1_2222_20261201_r4",
+      "status": "running",
+      "gpu": 2,
+      "worker_pid": null,
+      "supervisor_pid": 2714195,
+      "reason": null,
+      "exit_code": null,
+      "observed_peak_mib": null,
+      "start_time": 1796107727.982531,
+      "finished": null,
+      "hold_reason": null,
+      "worker_proc_exists": false,
+      "lease": {
+        "status": "running",
+        "worker_pid": 2714221,
+        "peak_mib": 9521,
+        "gpu_index": 2
+      }
+    },
+    "files": {
+      "train.log": "222\neval step 223\neval step 224\neval step 225\neval step 226\neval step 227\neval step 228\neval step 229\neval step 230\neval step 231\neval step 232\neval step 233\neval step 234\neval step 235\neval step 236\neval step 237\neval step 238\neval step 239\neval step 240\neval step 241\neval step 242\neval step 243\neval step 244\neval step 245\neval step 246\neval step 247\neval step 248\neval step 249\neval step 250\neval step 251\neval step 252\neval step 253\neval step 254\neval step 255\neval step 256\neval step 257\neval step 258\neval step 259\neval step 260\neval step 261\neval step 262\neval step 263\neval step 264\neval step 265\neval step 266\neval step 267\neval step 268\neval step 269\neval step 270\neval step 271\neval step 272\neval step 273\neval step 274\neval step 275\neval step 276\neval step 277\neval step 278\neval step 279\neval step 280\neval step 281\neval step 282\neval step 283\neval step 284\neval step 285\neval step 286\neval step 287\neval step 288\neval step 289\neval step 290\neval step 291\neval step 292\neval step 293\neval step 294\neval step 295\neval step 296\neval step 297\neval step 298\neval step 299\nEvaluated 4800 steps per rank resulting in 16 episodes on rank 0\neval_success_once_mean=0.0\neval_return_mean=4.894737243652344\neval_episode_len_mean=300.0\neval_reward_mean=0.016315791755914688\neval_success_at_end_mean=0.0\nmodel saved to runs/cup_nesting_paper_s1_113001/ckpt_1_success0.000.pt\nNATIVE_FIRST_BATCH_KL {\"zero_update_kl\": 1.7763568394002505e-15, \"minibatch_kl_scan\": {\"actor_head\": {\"0.0003\": 0.00022414131672121584, \"0.0001\": 2.4969900550786406e-05, \"3e-05\": 2.252871126984246e-06, \"1e-05\": 2.8996964829275385e-07, \"3e-06\": 7.16227077646181e-11}, \"visual_and_state_backbone\": {\"0.0003\": 2.3283064365386963e-09, \"0.0001\": 0.0, \"3e-05\": 0.0, \"1e-05\": 0.0, \"3e-06\": 0.0}, \"all_parameters\": {\"0.0003\": 0.00022807766799815, \"0.0001\": 2.5506225938443094e-05, \"3e-05\": 2.2981566871749237e-06, \"1e-05\": 2.941605998785235e-07, \"3e-06\": 7.16227077646181e-11}}, \"selected_learning_rate\": 0.0003, \"exact_weights_restored\": true}\nSPS: 110\nPAPER_PPO_UPDATE {\"steps\": 8192, \"adam_updates_total\": 128, \"metrics\": {\"eval/success_once\": 0.0, \"eval/return\": 4.894737243652344, \"eval/episode_len\": 300.0, \"eval/reward\": 0.016315791755914688, \"eval/success_at_end\": 0.0, \"losses/pos_sim_mean\": -0.05469420179724693, \"losses/hard_neg_sim\": 0.08787834644317627, \"losses/top1_acc_row\": 0.01171875, \"losses/top1_acc_col\": 0.01171875, \"losses/aw_sigma\": 0.20000000298023224, \"losses/aw_used\": 1.0, \"losses/logit_scale\": 2.668362617492676, \"losses/value_loss\": 0.009923223406076431, \"losses/roi_loss\": 0.7799543142318726, \"losses/vis_loss\": 0.05540812760591507, \"losses/alpha\": 1.0, \"losses/tcl_loss\": 5.350470542907715, \"losses/policy_loss\": 0.006080556660890579, \"losses/entropy\": 11.347749710083008, \"losses/old_approx_kl\": 0.01862967759370804, \"losses/approx_kl\": 0.012085036374628544, \"losses/clipfrac\": 0.0826416015625, \"losses/explained_variance\": 0.17221808433532715}, \"time\": 1796107829.1837857}\nEpoch: 2, global_step=8192\n",
+      "supervisor.log": "",
+      "TRAIN_HEALTH.jsonl": "{\"steps\": 8192, \"adam_updates_total\": 128, \"metrics\": {\"eval/success_once\": 0.0, \"eval/return\": 4.894737243652344, \"eval/episode_len\": 300.0, \"eval/reward\": 0.016315791755914688, \"eval/success_at_end\": 0.0, \"losses/pos_sim_mean\": -0.05469420179724693, \"losses/hard_neg_sim\": 0.08787834644317627, \"losses/top1_acc_row\": 0.01171875, \"losses/top1_acc_col\": 0.01171875, \"losses/aw_sigma\": 0.20000000298023224, \"losses/aw_used\": 1.0, \"losses/logit_scale\": 2.668362617492676, \"losses/value_loss\": 0.009923223406076431, \"losses/roi_loss\": 0.7799543142318726, \"losses/vis_loss\": 0.05540812760591507, \"losses/alpha\": 1.0, \"losses/tcl_loss\": 5.350470542907715, \"losses/policy_loss\": 0.006080556660890579, \"losses/entropy\": 11.347749710083008, \"losses/old_approx_kl\": 0.01862967759370804, \"losses/approx_kl\": 0.012085036374628544, \"losses/clipfrac\": 0.0826416015625, \"losses/explained_variance\": 0.17221808433532715}, \"time\": 1796107829.1837857}\n",
+      "START_CHECK.json": "{\n  \"zero_update_kl\": 1.7763568394002505e-15,\n  \"minibatch_kl_scan\": {\n    \"actor_head\": {\n      \"0.0003\": 0.00022414131672121584,\n      \"0.0001\": 2.4969900550786406e-05,\n      \"3e-05\": 2.252871126984246e-06,\n      \"1e-05\": 2.8996964829275385e-07,\n      \"3e-06\": 7.16227077646181e-11\n    },\n    \"visual_and_state_backbone\": {\n      \"0.0003\": 2.3283064365386963e-09,\n      \"0.0001\": 0.0,\n      \"3e-05\": 0.0,\n      \"1e-05\": 0.0,\n      \"3e-06\": 0.0\n    },\n    \"all_parameters\": {\n      \"0.0003\": 0.00022807766799815,\n      \"0.0001\": 2.5506225938443094e-05,\n      \"3e-05\": 2.2981566871749237e-06,\n      \"1e-05\": 2.941605998785235e-07,\n      \"3e-06\": 7.16227077646181e-11\n    }\n  },\n  \"selected_learning_rate\": 0.0003,\n  \"exact_weights_restored\": true\n}\n",
+      "NATIVE_DR.json": {
+        "passed": true,
+        "bg_count": 40670,
+        "table_count": 647,
+        "nominal_k": [
+          [
+            161.24080199368785,
+            0.0,
+            64.0
+          ],
+          [
+            0.0,
+            161.24080199368785,
+            64.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "calibrated_d435_raw_k": [
+          [
+            604.63,
+            0.0,
+            329.4
+          ],
+          [
+            0.0,
+            604.51,
+            246.73
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "raw_to_policy_crop_resize": [
+          [
+            0.26666666666666666,
+            0.0,
+            -21.7
+          ],
+          [
+            0.0,
+            0.26666666666666666,
+            -0.3666666666666667
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "real_128_crop_k": [
+          [
+            161.23466666666667,
+            0.0,
+            66.13999999999999
+          ],
+          [
+            0.0,
+            161.20266666666666,
+            65.428
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "camera_offset_frames": 2048,
+        "camera_offset_min": [
+          -0.01247623873056003,
+          -0.012498402120598162,
+          -0.012499130998450014
+        ],
+        "camera_offset_max": [
+          0.012495723244537627,
+          0.012495494363776838,
+          0.012493483986062315
+        ],
+        "light_elevation_range_degrees": [
+          30.01529628942839,
+          88.25947761771567
+        ],
+        "concurrent_env_counts": [
+          64,
+          16
+        ],
+        "visibility_pixel_min_max": {
+          "gripper": [
+            206,
+            318
+          ],
+          "small_cup": [
+            81,
+            151
+          ],
+          "large_cup": [
+            193,
+            369
+          ]
+        },
+        "rebuild_count": 8,
+        "peak_mib": 9019,
+        "actual_table_texture_count": 349,
+        "native_max_extrinsic_error": 7.576843832901581e-07
+      }
+    },
+    "events": [
+      "{\"time\": 1796107727.9821, \"event\": \"ops14c_vmstat_before_start\", \"id\": \"pipeline_cup_nesting_paper_s1_2222_20261201_r4\", \"output\": \"procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----\\n r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st\\n 6  0      0 128836400 8585400 112325360    0    0     5   119    0    0  4  1 95  0  0\\n 6  0      0 128805328 8585400 112325328    0    0     0 13680 7159 8278  5  1 93  0  0\\n 7  0      0 128795264 8585400 112325328    0    0     0   276 7558 8501  5  2 93  0  0\\n 7  1      0 128652560 8585400 112523904    0    0     0 113648 6902 8146  5  1 93  0  0\\n11  0      0 128943688 8585400 112325568    0    0     0 92308 6580 7695  6  1 93  1  0\\n\"}",
+      "{\"time\": 1796107727.99438, \"event\": \"dispatched\", \"id\": \"pipeline_cup_nesting_paper_s1_2222_20261201_r4\", \"gpu\": 2, \"pid\": 2714195, \"log\": \"/data4/py/cup_nesting_paper_s1_2222_20261201_r4/train.log\"}",
+      "{\"time\": 1796107727.994654, \"event\": \"dispatch_latency\", \"id\": \"pipeline_cup_nesting_paper_s1_2222_20261201_r4\", \"eligible_at\": 1796107723.9675202, \"latency_seconds\": 4.027095556259155, \"order\": [3, 9, true, 90, \"pipeline_cup_nesting_paper_s1_2222_20261201_r4\"]}"
+    ],
+    "last_gpu_start_age_s": 106.8,
+    "serial_start": {}
+  }
+}

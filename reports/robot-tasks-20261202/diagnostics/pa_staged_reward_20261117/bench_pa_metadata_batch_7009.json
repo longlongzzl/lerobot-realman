@@ -1,0 +1,8 @@
+{
+  "host": "7009",
+  "started": "2026-11-30T15:51:11.235103+08:00",
+  "finished": "2026-11-30T15:51:22.003968+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "1 9.856\n16 0.165\n32 0.116\n(r,torch,np,random):\n    random.setstate(r['python']);np.random.set_state(r['numpy'])\n    torch.set_rng_state(r['torch'].cpu());torch.cuda.set_rng_state_all([x.cpu() for x in r['cuda']])\n\n@contextlib.contextmanager\ndef isolated_environment_rng(r,torch,np,random):\n    training=capture_rng(torch,np,random)\n    try:\n        restore_rng(r,torch,np,random);yield\n    finally:\n        restore_rng(training,torch,np,random)\n\ndef validate_start(measured, reference, held, geometry_equal, target_tol=1e-5,\n                   joint_tol=.02, position_tol=.005\n"
+}

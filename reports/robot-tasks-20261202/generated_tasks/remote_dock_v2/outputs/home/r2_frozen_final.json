@@ -1,0 +1,28 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T23:13:06.249492+08:00",
+  "finished": "2026-12-01T23:13:07.540435+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "gpu": 6,
+    "exit_code": 0,
+    "training_steps": 1048576,
+    "adam_updates": 14414,
+    "final_checkpoint": "final_ckpt.pt",
+    "checkpoint_sha256": "dfd7b1ce7194a39e94b6f511449640ecf15cf164a71e2d0467a12d5ad06d26bb",
+    "episodes": 48,
+    "counts": {
+      "first_grasp": 0,
+      "first_held_lift": 0,
+      "first_insert": 0,
+      "first_stable_seat": 0,
+      "success_at_end": 0
+    },
+    "verified_controls": 14400,
+    "median_closest_mm": 118.90769004821777,
+    "within_25mm": 0,
+    "seed_count": 3
+  }
+}

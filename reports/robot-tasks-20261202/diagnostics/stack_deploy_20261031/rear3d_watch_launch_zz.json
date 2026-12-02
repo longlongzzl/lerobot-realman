@@ -1,0 +1,43 @@
+{
+  "host": "zz",
+  "started": "2026-11-30T22:11:58.076641+08:00",
+  "finished": "2026-11-30T22:12:48.942383+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job": "broom_rear_3d_510_zz_1130_r1",
+    "time": 1796047969.0333028,
+    "status": "running",
+    "gpu": 7,
+    "start": {
+      "at": 1796047864.1212807,
+      "gpu": "GPU-b8329079-b7eb-db97-10f9-10579c408705",
+      "start": 754,
+      "end": 1974
+    },
+    "restore": null,
+    "progress": {},
+    "rounds": 0,
+    "steps": 0,
+    "updates": 0,
+    "last": [],
+    "lease": "/data-training/zz/claude_robot_rl/claude_gpu_leases/gpu7_queue_broom_rear_3d_510_zz_1130_r1/owner.json",
+    "scene": {
+      "issued": 0,
+      "completed": 0,
+      "reset_poisoned": false
+    },
+    "native_gate": null,
+    "pipeline": null,
+    "health": "",
+    "log": "st_budget\": 8, \"launch_cost_budget\": 8, \"after_motion_cost_budget\": 4, \"initial_std_factor\": 0.1, \"logstd_lr_multiplier\": 100, \"entropy_coefficient\": 0.0, \"directed_paper_progress\": true, \"baseline_v39\": false, \"no_reset_eval\": true, \"relative_grip\": true, \"retreat_cost\": false, \"clearance_route_credit\": true, \"roi_keys\": [\"dustpan\", \"paper\", \"gripper\"], \"broom_roi\": false, \"dustpan_roi\": true, \"eval_controls\": 500, \"task\": \"Physically hold, gently sweep paper into tray, decelerate and stop across 10 consecutive full 0.5-second pose windows\"}\n{}\n✓ 已加载 647 个桌面纹理文件\n正在加载 40670 张背景图片...\n  已加载 1000/40670 张图片...\n  已加载 2000/40670 张图片...\n  已加载 3000/40670 张图片...\n  已加载 4000/40670 张图片...\n  已加载 5000/40670 张图片...\n  已加载 6000/40670 张图片...\n  已加载 7000/40670 张图片...\n  已加载 8000/40670 张图片...\n  已加载 9000/40670 张图片...\n  已加载 10000/40670 张图片...\n  已加载 11000/40670 张图片...\n  已加载 12000/40670 张图片...\n  已加载 13000/40670 张图片...\n  已加载 14000/40670 张图片...\n  已加载 15000/40670 张图片...\n  已加载 16000/40670 张图片...\n  已加载 17000/40670 张图片...\n",
+    "sup": "",
+    "result": null,
+    "serial": {
+      "id": "broom_rear_3d_510_zz_1130_r1",
+      "started": 1796047838.0447073,
+      "workdir": "/data-training/zz/claude_robot_rl/out/broom_rear_3d_510_zz_1130_r1"
+    },
+    "events": "6000000000.0, \"vmstat\": [{\"si\": 0, \"so\": 0}, {\"si\": 0, \"so\": 0}, {\"si\": 0, \"so\": 0}, {\"si\": 0, \"so\": 0}, {\"si\": 0, \"so\": 0}], \"passed\": true, \"id\": \"broom_rear_3d_510_zz_1130_r1\"}\n{\"time\": 1796047870.5628777, \"event\": \"admission_paused\", \"ram\": 0.8329013930095318, \"storage_ok\": true}\n{\"time\": 1796047900.8554742, \"event\": \"admission_paused\", \"ram\": 0.8322434559619395, \"storage_ok\": true}\n{\"time\": 1796047931.1760447, \"event\": \"admission_paused\", \"ram\": 0.8317420445809145, \"storage_ok\": true}\n{\"time\": 1796047961.4727504, \"event\": \"admission_paused\", \"ram\": 0.8312125580694474, \"storage_ok\": true}\n"
+  }
+}

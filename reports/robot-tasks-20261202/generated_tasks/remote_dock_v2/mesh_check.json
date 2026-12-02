@@ -1,0 +1,24 @@
+{
+  "remote": {
+    "size_mm": [
+      138.0,
+      42.0,
+      29.200000762939453
+    ],
+    "watertight": true,
+    "solids": 1,
+    "volume_cm3": 161.12162053691728,
+    "collision_hulls": 19
+  },
+  "dock": {
+    "size_mm": [
+      82.0,
+      86.0,
+      62.0
+    ],
+    "watertight": true,
+    "solids": 1,
+    "volume_cm3": 148.81066666666666,
+    "collision_hulls": 14
+  }
+}

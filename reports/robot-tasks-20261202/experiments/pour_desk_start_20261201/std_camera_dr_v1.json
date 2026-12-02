@@ -1,0 +1,62 @@
+{
+  "version": "std_camera_dr_v1_20261023",
+  "status": "provisional: items 1-5 in STANDARD_CAMERA_DR.md pending user confirmation",
+  "base_camera_settings": {
+    "pos": [0.7035496563941342, -0.3293347125034253, 0.483487136398154],
+    "target": [-0.62, 0.415, -0.205],
+    "fov": 0.7557,
+    "width": 128,
+    "height": 128,
+    "near": 0.01,
+    "far": 100
+  },
+  "domain_randomization_config": {
+    "max_camera_offset": [0.025, 0.025, 0.025],
+    "camera_offset_semantics": "USER DECISION 2026-10-23: ACTUAL half-range per axis is U(-0.0125, +0.0125) m. mani_skill make_camera_rectangular_prism uses (rand-0.5)*scale, so through it pass scale=0.025 (as max_camera_offset above); custom samplers use U(+-0.0125) directly. Verify with measured min/max over >=256 frames in manifest (must be within +-0.0125 +- 0.0005).",
+    "camera_offset_measured_bounds_required": [-0.0125, 0.0125],
+    "camera_offset_resample": "every_control_step",
+    "camera_view_rot_noise": 0.0,
+    "camera_target_noise": 0.0,
+    "camera_fov_noise": 0.0349066,
+    "randomize_lighting": true,
+    "lighting": {
+      "azimuth": [0.0, 6.283185307179586],
+      "elevation_deg": [30.0, 90.0],
+      "elevation_sampling": "uniform_in_cos",
+      "ambient": [0.1, 0.5],
+      "directional_intensity": [1.0, 4.0],
+      "shadow": [0.1, 2.0]
+    },
+    "material": {
+      "specular": [0.0, 1.0],
+      "roughness": [0.3, 0.9]
+    },
+    "use_background_randomlization": true,
+    "background_resize": 140,
+    "background_random_crop_128": true
+  },
+  "image_augmentation": {
+    "select": "one_of_6_uniform",
+    "gaussian_noise_sigma": [0.0, 0.15],
+    "motion_blur": {"kernel": 7, "angle_deg": [-90, 90], "direction": [-1, 1]},
+    "color_jitter": {"brightness": [0.1, 2.0], "contrast": [0.6, 2.0], "saturation": [0.6, 2.0]},
+    "planckian_jitter_p": 1.0,
+    "channel_dropout": {"num_drop": 1, "fill": 0.0},
+    "rgb_shift_p": 0.5,
+    "clip": [0.0, 1.0]
+  },
+  "table_texture_dir": {
+    "22": "/home/lpy/lerobot-sim2real/wood_texture_650",
+    "7009": "/home/lpy/lerobot-sim2real/wood_texture_650",
+    "7001": "/myhome/lpy/wood_texture_650",
+    "2222": "/data4/py/baseline_resources/wood_texture_650",
+    "expected_count": 647
+  },
+  "background_images_dir": {
+    "22": "/home/lpy/lerobot-sim2real/test2017",
+    "7009": "/home/lpy/lerobot-sim2real/test2017",
+    "7001": "/myhome/lpy/lerobot-sim2real/test2017",
+    "2222": "/data4/py/baseline_resources/test2017",
+    "expected_count": 40670
+  }
+}

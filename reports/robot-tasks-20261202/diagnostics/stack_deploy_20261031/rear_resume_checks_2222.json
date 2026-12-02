@@ -1,0 +1,149 @@
+{
+  "id": "rear_resume_checks",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "hits": [
+      [
+        "recovery_runtime.py",
+        23,
+        "assert saved['completed_iteration'] == plan['parent_iteration']"
+      ],
+      [
+        "long_original_CPU_audit.py",
+        49,
+        "assert plan['parent_iteration']==709 and plan['start_iteration']==710"
+      ],
+      [
+        "long_original_CPU_audit.py",
+        50,
+        "assert plan['end_iteration']==753 and plan['warmup_last_iteration']==241"
+      ],
+      [
+        "long_candidate_CPU_audit.py",
+        59,
+        "assert plan['parent_iteration']==369 and plan['start_iteration']==370"
+      ],
+      [
+        "long_candidate_CPU_audit.py",
+        60,
+        "assert plan['end_iteration']==753 and plan['warmup_last_iteration']==241"
+      ],
+      [
+        "near_highwater_training_integration.py",
+        46,
+        "assert plan['parent_iteration']==753 and plan['end_iteration']==1974 and plan['warmup_last_iteration']==241"
+      ],
+      [
+        "near_highwater_training_integration.py",
+        47,
+        "assert plan['arm_training_cap']==10002432 and plan['partial_target_profile']=='ISOLATED'"
+      ],
+      [
+        "arm_driver.py",
+        20,
+        "assert plan['start_iteration'] == plan['parent_iteration'] + 1 and plan['end_iteration'] == 753"
+      ],
+      [
+        "tail_CPU_audit.py",
+        23,
+        "assert saved['global_step']==plan['parent_training_steps']==plan['parent_iteration']*8192"
+      ],
+      [
+        "tail_CPU_audit.py",
+        44,
+        "assert set(map(int,saved['ablation_budget']['completed']))==set(range(240,plan['parent_iteration']+1))"
+      ],
+      [
+        "recovery_source_CPU_audit.py",
+        29,
+        "assert plan['parent_iteration']==369 and plan['start_iteration']==370 and plan['end_iteration']==753"
+      ],
+      [
+        "recovery_source_CPU_audit.py",
+        30,
+        "assert plan['recovery_segment_training_controls']==3145728 and plan['remaining_eval_controls']==96000"
+      ],
+      [
+        "ablation_budget.py",
+        142,
+        "require(plan['parent_iteration'] == 369 and plan['start_iteration'] == 370"
+      ],
+      [
+        "ablation_budget.py",
+        147,
+        "require(plan['arm_training_cap'] == 4210688, 'wrong per-arm training cap')"
+      ],
+      [
+        "tail_budget_adapter.py",
+        20,
+        "require(plan['start_iteration'] <= int(key) <= 1974, 'outside the saved checkpoint continuation')"
+      ]
+    ],
+    "scene": [
+      [
+        "build_00000_n128_scene.json",
+        0,
+        []
+      ],
+      [
+        "build_00008_n128_scene.json",
+        8,
+        [
+          {
+            "index": 1023,
+            "family": "neutral",
+            "ambient_rgb": [
+              0.30046344902842803,
+              0.30046344902842803,
+              0.30046344902842803
+            ],
+            "directional_rgb": [
+              1.9138775742345189,
+              1.9138775742345189,
+              1.9138775742345189
+            ],
+            "direction": [
+              0.643438573763391,
+              -0.5683289921720133,
+              -0.512824490883652
+            ],
+            "shadow": 0.10116670663062094
+          }
+        ]
+      ],
+      [
+        "build_00030_n128_scene.json",
+        30,
+        [
+          {
+            "index": 3839,
+            "family": "neutral",
+            "ambient_rgb": [
+              0.10669737644666794,
+              0.10669737644666794,
+              0.10669737644666794
+            ],
+            "directional_rgb": [
+              3.9944229349721545,
+              3.9944229349721545,
+              3.9944229349721545
+            ],
+            "direction": [
+              -0.5031305508764132,
+              -0.35918791995359667,
+              -0.7860303346145145
+            ],
+            "shadow": 1.0088423037753755
+          }
+        ]
+      ]
+    ],
+    "steps": "118, \"step\": 121, \"total\": 41098, \"time\": 1796005012.9194705}\n{\"iteration\": 1118, \"step\": 122, \"total\": 41099, \"time\": 1796005012.9681718}\n{\"iteration\": 1118, \"step\": 123, \"total\": 41100, \"time\": 1796005013.0232484}\n{\"iteration\": 1118, \"step\": 124, \"total\": 41101, \"time\": 1796005013.0782213}\n{\"iteration\": 1118, \"step\": 125, \"total\": 41102, \"time\": 1796005013.1295485}\n{\"iteration\": 1118, \"step\": 126, \"total\": 41103, \"time\": 1796005013.1836143}\n{\"iteration\": 1118, \"step\": 127, \"total\": 41104, \"time\": 1796005013.232146}\n{\"iteration\": 1118, \"step\": 128, \"total\": 41105, \"time\": 1796005013.2921116}\n",
+    "comparelog": "):\n  File \"/data4/py/broom_size_profile_5to10_20261126/rear_sweep_sources_20261129/finish_rear_comparison.py\", line 37, in <module>\n    raise RuntimeError(f'{r.name}: {state}')\nRuntimeError: broom_rear_control_510_20261129_r1: {'exit_code': 1, 'child_exit_code': 1, 'reason': None, 'guard_error': None, 'cleanup_error': None, 'cleanup': {'owned_pgid': 3166878, 'leader_waited': True, 'signals': [], 'all_descendants_exit_not_inferred_from_leader_only': True}, 'started': 1795966826.3444836, 'finished': 1796005063.2604709, 'automatic_retry': False, 'resource_or_monitoring_errors_not_ignored': True}\n"
+  },
+  "host": "2222",
+  "started": "2026-11-30T15:37:31.441667+08:00",
+  "finished": "2026-11-30T15:37:31.473152+08:00",
+  "persistent_connection": true
+}

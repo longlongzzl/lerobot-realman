@@ -1,0 +1,15 @@
+{
+  "host": "7001",
+  "started": "2026-11-30T20:20:12.174215+08:00",
+  "finished": "2026-11-30T20:20:13.547360+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_open_plateau_s1_7001_20261130_r1",
+    "result": "occupied",
+    "priority": 90,
+    "site": "7001",
+    "gpu": null,
+    "eligible": []
+  }
+}

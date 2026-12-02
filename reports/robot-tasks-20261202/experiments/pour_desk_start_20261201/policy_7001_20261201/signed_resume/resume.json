@@ -1,0 +1,13 @@
+{
+  "checkpoint": "/myhome/lpy/claude_exp_7001/pour_home_full_20261201/out/signed_approach_96/latest.pt",
+  "sha": "fc2901b8f5e69949b20579e8629a4134491dc9d43c4d7df3d9e21f7a3fa4b278",
+  "start_step": 172800,
+  "first_iteration": 73,
+  "adam": 3456,
+  "new_rollout_seed": 261274,
+  "remaining_steps": 57600,
+  "restored": [
+    "model",
+    "optimizer"
+  ]
+}

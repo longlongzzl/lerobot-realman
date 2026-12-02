@@ -1,0 +1,22 @@
+{
+  "id": "df5861dd44a5486b8a31e1f07a17771f",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "diag_tower_stage_green_jaw_only_1640_2222_20261126",
+    "result": "queued",
+    "priority": 90,
+    "site": "2222",
+    "gpu": 5,
+    "eligible": [
+      5
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T02:45:01.373679+08:00",
+  "finished": "2026-11-26T02:45:02.756371+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

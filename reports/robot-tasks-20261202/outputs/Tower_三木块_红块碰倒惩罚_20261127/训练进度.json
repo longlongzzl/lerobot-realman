@@ -1,0 +1,87 @@
+{
+  "job": "ours_tower_green_postlift_red_topple_s1_2222_20261127_r1",
+  "recorded_unix": 1795814133.3144977,
+  "state": "completed",
+  "gpu": 3,
+  "controls": 29995008,
+  "adam_updates": 382758,
+  "formal": {
+    "step": 29995008,
+    "it": 2441,
+    "episodes": 256,
+    "now": {
+      "red_grip": 245,
+      "red_lift": 237,
+      "lower": 156,
+      "lower_end": 128,
+      "green_grip": 78,
+      "green_lift": 59,
+      "upper_pose": 0,
+      "upper_load": 0,
+      "lower_with_green_grip": 78,
+      "lower_with_green_lift": 59,
+      "both10": 0,
+      "full": 0
+    },
+    "previous": {
+      "red_grip": 248,
+      "red_lift": 234,
+      "lower": 185,
+      "lower_end": 163,
+      "green_grip": 67,
+      "green_lift": 48,
+      "upper_pose": 0,
+      "upper_load": 0,
+      "lower_with_green_grip": 67,
+      "lower_with_green_lift": 48,
+      "both10": 0,
+      "full": 0
+    },
+    "same_tensors": false,
+    "optimizer_updates": [
+      372852,
+      382758
+    ]
+  },
+  "toppled_after_stable10": 21,
+  "sampled": {
+    "counts": {
+      "after_lower_release": 5079643,
+      "clean_carry": 45596,
+      "held_top_pose": 1,
+      "post_lift": 236845,
+      "red_toppled": 303060,
+      "released_top_pose": 0,
+      "stable_tower": 0,
+      "within_xy20": 43
+    },
+    "iteration": 2441,
+    "model_step": 29995008,
+    "observed_controls": 29995008
+  },
+  "baseline_fixed": {
+    "model": "2356666f7204a81d22040b463cad6e2867b02fcb08d0ca7c8f6a358200278afc",
+    "seeds": [
+      30001,
+      30002,
+      30003,
+      30004,
+      30005,
+      30006,
+      30007,
+      30008
+    ],
+    "counts": {
+      "episodes": 256,
+      "recorded_lowers": 185,
+      "toppled_recorded": 20,
+      "ordered_lowers": 181,
+      "toppled_ordered": 19,
+      "toppled_ticks": 2326,
+      "upright_after_release": 38563,
+      "tilt_before_release": 9562,
+      "ordered_green_lifts": 42,
+      "full": 0
+    }
+  }
+}

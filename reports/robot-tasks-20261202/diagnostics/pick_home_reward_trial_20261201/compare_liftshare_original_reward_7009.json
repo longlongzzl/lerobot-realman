@@ -1,0 +1,81 @@
+{
+  "pick_reflong_full_hold_20261125_r1": {
+    "reflong_grasp_reward.py": {
+      "sha256": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f",
+      "lines": [
+        "5 def grasp_reward(info, tcp_distance, cube_height):",
+        "6     pair = info['grasp_bilateral_contact'].float()",
+        "9     holding = pair * (2 + 3 * lift)",
+        "10     events = 4 * info['grasp_event'].float() + 8 * info['lift_event'].float()",
+        "11     base = reach + holding + events - 2 * info['touching_table'].float()",
+        "12     return torch.nan_to_num(base, nan=0., posinf=0., neginf=0.)"
+      ]
+    },
+    "task.py": {
+      "sha256": "b7478e10efb11b04dfa4f40da4eaf658988ee82c233e2c914c3fe1c9887a9f44",
+      "lines": [
+        "4 from reflong_grasp_reward import grasp_reward",
+        "70                     current_lift_hold=pair & info['is_cubeA_lifted'])",
+        "77             return grasp_reward(info, distance, height)"
+      ]
+    }
+  },
+  "pick_home_liftshare_7009_20261201_r1": {
+    "reflong_grasp_reward.py": {
+      "sha256": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f",
+      "lines": [
+        "5 def grasp_reward(info, tcp_distance, cube_height):",
+        "6     pair = info['grasp_bilateral_contact'].float()",
+        "9     holding = pair * (2 + 3 * lift)",
+        "10     events = 4 * info['grasp_event'].float() + 8 * info['lift_event'].float()",
+        "11     base = reach + holding + events - 2 * info['touching_table'].float()",
+        "12     return torch.nan_to_num(base, nan=0., posinf=0., neginf=0.)"
+      ]
+    },
+    "task.py": {
+      "sha256": "392ea479b3f94cfbbf65c16a270e5d144bd7243a786ee6171485e3f26ab6b0f6",
+      "lines": [
+        "4 from reflong_grasp_reward import grasp_reward",
+        "6 from dense_episode_home import dense_held_home",
+        "7 from home_budget_reward import holding_adjustment",
+        "48         error_l2 = error.norm(dim=-1)",
+        "52         carry_reward = dense_held_home(stable, height, error_l2)",
+        "55         settled = (stable & (height > .04) & (info['grasp_lift_hold_steps'] >= 10)",
+        "56                    & (error_l2 < .20) & (speed < .20))",
+        "57         current, ever, event = self._home_tracker.update(self._elapsed_steps, settled)",
+        "58         reward = carry_reward + current.float() + 8. * event.float()",
+        "60                     home_stable_grasp=stable, home_dense_raw=carry_reward, home_reward=reward,",
+        "61                      home_error_l2=error_l2, home_held_lift=stable & (height > .04)",
+        "62                      & (info['grasp_lift_hold_steps'] >= 10))",
+        "106                     current_lift_hold=pair & info['is_cubeA_lifted'])",
+        "114             raw = grasp_reward(info, distance, height) + info['home_reward']",
+        "115             delta, bottom = holding_adjustment(self, info, height, alpha=0.5)",
+        "118             return raw + delta"
+      ]
+    },
+    "home_budget_reward.py": {
+      "sha256": "e61930108788b411005ee5f34f05ca6678adb342da488da032d4920fa8fa4841",
+      "lines": [
+        "1 \"\"\"Reallocate the post-grasp lift budget using physical clearance and measured joint error.\"\"\"",
+        "5 def holding_adjustment(env, info, nominal_height, alpha):",
+        "11     bottom = pose.p[:, 2] - env.cube_half_sizes * world_z.abs().sum(dim=-1)",
+        "12     if alpha == 0.0:",
+        "16     unsupported = force.norm(dim=-1) < 0.05",
+        "19     current_air = stable & unsupported & torch.isfinite(bottom) & torch.isfinite(distance)",
+        "20     proximity = ((3.0 - distance) / (3.0 - 0.20)).clamp(0, 1)",
+        "21     clearance = (bottom / 0.04).clamp(0, 1)",
+        "22     air_credit = torch.where(current_air, clearance * proximity, 0.0)",
+        "25     nominal_credit = torch.where(info[\"grasp_bilateral_contact\"], nominal_lift, 0.0)",
+        "26     delta = (3.0 * alpha) * (air_credit - nominal_credit)",
+        "27     return torch.where(info[\"grasp_ever\"], delta, 0.0), bottom"
+      ]
+    },
+    "dense_episode_home.py": {
+      "sha256": "b792c570755bc89688896721a48465e56ac93748c0641162c3e31fd52c3fd4d6",
+      "lines": [
+        "6     eligible = stable & (height > .001) & torch.isfinite(error_l2)",
+        "8     return torch.where(eligible, 6. * torch.exp(-error), 0.)"
+      ]
+    }
+  }
+}

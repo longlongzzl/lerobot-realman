@@ -1,0 +1,28 @@
+{
+  "host": "7001",
+  "started": "2026-11-30T19:50:13.991536+08:00",
+  "finished": "2026-11-30T19:50:24.687958+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "torch": "2.8.0+cu128",
+    "groups": [
+      {
+        "extra": {
+          "decoupled_weight_decay": false
+        },
+        "missing": {},
+        "different": []
+      },
+      {
+        "extra": {
+          "decoupled_weight_decay": false
+        },
+        "missing": {},
+        "different": []
+      }
+    ],
+    "model": "fca69146984fdbdcaa68d9aa255b1a59076b25d0413b2dda950f5d6d7c4aafd3",
+    "adam": 0
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "522ad2d348044717b3131d2232dec0db",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "verified",
+    "iteration": 1886,
+    "full": 0,
+    "upper10": 0,
+    "lower10": 148,
+    "lower_and_green_grip": 40,
+    "lower_and_green_lift": 36,
+    "sampled_stage": "clean_carry",
+    "sampled_totals": {
+      "after_lower_release": 2810219,
+      "clean_carry": 16498,
+      "held_top_pose": 0,
+      "post_lift": 98053,
+      "red_toppled": 215497,
+      "released_top_pose": 0,
+      "stable_tower": 0,
+      "within_xy20": 19
+    },
+    "checkpoint": "/data4/py/diag_tower_red_topple_checkpoints_2222_20261127/checkpoint_1886_e8c083c36754e7.pt",
+    "model": "e7a149b97f4f6eda5fec3ab92e8d8579acef5a1d1e4d89e0bb7219d12e0e927b",
+    "step": 23175168,
+    "sha": "e8c083c36754e75e89a6000c496367a1843ce4edd005c4662390e543a6a4cfde"
+  },
+  "host": "2222",
+  "started": "2026-11-28T01:31:05.612147+08:00",
+  "finished": "2026-11-28T01:31:07.560683+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

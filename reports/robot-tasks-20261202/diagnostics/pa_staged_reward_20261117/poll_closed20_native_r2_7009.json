@@ -1,0 +1,132 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T23:03:02.591297+08:00",
+  "finished": "2026-11-29T23:03:03.206441+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "gpu": 1,
+    "reason": null,
+    "controls": 6400,
+    "INITIALIZATION.json": {
+      "from_scratch": true,
+      "seed": 1,
+      "checkpoint_loads": [],
+      "model_digest": "3c870021f19148f0658f2b8562752a350e394d40c7c0f88cd23740b730de0a9b",
+      "optimizer_states": [
+        0,
+        0,
+        0
+      ],
+      "training_controls": 0
+    },
+    "RESET.json": {
+      "training_scenes": 32,
+      "closed_total": 6,
+      "seed": 210002,
+      "closed_lanes": [
+        10,
+        8,
+        9
+      ],
+      "jaws": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.9100000262260437,
+          0.9100000262260437
+        ],
+        [
+          0.9100000262260437,
+          0.9100000262260437
+        ],
+        [
+          0.9100000262260437,
+          0.9100000262260437
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "HEALTH.json": {
+      "iteration": 1,
+      "actor_updates": 64,
+      "training_completed": 5120,
+      "natural_start_metrics": {
+        "ever_grasp": 0.0,
+        "ever_lift": 0.0,
+        "hold_end": 0.0,
+        "first_attempt_lift": 0,
+        "verified_first_failure": 0,
+        "reopened_after_failure": 0,
+        "reclosed_after_failure": 0,
+        "regrasped_after_failure": 0,
+        "stable_lift_after_retry": 0,
+        "episodes": 13,
+        "no_monitored_attempt": 13,
+        "first_attempt_unresolved": 0,
+        "first_failure_by_reason": {
+          "empty_close": 0,
+          "lost_before_lift": 0,
+          "abandoned_before_lift": 0
+        },
+        "median_retry_success_tick": null
+      },
+      "closed_start_metrics": {
+        "episodes": 3,
+        "opened": 3,
+        "grasp": 0.0
+      }
+    },
+    "log": "RNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n\u001b[33;1m2026-11-29 23:41:14,653 - mani_skill  - WARNING - Env RM75GraspMoveVisdex-v1 is already registered. Skip registration.\u001b[0m\n{}\n✓ 已加载 647 个桌面纹理文件\nEXACT_BACKGROUND_CACHE_READY 92f58248b9b8373627cc530889d1c9768a9d3e284f3aefc306d6322ceef7e815 40670\n✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）\n/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nPPO 1 5120 64 4\n"
+  }
+}

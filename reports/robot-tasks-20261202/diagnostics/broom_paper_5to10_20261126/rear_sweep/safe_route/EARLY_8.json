@@ -1,0 +1,310 @@
+{
+  "early_iteration": 1364,
+  "parent": 1348,
+  "steps": 131072,
+  "seed": 965127,
+  "geometry_matches": {
+    "rgb": 8,
+    "mesh": 8,
+    "paper": 8,
+    "pan": 8,
+    "brush": 8,
+    "joints": 8,
+    "diameters": 8,
+    "diameter_m": 8
+  },
+  "checkpoint": {
+    "iteration": 1364,
+    "sha": "b732c5b5d1ad52669680a61bb9f8e58f41ec7f70a962aa984a46f93516102fa1",
+    "full_sha": "76fee8c55314e79fa3ee538b4b9c3494563ff30ad81b047bde8795ccb9491821",
+    "origin": "/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1364_model.pt",
+    "job": "broom_route_safe_path_1348_1201_r1",
+    "reward_sha": "b79d7c48d08a6e7e331b86006149c5bd280519b86de137d503164b95f9790ec9"
+  },
+  "straight_prior_16_round_run": {
+    "success": 0,
+    "early": 8,
+    "clean": 0,
+    "stage": 0,
+    "push": 0,
+    "fail": 7,
+    "timeout": 1,
+    "first_touch": [
+      52,
+      44,
+      49,
+      46,
+      52,
+      50,
+      51,
+      49
+    ]
+  },
+  "safe": {
+    "success": 1,
+    "early": 7,
+    "clean": 0,
+    "stage": 0,
+    "push": 0,
+    "fail": 6,
+    "timeout": 1,
+    "first_touch": [
+      54,
+      46,
+      52,
+      48,
+      55,
+      52,
+      null,
+      51
+    ]
+  },
+  "episodes": [
+    {
+      "lane": 0,
+      "old": {
+        "lane": 0,
+        "first_touch": 52,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          52
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 65,
+        "success": false,
+        "fail": true
+      },
+      "new": {
+        "lane": 0,
+        "first_touch": 54,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          54
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 66,
+        "success": false,
+        "fail": true
+      }
+    },
+    {
+      "lane": 1,
+      "old": {
+        "lane": 1,
+        "first_touch": 44,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          44
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 96,
+        "success": false,
+        "fail": true
+      },
+      "new": {
+        "lane": 1,
+        "first_touch": 46,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          46
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 126,
+        "success": true,
+        "fail": false
+      }
+    },
+    {
+      "lane": 2,
+      "old": {
+        "lane": 2,
+        "first_touch": 49,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          49
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 110,
+        "success": false,
+        "fail": true
+      },
+      "new": {
+        "lane": 2,
+        "first_touch": 52,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          52
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 109,
+        "success": false,
+        "fail": true
+      }
+    },
+    {
+      "lane": 3,
+      "old": {
+        "lane": 3,
+        "first_touch": 46,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          46
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 100,
+        "success": false,
+        "fail": true
+      },
+      "new": {
+        "lane": 3,
+        "first_touch": 48,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          48
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 61,
+        "success": false,
+        "fail": true
+      }
+    },
+    {
+      "lane": 4,
+      "old": {
+        "lane": 4,
+        "first_touch": 52,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          52
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 66,
+        "success": false,
+        "fail": true
+      },
+      "new": {
+        "lane": 4,
+        "first_touch": 55,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          55
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 70,
+        "success": false,
+        "fail": true
+      }
+    },
+    {
+      "lane": 5,
+      "old": {
+        "lane": 5,
+        "first_touch": 50,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          50
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 68,
+        "success": false,
+        "fail": true
+      },
+      "new": {
+        "lane": 5,
+        "first_touch": 52,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          52
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 112,
+        "success": false,
+        "fail": true
+      }
+    },
+    {
+      "lane": 6,
+      "old": {
+        "lane": 6,
+        "first_touch": 51,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          51
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "new": {
+        "lane": 6,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "charged_steps": [],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "lane": 7,
+      "old": {
+        "lane": 7,
+        "first_touch": 49,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          49
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 96,
+        "success": false,
+        "fail": true
+      },
+      "new": {
+        "lane": 7,
+        "first_touch": 51,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          51
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 97,
+        "success": false,
+        "fail": true
+      }
+    }
+  ]
+}

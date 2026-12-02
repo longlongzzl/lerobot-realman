@@ -1,0 +1,171 @@
+{
+  "pick_home_liftshare_7009_20261201_r1": {
+    "status": "running",
+    "actual_step": 1187840,
+    "final_exists": false,
+    "latest_fixed": [
+      {
+        "step": 819200,
+        "n": 32,
+        "grasp": 29,
+        "held": 26,
+        "home": 0,
+        "ever_home": 0,
+        "toward": null,
+        "away": null
+      },
+      {
+        "step": 1024000,
+        "n": 32,
+        "grasp": 29,
+        "held": 28,
+        "home": 0,
+        "ever_home": 0,
+        "toward": null,
+        "away": null
+      }
+    ],
+    "best_ever_home": 0,
+    "physical": [
+      {
+        "iteration": 21,
+        "seed": 20261010,
+        "counts": {
+          "native_home_end": 0,
+          "native_home_ever": 0,
+          "native_held_lift_end": 26,
+          "strict_lift_end": 26,
+          "strict_home_end": 0,
+          "strict_home_ever": 0,
+          "uninterrupted_clear_end": 26,
+          "uninterrupted_home_ever": 0,
+          "uninterrupted_home_end": 0,
+          "native_stable_ever": 29,
+          "strict_lift_ever": 27,
+          "resupported_after_lift": 0
+        },
+        "n": 32,
+        "continuous": 26,
+        "net_toward": 0,
+        "net_toward_020": 0,
+        "median_end_minus_first_lift": 0.29584914445877075,
+        "median_first_lift": 1.9218264818191528,
+        "median_end": 2.214529871940613
+      },
+      {
+        "iteration": 26,
+        "seed": 20261010,
+        "counts": {
+          "native_home_end": 0,
+          "native_home_ever": 0,
+          "native_held_lift_end": 28,
+          "strict_lift_end": 28,
+          "strict_home_end": 0,
+          "strict_home_ever": 0,
+          "uninterrupted_clear_end": 27,
+          "uninterrupted_home_ever": 0,
+          "uninterrupted_home_end": 0,
+          "native_stable_ever": 29,
+          "strict_lift_ever": 28,
+          "resupported_after_lift": 0
+        },
+        "n": 32,
+        "continuous": 27,
+        "net_toward": 1,
+        "net_toward_020": 0,
+        "median_end_minus_first_lift": 0.2833923101425171,
+        "median_first_lift": 1.9000412225723267,
+        "median_end": 2.183978796005249
+      }
+    ],
+    "initial_physical": {
+      "iteration": 1,
+      "seed": 20261010,
+      "counts": {
+        "native_home_end": 0,
+        "native_home_ever": 0,
+        "native_held_lift_end": 26,
+        "strict_lift_end": 26,
+        "strict_home_end": 0,
+        "strict_home_ever": 0,
+        "uninterrupted_clear_end": 26,
+        "uninterrupted_home_ever": 0,
+        "uninterrupted_home_end": 0,
+        "native_stable_ever": 29,
+        "strict_lift_ever": 27,
+        "resupported_after_lift": 0
+      },
+      "n": 32,
+      "continuous": 26,
+      "net_toward": 0,
+      "net_toward_020": 0,
+      "median_end_minus_first_lift": 0.7681042551994324,
+      "median_first_lift": 1.9270784854888916,
+      "median_end": 2.6751139163970947
+    }
+  },
+  "pick_episode_home_step_progress_7009_20261130_r1": {
+    "status": "running",
+    "actual_step": 86220800,
+    "final_exists": false,
+    "latest_fixed": [
+      {
+        "step": 83968000,
+        "n": 32,
+        "grasp": 31,
+        "held": 24,
+        "home": 0,
+        "ever_home": 0,
+        "toward": 0.19648437201976776,
+        "away": 0.5433593988418579
+      },
+      {
+        "step": 86016000,
+        "n": 32,
+        "grasp": 32,
+        "held": 23,
+        "home": 0,
+        "ever_home": 0,
+        "toward": 0.3011718690395355,
+        "away": 0.4249023497104645
+      }
+    ],
+    "best_ever_home": 0,
+    "physical": [],
+    "initial_physical": null
+  },
+  "pick_dense_home_decay1_finetune_7009_20261201_r1": {
+    "status": "completed",
+    "actual_step": 2048000,
+    "final_exists": true,
+    "latest_fixed": [
+      {
+        "step": 1843200,
+        "n": 32,
+        "grasp": 29,
+        "held": 27,
+        "home": 0,
+        "ever_home": 0,
+        "toward": null,
+        "away": null
+      },
+      {
+        "step": 2048000,
+        "n": 32,
+        "grasp": 30,
+        "held": 26,
+        "home": 0,
+        "ever_home": 0,
+        "toward": null,
+        "away": null
+      }
+    ],
+    "best_ever_home": 0,
+    "physical": [],
+    "initial_physical": null
+  },
+  "paired_holdout_status": "queued",
+  "paired_parent": [],
+  "paired_A": [],
+  "paired_B": []
+}

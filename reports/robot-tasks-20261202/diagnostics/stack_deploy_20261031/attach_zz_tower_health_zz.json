@@ -1,0 +1,12 @@
+{
+  "host": "zz",
+  "started": "2026-12-02T02:30:16.006730+08:00",
+  "finished": "2026-12-02T02:30:16.719813+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job": "ours_tower_red_center_distance_s1_zz_20261202_r1",
+    "health_path": "/data-training/zz/claude_robot_rl/out/ours_tower_red_center_distance_s1_zz_20261202_r1/health.jsonl",
+    "source": "/data-training/zz/claude_robot_rl/out/ours_tower_red_center_distance_s1_zz_20261202_r1/artifacts/native/health.jsonl"
+  }
+}

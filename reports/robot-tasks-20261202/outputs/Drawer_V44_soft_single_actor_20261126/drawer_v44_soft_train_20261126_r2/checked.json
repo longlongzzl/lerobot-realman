@@ -1,0 +1,82 @@
+{
+  "free_after_ft_absolute": {
+    "n": 64,
+    "grasp": 0,
+    "opened": 0,
+    "released": 0,
+    "ever": 0,
+    "final": 0,
+    "moved": 2,
+    "moved_before_grasp": 2,
+    "moved_before_open": 2,
+    "clean_at_release": 0,
+    "joint_home_after_release": 0,
+    "joint_home_at_end": 0,
+    "live_grip_target_max_error_rad": 0.0,
+    "base_median_p95_max": [
+      0.001000094402115792,
+      0.0010002485127188266,
+      0.27516305446624756
+    ],
+    "angle_median_p95_max": [
+      3.619403832999524e-05,
+      0.00020728859890368768,
+      0.7450258731842041
+    ],
+    "lift_median_p95_max": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rail_median_p95_max": [],
+    "force_median_p95_max": [],
+    "tcp_median_p95_max": [],
+    "arm_median_p95_max": [],
+    "rail_slide_median_p95_max": [],
+    "open_force_median_p95_max": [],
+    "open_rail_median_p95_max": [],
+    "release_base_median_p95_max": [],
+    "release_lift_median_p95_max": [],
+    "release_angle_median_p95_max": []
+  },
+  "free_after_ft_current_delta": {
+    "n": 64,
+    "grasp": 0,
+    "opened": 0,
+    "released": 0,
+    "ever": 0,
+    "final": 0,
+    "moved": 1,
+    "moved_before_grasp": 1,
+    "moved_before_open": 1,
+    "clean_at_release": 0,
+    "joint_home_after_release": 0,
+    "joint_home_at_end": 0,
+    "live_grip_target_max_error_rad": 0.0,
+    "base_median_p95_max": [
+      0.001000094402115792,
+      0.0010002144379541277,
+      0.06338999420404434
+    ],
+    "angle_median_p95_max": [
+      3.619403832999524e-05,
+      0.00020711590332211927,
+      0.2460395097732544
+    ],
+    "lift_median_p95_max": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rail_median_p95_max": [],
+    "force_median_p95_max": [],
+    "tcp_median_p95_max": [],
+    "arm_median_p95_max": [],
+    "rail_slide_median_p95_max": [],
+    "open_force_median_p95_max": [],
+    "open_rail_median_p95_max": [],
+    "release_base_median_p95_max": [],
+    "release_lift_median_p95_max": [],
+    "release_angle_median_p95_max": []
+  }
+}

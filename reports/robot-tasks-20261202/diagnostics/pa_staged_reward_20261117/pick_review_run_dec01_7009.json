@@ -1,0 +1,111 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T21:53:28.767223+08:00",
+  "finished": "2026-12-01T21:53:29.461838+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "ours_pick_home_liftshare_7009_20261201_r1": {
+      "status": "completed",
+      "runtime": 14400,
+      "elapsed": 3281.492034673691,
+      "updates": {
+        "iteration": 50,
+        "step": 2048000,
+        "actual": 73,
+        "planned": 128,
+        "approx_kl": 0.052141763269901276,
+        "kl_limit": 0.05,
+        "learning_rate": 2e-05
+      },
+      "heldout": [
+        {
+          "seed": 20261010,
+          "counts": {
+            "native_home_end": 0,
+            "native_home_ever": 0,
+            "native_held_lift_end": 25,
+            "strict_lift_end": 25,
+            "strict_home_end": 0,
+            "strict_home_ever": 0,
+            "uninterrupted_clear_end": 25,
+            "uninterrupted_home_ever": 0,
+            "uninterrupted_home_end": 0,
+            "native_stable_ever": 30,
+            "strict_lift_ever": 27,
+            "resupported_after_lift": 1
+          }
+        },
+        {
+          "seed": 941214,
+          "counts": {
+            "native_home_end": 0,
+            "native_home_ever": 0,
+            "native_held_lift_end": 24,
+            "strict_lift_end": 24,
+            "strict_home_end": 0,
+            "strict_home_ever": 0,
+            "uninterrupted_clear_end": 23,
+            "uninterrupted_home_ever": 0,
+            "uninterrupted_home_end": 0,
+            "native_stable_ever": 31,
+            "strict_lift_ever": 26,
+            "resupported_after_lift": 2
+          }
+        },
+        {
+          "seed": 941216,
+          "counts": {
+            "native_home_end": 0,
+            "native_home_ever": 0,
+            "native_held_lift_end": 27,
+            "strict_lift_end": 27,
+            "strict_home_end": 0,
+            "strict_home_ever": 0,
+            "uninterrupted_clear_end": 26,
+            "uninterrupted_home_ever": 0,
+            "uninterrupted_home_end": 0,
+            "native_stable_ever": 29,
+            "strict_lift_ever": 27,
+            "resupported_after_lift": 0
+          }
+        }
+      ],
+      "cap": 2048000
+    },
+    "ours_pick_liftshare_physical_home_scratch_7009_20261201_r1": {
+      "status": "running",
+      "runtime": 259200,
+      "elapsed": 798.4257392883301,
+      "updates": {
+        "iteration": 14,
+        "step": 573440,
+        "actual": 128,
+        "planned": 128,
+        "approx_kl": 0.0029208436608314514,
+        "kl_limit": 0.05,
+        "learning_rate": 0.0001
+      },
+      "heldout": [
+        {
+          "seed": 20261010,
+          "counts": {
+            "native_home_end": 0,
+            "native_home_ever": 0,
+            "native_held_lift_end": 0,
+            "strict_lift_end": 0,
+            "strict_home_end": 0,
+            "strict_home_ever": 0,
+            "uninterrupted_clear_end": 0,
+            "uninterrupted_home_ever": 0,
+            "uninterrupted_home_end": 0,
+            "native_stable_ever": 0,
+            "strict_lift_ever": 0,
+            "resupported_after_lift": 0
+          }
+        }
+      ],
+      "cap": 135864320
+    }
+  }
+}

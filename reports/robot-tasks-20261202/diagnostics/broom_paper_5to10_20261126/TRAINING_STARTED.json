@@ -1,0 +1,96 @@
+{
+  "id": "broom_510_progress",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1795688539.5373867,
+    "jobs": {
+      "original": {
+        "status": "running",
+        "gpu": 6,
+        "preferred_gpu": 6,
+        "reason": null,
+        "worker_pid": null,
+        "exit_code": null,
+        "native_started": true,
+        "restored": 753,
+        "reward_check": true,
+        "detector": {
+          "passed": true,
+          "detector": "old",
+          "roi_updates_during_PPO": 0
+        },
+        "rounds": 5,
+        "iteration": 758,
+        "new_steps": 40960,
+        "adam_updates": 640,
+        "recent_updates": [
+          [
+            757,
+            128
+          ],
+          [
+            758,
+            128
+          ]
+        ],
+        "issued": 6,
+        "scenes": 1160,
+        "guard": {},
+        "first_train_batch": {
+          "manifest": "build_00000_n128_scene.json",
+          "count": 128,
+          "min_cm": 5.064307199412856,
+          "max_cm": 9.996251858587444
+        },
+        "log": "9, -2.24007511138916, -2.0134403705596924, -1.8184164762496948, -1.4026356935501099], \"time\": 1795688528.748258, \"process_mib\": 6781, \"allocated_mib\": 251.51318359375, \"reserved_mib\": 610.0, \"iteration_observed_episodes\": 154, \"iteration_landed_episodes\": 14, \"iteration_reward_receivers\": 11, \"iteration_reward_episode_rate\": 0.07142857142857142, \"iteration_landed_reward_episode_rate\": 0.7857142857142857}\nRESUME15_SAVED {\"path\": \"/data4/py/broom_size_profile_5to10_20261126/broom_original_5to10/runtime/runs/broom_s2_paper_dr_ft_1023/resume_758.pt\", \"model\": \"/data4/py/broom_size_profile_5to10_20261126/broom_original_5to10/runtime/runs/broom_s2_paper_dr_ft_1023/resume_758_model.pt\", \"completed_iteration\": 758, \"sha256\": \"3a7675eed414688dce3684a67227d04e38f11888ed8b71ba679a3ddf8694a6e7\", \"model_sha256\": \"bd18f13c3f3bd16e54fa73fadf66b5d24e580d32f6a20a3ea8b760e624fbb377\", \"adam_states\": 40, \"roi_adam_states\": 18, \"rng\": [\"torch\", \"cuda\", \"numpy\", \"python\"]}\nEpoch: 759, global_step=6209536\n/data4/py/broom_20261023/codex_stage19_20261025/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n",
+        "supervisor": ""
+      },
+      "terminal": {
+        "status": "running",
+        "gpu": 7,
+        "preferred_gpu": 7,
+        "reason": null,
+        "worker_pid": null,
+        "exit_code": null,
+        "native_started": true,
+        "restored": 753,
+        "reward_check": true,
+        "detector": {
+          "passed": true,
+          "detector": "old",
+          "roi_updates_during_PPO": 0
+        },
+        "rounds": 2,
+        "iteration": 755,
+        "new_steps": 16384,
+        "adam_updates": 256,
+        "recent_updates": [
+          [
+            754,
+            128
+          ],
+          [
+            755,
+            128
+          ]
+        ],
+        "issued": 3,
+        "scenes": 1160,
+        "guard": {},
+        "first_train_batch": {
+          "manifest": "build_00000_n128_scene.json",
+          "count": 128,
+          "min_cm": 5.064307199412856,
+          "max_cm": 9.996251858587444
+        },
+        "log": "8, -2.2404820919036865, -2.013960838317871, -1.8180246353149414, -1.4009416103363037], \"time\": 1795688520.3671513, \"process_mib\": 6731, \"allocated_mib\": 257.537109375, \"reserved_mib\": 560.0, \"iteration_observed_episodes\": 183, \"iteration_landed_episodes\": 19, \"iteration_reward_receivers\": 15, \"iteration_reward_episode_rate\": 0.08196721311475409, \"iteration_landed_reward_episode_rate\": 0.7894736842105263}\nRESUME15_SAVED {\"path\": \"/data4/py/broom_size_profile_5to10_20261126/broom_terminal_5to10/runtime/runs/broom_s2_paper_dr_ft_1023/resume_755.pt\", \"model\": \"/data4/py/broom_size_profile_5to10_20261126/broom_terminal_5to10/runtime/runs/broom_s2_paper_dr_ft_1023/resume_755_model.pt\", \"completed_iteration\": 755, \"sha256\": \"5672f841503b9defa0086a153691229f3f01e1ec94d57735dd8664c070981a16\", \"model_sha256\": \"9c7dd6e6cefcaba895d43489cade242876e17c4fa2e3c977524b03f43d0f80bd\", \"adam_states\": 40, \"roi_adam_states\": 18, \"rng\": [\"torch\", \"cuda\", \"numpy\", \"python\"]}\nEpoch: 756, global_step=6184960\n/data4/py/broom_20261023/codex_stage19_20261025/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n",
+        "supervisor": ""
+      }
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-26T18:22:19.638277+08:00",
+  "finished": "2026-11-26T18:22:19.825791+08:00",
+  "persistent_connection": true
+}

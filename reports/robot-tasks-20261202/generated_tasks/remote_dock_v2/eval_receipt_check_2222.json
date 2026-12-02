@@ -1,0 +1,64 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T22:35:11.935803+08:00",
+  "finished": "2026-12-01T22:35:13.212389+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "queue": {
+      "id": "eval_remote_dock_home_131072_eval_20261201",
+      "status": "failed",
+      "exit_code": -11,
+      "error": null,
+      "failure_reason": null
+    },
+    "files": [
+      "QUEUE_EVAL_RECEIPT.json",
+      "supervisor.log",
+      "QUEUE_EVAL_RECEIPT.json.attempt.json",
+      "evaluation.log",
+      "stages"
+    ],
+    "supervisor": "",
+    "raw_sha_match": true,
+    "trace_members": [
+      "fields.npy",
+      "seeds.npy",
+      "data.npy"
+    ],
+    "trace_bytes": 149165,
+    "report": {
+      "episodes": 48,
+      "counts": {
+        "first_grasp": 0,
+        "first_held_lift": 0,
+        "first_insert": 0,
+        "first_stable_seat": 0,
+        "success_at_end": 0
+      },
+      "seeds": [
+        160401,
+        160402,
+        160403
+      ]
+    },
+    "canonical_receipt": true,
+    "trace_recalculation": {
+      "verified": true,
+      "counts": {
+        "first_grasp": 0,
+        "first_held_lift": 0,
+        "first_insert": 0,
+        "first_stable_seat": 0,
+        "success_at_end": 0
+      },
+      "controls": 14400,
+      "median_closest_mm": 122.5268691778183
+    },
+    "sealed_receipt": {
+      "passed": true,
+      "evaluation_episodes": 48,
+      "checkpoint_sha256": "e9789cef4918c0a402aa945802c95c0edadf5804355d17568950b64615b8cba9"
+    }
+  }
+}

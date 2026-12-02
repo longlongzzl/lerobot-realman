@@ -1,0 +1,13 @@
+{
+  "host": "22",
+  "started": "2026-11-30T16:07:44.592117+08:00",
+  "finished": "2026-11-30T16:07:45.405334+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "released": true,
+    "job": "broom_rear_stage_510_20261129_r1_from_1291_22",
+    "preferred": 1,
+    "steps": 5595136
+  }
+}

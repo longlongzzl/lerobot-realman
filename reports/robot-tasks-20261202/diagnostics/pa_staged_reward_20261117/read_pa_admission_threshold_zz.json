@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-28T00:14:19.323863+08:00",
+  "finished": "2026-11-28T00:14:20.038002+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "serial_ready False marker False\ndef mem():\n   atomic(R/'NEEDS_MAIN.json',dict(reason='RAM/storage admission protection',ram_available_fraction=mem(),disk_free=shutil.disk_usage(C['output_root']).free,storage_ok=storage_ok(),timestamp=time.time()))\n   emit('admission_paused',ram=mem(),storage_ok=storage_ok());save_queue(rows);return\nlive gate {\n  \"reason\": \"RAM/storage admission protection\",\n  \"ram_available_fraction\": 0.7313666653981876,\n  \"disk_free\": 3758735011840,\n  \"storage_ok\": true,\n  \"timestamp\": 1795796059.3129036\n}\nqueued [('ours_a_stack_s_s1', 'queued'), ('ours_a_stack_s_s2', 'queued'), ('ours_a_stack_s_s3', 'queued'), ('pa_retry_grip_sampling_20261128_r1', 'queued')]\n"
+}

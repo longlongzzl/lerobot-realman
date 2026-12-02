@@ -1,0 +1,37 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T21:56:52.394504+08:00",
+  "finished": "2026-12-01T21:56:59.069484+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job_id": "pipeline_remote_dock_paper_20261201_r1",
+    "status": "running",
+    "gpu": 2,
+    "optimizer": {
+      "steps": 8192,
+      "adam_updates_total": 128
+    },
+    "native_camera_audit": true,
+    "rebuilds": 8,
+    "camera_frames": 2048,
+    "worst_extrinsic_diff": 6.632605720757745e-07,
+    "backgrounds": 40670,
+    "tables": 647,
+    "geometry_visible": {
+      "gripper": [
+        232,
+        366
+      ],
+      "remote": [
+        270,
+        493
+      ],
+      "dock": [
+        244,
+        509
+      ]
+    },
+    "latest_train_log": "cc_row\": 0.0, \"losses/top1_acc_col\": 0.00390625, \"losses/aw_sigma\": 0.20000000298023224, \"losses/aw_used\": 1.0, \"losses/logit_scale\": 2.6625776290893555, \"losses/value_loss\": 0.0018193954601883888, \"losses/roi_loss\": 0.6119622588157654, \"losses/vis_loss\": 0.06731509417295456, \"losses/alpha\": 1.0, \"losses/tcl_loss\": 5.475846290588379, \"losses/policy_loss\": -0.0019355863332748413, \"losses/entropy\": 11.334356307983398, \"losses/old_approx_kl\": 0.018051711842417717, \"losses/approx_kl\": 0.006747351959347725, \"losses/clipfrac\": 0.0716552734375, \"losses/explained_variance\": 0.20217156410217285}, \"time\": 1796133418.4145448}\nEpoch: 2, global_step=8192\n"
+  }
+}

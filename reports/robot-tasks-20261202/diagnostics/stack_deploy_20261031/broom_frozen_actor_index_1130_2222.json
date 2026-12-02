@@ -1,0 +1,125 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T20:29:03.521381+08:00",
+  "finished": "2026-11-30T20:29:04.397819+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "broom_rear_stage_510_20261129_r1_from_1291": {
+      "ck": [],
+      "ref": true,
+      "group": [],
+      "plan": 1291
+    },
+    "broom_rear_control_510_20261129_r1": {
+      "ck": [
+        "resume_1117_model.pt",
+        "resume_1118_model.pt"
+      ],
+      "ref": true,
+      "group": [],
+      "plan": 753
+    },
+    "broom_rear_control_510_20261129_r1_from_1118": {
+      "ck": [
+        "resume_1272_model.pt",
+        "resume_1273_model.pt"
+      ],
+      "ref": true,
+      "group": [],
+      "plan": 1118
+    },
+    "rear_sweep_sources_20261129": {
+      "ck": [],
+      "ref": false,
+      "group": [],
+      "plan": null
+    },
+    "broom_rear_stage_510_20261129_r1": {
+      "ck": [
+        "resume_1290_model.pt",
+        "resume_1291_model.pt"
+      ],
+      "ref": true,
+      "group": [],
+      "plan": 753
+    },
+    "rear_sweep_ledger_repair_1130": {
+      "ck": [],
+      "ref": false,
+      "group": [],
+      "plan": null
+    },
+    "files": [
+      "train_manifest_grip25.json"
+    ],
+    "agent": "\n        args.method,\n        args.sigma,\n        envs,\n        sample_obs=next_obs,\n        net_type=args.net_type,\n        choice=args.choice,\n        tcl_choice=args.tcl_choice,\n        device=device,\n        z_detach=args.z_detach,\n        private_dim=private_dim,\n        search_entropy=args.search_entropy,\n        act_type=args.act_type,\n        critic_use_pi=args.critic_use_pi,\n        roi_keys=roi_keys,\n    ).to(device)\n    from jaw_sde import JawSDE\n    agent.jaw_exploration = JawSDE(int(getattr(args, 'jaw_sde_period', 0)), args.seed + 2200)\n    optimizer = optim.Adam(agent.parameters(), lr=args.learning_rate, eps=1e-5)\n    __import__('broom_learner').after_optimizer(agent, optimizer, args)\n    demo_supervision = None\n    if args.demo_paths and not args.evaluate:\n        from grasp_demo_supervision import GraspDemoSupervision\n        demo_supervision = GraspDemoSupervision(args.demo_paths, device, args.seed + 2500)\n        Path(f'runs/{run_name}').mkdir(parents=True, exist_ok=True)\n        Path(f'runs/{run_name}/demo_manifest.json').write_text(json.dumps(demo_supervision.manifest(), indent=2))\n\n    attn_sup0 = None\n    h_attn = w_attn = None\n    alpha = 0.0\n    current_success_rate = 0.0\n    roi_bbox_bufs = None\n    if args.use_attn and args.evaluate is False:\n        with torch.no_grad():\n            dummy_priv = torch.zeros((args.num_envs, private_dim), device=device)\n\n            _a, _lp, _, _v, _t, _ = agent.get_action_and_value(next_obs, private_obs=dummy_priv, alpha = alpha )\n        # roi_debug_dir = os.path.join(\"runs\", run_name, \"roi_debug\")\n        # os.ma",
+    "imports": [
+      "\"\"\"Canonical-worker child only: original S2 learner with the paper DR environment.\"\"\"",
+      "import builtins",
+      "import hashlib",
+      "import json",
+      "import os",
+      "from pathlib import Path",
+      "import runpy",
+      "import sys",
+      "import time",
+      "",
+      "ROOT = Path(__file__).resolve().parent",
+      "RUN = ROOT/'runtime'",
+      "PLAN = json.loads((ROOT/'TRAINING_PLAN.json').read_text())",
+      "if os.environ.get('BROOM_DR_CANONICAL_JOB') != ROOT.name:",
+      "    raise RuntimeError('This entry requires the new original-queue worker identity')",
+      "parent = ROOT/'reference/full.pt'",
+      "assert hashlib.sha256(parent.read_bytes()).hexdigest() == PLAN['parent_full_sha256']",
+      "checkpoint = ROOT/'reference/model.pt'",
+      "assert hashlib.sha256(checkpoint.read_bytes()).hexdigest() == PLAN['parent_model_sha256']",
+      "os.chdir(RUN)",
+      "sys.path[:0] = [str(ROOT),str(RUN)]",
+      "os.environ.update(V60_MODE='bounded_std',BROOM_STOP_REWARD14='1',BROOM_LEARNER='1',BROOM_RECONFIGURE_EVERY='16',",
+      "    BROOM_CRITIC_WARMUP_ITERS='241',BROOM_CRITIC_LR='1e-4',BROOM_GROUP_CLIP='0',BROOM_START_ITER=str(PLAN['start_iteration']),",
+      "    BROOM_RESUME_STATE=str(parent),BROOM_NEW_PHASE='0',BROOM_TF32_OFF='1',",
+      "    BROOM_CHECK_DIR=str(ROOT/'checks'),BROOM_LEARNER_LOG=str(ROOT/'learner'),",
+      "    BROOM_STD_MANIFEST=str(ROOT/'checks/native.json'),BROOM_STD_JSON=str(RUN/'std_camera_dr_v1.json'),",
+      "    SWEEP_TORCH_MEMORY_FRACTION='.85')",
+      "for name in ['checks','learner','tmp','native_readbacks']:(ROOT/name).mkdir(exist_ok=True)",
+      "import torch",
+      "torch.set_num_threads(2)",
+      "torch.backends.cuda.matmul.allow_tf32=False",
+      "torch.backends.cudnn.allow_tf32=False",
+      "import env as paper_env",
+      "import repair_runtime",
+      "repair_runtime.install_environment()",
+      "from terminal_sweep_reward import install as install_terminal",
+      "install_terminal(paper_env.BroomS2PaperDREnv)",
+      "if PLAN['retry_reaim']:",
+      "    import broom_retry_reaim",
+      "    broom_retry_reaim.install()",
+      "from scene_accounting import install as install_scene_accounting",
+      "install_scene_accounting()",
+      "from mani_skill.agents.robots.realman import RM75Robot",
+      "import xml.etree.ElementTree as ET",
+      "robot_file=Path(RM75Robot.urdf_path)",
+      "assert robot_file.is_file(), str(robot_file)",
+      "for mesh in ET.parse(robot_file).iter('mesh'):",
+      "    assert (robot_file.parent/mesh.attrib['filename']).resolve().is_file(), mesh.attrib['filename']",
+      "for i in range(11):",
+      "    assert (RUN/'assets/physical_handle'/f'part_{i}.obj').is_file(), f'missing handle collision part {i}'",
+      "(ROOT/'ASSET_PREFLIGHT.json').write_text(json.dumps(dict(urdf=str(robot_file),sha256=hashlib.sha256(robot_file.read_bytes()).hexdigest(),all_mesh_references_exist=True)))",
+      "import stop_reward14",
+      "# env installed the original reward once. The old train entry calls install too.",
+      "stop_reward14.install=lambda:None",
+      "import train_checks13 as checks",
+      "import resume17",
+      "native_load=resume17.load",
+      "",
+      "",
+      "def equal(a,b):",
+      "    if torch.is_tensor(a):return torch.is_tensor(b) and a.dtype==b.dtype and torch.equal(a.detach().cpu(),b.detach().cpu())",
+      "    if isinstance(a,dict):return a.keys()==b.keys() and all(equal(a[k],b[k]) for k in a)",
+      "    if isinstance(a,(tuple,list)):return len(a)==len(b) and all(equal(x,y) for x,y in zip(a,b))",
+      "    return a==b",
+      ""
+    ]
+  }
+}

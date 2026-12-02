@@ -1,0 +1,153 @@
+{
+  "host": "2222",
+  "started": "2026-11-27T23:20:51.563654+08:00",
+  "finished": "2026-11-27T23:20:52.658567+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "original": {
+      "checks": [
+        7,
+        [
+          "effective_ppo.py",
+          "effective_ppo_sha256.json",
+          "platform.json",
+          "resume_precision.json",
+          "health.jsonl",
+          "brake_metrics17.jsonl",
+          "native_n128.json"
+        ]
+      ],
+      "learner": [
+        6,
+        [
+          "learner.jsonl",
+          "reconfigure.jsonl",
+          "kl.jsonl",
+          "grad_norms.jsonl",
+          "steps.jsonl",
+          "precision.jsonl"
+        ]
+      ],
+      "evaluations": [
+        0,
+        []
+      ],
+      "runtime/runs/broom_s2_paper_dr_ft_1023": [
+        954,
+        [
+          "resume_1694_model.roi.json",
+          "resume_1695_model.roi.json",
+          "resume_1696_model.roi.json",
+          "resume_1697_model.roi.json",
+          "resume_1698.pt",
+          "resume_1698_model.pt",
+          "resume_1698_model.roi.json",
+          "resume_1698.json",
+          "events.out.tfevents.1795687942.server.2329199.0",
+          "resume_1699.pt",
+          "resume_1699_model.pt",
+          "resume_1699_model.roi.json",
+          "resume_1699.json"
+        ]
+      ],
+      "native_readbacks": [
+        72,
+        [
+          "build_00056_n128_scene.json",
+          "build_00057_n128_scene.json",
+          "build_00058_n128_scene.json",
+          "build_00059_n128_scene.json",
+          "build_00060_n128_scene.json",
+          "build_00061_n128_scene.json",
+          "build_00062_n128_scene.json",
+          "build_00063_n128_scene.json",
+          "build_00064_n128_scene.json",
+          "build_00065_n128_scene.json",
+          "build_00066_n128_scene.json",
+          "build_00067_n128_scene.json",
+          "material26_readbacks.jsonl.summary.json"
+        ]
+      ],
+      "img": []
+    },
+    "terminal": {
+      "checks": [
+        7,
+        [
+          "effective_ppo.py",
+          "effective_ppo_sha256.json",
+          "platform.json",
+          "resume_precision.json",
+          "health.jsonl",
+          "brake_metrics17.jsonl",
+          "native_n128.json"
+        ]
+      ],
+      "learner": [
+        6,
+        [
+          "learner.jsonl",
+          "reconfigure.jsonl",
+          "grad_norms.jsonl",
+          "steps.jsonl",
+          "kl.jsonl",
+          "precision.jsonl"
+        ]
+      ],
+      "evaluations": [
+        0,
+        []
+      ],
+      "runtime/runs/broom_s2_paper_dr_ft_1023": [
+        1005,
+        [
+          "resume_1745_model.roi.json",
+          "resume_1746_model.roi.json",
+          "resume_1747_model.roi.json",
+          "resume_1748_model.roi.json",
+          "resume_1749.pt",
+          "resume_1749_model.pt",
+          "resume_1749_model.roi.json",
+          "resume_1749.json",
+          "events.out.tfevents.1795688280.server.2377947.0",
+          "resume_1750.pt",
+          "resume_1750_model.pt",
+          "resume_1750_model.roi.json",
+          "resume_1750.json"
+        ]
+      ],
+      "native_readbacks": [
+        75,
+        [
+          "build_00059_n128_scene.json",
+          "build_00060_n128_scene.json",
+          "build_00061_n128_scene.json",
+          "build_00062_n128_scene.json",
+          "build_00063_n128_scene.json",
+          "build_00064_n128_scene.json",
+          "build_00065_n128_scene.json",
+          "build_00066_n128_scene.json",
+          "build_00067_n128_scene.json",
+          "build_00068_n128_scene.json",
+          "build_00069_n128_scene.json",
+          "build_00070_n128_scene.json",
+          "material26_readbacks.jsonl.summary.json"
+        ]
+      ],
+      "img": []
+    },
+    "video_related": [
+      "codex_broom_video_20261103"
+    ],
+    "gpu": "0, NVIDIA GeForce RTX 3090, 24216 MiB, 0 %\n1, NVIDIA GeForce RTX 3090, 24251 MiB, 0 %\n2, NVIDIA GeForce RTX 3090, 15883 MiB, 0 %\n3, NVIDIA GeForce RTX 3090, 16847 MiB, 58 %\n4, NVIDIA GeForce RTX 3090, 19569 MiB, 93 %\n5, NVIDIA GeForce RTX 3090, 24251 MiB, 0 %\n6, NVIDIA GeForce RTX 3090, 15528 MiB, 66 %\n7, NVIDIA GeForce RTX 3090, 15478 MiB, 65 %",
+    "run": [
+      "eval19.py",
+      "sweep_eval_metrics.py",
+      "eval_review",
+      "broom_learner.py",
+      "posteval_overlay14.py",
+      "diag_eval17.py"
+    ]
+  }
+}

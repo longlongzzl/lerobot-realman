@@ -1,0 +1,57 @@
+{
+  "host": "22",
+  "started": "2026-11-28T19:02:42.669270+08:00",
+  "finished": "2026-11-28T19:02:43.334411+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "r3": {
+      "status": "completed",
+      "exit_code": 0,
+      "model_training_cap": 125829120,
+      "segment_training_steps": 121077760,
+      "last_step": 125829120,
+      "evals": 75,
+      "n": 32,
+      "last_ever": {
+        "retry_failed_close": 0,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 0,
+        "lift_ever": 0,
+        "current_lift_hold": 0,
+        "verified_failed": 0,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0,
+        "home_success_ever": 0,
+        "home_current": 0
+      },
+      "last_open": 1.0
+    },
+    "r4": {
+      "status": "completed",
+      "exit_code": 0,
+      "model_training_cap": 125829120,
+      "segment_training_steps": 125829120,
+      "last_step": 125829120,
+      "evals": 78,
+      "n": 32,
+      "last_ever": {
+        "retry_failed_close": 0,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 0,
+        "lift_ever": 0,
+        "current_lift_hold": 0,
+        "verified_failed": 0,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0,
+        "home_success_ever": 0,
+        "home_current": 0
+      },
+      "last_open": 1.0
+    }
+  }
+}

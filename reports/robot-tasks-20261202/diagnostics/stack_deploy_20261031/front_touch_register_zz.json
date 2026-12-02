@@ -1,0 +1,18 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T16:26:15.657933+08:00",
+  "finished": "2026-12-01T16:26:28.829593+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "registered": [
+      [
+        "broom_front2cm_early_touch_1201_r1",
+        2
+      ]
+    ],
+    "parent": 1348,
+    "end": 1364,
+    "steps": 131072
+  }
+}

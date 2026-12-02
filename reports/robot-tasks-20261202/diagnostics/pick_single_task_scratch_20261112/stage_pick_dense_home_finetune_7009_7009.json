@@ -1,0 +1,22 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T14:38:52.037734+08:00",
+  "finished": "2026-12-01T14:38:58.851033+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_dense_home_finetune_7009_20261201_r1",
+    "status": "queued",
+    "gpu": 1,
+    "new_steps": 2048000,
+    "parent_sha256": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+    "cpu": {
+      "absolute_error_score": true,
+      "before_hold_zero": true,
+      "dropped_zero": true,
+      "sustained_score_stationary": true,
+      "parent_state_dict_tensors": 60,
+      "no_cuda": true
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "179dbd318bbc4e0d83a2364fd1e0cf51",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_tower_centered_flight_paired_2222_20261130_r1",
+    "status": "queued",
+    "priority": 90,
+    "gpu": 1,
+    "episodes": 256
+  },
+  "host": "2222",
+  "started": "2026-11-30T16:47:27.760351+08:00",
+  "finished": "2026-11-30T16:47:30.845059+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

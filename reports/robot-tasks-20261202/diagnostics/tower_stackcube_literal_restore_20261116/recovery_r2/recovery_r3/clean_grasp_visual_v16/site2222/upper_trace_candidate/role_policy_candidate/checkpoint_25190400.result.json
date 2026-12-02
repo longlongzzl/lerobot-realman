@@ -1,0 +1,25 @@
+{
+  "id": "5d8ed76d737842ee9975ef1f4de9e1f3",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "verified",
+    "iteration": 2050,
+    "full": 0,
+    "upper10": 0,
+    "lower10": 182,
+    "lower_and_green_grip": 36,
+    "lower_and_green_lift": 21,
+    "checkpoint": "/data4/py/codex_tower_released_stack_roles_ref095_s1_2222_20261126_r1/artifacts/native/milestone_2050.pt",
+    "model": "0366d4ed5b590ec0640cf5ec51a58a155e0788b61186e89fa12726168cbcdb49",
+    "step": 25190400,
+    "sha": "987ba1ded924d1567f01ffa77e7d87215e68a6afc6379ddbd80e688c4cdcb663"
+  },
+  "host": "2222",
+  "started": "2026-11-26T18:54:43.542344+08:00",
+  "finished": "2026-11-26T18:54:45.516930+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

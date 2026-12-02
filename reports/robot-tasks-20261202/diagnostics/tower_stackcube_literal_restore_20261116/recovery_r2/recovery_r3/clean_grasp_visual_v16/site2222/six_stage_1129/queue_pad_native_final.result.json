@@ -1,0 +1,19 @@
+{
+  "id": "61fcf0044fe74d899024908dec4dece2",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_tower_pad_closure_physics_2222_20261201_r2",
+    "status": "queued",
+    "priority": 90,
+    "gpu": 1,
+    "episodes": 128
+  },
+  "host": "2222",
+  "started": "2026-12-01T15:23:51.764576+08:00",
+  "finished": "2026-12-01T15:23:54.916057+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

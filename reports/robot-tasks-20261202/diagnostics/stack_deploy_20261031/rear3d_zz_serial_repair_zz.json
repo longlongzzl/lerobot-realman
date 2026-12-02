@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-30T22:08:40.561651+08:00",
+  "finished": "2026-11-30T22:08:41.401755+08:00",
+  "rc": 1,
+  "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 24, in <module>\nAssertionError: ['drawer_grasp_handoff_20261130_r1', 'drawer_fresh_train_20261130_r3', 'pa_closed20_migrated_zz_20261130_r1']\n",
+  "stdout": ""
+}

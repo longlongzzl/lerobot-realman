@@ -1,0 +1,37 @@
+{
+  "id": "rear_budget_probe",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "available_gib": 12771.497207641602,
+    "plan": {
+      "reward_profile": "C",
+      "arm": "ORIGINAL_REWARD",
+      "diameter_m": [
+        0.05,
+        0.1
+      ],
+      "experiment": "terminal_with_peak_bristle_height_cost",
+      "group_root": "/data4/py/broom_size_profile_5to10_20261126/broom_height_cost_20261129_r1",
+      "new_canonical_job": "broom_height_cost_20261129_r1",
+      "recovery_segment_training_controls": 10002432,
+      "development_seeds": [
+        970001,
+        971001,
+        970002,
+        970003,
+        970004,
+        970005,
+        970006,
+        970007
+      ],
+      "scene_instances_precharged": 10952
+    },
+    "adaptive": "def install_environment():\n import json\n from pathlib import Path\n from adaptive_height import install\n install()\n from task_private15 import install_environment as private_install\n private_install()\n from partial_target_training_audit import install as partial_install\n partial_i",
+    "prep": false
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:30:15.154746+08:00",
+  "finished": "2026-11-29T23:30:15.177966+08:00",
+  "persistent_connection": true
+}

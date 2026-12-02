@@ -1,0 +1,56 @@
+{
+  "id": "387c3f24412e439fb5dc715cbd8264c0",
+  "rc": 0,
+  "stderr": "",
+  "data": [
+    {
+      "gpu": 1,
+      "used_mib": 3336,
+      "util": 18,
+      "processes": 1,
+      "running_queue_rows": 1
+    },
+    {
+      "gpu": 3,
+      "used_mib": 2,
+      "util": 0,
+      "processes": 0,
+      "running_queue_rows": 0
+    },
+    {
+      "gpu": 4,
+      "used_mib": 2,
+      "util": 0,
+      "processes": 0,
+      "running_queue_rows": 0
+    },
+    {
+      "gpu": 5,
+      "used_mib": 10405,
+      "util": 12,
+      "processes": 1,
+      "running_queue_rows": 1
+    },
+    {
+      "gpu": 6,
+      "used_mib": 10462,
+      "util": 60,
+      "processes": 1,
+      "running_queue_rows": 1
+    },
+    {
+      "gpu": 7,
+      "used_mib": 8776,
+      "util": 6,
+      "processes": 1,
+      "running_queue_rows": 1
+    }
+  ],
+  "host": "2222",
+  "started": "2026-11-27T11:43:27.641206+08:00",
+  "finished": "2026-11-27T11:43:28.082465+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

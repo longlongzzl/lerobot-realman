@@ -1,0 +1,17 @@
+{
+  "id": "f9bcb1c02d064e7da2e68f0d2a6c2d67",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "snapshot_window_closed",
+    "iteration": 492,
+    "available_step": 6144000
+  },
+  "host": "2222",
+  "started": "2026-11-26T22:14:53.675564+08:00",
+  "finished": "2026-11-26T22:14:55.704856+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

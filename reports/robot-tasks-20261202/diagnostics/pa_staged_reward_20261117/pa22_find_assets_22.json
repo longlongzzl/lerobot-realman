@@ -1,0 +1,8 @@
+{
+  "host": "22",
+  "started": "2026-12-01T21:55:11.894355+08:00",
+  "finished": "2026-12-01T21:55:12.529914+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": "/home/lpy/claude_exp/broom_rear_5to10_port_1130/support/vendor/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/urdf_56/75658/collision_model_vhacd.obj\n"
+}

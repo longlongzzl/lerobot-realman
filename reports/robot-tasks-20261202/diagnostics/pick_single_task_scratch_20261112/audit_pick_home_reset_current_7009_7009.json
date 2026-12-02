@@ -1,0 +1,383 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T15:34:24.702977+08:00",
+  "finished": "2026-12-01T15:34:25.332703+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "constants": {
+      "15": "import mani_skill.envs.utils.randomization as randomization",
+      "32": "DEFAULT_REST_QPOS = np.array(",
+      "93": "    initial_qpos_noise_scale: float = 0.02",
+      "106": "    # Physical friction randomization for the object being grasped only.",
+      "119": "    # presented to the policy when domain randomization is enabled.",
+      "147": "        domain_randomization_config: Union[",
+      "150": "        domain_randomization: bool = True,",
+      "177": "        robot_init_qpos_noise = float(kwargs.pop(\"robot_init_qpos_noise\", 0.02))",
+      "183": "        self.use_table_texture_randomization = bool(table_texture_dir)",
+      "185": "        self.domain_randomization = bool(domain_randomization)",
+      "187": "        self.robot_init_qpos_noise = robot_init_qpos_noise",
+      "210": "        self.domain_randomization_config = RM75StackCubeDomainRandomizationConfig()",
+      "920": "        self._apply_robot_visual_randomization()",
+      "922": "        self.rest_qpos = torch.tensor(DEFAULT_REST_QPOS, device=self.device)",
+      "926": "        if self.domain_randomization:",
+      "1210": "    def _initialize_episode(self, env_idx: torch.Tensor, options: dict):",
+      "1224": "            random_env_idx = env_idx",
+      "1235": "                random_env_idx = env_idx[~restore_mask]",
+      "1237": "            if len(random_env_idx) > 0:",
+      "1238": "                random_batch = len(random_env_idx)",
+      "1240": "                qpos_all[random_env_idx] = (",
+      "1244": "                    self.domain_randomization_config.initial_qpos_noise_scale",
+      "1245": "                    if self.domain_randomization",
+      "1246": "                    else self.robot_init_qpos_noise",
+      "1248": "                qpos_all[random_env_idx] += (",
+      "1249": "                    torch.randn_like(qpos_all[random_env_idx]) * float(noise_scale)",
+      "1255": "                cube_b_pose_all[random_env_idx, 0] = target_xy[:, 0]",
+      "1256": "                cube_b_pose_all[random_env_idx, 1] = target_xy[:, 1]",
+      "1257": "                cube_b_pose_all[random_env_idx, 2] = self.target_cuboid_half_height[",
+      "1258": "                    random_env_idx",
+      "1260": "                cube_b_pose_all[random_env_idx, 3:7] = torch.tensor(",
+      "1279": "                spawn_center_xy = spawn_center[random_env_idx, :2]",
+      "1282": "                    self.cube_half_sizes[random_env_idx] * 3.0,"
+    },
+    "parent_reset": {
+      "1210": "    def _initialize_episode(self, env_idx: torch.Tensor, options: dict):",
+      "1211": "        with torch.device(self.device):",
+      "1212": "            env_idx = env_idx.long().flatten()",
+      "1213": "            batch = len(env_idx)",
+      "1214": "            self.table_scene.initialize(env_idx)",
+      "1215": "            self.table_scene.table.set_pose(",
+      "1216": "                Pose.create_from_pq(",
+      "1217": "                    p=TABLE_WORLD_POS.tolist(),",
+      "1218": "                    q=TABLE_WORLD_QUAT.tolist(),",
+      "1219": "                    device=self.device,",
+      "1220": "                )",
+      "1221": "            )",
+      "1222": "",
+      "1223": "            restore_env_idx = env_idx[:0]",
+      "1224": "            random_env_idx = env_idx",
+      "1225": "            if self.reset_state_ratio > 0 and self._saved_state_categories:",
+      "1226": "                restore_mask = (",
+      "1227": "                    torch.rand(",
+      "1228": "                        (batch,),",
+      "1229": "                        device=self.device,",
+      "1230": "                        generator=self._reset_state_generator,",
+      "1231": "                    )",
+      "1232": "                    < self.reset_state_ratio",
+      "1233": "                )",
+      "1234": "                restore_env_idx = env_idx[restore_mask]",
+      "1235": "                random_env_idx = env_idx[~restore_mask]",
+      "1236": "",
+      "1237": "            if len(random_env_idx) > 0:",
+      "1238": "                random_batch = len(random_env_idx)",
+      "1239": "                qpos_all = self.agent.robot.get_qpos().clone().to(self.device)",
+      "1240": "                qpos_all[random_env_idx] = (",
+      "1241": "                    self.rest_qpos.unsqueeze(0).expand(random_batch, -1).clone()",
+      "1242": "                )",
+      "1243": "                noise_scale = (",
+      "1244": "                    self.domain_randomization_config.initial_qpos_noise_scale",
+      "1245": "                    if self.domain_randomization",
+      "1246": "                    else self.robot_init_qpos_noise",
+      "1247": "                )",
+      "1248": "                qpos_all[random_env_idx] += (",
+      "1249": "                    torch.randn_like(qpos_all[random_env_idx]) * float(noise_scale)",
+      "1250": "                )",
+      "1251": "                self.agent.robot.set_qpos(qpos_all)",
+      "1252": "",
+      "1253": "                cube_b_pose_all = self.cube_b.pose.raw_pose.clone().to(self.device)",
+      "1254": "                target_xy = self._compute_target_cube_xy(random_batch)",
+      "1255": "                cube_b_pose_all[random_env_idx, 0] = target_xy[:, 0]",
+      "1256": "                cube_b_pose_all[random_env_idx, 1] = target_xy[:, 1]",
+      "1257": "                cube_b_pose_all[random_env_idx, 2] = self.target_cuboid_half_height[",
+      "1258": "                    random_env_idx",
+      "1259": "                ]",
+      "1260": "                cube_b_pose_all[random_env_idx, 3:7] = torch.tensor(",
+      "1261": "                    IDENTITY_QUAT, device=self.device, dtype=torch.float32",
+      "1262": "                ).repeat(random_batch, 1)",
+      "1263": "                self.cube_b.set_pose(",
+      "1264": "                    Pose.create_from_pq(",
+      "1265": "                        p=cube_b_pose_all[:, :3],",
+      "1266": "                        q=cube_b_pose_all[:, 3:7],",
+      "1267": "                    )",
+      "1268": "                )",
+      "1269": "",
+      "1270": "                cube_a_pose_all = self.cube_a.pose.raw_pose.clone().to(self.device)"
+    },
+    "config": {
+      "base_camera_settings": {
+        "pos": [
+          0.7035496563941342,
+          -0.3293347125034253,
+          0.483487136398154
+        ],
+        "target": [
+          -0.62,
+          0.415,
+          -0.205
+        ],
+        "fov": 0.7557
+      },
+      "background_images_dir": "/myhome/lpy/claude_exp_queue_20261027/pick_repair_v3_20261113_s1/compat/assets/reference7009/lerobot-sim2real/wood_texture_650",
+      "greenscreen_overlay_path": "/myhome/lpy/claude_exp_queue_20261027/pick_repair_v3_20261113_s1/compat/assets/greenscreen.png",
+      "table_texture_dir": "",
+      "spawn_box_pos": [
+        0.25,
+        0.05
+      ],
+      "spawn_box_half_size": 0.1,
+      "domain_randomization_config": {
+        "robot_color": null,
+        "use_background_randomlization": true,
+        "cube_a_friction_range": [
+          0.3,
+          0.9
+        ],
+        "joint_observation_noise": false
+      },
+      "max_episode_steps": 320,
+      "arm_action_scale": 1,
+      "gripper_action_delay_max_steps": 0
+    },
+    "pinned": {
+      "task.py": "ec7186c8654396575d5149d8f24ae6ff65218f3f7177252d68917218455b849a",
+      "grasp_only.py": "375a3d9f8d327017b646279aaa476a7f25cfc8e7b13c5f2e5fc99786628f0e61",
+      "parent_v35.py": "1b8c5ad1cb2ca2e79d433089a2a2f17766e597fa9ebbf52c9115ac9c101586f2",
+      "env_config.json": "a90410191b64149397b19d4adc6cf3fb9e4c501d6d2df35386d18a842d38f1fe",
+      "benchmark_trace.py": "2d3c3e1ff132ba3c516a3e5bad07996849ed2713c7c7646709d7909f28f4f472",
+      "train.py": "1d784b81ae199b435b2a68f042f3ac5a45148c3162e569fed3184d9aa04dd5f1"
+    },
+    "runs": {
+      "pick_episode_home_step_progress_7009_20261130_r1": {
+        "archives": [],
+        "root_files": [
+          "env_config.json",
+          "reflong_retry_tracker.py",
+          "benchmark_trace.py",
+          "pick_carry_home_reward.py",
+          "train.log",
+          "grasp_only.py",
+          "fleet_metrics.jsonl",
+          "reflong_grasp_reward.py",
+          "CPU_PREFLIGHT.json",
+          "train.py",
+          "INITIALIZATION.json",
+          "supervisor.log",
+          "task.py",
+          "MIGRATION.json",
+          "PPO_UPDATES.jsonl",
+          "parent_v35.py",
+          "episode_home_progress.py",
+          "verify_pick_home_step_progress.py"
+        ],
+        "bindings": {
+          "task.py": [
+            [
+              37,
+              "self._q_home = self.rest_qpos[:7].expand(self.num_envs, -1).clone()"
+            ],
+            [
+              38,
+              "self._pending_home = torch.ones(self.num_envs, device=self.device, dtype=torch.bool)"
+            ],
+            [
+              43,
+              "q = self.agent.robot.get_qpos()[:, :7]"
+            ],
+            [
+              44,
+              "self._q_home.copy_(torch.where(self._pending_home[:, None], q, self._q_home))"
+            ],
+            [
+              45,
+              "self._pending_home.zero_()"
+            ],
+            [
+              47,
+              "error = q - self._q_home"
+            ],
+            [
+              74,
+              "def _reset_release_state(self, env_idx):"
+            ],
+            [
+              75,
+              "super()._reset_release_state(env_idx)"
+            ],
+            [
+              82,
+              "self._pending_home[env_idx] = True"
+            ]
+          ],
+          "train.py": [
+            [
+              61,
+              "assert torch.allclose(u._q_home, u.agent.robot.get_qpos()[:, :7], rtol=0, atol=2e-5)"
+            ]
+          ],
+          "grasp_only.py": [
+            [
+              43,
+              "def _reset_release_state(self, env_idx):"
+            ],
+            [
+              44,
+              "super()._reset_release_state(env_idx)"
+            ]
+          ],
+          "benchmark_trace.py": []
+        },
+        "fleet_metrics.jsonl_schema": [
+          "control",
+          "reward",
+          "phase",
+          "evaluation",
+          "n",
+          "seed",
+          "checkpoint_iteration",
+          "ever",
+          "at_end",
+          "mean",
+          "reopen_given_failed",
+          "regrasp_given_reopened",
+          "time_unix"
+        ]
+      },
+      "pick_dense_home_finetune_7009_20261201_r1": {
+        "archives": [],
+        "root_files": [
+          "env_config.json",
+          "FINETUNE_PLAN.json",
+          "dense_episode_home.py",
+          "reflong_retry_tracker.py",
+          "benchmark_trace.py",
+          "GRASP_BENCHMARK.jsonl",
+          "pick_carry_home_reward.py",
+          "train.log",
+          "FINETUNE_INITIALIZATION.json",
+          "parent_model.pt",
+          "grasp_only.py",
+          "fleet_metrics.jsonl",
+          "reflong_grasp_reward.py",
+          "CPU_PREFLIGHT.json",
+          "train.py",
+          "supervisor.log",
+          "task.py",
+          "PPO_UPDATES.jsonl",
+          "HOME_EVAL_LANES.jsonl",
+          "parent_v35.py"
+        ],
+        "bindings": {
+          "task.py": [
+            [
+              37,
+              "self._q_home = self.rest_qpos[:7].expand(self.num_envs, -1).clone()"
+            ],
+            [
+              38,
+              "self._pending_home = torch.ones(self.num_envs, device=self.device, dtype=torch.bool)"
+            ],
+            [
+              42,
+              "q = self.agent.robot.get_qpos()[:, :7]"
+            ],
+            [
+              43,
+              "self._q_home.copy_(torch.where(self._pending_home[:, None], q, self._q_home))"
+            ],
+            [
+              44,
+              "self._pending_home.zero_()"
+            ],
+            [
+              46,
+              "error = q - self._q_home"
+            ],
+            [
+              60,
+              "home_error_l2=error_l2, home_held_lift=stable & (height > .04)"
+            ],
+            [
+              74,
+              "def _reset_release_state(self, env_idx):"
+            ],
+            [
+              75,
+              "super()._reset_release_state(env_idx)"
+            ],
+            [
+              82,
+              "self._pending_home[env_idx] = True"
+            ]
+          ],
+          "train.py": [
+            [
+              59,
+              "assert torch.allclose(u._q_home, u.agent.robot.get_qpos()[:, :7], rtol=0, atol=2e-5)"
+            ],
+            [
+              94,
+              "'home_error_l2': info['home_error_l2'],"
+            ],
+            [
+              116,
+              "errors=info['home_error_l2'].detach().cpu().tolist(),"
+            ]
+          ],
+          "grasp_only.py": [
+            [
+              43,
+              "def _reset_release_state(self, env_idx):"
+            ],
+            [
+              44,
+              "super()._reset_release_state(env_idx)"
+            ]
+          ],
+          "benchmark_trace.py": []
+        },
+        "HOME_EVAL_LANES.jsonl_schema": [
+          "eval_iteration",
+          "seed",
+          "errors",
+          "held",
+          "grasp",
+          "lifted",
+          "home"
+        ],
+        "GRASP_BENCHMARK.jsonl_schema": [
+          "seed",
+          "episodes",
+          "grasp",
+          "lift",
+          "held",
+          "miss",
+          "reopen",
+          "regrasp",
+          "retry_lift",
+          "below",
+          "closest_pad_m",
+          "final_closed_fraction",
+          "verified_failed",
+          "verified_opened",
+          "verified_regrasped",
+          "verified_recovered"
+        ],
+        "fleet_metrics.jsonl_schema": [
+          "control",
+          "reward",
+          "phase",
+          "evaluation",
+          "n",
+          "seed",
+          "checkpoint_iteration",
+          "ever",
+          "at_end",
+          "mean",
+          "reopen_given_failed",
+          "regrasp_given_reopened",
+          "time_unix"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "v3": {
+    "run": "OpenUpperDrawer_v3_yaw90_gpu0_run2_1",
+    "rows": {
+      "0": {
+        "eval/success_once": 0.0,
+        "eval/return": 1.7017178535461426,
+        "eval/success_at_end": 0.0,
+        "iteration": 1
+      },
+      "1024000": {
+        "eval/success_once": 0.0,
+        "eval/return": 7.387605667114258,
+        "eval/success_at_end": 0.0,
+        "iteration": 26
+      },
+      "2048000": {
+        "eval/success_once": 0.0,
+        "eval/return": 15.210369110107422,
+        "eval/success_at_end": 0.0,
+        "iteration": 51
+      },
+      "3072000": {
+        "eval/success_once": 0.0,
+        "eval/return": 18.892837524414062,
+        "eval/success_at_end": 0.0,
+        "iteration": 76
+      },
+      "4096000": {
+        "eval/success_once": 0.0,
+        "eval/return": 24.987167358398438,
+        "eval/success_at_end": 0.0,
+        "iteration": 101
+      },
+      "5120000": {
+        "eval/success_once": 0.0,
+        "eval/return": 22.96576690673828,
+        "eval/success_at_end": 0.0,
+        "iteration": 126
+      },
+      "6144000": {
+        "eval/success_once": 0.0,
+        "eval/return": 25.262920379638672,
+        "eval/success_at_end": 0.0,
+        "iteration": 151
+      },
+      "7168000": {
+        "eval/success_once": 0.0,
+        "eval/return": 25.20315170288086,
+        "eval/success_at_end": 0.0,
+        "iteration": 176
+      },
+      "8192000": {
+        "eval/success_once": 0.0,
+        "eval/return": 25.14370346069336,
+        "eval/success_at_end": 0.0,
+        "iteration": 201
+      },
+      "9216000": {
+        "eval/success_once": 0.0,
+        "eval/return": 28.206966400146484,
+        "eval/success_at_end": 0.0,
+        "iteration": 226
+      },
+      "10240000": {
+        "eval/success_once": 0.0,
+        "eval/return": 27.47980499267578,
+        "eval/success_at_end": 0.0,
+        "iteration": 251
+      },
+      "11264000": {
+        "eval/success_once": 0.0,
+        "eval/return": 31.441883087158203,
+        "eval/success_at_end": 0.0,
+        "iteration": 276
+      },
+      "12288000": {
+        "eval/success_once": 0.09375,
+        "eval/return": 31.509593963623047,
+        "eval/success_at_end": 0.09375,
+        "iteration": 301
+      },
+      "13312000": {
+        "eval/success_once": 0.28125,
+        "eval/return": 38.51938247680664,
+        "eval/success_at_end": 0.28125,
+        "iteration": 326
+      },
+      "14336000": {
+        "eval/success_once": 0.4375,
+        "eval/return": 48.12867736816406,
+        "eval/success_at_end": 0.4375,
+        "iteration": 351
+      },
+      "15360000": {
+        "eval/success_once": 0.28125,
+        "eval/return": 41.76636505126953,
+        "eval/success_at_end": 0.15625,
+        "iteration": 376
+      },
+      "16384000": {
+        "eval/success_once": 0.53125,
+        "eval/return": 51.491363525390625,
+        "eval/success_at_end": 0.5,
+        "iteration": 401
+      },
+      "17408000": {
+        "eval/success_once": 0.125,
+        "eval/return": 33.44252395629883,
+        "eval/success_at_end": 0.125,
+        "iteration": 426
+      },
+      "18432000": {
+        "eval/success_once": 0.4375,
+        "eval/return": 46.92424774169922,
+        "eval/success_at_end": 0.375,
+        "iteration": 451
+      },
+      "19456000": {
+        "eval/success_once": 0.125,
+        "eval/return": 36.2288932800293,
+        "eval/success_at_end": 0.125,
+        "iteration": 476
+      },
+      "20480000": {
+        "eval/success_once": 0.21875,
+        "eval/return": 43.72504425048828,
+        "eval/success_at_end": 0.15625,
+        "iteration": 501
+      },
+      "21504000": {
+        "eval/success_once": 0.3125,
+        "eval/return": 45.847312927246094,
+        "eval/success_at_end": 0.28125,
+        "iteration": 526
+      },
+      "22528000": {
+        "eval/success_once": 0.40625,
+        "eval/return": 42.94456100463867,
+        "eval/success_at_end": 0.40625,
+        "iteration": 551
+      },
+      "23552000": {
+        "eval/success_once": 0.5,
+        "eval/return": 54.30755615234375,
+        "eval/success_at_end": 0.40625,
+        "iteration": 576
+      },
+      "24576000": {
+        "eval/success_once": 0.5625,
+        "eval/return": 58.164947509765625,
+        "eval/success_at_end": 0.5625,
+        "iteration": 601
+      },
+      "25600000": {
+        "eval/success_once": 0.46875,
+        "eval/return": 54.29161071777344,
+        "eval/success_at_end": 0.375,
+        "iteration": 626
+      },
+      "26624000": {
+        "eval/success_once": 0.28125,
+        "eval/return": 41.78963851928711,
+        "eval/success_at_end": 0.21875,
+        "iteration": 651
+      },
+      "27648000": {
+        "eval/success_once": 0.09375,
+        "eval/return": 28.932418823242188,
+        "eval/success_at_end": 0.03125,
+        "iteration": 676
+      },
+      "28672000": {
+        "eval/success_once": 0.46875,
+        "eval/return": 49.363609313964844,
+        "eval/success_at_end": 0.34375,
+        "iteration": 701
+      },
+      "29696000": {
+        "eval/success_once": 0.53125,
+        "eval/return": 57.9092903137207,
+        "eval/success_at_end": 0.4375,
+        "iteration": 726
+      },
+      "30720000": {
+        "eval/success_once": 0.59375,
+        "eval/return": 60.94353103637695,
+        "eval/success_at_end": 0.5625,
+        "iteration": 751
+      },
+      "31744000": {
+        "eval/success_once": 0.0,
+        "eval/return": 13.191669464111328,
+        "eval/success_at_end": 0.0,
+        "iteration": 776
+      },
+      "32768000": {
+        "eval/success_once": 0.09375,
+        "eval/return": 32.99644470214844,
+        "eval/success_at_end": 0.09375,
+        "iteration": 801
+      },
+      "33792000": {
+        "eval/success_once": 0.03125,
+        "eval/return": 11.314029693603516,
+        "eval/success_at_end": 0.0,
+        "iteration": 826
+      },
+      "34816000": {
+        "eval/success_once": 0.28125,
+        "eval/return": 47.56778335571289,
+        "eval/success_at_end": 0.28125,
+        "iteration": 851
+      },
+      "35840000": {
+        "eval/success_once": 0.5,
+        "eval/return": 54.43330001831055,
+        "eval/success_at_end": 0.40625,
+        "iteration": 876
+      },
+      "36864000": {
+        "eval/success_once": 0.6875,
+        "eval/return": 67.05152893066406,
+        "eval/success_at_end": 0.625,
+        "iteration": 901
+      },
+      "37888000": {
+        "eval/success_once": 0.71875,
+        "eval/return": 63.058780670166016,
+        "eval/success_at_end": 0.59375,
+        "iteration": 926
+      },
+      "38912000": {
+        "eval/success_once": 0.625,
+        "eval/return": 61.63022994995117,
+        "eval/success_at_end": 0.5625,
+        "iteration": 951
+      },
+      "39936000": {
+        "eval/success_once": 0.5,
+        "eval/return": 65.2369613647461,
+        "eval/success_at_end": 0.46875,
+        "iteration": 976
+      }
+    },
+    "selected_step": 37888000,
+    "selected_iteration": 926,
+    "source": "/myhome/lpy/lerobot-sim2real/runs/OpenUpperDrawer_v3_yaw90_gpu0_run2_1/ckpt_926_success0.000_physical0.000.pt",
+    "sha256": "a63893c880ccc0c81e0e24b8f40e669a3c6a969d75ceac806472bc53ac2b9261",
+    "available": [
+      "ckpt_101_success0.000_physical0.000.pt",
+      "ckpt_126_success0.000_physical0.000.pt",
+      "ckpt_151_success0.000_physical0.000.pt",
+      "ckpt_176_success0.000_physical0.000.pt",
+      "ckpt_1_success0.000_physical0.000.pt",
+      "ckpt_201_success0.000_physical0.000.pt",
+      "ckpt_226_success0.000_physical0.000.pt",
+      "ckpt_251_success0.000_physical0.000.pt",
+      "ckpt_26_success0.000_physical0.000.pt",
+      "ckpt_276_success0.000_physical0.000.pt",
+      "ckpt_301_success0.000_physical0.000.pt",
+      "ckpt_326_success0.000_physical0.000.pt",
+      "ckpt_351_success0.000_physical0.000.pt",
+      "ckpt_376_success0.000_physical0.000.pt",
+      "ckpt_401_success0.000_physical0.000.pt",
+      "ckpt_426_success0.000_physical0.000.pt",
+      "ckpt_451_success0.000_physical0.000.pt",
+      "ckpt_476_success0.000_physical0.000.pt",
+      "ckpt_501_success0.000_physical0.000.pt",
+      "ckpt_51_success0.000_physical0.000.pt",
+      "ckpt_526_success0.000_physical0.000.pt",
+      "ckpt_551_success0.000_physical0.000.pt",
+      "ckpt_576_success0.000_physical0.000.pt",
+      "ckpt_601_success0.000_physical0.000.pt",
+      "ckpt_626_success0.000_physical0.000.pt",
+      "ckpt_651_success0.000_physical0.000.pt",
+      "ckpt_676_success0.000_physical0.000.pt",
+      "ckpt_701_success0.000_physical0.000.pt",
+      "ckpt_726_success0.000_physical0.000.pt",
+      "ckpt_751_success0.000_physical0.000.pt",
+      "ckpt_76_success0.000_physical0.000.pt",
+      "ckpt_776_success0.000_physical0.000.pt",
+      "ckpt_801_success0.000_physical0.000.pt",
+      "ckpt_826_success0.000_physical0.000.pt",
+      "ckpt_851_success0.000_physical0.000.pt",
+      "ckpt_876_success0.000_physical0.000.pt",
+      "ckpt_901_success0.000_physical0.000.pt",
+      "ckpt_926_success0.000_physical0.000.pt",
+      "ckpt_951_success0.000_physical0.000.pt",
+      "ckpt_976_success0.000_physical0.000.pt"
+    ]
+  },
+  "v33": {
+    "run": "OpenUpperDrawer_v33_compact_crossbar_scratch_gpu3_retry1_1",
+    "rows": {
+      "0": {
+        "eval/success_once": 0.0,
+        "eval/return": 1.8292789459228516,
+        "eval/success_at_end": 0.0,
+        "eval/handle_grasped_once": 0.0,
+        "iteration": 1
+      },
+      "1024000": {
+        "eval/success_once": 0.0,
+        "eval/return": 3.4084651470184326,
+        "eval/success_at_end": 0.0,
+        "eval/handle_grasped_once": 0.0,
+        "iteration": 26
+      },
+      "2048000": {
+        "eval/success_once": 0.0,
+        "eval/return": 6.411633491516113,
+        "eval/success_at_end": 0.0,
+        "eval/handle_grasped_once": 0.0,
+        "iteration": 51
+      },
+      "3072000": {
+        "eval/success_once": 0.0,
+        "eval/return": 8.036127090454102,
+        "eval/success_at_end": 0.0,
+        "eval/handle_grasped_once": 0.0,
+        "iteration": 76
+      },
+      "4096000": {
+        "eval/success_once": 0.0,
+        "eval/return": 7.951414108276367,
+        "eval/success_at_end": 0.0,
+        "eval/handle_grasped_once": 0.0,
+        "iteration": 101
+      }
+    },
+    "selected_step": 3072000,
+    "selected_iteration": 76,
+    "source": "/myhome/lpy/lerobot-sim2real/runs/OpenUpperDrawer_v33_compact_crossbar_scratch_gpu3_retry1_1/ckpt_76_success0.000.pt",
+    "sha256": "bdb1b58ac161e15a7b543d378148a3d40c466e545ccf0cf8498cee2cbc5dc842",
+    "available": [
+      "ckpt_101_success0.000.pt",
+      "ckpt_1_success0.000.pt",
+      "ckpt_26_success0.000.pt",
+      "ckpt_51_success0.000.pt",
+      "ckpt_76_success0.000.pt"
+    ]
+  }
+}

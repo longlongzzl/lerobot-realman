@@ -1,0 +1,35 @@
+{
+  "host": "22",
+  "started": "2026-11-30T15:57:03.937465+08:00",
+  "finished": "2026-11-30T15:57:04.630947+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "config": {
+      "host": "22"
+    },
+    "code": {
+      "admission": "def admission(j,g,u,total,free,others):\n if any(str(p) in j.get('avoid_shared_leases',[]) for p,d in others):return False,dict(reason='prior tier1 SPS regression; wait for another sharing slot')\n if not new_budget(j):return False,dict(reason='no measured/smoke peak evidence')\n apps=[]\n for row in command(['nvidia-smi','--query-compute-apps=gpu_uuid,pid,used_memory','--format=csv,noheader,nounits']).splitlines():\n  uu,pid,used=[x.strip() for x in row.split(',')]\n  if uu==u:apps.append((int(pid),int(used)))\n accounted=set();peaks=[]\n for p,d in others:\n  ids=set()\n  for key in ['worker_pid','supervisor_pid']:\n   if live(d.get(key)):ids.update(proc_tree(d[key]))\n  actual=sum(v for pid,v in apps if pid in ids and pid not in accounted);accounted.update(ids)\n  peak=measured(d)\n  # A starting worker has not allocated CUDA yet: reserve its NEW budget until observable.\n  if d.get('status')=='starting' or (d.get('owner')=='ops13' and time.time()-d.get('started',0)<120):peak=max(peak or 0,budget(d))\n  peaks.append(dict(lease=str(p),peak_mib=max(peak or actual,actual)))\n untracked=sum(v for pid,v in apps if pid not in accounted)\n peak_sum=sum(x['peak_mib'] for x in peaks)+untracked\n estimate=j['measured_peak_mib']; b=j['peak_mib']\n detail=dict(total=total,free=free,current_used=total-free,new_budget=b,peak_sum=peak_sum,existing=peaks,untracked=untracked)\n return free>=estimate+2048 and total-free+b+1536<=total and peak_sum+b+1536<=total,detail\n",
+      "active_leases": "def active_leases(gpu,uuid):\n result=[]\n for root in C['lease_roots']:\n  for p in pathlib.Path(root).rglob('*.json'):\n   if p.name!='owner.json' and p.parent!=pathlib.Path(root):continue\n   if any(x.startswith(('released_','idle_')) for x in p.parts):continue\n   try:d=json.loads(p.read_text())\n   except Exception:continue\n   if not isinstance(d,dict):continue\n   if str(d.get('status','')).lower().startswith(('idle','released','finished','complete','paused','failed','stopped')):continue\n   match=d.get('gpu_uuid')==uuid or str(d.get('gpu_index',d.get('gpu','')))==str(gpu) or bool(re.match(r'gpu'+str(gpu)+r'[_\\.]',p.parent.name if p.name=='owner.json' else p.name))\n   if not match:continue\n   # An active record without trustworthy PID evidence remains reserved.\n   pids=[v for k,v in d.items() if 'pid' in k and isinstance(v,int)]\n   if pids and not any(live(v) for v in pids):continue\n   result.append((p,d))\n return result\n"
+    },
+    "funcs": [
+      "active_leases",
+      "admission",
+      "job_order",
+      "save_queue"
+    ],
+    "jobs": [
+      {
+        "id": "ours_tower_six_stage_contact_s1_22_20261130_r1",
+        "status": "running",
+        "gpu": 0
+      },
+      {
+        "id": "ours_pick_episode_home_step_progress_22_20261130_r1",
+        "status": "running",
+        "gpu": 0
+      }
+    ],
+    "own": "/home/lpy/claude_exp_queue_20261027/claude_queue"
+  }
+}

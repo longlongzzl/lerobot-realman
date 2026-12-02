@@ -1,0 +1,14 @@
+{
+  "host": "7001",
+  "started": "2026-12-02T02:16:34.543223+08:00",
+  "finished": "2026-12-02T02:16:36.160473+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_red_center_distance_s1_7001_20261201_r2",
+    "status": "failed",
+    "gpu": 2,
+    "priority": 90,
+    "exit_code": -15
+  }
+}

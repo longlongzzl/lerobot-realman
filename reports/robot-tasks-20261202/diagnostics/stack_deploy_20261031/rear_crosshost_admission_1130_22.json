@@ -1,0 +1,12 @@
+{
+  "host": "22",
+  "started": "2026-11-30T15:45:05.450449+08:00",
+  "finished": "2026-11-30T15:45:06.258965+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "gpus": "0, GPU-31cfeec2-d467-3b7a-1ad4-f29cd58de446\n1, GPU-592c719b-f855-a49d-9a83-25d5d3e9163a",
+    "apps": "",
+    "vk": "                   = 32768\n\t\tmaxImageDimension3D                     = 16384\n\t\tmaxImageDimensionCube                   = 32768\n\t\tmaxImageArrayLayers                     = 2048\n\t\tmaxTexelBufferElements                  = 0x8000000\n\t\tmaxUniformBufferRange                   = 0x10000\n\t\tmaxStorageBufferRange                   = 0xffffffff\n\t\tmaxPushConstantsSize                    = 256\n\t\tmaxMemoryAllocationCount                = 4294967295\n\t\tmaxSamplerAllocationCount               = 4000\n\t\tbufferImageGranularity                  = 0x400\n\t\tsparseAddressSpaceSize                  = 0xffffffffff\n\t\tmaxBoundDescriptorSets                  = 32\n\t\tmaxPerStageDescriptorSamplers           = 1048576\n\t\tmaxPerStageDescriptorUniformBuffers     = 15\n\t\tmaxPerStageDescriptorStorageBuffers     = 1048576\n\t\tmaxPerStageDescriptorSampledImages      = 1048576\n\t\tmaxPerStageDescriptorStorageImages      = 1048576\n\t\tmaxPerStageDescriptorInputAttachments   = 1048576\n\t\tmaxPerStageResources                    = 4294967295\n\t\tmaxDescriptorSetSamplers                = 1048576\n\t\tmaxDescriptorSetUniformBuffers          = 180\n\t\tmaxDescriptorSetUniformBuffersDynamic   = 15\n\t\tmaxDescriptorSetStorageBuffers          = 1048576\n\t\tmaxDescriptorSetStorageBuffersDynamic   = 16\n\t\tmaxDescriptorSetSampledImages           = 1048576\n\t\tmaxDescriptorSetStorageImages           = 1048576\n\t\tmaxDescriptorSetInputAttachments        = 1048576\n\t\tmaxVertexInputAttributes                = 32\n\t\tmaxVertexInputBindings                  = 32\n\t\tmaxVertexInputAttributeOffset           = 0x7ff\n\t\tmaxVertexInputBindingStride             = 0x800"
+  }
+}

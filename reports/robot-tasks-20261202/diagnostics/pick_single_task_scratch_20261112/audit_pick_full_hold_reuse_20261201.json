@@ -1,0 +1,114 @@
+{
+  "ours_pick_reflong_full_hold_7009_20261125_r1": {
+    "status": "completed",
+    "grasp_reward_sha": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f",
+    "retry_tracker_sha": "fdae0a3e4345627a94d83c887f0cab8c8b2a02816e0477874ad6e28e5f83b52d",
+    "checkpoint_args": [],
+    "init": {
+      "checkpoint": null,
+      "fresh_adam": true,
+      "model_sha256": "49a3b7e0fd73dada9fcf5e7922749a4a161b299474696b6c1386716d75ec1092",
+      "planned_training_steps": 125829120,
+      "optimizer_groups": 1
+    },
+    "final_sha": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+    "final_home": {
+      "home_current": 0,
+      "current_lift_hold": 424,
+      "n": 512
+    },
+    "last_fixed": {
+      "step": 124928000,
+      "n": 32,
+      "grasp": 29,
+      "held_end": 24,
+      "home_end": null
+    }
+  },
+  "ours_pick_episode_home_step_progress_7009_20261130_r1": {
+    "status": "running",
+    "grasp_reward_sha": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f",
+    "retry_tracker_sha": "fdae0a3e4345627a94d83c887f0cab8c8b2a02816e0477874ad6e28e5f83b52d",
+    "checkpoint_args": [],
+    "init": {
+      "checkpoint": null,
+      "fresh_adam": true,
+      "model_sha256": "49a3b7e0fd73dada9fcf5e7922749a4a161b299474696b6c1386716d75ec1092",
+      "planned_training_steps": 125829120,
+      "optimizer_groups": 1
+    },
+    "last_fixed": {
+      "step": 83968000,
+      "n": 32,
+      "grasp": 31,
+      "held_end": 24,
+      "home_end": 0
+    }
+  },
+  "ours_pick_dense_home_finetune_7009_20261201_r1": {
+    "status": "completed",
+    "grasp_reward_sha": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f",
+    "retry_tracker_sha": "fdae0a3e4345627a94d83c887f0cab8c8b2a02816e0477874ad6e28e5f83b52d",
+    "checkpoint_args": [
+      "--ppo.checkpoint=/myhome/lpy/claude_exp_queue_20261027/pick_dense_home_finetune_7009_20261201_r1/parent_model.pt"
+    ],
+    "parent_sha": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+    "new_training_steps": 2048000,
+    "final_home": {
+      "home_current": 0,
+      "current_lift_hold": 59,
+      "n": 64
+    },
+    "last_fixed": {
+      "step": 2048000,
+      "n": 32,
+      "grasp": 30,
+      "held_end": 27,
+      "home_end": 0
+    }
+  },
+  "ours_pick_dense_home_decay1_finetune_7009_20261201_r1": {
+    "status": "completed",
+    "grasp_reward_sha": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f",
+    "retry_tracker_sha": "fdae0a3e4345627a94d83c887f0cab8c8b2a02816e0477874ad6e28e5f83b52d",
+    "checkpoint_args": [
+      "--ppo.checkpoint=/myhome/lpy/claude_exp_queue_20261027/pick_dense_home_decay1_finetune_7009_20261201_r1/parent_model.pt"
+    ],
+    "parent_sha": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+    "new_training_steps": 2048000,
+    "final_home": {
+      "home_current": 0,
+      "current_lift_hold": 51,
+      "n": 64
+    },
+    "last_fixed": {
+      "step": 2048000,
+      "n": 32,
+      "grasp": 30,
+      "held_end": 26,
+      "home_end": 0
+    }
+  },
+  "ours_pick_home_after_grasp_finetune_7009_20261201_r1": {
+    "status": "completed",
+    "grasp_reward_sha": "fa41531e02ab46cb519b9389acabfbbb416d1bbf23ed487098e99d01c5bb2329",
+    "retry_tracker_sha": "fdae0a3e4345627a94d83c887f0cab8c8b2a02816e0477874ad6e28e5f83b52d",
+    "checkpoint_args": [
+      "--ppo.checkpoint=/myhome/lpy/claude_exp_queue_20261027/pick_home_after_grasp_finetune_7009_20261201_r1/parent_model.pt"
+    ],
+    "parent_sha": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+    "new_training_steps": 2048000,
+    "final_home": {
+      "home_current": 0,
+      "current_lift_hold": 39,
+      "n": 64
+    },
+    "last_fixed": {
+      "step": 2048000,
+      "n": 32,
+      "grasp": 29,
+      "held_end": 24,
+      "home_end": 0
+    }
+  }
+}

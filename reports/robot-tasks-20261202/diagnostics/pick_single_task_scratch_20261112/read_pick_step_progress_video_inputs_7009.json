@@ -1,0 +1,76 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T14:23:41.764778+08:00",
+  "finished": "2026-12-01T14:23:42.540117+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "gpus": [
+      "0, 24576, 8726, 50",
+      "1, 24576, 24257, 0"
+    ],
+    "active": [
+      [
+        "ours_pick_episode_home_step_progress_7009_20261130_r1",
+        0
+      ]
+    ],
+    "chosen": {
+      "control": "absolute",
+      "reward": "reflong_full_hold",
+      "phase": "formal_scratch",
+      "evaluation": 31,
+      "n": 32,
+      "seed": 20261010,
+      "checkpoint_iteration": 1501,
+      "ever": {
+        "retry_failed_close": 10,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 28,
+        "lift_ever": 4,
+        "current_lift_hold": 4,
+        "verified_failed": 7,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0,
+        "home_success_ever": 0,
+        "home_current": 0
+      },
+      "at_end": {
+        "retry_failed_close": 10,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 28,
+        "lift_ever": 4,
+        "current_lift_hold": 1,
+        "verified_failed": 7,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0,
+        "home_success_ever": 0,
+        "home_current": 0
+      },
+      "mean": {
+        "action": 0.3810861110687256,
+        "close_saturated": 0.0,
+        "open_command": 0.0771484375,
+        "closed_fraction": 0.6345834732055664,
+        "pair": 0.6727539300918579,
+        "home_active": 0.65673828125,
+        "home_reward_raw": -0.0003163207438774407,
+        "home_toward_fraction": 0.3042968809604645,
+        "home_away_fraction": 0.33271485567092896,
+        "mean_abs_home_progress_rad": 0.0003244259860366583,
+        "touch_table": 0.0031250000465661287,
+        "tcp_distance": 0.04302435740828514
+      },
+      "reopen_given_failed": 0.0,
+      "regrasp_given_reopened": null,
+      "time_unix": 1796107642.3586962
+    },
+    "step": 61440000,
+    "existing_clips": [],
+    "best_lift": 1451
+  }
+}

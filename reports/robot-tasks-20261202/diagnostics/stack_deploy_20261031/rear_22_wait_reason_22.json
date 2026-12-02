@@ -1,0 +1,33 @@
+{
+  "host": "22",
+  "started": "2026-11-30T16:14:55.655737+08:00",
+  "finished": "2026-11-30T16:14:56.304361+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_tower_sixstage_home_2441_baseline_fixed_22_20261130",
+    "age": 618.8973515033722,
+    "limit": 3600,
+    "log": "75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\nSTACK_REWARD_INSTALLED version=v4c kappa=.5 B_scale=1 discounted_raw=16 ramp_cap=1 budget=1\n{}\n✓ 已加载 647 个桌面纹理文件\n正在加载 40670 张背景图片...\n  已加载 1000/40670 张图片...\n  已加载 2000/40670 张图片...\n  已加载 3000/40670 张图片...\n  已加载 4000/40670 张图片...\n  已加载 5000/40670 张图片...\n  已加载 6000/40670 张图片...\n  已加载 7000/40670 张图片...\n  已加载 8000/40670 张图片...\n  已加载 9000/40670 张图片...\n  已加载 10000/40670 张图片...\n  已加载 11000/40670 张图片...\n  已加载 12000/40670 张图片...\n  已加载 13000/40670 张图片...\n  已加载 14000/40670 张图片...\n  已加载 15000/40670 张图片...\n  已加载 16000/40670 张图片...\n  已加载 17000/40670 张图片...\n  已加载 18000/40670 张图片...\n  已加载 19000/40670 张图片...\n  已加载 20000/40670 张图片...\n  已加载 21000/40670 张图片...\n  已加载 22000/40670 张图片...\n  已加载 23000/40670 张图片...\n  已加载 24000/40670 张图片...\n  已加载 25000/40670 张图片...\n  已加载 26000/40670 张图片...\n  已加载 27000/40670 张图片...\n  已加载 28000/40670 张图片...\n  已加载 29000/40670 张图片...\n  已加载 30000/40670 张图片...\n  已加载 31000/40670 张图片...\n  已加载 32000/40670 张图片...\n  已加载 33000/40670 张图片...\n  已加载 34000/40670 张图片...\n  已加载 35000/40670 张图片...\n  已加载 36000/40670 张图片...\n  已加载 37000/40670 张图片...\n  已加载 38000/40670 张图片...\n  已加载 39000/40670 张图片...\n  已加载 40000/40670 张图片...\n✓ 背景图片加载完成\n✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）\n/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n",
+    "eval": null,
+    "budget": null,
+    "cmd": [
+      "/home/lpy/anaconda3/envs/maniskill3/bin/python",
+      "-B",
+      "-u",
+      "/home/lpy/claude_exp/eval_tower_sixstage_home_2441_baseline_fixed_22_20261130/entry.py"
+    ],
+    "recentfiles": [
+      "evaluation_receipt.json",
+      "artifacts",
+      "cache",
+      "row.json",
+      "CPU_READY.json",
+      "recipe.json",
+      "PROTOCOL.json",
+      "RUNTIME.json",
+      "short_eval_dispatch.py",
+      "RESOURCE.json"
+    ]
+  }
+}

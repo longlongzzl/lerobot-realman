@@ -1,0 +1,13 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T21:46:32.920375+08:00",
+  "finished": "2026-11-30T21:46:39.793861+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "ledger_passed": true,
+    "geometry_waypoints_passed": 64,
+    "too_close_rejected": 64,
+    "elevated_waypoints_rejected": 64
+  }
+}

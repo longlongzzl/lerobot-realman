@@ -1,0 +1,15 @@
+{
+  "verified": true,
+  "original_source_files": 101,
+  "source_changes": [
+    "env_kwargs.json: only three machine-local equivalent asset paths"
+  ],
+  "seed": 1,
+  "method": "Ours V114 narrow",
+  "fresh": true,
+  "checkpoint": null,
+  "training_cap": 30013440,
+  "heldout": "930001..930008 x 32 deterministic, H200 best and final",
+  "cpu_preflight": "passed",
+  "clone_has_no_weights": true
+}

@@ -1,0 +1,26 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T22:50:39.012569+08:00",
+  "finished": "2026-11-29T22:50:45.061479+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "traces": {
+      "direct": {
+        "reward_steps": 560,
+        "reward_before_4cm_steps": 471,
+        "reward_without_stable_steps": 0,
+        "first_contact_reward_steps": 0,
+        "stable_steps": 597
+      },
+      "direct_hold": {
+        "reward_steps": 8568,
+        "reward_before_4cm_steps": 634,
+        "reward_without_stable_steps": 0,
+        "first_contact_reward_steps": 0,
+        "stable_steps": 8605
+      }
+    },
+    "home_reference": "nominal posture from historical motion probe"
+  }
+}

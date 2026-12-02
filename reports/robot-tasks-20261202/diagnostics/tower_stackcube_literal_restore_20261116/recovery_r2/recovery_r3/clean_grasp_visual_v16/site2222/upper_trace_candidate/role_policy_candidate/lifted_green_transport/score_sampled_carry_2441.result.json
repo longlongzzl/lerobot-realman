@@ -1,0 +1,260 @@
+{
+  "id": "ebe14e24531647f19aab9f3ab3bad9c8",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "gpu": 3,
+    "rc": 0,
+    "scenes": 32,
+    "completed_seeds": 32,
+    "model": "2356666f7204a81d22040b463cad6e2867b02fcb08d0ca7c8f6a358200278afc",
+    "episodes": 1024,
+    "first_red_grip_red_lift_lower_green_grip_green_lift_full": [
+      964,
+      819,
+      413,
+      111,
+      40,
+      0
+    ],
+    "steps": {
+      "active": 307200,
+      "upper_latched": 99219,
+      "upper_latched_supported": 90066,
+      "any_held": 2753,
+      "ordered_held": 1010,
+      "at_or_above_goal_height": 14,
+      "xy20": 0,
+      "xy10": 0,
+      "xyz20": 0,
+      "target_pose": 0,
+      "placed": 0,
+      "success": 0,
+      "ordered_full": 0
+    },
+    "episode_counts": {
+      "active": 1024,
+      "upper_latched": 462,
+      "upper_latched_supported": 462,
+      "any_held": 147,
+      "ordered_held": 40,
+      "at_or_above_goal_height": 7,
+      "xy20": 0,
+      "xy10": 0,
+      "xyz20": 0,
+      "target_pose": 0,
+      "placed": 0,
+      "success": 0,
+      "ordered_full": 0
+    },
+    "closest_ordered_held_xy_mm": 41.93517193198204,
+    "measured_green_jaw_std": 0.4000000059604645,
+    "max_logprob_error": 0.0,
+    "decisions_from_target": 0,
+    "target_jaw_opening_half": 0,
+    "first_examples": [],
+    "by_seed": [
+      {
+        "seed": 411031,
+        "lift": 3,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411032,
+        "lift": 1,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411033,
+        "lift": 1,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411034,
+        "lift": 0,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411035,
+        "lift": 1,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411036,
+        "lift": 2,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411037,
+        "lift": 3,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411038,
+        "lift": 1,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411039,
+        "lift": 0,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411040,
+        "lift": 1,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411041,
+        "lift": 3,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411042,
+        "lift": 2,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411043,
+        "lift": 1,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411044,
+        "lift": 0,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411045,
+        "lift": 0,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411046,
+        "lift": 0,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411047,
+        "lift": 2,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411048,
+        "lift": 0,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411049,
+        "lift": 0,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411050,
+        "lift": 1,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411051,
+        "lift": 3,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411052,
+        "lift": 0,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411053,
+        "lift": 1,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411054,
+        "lift": 2,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411055,
+        "lift": 0,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411056,
+        "lift": 1,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411057,
+        "lift": 3,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411058,
+        "lift": 1,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411059,
+        "lift": 4,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411060,
+        "lift": 2,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411061,
+        "lift": 1,
+        "near20": 0,
+        "pose": 0
+      },
+      {
+        "seed": 411062,
+        "lift": 0,
+        "near20": 0,
+        "pose": 0
+      }
+    ],
+    "clips": []
+  },
+  "host": "2222",
+  "started": "2026-11-27T12:15:29.186169+08:00",
+  "finished": "2026-11-27T12:15:29.666072+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

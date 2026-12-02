@@ -1,0 +1,121 @@
+{
+  "job_status": "completed",
+  "exit_code": 0,
+  "checkpoint": "/data4/py/codex_tower_open_plateau_ppo_s1_2222_20261130_r2/artifacts/native/milestone_2441.pt",
+  "learner": {
+    "model": "48811d8c8ebf6c2e9c08246a5051ba97170248ed5b25607597ff6100918c21a1",
+    "sha256": "8a37f2b066199aa8ce3c2b63f587e850f6b573cb0766b4910279015a2a439f71",
+    "step": 29995008,
+    "adam": 521664,
+    "optimizer_states": 64,
+    "items": 66,
+    "optimizer_moments_finite": true,
+    "history": [
+      82,
+      164,
+      246,
+      328,
+      410,
+      492,
+      574,
+      656,
+      738,
+      820,
+      902,
+      984,
+      1066,
+      1148,
+      1230,
+      1312,
+      1394,
+      1476,
+      1558,
+      1640,
+      1722,
+      1804,
+      1886,
+      1968,
+      2050,
+      2132,
+      2214,
+      2296,
+      2378,
+      2441
+    ]
+  },
+  "formals": 30,
+  "total_formal_episodes": 7680,
+  "final": {
+    "success": 0,
+    "quality": {
+      "end_held4cm_counts": [
+        0,
+        0
+      ],
+      "grasp3_counts": [
+        0,
+        0
+      ],
+      "stable_lift4cm10_counts": [
+        0,
+        0
+      ]
+    },
+    "placement": {
+      "ab_pose_ready_ever": 0,
+      "ab_released_stable10": 0,
+      "ab_released_stable_end": 0,
+      "ab_support_force_seen": 0,
+      "both_released_good10": 0,
+      "both_released_good_end": 0,
+      "ca_pose_ready_ever": 0,
+      "ca_support_force_seen": 0,
+      "red_toppled_after_stable10": 0
+    }
+  },
+  "max_success": 0,
+  "gate": {
+    "gae_lambda": 0.95,
+    "gamma": 0.95,
+    "iteration": 2441,
+    "latched_and_still_supported": 0,
+    "latched_post_control_steps": 0,
+    "model_step": 29995008,
+    "observed_post_control_steps": 29995008
+  },
+  "upper_exposure": {
+    "controls": 29995008,
+    "counts": {
+      "arm_hit": 4986,
+      "full_ordered": 0,
+      "hit_stack_during_green_pickup": 0,
+      "near_goal": 0,
+      "red_toppled": 0,
+      "stage_1": 28594945,
+      "stage_2": 1398333,
+      "stage_3": 1730,
+      "stage_4": 0,
+      "stage_5": 0,
+      "stage_6": 0,
+      "valid_release": 0,
+      "wrong_block": 25870,
+      "wrong_gripper": 60080
+    },
+    "iteration": 2441
+  },
+  "actual_controls": {
+    "eval": {
+      "lane_controls": 2227200,
+      "reconfigurations": 234,
+      "reset_once": 234,
+      "scene_steps": 371400
+    },
+    "train": {
+      "lane_controls": 29995008,
+      "reconfigurations": 157,
+      "reset_once": 805,
+      "scene_steps": 1252224
+    }
+  },
+  "charged": 29995008
+}

@@ -1,0 +1,82 @@
+{
+  "hold_gap_m": 0.024414400570094585,
+  "early_close": -0.005391381680965424,
+  "open_approach": 0.04693008214235306,
+  "hold": 0.3700000047683716,
+  "clear": 0.7200000286102295,
+  "shortcut_cases_passed": 6,
+  "traces": [
+    {
+      "seed": 3,
+      "stable": true,
+      "opened": true,
+      "first_hold_pull_clear": [
+        144,
+        312,
+        378
+      ],
+      "withdrawn": true,
+      "median_reward_per_control": {
+        "approach": 0.0804,
+        "close": 0.3545,
+        "prepare": 0.0086,
+        "pull": 0.4387,
+        "release": 0.4686,
+        "withdraw": 0.7027
+      }
+    },
+    {
+      "seed": 2,
+      "stable": false,
+      "opened": false,
+      "first_hold_pull_clear": [
+        null,
+        null,
+        null
+      ],
+      "withdrawn": false,
+      "median_reward_per_control": {
+        "approach": 0.1009,
+        "prepare": 0.0346
+      }
+    },
+    {
+      "seed": 4,
+      "stable": true,
+      "opened": true,
+      "first_hold_pull_clear": [
+        145,
+        313,
+        379
+      ],
+      "withdrawn": true,
+      "median_reward_per_control": {
+        "approach": 0.0812,
+        "close": 0.3633,
+        "prepare": 0.0289,
+        "pull": 0.4472,
+        "release": 0.475,
+        "withdraw": 0.7145
+      }
+    },
+    {
+      "seed": 5,
+      "stable": true,
+      "opened": true,
+      "first_hold_pull_clear": [
+        143,
+        311,
+        381
+      ],
+      "withdrawn": true,
+      "median_reward_per_control": {
+        "approach": 0.079,
+        "close": 0.3599,
+        "prepare": 0.0443,
+        "pull": 0.4541,
+        "release": 0.4682,
+        "withdraw": 0.6663
+      }
+    }
+  ]
+}

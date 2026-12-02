@@ -1,0 +1,10 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T21:50:20.218961+08:00",
+  "finished": "2026-12-01T21:50:20.704304+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "source": "\"\"\"Physical grasp, lift and single-episode held HOME reward.\"\"\"\nimport torch\n\n\nclass CarryHomeTracker:\n    def __init__(self,n,device):\n        self.last=torch.full((n,),-1,device=device,dtype=torch.long)\n        self.count=torch.zeros_like(self.last)\n        self.ever=self.count.bool()\n        self.event=self.count.bool()\n\n    def reset(self,indices):\n        self.last[indices]=-1\n        self.count[indices]=0\n        self.ever[indices]=False\n        self.event[indices]=False\n\n    def update(self,tick,valid):\n        fresh=tick>self.last\n        previous=torch.where(tick==self.last+1,self.count,0)\n        count=torch.where(valid,previous+1,0)\n        self.count=torch.where(fresh,count,self.count)\n        first=(self.count>=10)&~self.ever\n        self.event=torch.where(fresh,first,self.event)\n        self.ever|=first\n        self.last=torch.where(fresh,tick,self.last)\n        return self.count>=10,self.ever.clone(),self.event.clone()\n\n\ndef home_bonus(pair_stable, height, arm_error_mean, first_home):\n    \"\"\"A small direction signal starts at stable grasp and grows with clearance.\"\"\"\n    height_fraction=(torch.nan_to_num(height,nan=0.)/.04).clamp(0,1)\n    quality=torch.exp(-2*torch.nan_to_num(arm_error_mean,nan=100.))\n    carrying=6*(.1+.9*height_fraction)*quality\n    return torch.where(pair_stable,carrying+8*first_home.float(),torch.zeros_like(carrying))\n"
+  }
+}

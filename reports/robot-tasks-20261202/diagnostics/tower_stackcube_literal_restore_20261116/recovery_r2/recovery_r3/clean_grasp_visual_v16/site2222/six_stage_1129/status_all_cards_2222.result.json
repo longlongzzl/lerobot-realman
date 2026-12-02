@@ -1,0 +1,94 @@
+{
+  "id": "9363c97d4acf420786d55dacf71740a8",
+  "rc": 0,
+  "stderr": "",
+  "data": [
+    [
+      0,
+      295,
+      0,
+      1,
+      true,
+      false,
+      true,
+      null
+    ],
+    [
+      1,
+      2,
+      0,
+      0,
+      false,
+      true,
+      false,
+      "GPU1 reserved for <=1h short jobs; ops14c entries are long training"
+    ],
+    [
+      2,
+      3,
+      0,
+      0,
+      false,
+      false,
+      true,
+      null
+    ],
+    [
+      3,
+      8455,
+      28,
+      1,
+      true,
+      true,
+      true,
+      null
+    ],
+    [
+      4,
+      9326,
+      0,
+      1,
+      true,
+      true,
+      true,
+      null
+    ],
+    [
+      5,
+      8307,
+      15,
+      1,
+      true,
+      true,
+      true,
+      null
+    ],
+    [
+      6,
+      8676,
+      32,
+      1,
+      true,
+      true,
+      true,
+      null
+    ],
+    [
+      7,
+      9191,
+      0,
+      1,
+      true,
+      true,
+      true,
+      null
+    ]
+  ],
+  "host": "2222",
+  "started": "2026-11-30T20:52:44.796579+08:00",
+  "finished": "2026-11-30T20:52:48.078056+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "11557c84915b4439a39058f5991c677e",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "verified",
+    "iteration": 2296,
+    "full": 0,
+    "upper10": 0,
+    "lower10": 156,
+    "lower_and_green_grip": 43,
+    "lower_and_green_lift": 33,
+    "checkpoint": "/data4/py/diag_tower_released_roles_ref095_checkpoints_2222_20261126/checkpoint_2296_88860af612d1a8.pt",
+    "model": "b6157dbad6638bd8c77ed0ed5f58daa87404a6d1a9d1f88dd4675dda047da1df",
+    "step": 28213248,
+    "sha": "88860af612d1a81c3c50dc7cc851f125edeaa08ed841cccb7e5a8fd5aef48fd7"
+  },
+  "host": "2222",
+  "started": "2026-11-26T20:37:40.319044+08:00",
+  "finished": "2026-11-26T20:37:42.457246+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

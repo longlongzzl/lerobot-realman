@@ -1,0 +1,122 @@
+{
+  "id": "2f3dfe5812e04185b97ba688482bcff0",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "queue": {
+      "status": "failed",
+      "exit_code": 0,
+      "reason": "short evaluation terminal evidence: actual numerator missing"
+    },
+    "result": {
+      "status": "failed",
+      "worker_pid": 4120125,
+      "exit_code": 0,
+      "reason": "short evaluation terminal evidence: actual numerator missing",
+      "observed_peak_mib": 4003,
+      "finished": 1795711793.549672,
+      "automatic_retry": false,
+      "evaluation_contract": "short-evaluation-v1",
+      "requires_owner_review": true
+    },
+    "receipt": {
+      "task": "Tower",
+      "task_version": "Tower-released-StackCube-roles-v1",
+      "method": "Matched frozen old and new 10M-step Tower policies after the same 20M-step learned HOME prefix and verified green lift",
+      "seed": 1,
+      "checkpoint_sha256": "0ca9bb2ff73e8a33040a6f927aa349a726afe1a03e12029e4ad98b2122b8ca46",
+      "evaluation_episodes": 512,
+      "max_episode_steps": 300,
+      "scene_seeds": [
+        30001,
+        30002,
+        30003,
+        30004,
+        30005,
+        30006,
+        30007,
+        30008
+      ],
+      "deterministic": true,
+      "success_metric": "ordered supported and released full tower held 20 controls under a matched learned prefix",
+      "training_steps": 0,
+      "optimizer_steps": 0,
+      "schema_version": "short-evaluation-v1",
+      "id": "eval_tower_paired_learned_carry_0820_2222_20261126",
+      "passed": true,
+      "started": 1795711027.844182,
+      "finished": 1795711790.6306186,
+      "executor_pids": [
+        4120125
+      ],
+      "episodes": 512,
+      "native_report": "/data4/py/eval_tower_paired_learned_carry_0820_2222_20261126/artifacts/NATIVE_REPORT.json",
+      "native_report_sha256": "0a48080fdde8bc608ceb6f4fdd8593300af7234c471f6b3e574f3f682893d810"
+    },
+    "native": {
+      "checkpoint_sha256": "0ca9bb2ff73e8a33040a6f927aa349a726afe1a03e12029e4ad98b2122b8ca46",
+      "deterministic": true,
+      "episodes_per_suffix": 256,
+      "evaluation_episodes": 512,
+      "max_episode_steps": 300,
+      "method": "Matched frozen old and new 10M-step Tower policies after the same 20M-step learned HOME prefix and verified green lift",
+      "models": {
+        "donor": {
+          "model": "415a2bc3a923e85b02e33c38b5ce2775dd3218cd00e0d481dbdf5ab5136a6bd9",
+          "path": "/data4/py/codex_tower_released_stack_roles_ref095_s1_2222_20261126_r1/artifacts/native/milestone_1640.pt",
+          "sha256": "0ca9bb2ff73e8a33040a6f927aa349a726afe1a03e12029e4ad98b2122b8ca46",
+          "step": 20152320
+        },
+        "new": {
+          "model": "4620b80cc939e324a2463d4e2e5cd504a1b902019a96e70242a3bbfedf840b4a",
+          "path": "/data4/py/codex_tower_green_postlift_stack_s1_2222_20261126_r1/artifacts/native/milestone_0820.pt",
+          "sha256": "9f06a0ce6eec627bfefe9753ac54e44cc49f2c2543f20411f649033ee3cfda7f",
+          "step": 10076160
+        },
+        "old": {
+          "model": "8095cce3d2caaee19db52dd29b7d69cbc1c9f658987f469218c1bec48713c3a1",
+          "path": "/data4/py/codex_tower_released_stack_roles_ref095_s1_2222_20261126_r1/artifacts/native/milestone_0820.pt",
+          "sha256": "4137c6cb3371118f419238b073e286f5ed2899eb0a6e0990b31edbf5d1842b52",
+          "step": 10076160
+        }
+      },
+      "optimizer_steps": 0,
+      "scene_seeds": [
+        30001,
+        30002,
+        30003,
+        30004,
+        30005,
+        30006,
+        30007,
+        30008
+      ],
+      "seed": 1,
+      "success_metric": "ordered supported and released full tower held 20 controls under a matched learned prefix",
+      "task": "Tower",
+      "task_version": "Tower-released-StackCube-roles-v1",
+      "training_steps": 0,
+      "passed": true,
+      "episodes": 512,
+      "env_closed": true,
+      "cuda_synchronized": true
+    },
+    "teardown": {
+      "done": true
+    },
+    "files": [
+      "CLAIM.json",
+      "EVALUATION_RECEIPT.json",
+      "NATIVE_REPORT.json",
+      "REPORT.json",
+      "TEARDOWN_READY.json"
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-27T00:51:57.386313+08:00",
+  "finished": "2026-11-27T00:51:57.584843+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

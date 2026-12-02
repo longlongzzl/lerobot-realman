@@ -1,0 +1,393 @@
+{
+  "conditions": {
+    "original_1kg": {
+      "v44": {
+        "n": 64,
+        "grasp": 37,
+        "opened": 37,
+        "opened_before_disturbance": 1,
+        "opened_without_disturbance": 0,
+        "moved": 61,
+        "home": 0,
+        "mean_discounted_return": -465.51654052734375,
+        "mean_discounted_cabinet_motion_cost": 350.2452392578125,
+        "rescored_without_cabinet_motion": -115.27130126953125,
+        "median_peak_displacement_mm": 61417.65625,
+        "return_minus_hold": -459.8045654296875,
+        "higher_return_than_hold": 0,
+        "rescored_advantage_over_hold": -115.7633056640625,
+        "rescored_higher_than_hold": 0
+      },
+      "physics": {
+        "mass_kg": 0.9999999874271452,
+        "shell_mass_kg": 0.8802042603492737,
+        "nonroot_mass_kg": 0.11979572707787156,
+        "collision_size_m": [
+          0.11900000274181366,
+          0.10850000381469727,
+          0.1120000034570694
+        ],
+        "local_center_of_mass": [
+          0.0,
+          0.06347374618053436,
+          0.0560000017285347
+        ],
+        "root_inertia": [
+          0.0024080947041511536,
+          0.002994936192408204,
+          0.002721016062423587
+        ],
+        "free_root": true
+      },
+      "hold": {
+        "n": 64,
+        "grasp": 0,
+        "opened": 0,
+        "opened_before_disturbance": 0,
+        "opened_without_disturbance": 0,
+        "moved": 0,
+        "home": 0,
+        "mean_discounted_return": -5.711956024169922,
+        "mean_discounted_cabinet_motion_cost": 6.203962326049805,
+        "rescored_without_cabinet_motion": 0.4920065104961395,
+        "median_peak_displacement_mm": 1.0001068115234375
+      },
+      "finetuned": {
+        "n": 64,
+        "grasp": 0,
+        "opened": 0,
+        "opened_before_disturbance": 0,
+        "opened_without_disturbance": 0,
+        "moved": 1,
+        "home": 0,
+        "mean_discounted_return": -6.182799339294434,
+        "mean_discounted_cabinet_motion_cost": 8.098855972290039,
+        "rescored_without_cabinet_motion": 1.916056513786316,
+        "median_peak_displacement_mm": 1.000106930732727,
+        "return_minus_hold": -0.4708435535430908,
+        "higher_return_than_hold": 63,
+        "rescored_advantage_over_hold": 1.4240500926971436,
+        "rescored_higher_than_hold": 64
+      },
+      "paired_with_baseline": {
+        "moved_only_in_baseline": 0,
+        "moved_only_in_variant": 0
+      }
+    },
+    "original_5kg": {
+      "v44": {
+        "n": 64,
+        "grasp": 51,
+        "opened": 51,
+        "opened_before_disturbance": 17,
+        "opened_without_disturbance": 0,
+        "moved": 61,
+        "home": 0,
+        "mean_discounted_return": -504.9140625,
+        "mean_discounted_cabinet_motion_cost": 331.5184326171875,
+        "rescored_without_cabinet_motion": -173.39564514160156,
+        "median_peak_displacement_mm": 68556.4375,
+        "return_minus_hold": -499.20086669921875,
+        "higher_return_than_hold": 0,
+        "rescored_advantage_over_hold": -173.88768005371094,
+        "rescored_higher_than_hold": 0
+      },
+      "physics": {
+        "mass_kg": 4.9999999278225005,
+        "shell_mass_kg": 4.880204200744629,
+        "nonroot_mass_kg": 0.11979572707787156,
+        "collision_size_m": [
+          0.11900000274181366,
+          0.10850000381469727,
+          0.1120000034570694
+        ],
+        "local_center_of_mass": [
+          0.0,
+          0.06347374618053436,
+          0.0560000017285347
+        ],
+        "root_inertia": [
+          0.013351439498364925,
+          0.01660512201488018,
+          0.015086401253938675
+        ],
+        "free_root": true
+      },
+      "hold": {
+        "n": 64,
+        "grasp": 0,
+        "opened": 0,
+        "opened_before_disturbance": 0,
+        "opened_without_disturbance": 0,
+        "moved": 0,
+        "home": 0,
+        "mean_discounted_return": -5.713234901428223,
+        "mean_discounted_cabinet_motion_cost": 6.205269813537598,
+        "rescored_without_cabinet_motion": 0.4920353591442108,
+        "median_peak_displacement_mm": 1.000093698501587
+      },
+      "finetuned": {
+        "n": 64,
+        "grasp": 0,
+        "opened": 0,
+        "opened_before_disturbance": 0,
+        "opened_without_disturbance": 0,
+        "moved": 1,
+        "home": 0,
+        "mean_discounted_return": -5.339673042297363,
+        "mean_discounted_cabinet_motion_cost": 7.256892681121826,
+        "rescored_without_cabinet_motion": 1.917219638824463,
+        "median_peak_displacement_mm": 1.0000944137573242,
+        "return_minus_hold": 0.3735615015029907,
+        "higher_return_than_hold": 63,
+        "rescored_advantage_over_hold": 1.4251842498779297,
+        "rescored_higher_than_hold": 64
+      },
+      "paired_with_baseline": {
+        "moved_only_in_baseline": 0,
+        "moved_only_in_variant": 0
+      }
+    },
+    "original_15kg": {
+      "v44": {
+        "n": 64,
+        "grasp": 55,
+        "opened": 55,
+        "opened_before_disturbance": 19,
+        "opened_without_disturbance": 0,
+        "moved": 61,
+        "home": 0,
+        "mean_discounted_return": -487.0675048828125,
+        "mean_discounted_cabinet_motion_cost": 313.2329406738281,
+        "rescored_without_cabinet_motion": -173.83456420898438,
+        "median_peak_displacement_mm": 34097.1640625,
+        "return_minus_hold": -481.35540771484375,
+        "higher_return_than_hold": 0,
+        "rescored_advantage_over_hold": -174.32659912109375,
+        "rescored_higher_than_hold": 0
+      },
+      "physics": {
+        "mass_kg": 14.9999999278225,
+        "shell_mass_kg": 14.880204200744629,
+        "nonroot_mass_kg": 0.11979572707787156,
+        "collision_size_m": [
+          0.11900000274181366,
+          0.10850000381469727,
+          0.1120000034570694
+        ],
+        "local_center_of_mass": [
+          0.0,
+          0.06347374618053436,
+          0.0560000017285347
+        ],
+        "root_inertia": [
+          0.04070980101823807,
+          0.050630588084459305,
+          0.045999862253665924
+        ],
+        "free_root": true
+      },
+      "hold": {
+        "n": 64,
+        "grasp": 0,
+        "opened": 0,
+        "opened_before_disturbance": 0,
+        "opened_without_disturbance": 0,
+        "moved": 0,
+        "home": 0,
+        "mean_discounted_return": -5.712123870849609,
+        "mean_discounted_cabinet_motion_cost": 6.204171180725098,
+        "rescored_without_cabinet_motion": 0.4920470714569092,
+        "median_peak_displacement_mm": 1.000093698501587
+      },
+      "finetuned": {
+        "n": 64,
+        "grasp": 0,
+        "opened": 0,
+        "opened_before_disturbance": 0,
+        "opened_without_disturbance": 0,
+        "moved": 1,
+        "home": 0,
+        "mean_discounted_return": -5.558562278747559,
+        "mean_discounted_cabinet_motion_cost": 7.472289562225342,
+        "rescored_without_cabinet_motion": 1.913727045059204,
+        "median_peak_displacement_mm": 1.000093936920166,
+        "return_minus_hold": 0.1535612940788269,
+        "higher_return_than_hold": 63,
+        "rescored_advantage_over_hold": 1.4216800928115845,
+        "rescored_higher_than_hold": 64
+      },
+      "paired_with_baseline": {
+        "moved_only_in_baseline": 0,
+        "moved_only_in_variant": 0
+      }
+    },
+    "large_5kg": {
+      "v44": {
+        "n": 64,
+        "grasp": 34,
+        "opened": 34,
+        "opened_before_disturbance": 6,
+        "opened_without_disturbance": 0,
+        "moved": 62,
+        "home": 0,
+        "mean_discounted_return": -503.8294982910156,
+        "mean_discounted_cabinet_motion_cost": 353.23565673828125,
+        "rescored_without_cabinet_motion": -150.59384155273438,
+        "median_peak_displacement_mm": 66087.90625,
+        "return_minus_hold": -498.107177734375,
+        "higher_return_than_hold": 0,
+        "rescored_advantage_over_hold": -151.08587646484375,
+        "rescored_higher_than_hold": 0
+      },
+      "physics": {
+        "mass_kg": 4.9999999278225005,
+        "shell_mass_kg": 4.880204200744629,
+        "nonroot_mass_kg": 0.11979572707787156,
+        "collision_size_m": [
+          0.1785000115633011,
+          0.1627500057220459,
+          0.1120000034570694
+        ],
+        "local_center_of_mass": [
+          1.1518079823247263e-09,
+          0.011565355584025383,
+          0.0560000017285347
+        ],
+        "root_inertia": [
+          0.016819722950458527,
+          0.023055335506796837,
+          0.029178474098443985
+        ],
+        "free_root": true
+      },
+      "hold": {
+        "n": 64,
+        "grasp": 0,
+        "opened": 0,
+        "opened_before_disturbance": 0,
+        "opened_without_disturbance": 0,
+        "moved": 0,
+        "home": 0,
+        "mean_discounted_return": -5.7223358154296875,
+        "mean_discounted_cabinet_motion_cost": 6.214386940002441,
+        "rescored_without_cabinet_motion": 0.49205100536346436,
+        "median_peak_displacement_mm": 1.000050663948059
+      },
+      "finetuned": {
+        "n": 64,
+        "grasp": 0,
+        "opened": 0,
+        "opened_before_disturbance": 0,
+        "opened_without_disturbance": 0,
+        "moved": 0,
+        "home": 0,
+        "mean_discounted_return": -4.104880332946777,
+        "mean_discounted_cabinet_motion_cost": 6.214386940002441,
+        "rescored_without_cabinet_motion": 2.109506368637085,
+        "median_peak_displacement_mm": 1.000050663948059,
+        "return_minus_hold": 1.6174553632736206,
+        "higher_return_than_hold": 64,
+        "rescored_advantage_over_hold": 1.6174553632736206,
+        "rescored_higher_than_hold": 64
+      },
+      "paired_with_baseline": {
+        "moved_only_in_baseline": 0,
+        "moved_only_in_variant": 1
+      }
+    },
+    "large_15kg": {
+      "v44": {
+        "n": 64,
+        "grasp": 45,
+        "opened": 45,
+        "opened_before_disturbance": 8,
+        "opened_without_disturbance": 0,
+        "moved": 62,
+        "home": 0,
+        "mean_discounted_return": -499.40301513671875,
+        "mean_discounted_cabinet_motion_cost": 334.9868469238281,
+        "rescored_without_cabinet_motion": -164.41622924804688,
+        "median_peak_displacement_mm": 61452.1484375,
+        "return_minus_hold": -493.680419921875,
+        "higher_return_than_hold": 0,
+        "rescored_advantage_over_hold": -164.90823364257812,
+        "rescored_higher_than_hold": 0
+      },
+      "physics": {
+        "mass_kg": 14.9999999278225,
+        "shell_mass_kg": 14.880204200744629,
+        "nonroot_mass_kg": 0.11979572707787156,
+        "collision_size_m": [
+          0.1785000115633011,
+          0.1627500057220459,
+          0.1120000034570694
+        ],
+        "local_center_of_mass": [
+          1.1518079823247263e-09,
+          0.011565355584025383,
+          0.0560000017285347
+        ],
+        "root_inertia": [
+          0.051284924149513245,
+          0.07029789686203003,
+          0.08896792680025101
+        ],
+        "free_root": true
+      },
+      "hold": {
+        "n": 64,
+        "grasp": 0,
+        "opened": 0,
+        "opened_before_disturbance": 0,
+        "opened_without_disturbance": 0,
+        "moved": 0,
+        "home": 0,
+        "mean_discounted_return": -5.722622871398926,
+        "mean_discounted_cabinet_motion_cost": 6.2146382331848145,
+        "rescored_without_cabinet_motion": 0.49201565980911255,
+        "median_peak_displacement_mm": 1.000046730041504
+      },
+      "finetuned": {
+        "n": 64,
+        "grasp": 0,
+        "opened": 0,
+        "opened_before_disturbance": 0,
+        "opened_without_disturbance": 0,
+        "moved": 0,
+        "home": 0,
+        "mean_discounted_return": -4.108041763305664,
+        "mean_discounted_cabinet_motion_cost": 6.214660167694092,
+        "rescored_without_cabinet_motion": 2.106618642807007,
+        "median_peak_displacement_mm": 1.000046730041504,
+        "return_minus_hold": 1.6145811080932617,
+        "higher_return_than_hold": 64,
+        "rescored_advantage_over_hold": 1.614603042602539,
+        "rescored_higher_than_hold": 64
+      },
+      "paired_with_baseline": {
+        "moved_only_in_baseline": 0,
+        "moved_only_in_variant": 1
+      }
+    }
+  },
+  "seed_list": [
+    761101,
+    761102
+  ],
+  "draws_per_seed": 32,
+  "physics_horizon": 240,
+  "reward_horizon": 192,
+  "control_hz": 20,
+  "gamma": 0.99,
+  "clip_selection": {
+    "seed": 761101,
+    "lane": 0
+  },
+  "original_sha256": "1e6c12cf96facc1a2ac3f5ae700a2dd9fa3cbf29c0052638133ef19c4f3f780c",
+  "native_pretrained_timing": {
+    "total_moved": 61,
+    "before_first_grasp": 33,
+    "before_first_78mm": 50
+  }
+}

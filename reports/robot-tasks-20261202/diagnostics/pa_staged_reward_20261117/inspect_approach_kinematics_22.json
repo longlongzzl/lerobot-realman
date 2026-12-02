@@ -1,0 +1,8 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:38:54.068917+08:00",
+  "finished": "2026-11-26T18:38:54.663131+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "            max=1.0,\n        )\n\n        finger1_pad_to_obj_dist = torch.linalg.norm(\n            object_grasp_point - self.agent.finger1_pad.pose.p,\n            axis=1,\n        )\n        finger2_pad_to_obj_dist = torch.linalg.norm(\n            object_grasp_point - self.agent.finger2_pad.pose.p,\n            axis=1,\n        )\n        finger_center = 0.5 * (\n            self.agent.finger1_pad.pose.p + self.agent.finger2_pad.pose.p\n        )\n        finger_center_to_obj_dist = torch.linalg.norm(\n            object_grasp_point - finger_center,\n            axis=1,\n        )\n        finger_contact_imbalance = torch.abs(\n            finger1_pad_to_obj_dist - finger2_pad_to_obj_dist\n        )\n        grasp_center_threshold = torch.clamp(\n            self.cube_grasp_radii + 0.012,\n"
+}

@@ -1,0 +1,255 @@
+{
+  "id": "bd2be0d6cae44bf5932b8e55e399265d",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "rc": 0,
+    "gpu": 5,
+    "finished": true,
+    "scenes": 8,
+    "model": "d288d2539a4397b026854114698dae9ed884f050a4bbea290beb507e4434b3b3",
+    "starts": {
+      "30003": {
+        "reference": 18,
+        "matched": 18
+      },
+      "47281": {
+        "reference": 19,
+        "matched": 19
+      }
+    },
+    "all": {
+      "attempts": 111,
+      "states": 37,
+      "full_horizon_pairs": 111,
+      "mean": {
+        "near25": 3,
+        "contact": 6,
+        "grip3": 0,
+        "lift10": 0,
+        "full20": 0,
+        "lost": 0,
+        "base_end": 111,
+        "official": 0,
+        "median_min_mm": 149.271728515625
+      },
+      "sample": {
+        "near25": 3,
+        "contact": 11,
+        "grip3": 0,
+        "lift10": 0,
+        "full20": 0,
+        "lost": 5,
+        "base_end": 106,
+        "official": 0,
+        "median_min_mm": 142.3856964111328
+      },
+      "native_prefers_sample": 37,
+      "episode_prefers_sample": 57,
+      "observed_prefers_sample": 31,
+      "median_delta": {
+        "native_adv": -0.6867298857028707,
+        "episode_adv": 0.05016243484050875,
+        "observed": -0.44635503247855013
+      }
+    },
+    "closer_20mm_with_intact_base": {
+      "attempts": 8,
+      "states": 7,
+      "full_horizon_pairs": 8,
+      "mean": {
+        "near25": 0,
+        "contact": 0,
+        "grip3": 0,
+        "lift10": 0,
+        "full20": 0,
+        "lost": 0,
+        "base_end": 8,
+        "official": 0,
+        "median_min_mm": 182.7990493774414
+      },
+      "sample": {
+        "near25": 0,
+        "contact": 0,
+        "grip3": 0,
+        "lift10": 0,
+        "full20": 0,
+        "lost": 0,
+        "base_end": 8,
+        "official": 0,
+        "median_min_mm": 158.5498809814453
+      },
+      "native_prefers_sample": 2,
+      "episode_prefers_sample": 3,
+      "observed_prefers_sample": 3,
+      "median_delta": {
+        "native_adv": -0.9910941205649,
+        "episode_adv": -0.1739970102171391,
+        "observed": -0.2240247165561584
+      },
+      "early8_reward_prefers_sample": 4,
+      "median_own_early_gain_mm": 4.11127507686615
+    },
+    "early8_2mm_progress": {
+      "attempts": 21,
+      "states": 16,
+      "full_horizon_pairs": 21,
+      "mean": {
+        "near25": 0,
+        "contact": 0,
+        "grip3": 0,
+        "lift10": 0,
+        "full20": 0,
+        "lost": 0,
+        "base_end": 21,
+        "official": 0,
+        "median_min_mm": 152.8826141357422
+      },
+      "sample": {
+        "near25": 0,
+        "contact": 2,
+        "grip3": 0,
+        "lift10": 0,
+        "full20": 0,
+        "lost": 2,
+        "base_end": 19,
+        "official": 0,
+        "median_min_mm": 137.1837615966797
+      },
+      "native_prefers_sample": 7,
+      "episode_prefers_sample": 12,
+      "observed_prefers_sample": 6,
+      "median_delta": {
+        "native_adv": -0.6867298857028707,
+        "episode_adv": 0.49825470678423045,
+        "observed": -0.3102924831263323
+      },
+      "early8_reward_prefers_sample": 18,
+      "median_own_early_gain_mm": 14.361158013343811
+    },
+    "near_cases": [
+      {
+        "seed": 47281,
+        "lane": 30,
+        "mode": "sample_0",
+        "start_mm": 66.04260206222534,
+        "mean_min": 19.157512664794922,
+        "sample_min": 12.863900184631348,
+        "mean_near_ticks": 45,
+        "sample_near_ticks": 11,
+        "mean_near_jaw": {
+          "n": 45,
+          "strong_close": 0,
+          "open": 45,
+          "median": -0.7841256856918335
+        },
+        "sample_near_jaw": {
+          "n": 11,
+          "strong_close": 0,
+          "open": 11,
+          "median": -0.9830248355865479
+        },
+        "mean_clip": "new_upper_47281_lane30.mp4",
+        "sample_clip": "sample_0_47281_lane30.mp4"
+      },
+      {
+        "seed": 47281,
+        "lane": 30,
+        "mode": "sample_1",
+        "start_mm": 66.04260206222534,
+        "mean_min": 19.157512664794922,
+        "sample_min": 5.910948276519775,
+        "mean_near_ticks": 45,
+        "sample_near_ticks": 44,
+        "mean_near_jaw": {
+          "n": 45,
+          "strong_close": 0,
+          "open": 45,
+          "median": -0.7841256856918335
+        },
+        "sample_near_jaw": {
+          "n": 44,
+          "strong_close": 0,
+          "open": 41,
+          "median": -0.9930787682533264
+        },
+        "mean_clip": "new_upper_47281_lane30.mp4",
+        "sample_clip": "sample_1_47281_lane30.mp4"
+      },
+      {
+        "seed": 47281,
+        "lane": 30,
+        "mode": "sample_2",
+        "start_mm": 66.04260206222534,
+        "mean_min": 19.157512664794922,
+        "sample_min": 13.024287223815918,
+        "mean_near_ticks": 45,
+        "sample_near_ticks": 15,
+        "mean_near_jaw": {
+          "n": 45,
+          "strong_close": 0,
+          "open": 45,
+          "median": -0.7841256856918335
+        },
+        "sample_near_jaw": {
+          "n": 15,
+          "strong_close": 0,
+          "open": 14,
+          "median": -0.869635283946991
+        },
+        "mean_clip": "new_upper_47281_lane30.mp4",
+        "sample_clip": "sample_2_47281_lane30.mp4"
+      }
+    ],
+    "lost_previously_intact_base": {
+      "attempts": 5,
+      "states": 5,
+      "full_horizon_pairs": 5,
+      "mean": {
+        "near25": 0,
+        "contact": 1,
+        "grip3": 0,
+        "lift10": 0,
+        "full20": 0,
+        "lost": 0,
+        "base_end": 5,
+        "official": 0,
+        "median_min_mm": 153.1168670654297
+      },
+      "sample": {
+        "near25": 0,
+        "contact": 0,
+        "grip3": 0,
+        "lift10": 0,
+        "full20": 0,
+        "lost": 5,
+        "base_end": 0,
+        "official": 0,
+        "median_min_mm": 147.91635131835938
+      },
+      "native_prefers_sample": 0,
+      "episode_prefers_sample": 0,
+      "observed_prefers_sample": 0,
+      "median_delta": {
+        "native_adv": -42.94717977066475,
+        "episode_adv": -50.57598396039242,
+        "observed": -31.020055065974077
+      },
+      "early8_reward_prefers_sample": 4,
+      "median_own_early_gain_mm": -1.5271976590156555
+    },
+    "green_grip": {
+      "attempts": 0,
+      "states": 0
+    },
+    "log": "片...\n  已加载 37000/40670 张图片...\n  已加载 38000/40670 张图片...\n  已加载 39000/40670 张图片...\n  已加载 40000/40670 张图片...\n✓ 背景图片加载完成\n✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）\n/data4/py/codex_paper_pick_s3_2222_sol2535/pick/experiments/pickcube_fleet8_20261010/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n"
+  },
+  "host": "2222",
+  "started": "2026-11-26T02:39:19.886258+08:00",
+  "finished": "2026-11-26T02:39:20.347200+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

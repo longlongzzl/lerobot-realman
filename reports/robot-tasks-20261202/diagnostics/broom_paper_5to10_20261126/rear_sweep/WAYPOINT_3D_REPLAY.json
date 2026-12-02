@@ -1,0 +1,331 @@
+{
+  "checkpoint": 1452,
+  "method": "Lower bristle-edge midpoint to the upright staging waypoint in 3D world coordinates. A paid step sets a new minimum while the brush moves closer. Amount uses the distance gained divided by its episode starting distance, times the 1.5 budget. Ready bonus is separate.",
+  "control_hz": 20,
+  "offline": true,
+  "ppo_updates": 0,
+  "source_hash": "cbf28caecbe0bcb28d7290c22ff43fd623c53e9b3c9379f9b636b4c329c5954e",
+  "episodes": [
+    {
+      "lane": 1,
+      "turn_s": 1.732,
+      "first_sample_after_turn": {
+        "t_s": 1.75,
+        "xy_cm": 8.3708639,
+        "z_abs_cm": 18.0009537,
+        "distance_cm": 19.8520947
+      },
+      "minimum_in_next_half_second": {
+        "t_s": 2.15,
+        "xy_cm": 11.1058912,
+        "z_abs_cm": 9.1788931,
+        "distance_cm": 14.4080839
+      },
+      "old_pay_in_post_turn_half": 0.0804531,
+      "new_pay_in_post_turn_half": 0.4028111,
+      "new_pay_on_distance_increase": 0.0,
+      "new_approach_total": 0.433922,
+      "new_push_total": 0.0,
+      "extra_samples": []
+    },
+    {
+      "lane": 2,
+      "turn_s": 1.66,
+      "first_sample_after_turn": {
+        "t_s": 1.7,
+        "xy_cm": 3.3950877,
+        "z_abs_cm": 15.2704163,
+        "distance_cm": 15.643281
+      },
+      "minimum_in_next_half_second": {
+        "t_s": 2.0,
+        "xy_cm": 7.0122004,
+        "z_abs_cm": 7.7890902,
+        "distance_cm": 10.4805002
+      },
+      "old_pay_in_post_turn_half": 0.1327024,
+      "new_pay_in_post_turn_half": 0.3827462,
+      "new_pay_on_distance_increase": 0.0,
+      "new_approach_total": 0.7230196,
+      "new_push_total": 0.0,
+      "extra_samples": []
+    },
+    {
+      "lane": 3,
+      "turn_s": 1.8,
+      "first_sample_after_turn": {
+        "t_s": 1.8,
+        "xy_cm": 5.6050258,
+        "z_abs_cm": 14.7506313,
+        "distance_cm": 15.7796526
+      },
+      "minimum_in_next_half_second": {
+        "t_s": 2.15,
+        "xy_cm": 7.8788204,
+        "z_abs_cm": 6.560029,
+        "distance_cm": 10.252306
+      },
+      "old_pay_in_post_turn_half": 0.206247,
+      "new_pay_in_post_turn_half": 0.3795519,
+      "new_pay_on_distance_increase": 0.0,
+      "new_approach_total": 0.7959926,
+      "new_push_total": 0.0,
+      "extra_samples": [
+        {
+          "t_s": 1.8,
+          "xy_cm": 5.6050258,
+          "z_abs_cm": 14.7506313,
+          "distance_cm": 15.7796526
+        },
+        {
+          "t_s": 2.1,
+          "xy_cm": 7.2916327,
+          "z_abs_cm": 7.4786038,
+          "distance_cm": 10.4449711
+        },
+        {
+          "t_s": 2.15,
+          "xy_cm": 7.8788204,
+          "z_abs_cm": 6.560029,
+          "distance_cm": 10.252306
+        },
+        {
+          "t_s": 2.3,
+          "xy_cm": 10.0626345,
+          "z_abs_cm": 4.9879684,
+          "distance_cm": 11.2310486
+        },
+        {
+          "t_s": 3.0,
+          "xy_cm": 19.1994228,
+          "z_abs_cm": 2.3676262,
+          "distance_cm": 19.3448582
+        }
+      ]
+    },
+    {
+      "lane": 4,
+      "turn_s": 1.7,
+      "first_sample_after_turn": {
+        "t_s": 1.7,
+        "xy_cm": 5.8016849,
+        "z_abs_cm": 17.6848907,
+        "distance_cm": 18.6122246
+      },
+      "minimum_in_next_half_second": {
+        "t_s": 2.0,
+        "xy_cm": 9.3317795,
+        "z_abs_cm": 9.6637678,
+        "distance_cm": 13.4339314
+      },
+      "old_pay_in_post_turn_half": 0.0807311,
+      "new_pay_in_post_turn_half": 0.3526335,
+      "new_pay_on_distance_increase": 0.0,
+      "new_approach_total": 0.5851703,
+      "new_push_total": 0.0,
+      "extra_samples": []
+    },
+    {
+      "lane": 5,
+      "turn_s": 1.732,
+      "first_sample_after_turn": {
+        "t_s": 1.75,
+        "xy_cm": 2.9449553,
+        "z_abs_cm": 17.7818737,
+        "distance_cm": 18.0240898
+      },
+      "minimum_in_next_half_second": {
+        "t_s": 2.15,
+        "xy_cm": 6.3154912,
+        "z_abs_cm": 8.84303,
+        "distance_cm": 10.8666744
+      },
+      "old_pay_in_post_turn_half": 0.1366629,
+      "new_pay_in_post_turn_half": 0.5873177,
+      "new_pay_on_distance_increase": 0.0,
+      "new_approach_total": 0.6083101,
+      "new_push_total": 0.0,
+      "extra_samples": []
+    },
+    {
+      "lane": 6,
+      "turn_s": 1.928,
+      "first_sample_after_turn": {
+        "t_s": 1.95,
+        "xy_cm": 6.7432904,
+        "z_abs_cm": 15.430769,
+        "distance_cm": 16.8398514
+      },
+      "minimum_in_next_half_second": {
+        "t_s": 2.25,
+        "xy_cm": 9.2616549,
+        "z_abs_cm": 8.7340918,
+        "distance_cm": 12.730381
+      },
+      "old_pay_in_post_turn_half": 0.1025679,
+      "new_pay_in_post_turn_half": 0.2765225,
+      "new_pay_on_distance_increase": 0.0,
+      "new_approach_total": 0.6428205,
+      "new_push_total": 0.0,
+      "extra_samples": []
+    },
+    {
+      "lane": 7,
+      "turn_s": 1.794,
+      "first_sample_after_turn": {
+        "t_s": 1.8,
+        "xy_cm": 5.199297,
+        "z_abs_cm": 16.0959778,
+        "distance_cm": 16.9148808
+      },
+      "minimum_in_next_half_second": {
+        "t_s": 2.1,
+        "xy_cm": 8.2975817,
+        "z_abs_cm": 8.3423777,
+        "distance_cm": 11.7662706
+      },
+      "old_pay_in_post_turn_half": 0.0750895,
+      "new_pay_in_post_turn_half": 0.3466067,
+      "new_pay_on_distance_increase": 0.0,
+      "new_approach_total": 0.7078836,
+      "new_push_total": 0.0,
+      "extra_samples": []
+    },
+    {
+      "lane": 8,
+      "turn_s": 1.824,
+      "first_sample_after_turn": {
+        "t_s": 1.85,
+        "xy_cm": 1.6186858,
+        "z_abs_cm": 16.8966503,
+        "distance_cm": 16.9740086
+      },
+      "minimum_in_next_half_second": {
+        "t_s": 2.3,
+        "xy_cm": 3.5400906,
+        "z_abs_cm": 7.3299246,
+        "distance_cm": 8.140027
+      },
+      "old_pay_in_post_turn_half": 0.2112761,
+      "new_pay_in_post_turn_half": 0.7788666,
+      "new_pay_on_distance_increase": 0.0,
+      "new_approach_total": 0.7788666,
+      "new_push_total": 0.0,
+      "extra_samples": []
+    }
+  ],
+  "scripted_physics_cases": [
+    {
+      "lane": 1,
+      "raised_on_sweep": false,
+      "staged": true,
+      "approach_including_ready": 1.6613561,
+      "push": 1.3695783
+    },
+    {
+      "lane": 1,
+      "raised_on_sweep": true,
+      "staged": true,
+      "approach_including_ready": 1.6613561,
+      "push": 0.0
+    },
+    {
+      "lane": 2,
+      "raised_on_sweep": false,
+      "staged": true,
+      "approach_including_ready": 1.6613563,
+      "push": 1.3104061
+    },
+    {
+      "lane": 2,
+      "raised_on_sweep": true,
+      "staged": true,
+      "approach_including_ready": 1.6613563,
+      "push": 0.0
+    },
+    {
+      "lane": 3,
+      "raised_on_sweep": false,
+      "staged": true,
+      "approach_including_ready": 1.6613564,
+      "push": 1.4543103
+    },
+    {
+      "lane": 3,
+      "raised_on_sweep": true,
+      "staged": true,
+      "approach_including_ready": 1.6613564,
+      "push": 0.0
+    },
+    {
+      "lane": 4,
+      "raised_on_sweep": false,
+      "staged": true,
+      "approach_including_ready": 1.6613565,
+      "push": 1.5836373
+    },
+    {
+      "lane": 4,
+      "raised_on_sweep": true,
+      "staged": true,
+      "approach_including_ready": 1.6613565,
+      "push": 0.0
+    },
+    {
+      "lane": 5,
+      "raised_on_sweep": false,
+      "staged": true,
+      "approach_including_ready": 1.6613563,
+      "push": 1.2385283
+    },
+    {
+      "lane": 5,
+      "raised_on_sweep": true,
+      "staged": true,
+      "approach_including_ready": 1.6613563,
+      "push": 0.0
+    },
+    {
+      "lane": 6,
+      "raised_on_sweep": false,
+      "staged": true,
+      "approach_including_ready": 1.6613563,
+      "push": 1.5116902
+    },
+    {
+      "lane": 6,
+      "raised_on_sweep": true,
+      "staged": true,
+      "approach_including_ready": 1.6613563,
+      "push": 0.0
+    },
+    {
+      "lane": 7,
+      "raised_on_sweep": false,
+      "staged": true,
+      "approach_including_ready": 1.6613332,
+      "push": 1.7316355
+    },
+    {
+      "lane": 7,
+      "raised_on_sweep": true,
+      "staged": true,
+      "approach_including_ready": 1.6613332,
+      "push": 0.0
+    },
+    {
+      "lane": 8,
+      "raised_on_sweep": false,
+      "staged": true,
+      "approach_including_ready": 1.6613562,
+      "push": 0.9371686
+    },
+    {
+      "lane": 8,
+      "raised_on_sweep": true,
+      "staged": true,
+      "approach_including_ready": 1.6613562,
+      "push": 0.0
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T18:22:24.130907+08:00",
+  "finished": "2026-12-01T18:22:25.212492+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "jobs": {
+      "eval_cup_nesting_final_2222_20261201_r2": {
+        "id": "eval_cup_nesting_final_2222_20261201_r2",
+        "status": "failed",
+        "gpu": 2,
+        "exit_code": -11,
+        "observed_peak_mib": 5391,
+        "start_time": 1796120088.954026,
+        "finished": 1796120473.0002282,
+        "reason": null,
+        "lease": {
+          "status": "idle",
+          "worker_pid": 1778027,
+          "peak_mib": 5391,
+          "gpu_index": 2
+        },
+        "logs": [
+          "{}",
+          "✓ 已加载 647 个桌面纹理文件",
+          "✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）",
+          "/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.",
+          "  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):",
+          "[ROI] discovered roi keys: ('gripper', 'small_cup', 'large_cup')",
+          "CUP_EVAL_SEED_COMPLETE 160401 16 300",
+          "CUP_EVAL_SEED_COMPLETE 160402 16 300",
+          "CUP_EVAL_SEED_COMPLETE 160403 16 300",
+          "CUP_EVAL_DONE {\"checkpoint\": \"/data4/py/cup_nesting_final_2222_20261201_r2/final_ckpt.pt\", \"checkpoint_sha256\": \"83849cbefb6db5f6101f79af1c42aafa4a6047fc1d3a982a769415f95356d3fb\", \"episodes\": 48, \"scene_seeds\": [160401, 160402, 160403], \"max_episode_steps\": 300, \"deterministic\": true, \"optimizer_steps\": 0, \"training_steps\": 0, \"passed\": true, \"task\": \"RM75CupNestingPaper-v1\", \"task_version\": \"RM75CupNestingPaper-v1\", \"method\": \"frozen paper PPO\", \"seed\": 160401, \"evaluation_episodes\": 48, \"success_metric\": \"success_at_end\", \"successes\": 0, \"counts\": {\"first_within_25mm\": 0, \"first_bilateral_contact\": 0, \"first_sustained_grasp\": 0, \"first_held_lift\": 0, \"first_insert_geometry\": 0, \"first_insert_after_lift\": 0, \"first_released_seat\": 0, \"first_stable_success\": 0, \"success_at_end\": 0}, \"invocation\": {\"schema\": \"short-eval-invocation-v1\", \"id\": \"eval_cup_nesting_final_2222_20261201_r2\", \"nonce\": \"9388ce93629af152e8287f546e157d7e85cfaf317168bf96b5596e6905ba8fe0\", \"executor_pid\": 1778027, \"launch_sha256\": \"9f25d868567a8f0d6496c1f236373d71cfe8eedf5f7f41b9787a97e9c0ba999d\", \"evaluation_protocol_sha256\": \"c408cfe00372f983b62a24cef6ddecaf1e1a8b47589cf84305fdf2738ea71372\"}}"
+        ],
+        "last_health": null,
+        "report": {
+          "checkpoint": "/data4/py/cup_nesting_final_2222_20261201_r2/final_ckpt.pt",
+          "checkpoint_sha256": "83849cbefb6db5f6101f79af1c42aafa4a6047fc1d3a982a769415f95356d3fb",
+          "episodes": 48,
+          "scene_seeds": [
+            160401,
+            160402,
+            160403
+          ],
+          "max_episode_steps": 300,
+          "deterministic": true,
+          "optimizer_steps": 0,
+          "training_steps": 0,
+          "passed": true,
+          "task": "RM75CupNestingPaper-v1",
+          "task_version": "RM75CupNestingPaper-v1",
+          "method": "frozen paper PPO",
+          "seed": 160401,
+          "evaluation_episodes": 48,
+          "success_metric": "success_at_end",
+          "successes": 0,
+          "counts": {
+            "first_within_25mm": 0,
+            "first_bilateral_contact": 0,
+            "first_sustained_grasp": 0,
+            "first_held_lift": 0,
+            "first_insert_geometry": 0,
+            "first_insert_after_lift": 0,
+            "first_released_seat": 0,
+            "first_stable_success": 0,
+            "success_at_end": 0
+          },
+          "trace_summary": {
+            "min_reach_m": {
+              "min": 0.034860312938690186,
+              "median": 0.04031291976571083,
+              "max": 0.04841361194849014
+            },
+            "max_height_m": {
+              "min": 1.0058283805847168e-07,
+              "median": 3.7122517824172974e-06,
+              "max": 2.3655593395233154e-05
+            },
+            "longest_hold": {
+              "min": 0,
+              "median": 0.0,
+              "max": 0
+            },
+            "min_gripper_command": {
+              "min": -0.07256505638360977,
+              "median": -0.06232629157602787,
+              "max": -0.05483708530664444
+            },
+            "max_gripper_command": {
+              "min": -0.018252884969115257,
+              "median": -0.00609427853487432,
+              "max": 0.01520199328660965
+            }
+          }
+        },
+        "revision": null,
+        "adapter_receipt": true
+      }
+    },
+    "markers": {
+      "last_gpu_start": 456.7
+    }
+  }
+}

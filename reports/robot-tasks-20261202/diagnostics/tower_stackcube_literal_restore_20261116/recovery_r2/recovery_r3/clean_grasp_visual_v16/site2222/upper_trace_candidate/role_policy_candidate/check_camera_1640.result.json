@@ -1,0 +1,32 @@
+{
+  "id": "c9c2a3de797843fe8422e2560412c08d",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "lanes": [
+      0,
+      1,
+      19,
+      3
+    ],
+    "same_initial_rgb": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "maximum_action_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T16:22:01.849383+08:00",
+  "finished": "2026-11-26T16:22:02.122088+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

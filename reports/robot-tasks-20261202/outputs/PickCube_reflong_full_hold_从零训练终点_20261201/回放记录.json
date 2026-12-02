@@ -1,0 +1,294 @@
+{
+  "source": {
+    "job": "ours_pick_reflong_full_hold_7009_20261125_r1",
+    "checkpoint": "/myhome/lpy/claude_exp_queue_20261027/pick_reflong_full_hold_20261125_r1/runs/ours_pick_reflong_full_hold_7009_20261125_r1_1/final_ckpt.pt",
+    "sha256": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+    "training_steps": 125829120,
+    "original_7009": {
+      "941203": {
+        "control": "absolute",
+        "reward": "reflong_full_hold",
+        "phase": "formal_scratch",
+        "evaluation": 65,
+        "n": 32,
+        "seed": 941203,
+        "checkpoint_iteration": null,
+        "ever": {
+          "retry_failed_close": 5,
+          "retry_opened": 1,
+          "retry_regrasped": 1,
+          "grasp_ever": 29,
+          "lift_ever": 25,
+          "current_lift_hold": 28,
+          "verified_failed": 7,
+          "verified_opened": 4,
+          "verified_regrasped": 4,
+          "verified_recovered": 4
+        },
+        "at_end": {
+          "retry_failed_close": 5,
+          "retry_opened": 1,
+          "retry_regrasped": 1,
+          "grasp_ever": 29,
+          "lift_ever": 25,
+          "current_lift_hold": 25,
+          "verified_failed": 7,
+          "verified_opened": 4,
+          "verified_regrasped": 4,
+          "verified_recovered": 4
+        },
+        "mean": {
+          "action": 1.505886435508728,
+          "close_saturated": 0.808789074420929,
+          "open_command": 0.06005859375,
+          "closed_fraction": 0.7889017462730408,
+          "pair": 0.6934570670127869,
+          "touch_table": 0.01132812537252903,
+          "tcp_distance": 0.059902042150497437
+        },
+        "reopen_given_failed": 0.2,
+        "regrasp_given_reopened": 1.0,
+        "time_unix": 1795732050.397213
+      },
+      "941214": {
+        "control": "absolute",
+        "reward": "reflong_full_hold",
+        "phase": "formal_scratch",
+        "evaluation": 76,
+        "n": 32,
+        "seed": 941214,
+        "checkpoint_iteration": null,
+        "ever": {
+          "retry_failed_close": 5,
+          "retry_opened": 4,
+          "retry_regrasped": 4,
+          "grasp_ever": 32,
+          "lift_ever": 30,
+          "current_lift_hold": 31,
+          "verified_failed": 5,
+          "verified_opened": 4,
+          "verified_regrasped": 4,
+          "verified_recovered": 4
+        },
+        "at_end": {
+          "retry_failed_close": 5,
+          "retry_opened": 4,
+          "retry_regrasped": 4,
+          "grasp_ever": 32,
+          "lift_ever": 30,
+          "current_lift_hold": 30,
+          "verified_failed": 5,
+          "verified_opened": 4,
+          "verified_regrasped": 4,
+          "verified_recovered": 4
+        },
+        "mean": {
+          "action": 1.6948508024215698,
+          "close_saturated": 0.90966796875,
+          "open_command": 0.05253906175494194,
+          "closed_fraction": 0.8017231822013855,
+          "pair": 0.8458008170127869,
+          "touch_table": 0.011523437686264515,
+          "tcp_distance": 0.03673605993390083
+        },
+        "reopen_given_failed": 0.8,
+        "regrasp_given_reopened": 1.0,
+        "time_unix": 1795732338.179157
+      }
+    },
+    "replay_host": "22",
+    "reward_sha256": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f",
+    "task_sha256": "b7478e10efb11b04dfa4f40da4eaf658988ee82c233e2c914c3fe1c9887a9f44",
+    "original_config": {
+      "base_camera_settings": {
+        "pos": [
+          0.7035496563941342,
+          -0.3293347125034253,
+          0.483487136398154
+        ],
+        "target": [
+          -0.62,
+          0.415,
+          -0.205
+        ],
+        "fov": 0.7557
+      },
+      "background_images_dir": "/myhome/lpy/claude_exp_queue_20261027/pick_repair_v3_20261113_s1/compat/assets/reference7009/lerobot-sim2real/wood_texture_650",
+      "greenscreen_overlay_path": "/myhome/lpy/claude_exp_queue_20261027/pick_repair_v3_20261113_s1/compat/assets/greenscreen.png",
+      "table_texture_dir": "",
+      "spawn_box_pos": [
+        0.25,
+        0.05
+      ],
+      "spawn_box_half_size": 0.1,
+      "domain_randomization_config": {
+        "robot_color": null,
+        "use_background_randomlization": true,
+        "cube_a_friction_range": [
+          0.3,
+          0.9
+        ],
+        "joint_observation_noise": false
+      },
+      "max_episode_steps": 320,
+      "arm_action_scale": 1,
+      "gripper_action_delay_max_steps": 0
+    },
+    "replay_config": {
+      "base_camera_settings": {
+        "pos": [
+          0.7035496563941342,
+          -0.3293347125034253,
+          0.483487136398154
+        ],
+        "target": [
+          -0.62,
+          0.415,
+          -0.205
+        ],
+        "fov": 0.7557
+      },
+      "background_images_dir": "/home/lpy/lerobot-sim2real/wood_texture_650",
+      "greenscreen_overlay_path": "/home/lpy/lerobot-sim2real/greenscreen.png",
+      "table_texture_dir": "",
+      "spawn_box_pos": [
+        0.25,
+        0.05
+      ],
+      "spawn_box_half_size": 0.1,
+      "domain_randomization_config": {
+        "robot_color": null,
+        "use_background_randomlization": true,
+        "cube_a_friction_range": [
+          0.3,
+          0.9
+        ],
+        "joint_observation_noise": false
+      },
+      "max_episode_steps": 320,
+      "arm_action_scale": 1,
+      "gripper_action_delay_max_steps": 0
+    },
+    "seeds": [
+      941214,
+      941203
+    ]
+  },
+  "cases": [
+    {
+      "metrics": {
+        "control": "absolute",
+        "reward": "reflong_full_hold",
+        "phase": "heldout",
+        "evaluation": 1,
+        "n": 32,
+        "seed": 941214,
+        "checkpoint_iteration": null,
+        "ever": {
+          "retry_failed_close": 8,
+          "retry_opened": 3,
+          "retry_regrasped": 2,
+          "grasp_ever": 31,
+          "lift_ever": 28,
+          "current_lift_hold": 30,
+          "verified_failed": 8,
+          "verified_opened": 6,
+          "verified_regrasped": 5,
+          "verified_recovered": 5
+        },
+        "at_end": {
+          "retry_failed_close": 8,
+          "retry_opened": 3,
+          "retry_regrasped": 2,
+          "grasp_ever": 31,
+          "lift_ever": 28,
+          "current_lift_hold": 28,
+          "verified_failed": 8,
+          "verified_opened": 6,
+          "verified_regrasped": 5,
+          "verified_recovered": 5
+        },
+        "mean": {
+          "action": 1.6060879230499268,
+          "close_saturated": 0.858105480670929,
+          "open_command": 0.06093750149011612,
+          "closed_fraction": 0.7885980010032654,
+          "pair": 0.767285168170929,
+          "touch_table": 0.01171875,
+          "tcp_distance": 0.03944095969200134
+        },
+        "reopen_given_failed": 0.375,
+        "regrasp_given_reopened": 0.6666666666666666,
+        "time_unix": 1796130684.4988334
+      },
+      "panels": [
+        {
+          "lane": 2,
+          "label": "Recovered and held at end",
+          "events": {
+            "grasp_ever": 27,
+            "lift_ever": 137,
+            "current_lift_hold": 128,
+            "verified_failed": 59,
+            "verified_opened": 111,
+            "verified_regrasped": 122,
+            "verified_recovered": 137
+          },
+          "held_at_end": true,
+          "max_height_mm": 486.7483825683594
+        },
+        {
+          "lane": 17,
+          "label": "Recovered after missed grasp",
+          "events": {
+            "grasp_ever": 91,
+            "lift_ever": 106,
+            "current_lift_hold": 97,
+            "verified_failed": 28,
+            "verified_opened": 73,
+            "verified_regrasped": 91,
+            "verified_recovered": 106
+          },
+          "held_at_end": true,
+          "max_height_mm": 492.0152587890625
+        },
+        {
+          "lane": 1,
+          "label": "Held without recorded retry",
+          "events": {
+            "grasp_ever": 29,
+            "lift_ever": 39,
+            "current_lift_hold": 30,
+            "verified_failed": null,
+            "verified_opened": null,
+            "verified_regrasped": null,
+            "verified_recovered": null
+          },
+          "held_at_end": true,
+          "max_height_mm": 515.6714477539062
+        },
+        {
+          "lane": 0,
+          "label": "Missed grasp, no verified recovery",
+          "events": {
+            "grasp_ever": 22,
+            "lift_ever": null,
+            "current_lift_hold": null,
+            "verified_failed": 59,
+            "verified_opened": null,
+            "verified_regrasped": null,
+            "verified_recovered": null
+          },
+          "held_at_end": false,
+          "max_height_mm": 25.20699691772461
+        }
+      ],
+      "frames": 321,
+      "fps": 20,
+      "video_sha256": "2dc4e5acf7cd86fe1d4d09cbdc19ab51de50e0fc7c26c4bac3a58edbec965abf"
+    }
+  ],
+  "chosen_seed": 941214,
+  "optimizer_updates": 0,
+  "annotated_video_sha256": "4614eef287ef4d1a679d6f12e19e4293879b18adfd629b89ef92e4c63d108092"
+}

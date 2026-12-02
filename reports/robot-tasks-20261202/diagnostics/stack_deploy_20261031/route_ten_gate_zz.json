@@ -1,0 +1,16 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T23:22:14.531906+08:00",
+  "finished": "2026-12-01T23:22:15.140081+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "ready": false,
+    "marker": "drawer_h3c_rounded_train_20261201_r2",
+    "age_s": 155,
+    "status": "running",
+    "exit": null,
+    "tail": false,
+    "gate": true
+  }
+}

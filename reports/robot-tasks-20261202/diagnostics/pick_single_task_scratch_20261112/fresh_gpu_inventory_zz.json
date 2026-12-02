@@ -1,0 +1,25 @@
+{
+  "host": "zz",
+  "started": "2026-11-26T22:34:29.928973+08:00",
+  "finished": "2026-11-26T22:34:30.634428+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1795703670.4141037,
+    "memory_available_fraction": 0.8129080500257635,
+    "memory_available_bytes": 879527272448,
+    "swap_free": 0,
+    "gpu_rc": 0,
+    "gpus": [
+      "0, GPU-7b4aa17b-1dd7-9b93-2f14-79f02ac00ff5, NVIDIA A800-SXM4-80GB, 81920, 19055, 0",
+      "1, GPU-34981d15-d4cf-c01a-6806-cf9ec6fad89d, NVIDIA A800-SXM4-80GB, 81920, 72752, 70",
+      "2, GPU-6ebf0dad-3ec7-7770-e361-bc0cd524011d, NVIDIA A800-SXM4-80GB, 81920, 56135, 100",
+      "3, GPU-635e5f6a-94d3-1343-2305-4855401e619e, NVIDIA A800-SXM4-80GB, 81920, 55035, 97",
+      "4, GPU-df044d70-bfa8-5b77-067e-16e8451fe9e8, NVIDIA A800-SXM4-80GB, 81920, 60119, 100",
+      "5, GPU-05b072a6-c7df-b5ff-fd5e-430955c01aaa, NVIDIA A800-SXM4-80GB, 81920, 15380, 0",
+      "6, GPU-878d9d22-834d-c791-2957-c67c72479ed5, NVIDIA A800-SXM4-80GB, 81920, 47546, 30",
+      "7, GPU-b8329079-b7eb-db97-10f9-10579c408705, NVIDIA A800-SXM4-80GB, 81920, 44877, 46"
+    ],
+    "stderr": ""
+  }
+}

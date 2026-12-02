@@ -1,0 +1,145 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T15:44:20.708662+08:00",
+  "finished": "2026-12-01T15:44:21.222408+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "runtime/mani_skill/envs/sapien_env.py": [
+      [
+        124,
+        "SUPPORTED_REWARD_MODES = (\"normalized_dense\", \"dense\", \"sparse\", \"none\")"
+      ],
+      [
+        287,
+        "if reward_mode is None:"
+      ],
+      [
+        288,
+        "reward_mode = self.SUPPORTED_REWARD_MODES[0]"
+      ],
+      [
+        289,
+        "if reward_mode not in self.SUPPORTED_REWARD_MODES:"
+      ],
+      [
+        291,
+        "self._reward_mode = reward_mode"
+      ],
+      [
+        643,
+        "if self._reward_mode == \"sparse\":"
+      ],
+      [
+        645,
+        "elif self._reward_mode == \"dense\":"
+      ],
+      [
+        647,
+        "elif self._reward_mode == \"normalized_dense\":"
+      ],
+      [
+        651,
+        "elif self._reward_mode == \"none\":"
+      ],
+      [
+        1015,
+        "reward = self.get_reward(obs=obs, action=action, info=info)"
+      ]
+    ],
+    "parent_v35.py": [],
+    "grasp_only.py": [],
+    "task.py": [],
+    "runtime/mani_skill/vector/wrappers/gymnasium.py": [
+      [
+        237,
+        "return obs, rew, terminations, truncations, infos"
+      ]
+    ],
+    "runtime/lerobot_sim2real/rl/ppo_rgb.py": [
+      [
+        265,
+        "norm_adv: bool = True"
+      ],
+      [
+        279,
+        "reward_scale: float = 1.0"
+      ],
+      [
+        290,
+        "finite_horizon_gae: bool = False"
+      ],
+      [
+        2093,
+        "env_kwargs = dict("
+      ],
+      [
+        2112,
+        "eval_envs = gym.make(args.env_id, num_envs=args.num_eval_envs, reconfiguration_freq=args.eval_reconfiguration_freq, **env_kwargs)"
+      ],
+      [
+        2113,
+        "envs = gym.make(args.env_id, num_envs=args.num_envs if not args.evaluate else 1, reconfiguration_freq=args.reconfiguration_freq, **env_kwargs)"
+      ],
+      [
+        2691,
+        "rewards[step] = reward.view(-1) * args.reward_scale"
+      ],
+      [
+        2700,
+        "logger.add_scalar(f\"train/{k}\", v[done_mask].float().mean(), global_step)"
+      ],
+      [
+        2738,
+        "if args.finite_horizon_gae:"
+      ],
+      [
+        2803,
+        "if args.norm_adv:"
+      ],
+      [
+        2804,
+        "mb_advantages = (mb_advantages - mb_advantages.mean()) / (mb_advantages.std() + 1e-8)"
+      ],
+      [
+        2907,
+        "pg_loss1 = -mb_advantages * ratio"
+      ],
+      [
+        2908,
+        "pg_loss2 = -mb_advantages * torch.clamp(ratio, 1 - args.clip_coef, 1 + args.clip_coef)"
+      ],
+      [
+        2909,
+        "pg_loss = torch.max(pg_loss1, pg_loss2).mean()"
+      ]
+    ],
+    "pick_carry_home_reward.py": [
+      [
+        10,
+        "self.event=self.count.bool()"
+      ],
+      [
+        16,
+        "self.event[indices]=False"
+      ],
+      [
+        19,
+        "fresh=tick>self.last"
+      ],
+      [
+        23,
+        "first=(self.count>=10)&~self.ever"
+      ],
+      [
+        24,
+        "self.event=torch.where(fresh,first,self.event)"
+      ],
+      [
+        27,
+        "return self.count>=10,self.ever.clone(),self.event.clone()"
+      ]
+    ],
+    "actual_reward_mode_from_logs": []
+  }
+}

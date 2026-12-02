@@ -1,0 +1,65 @@
+{
+  "host": "22",
+  "started": "2026-12-01T21:55:24.345631+08:00",
+  "finished": "2026-12-01T21:55:25.236412+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "sample": "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/runtime/mani_skill/envs/tasks/digital_twins/digital_twins/urdf/w8jm91ti/collision_model_vhacd.obj",
+    "root": [
+      [
+        "periodic_eval16_recovery",
+        "/home/lpy/claude_exp/pa_home_splitclip_20261101/periodic_eval16_recovery"
+      ],
+      [
+        "train.log",
+        "/home/lpy/claude_exp/pa_home_splitclip_20261101/train.log"
+      ],
+      [
+        "supervisor_resume_r16.log",
+        "/home/lpy/claude_exp/pa_home_splitclip_20261101/supervisor_resume_r16.log"
+      ],
+      [
+        "supervisor.log",
+        "/home/lpy/claude_exp/pa_home_splitclip_20261101/supervisor.log"
+      ],
+      [
+        "train_resume_r3.log",
+        "/home/lpy/claude_exp/pa_home_splitclip_20261101/train_resume_r3.log"
+      ],
+      [
+        "mpl",
+        "/home/lpy/claude_exp/pa_home_splitclip_20261101/mpl"
+      ],
+      [
+        "tmp",
+        "/home/lpy/claude_exp/pa_home_splitclip_20261101/tmp"
+      ],
+      [
+        "telemetry_probe_2051",
+        "/home/lpy/claude_exp/pa_home_splitclip_20261101/telemetry_probe_2051"
+      ],
+      [
+        "executor.lock",
+        "/home/lpy/claude_exp/pa_home_splitclip_20261101/executor.lock"
+      ],
+      [
+        "parent_resume.pt",
+        "/home/lpy/claude_exp/pa_home_splitclip_20261101/parent_resume.pt"
+      ],
+      [
+        "home_hooks.py.before_rng_device_fix",
+        "/home/lpy/claude_exp/pa_home_splitclip_20261101/home_hooks.py.before_rng_device_fix"
+      ],
+      [
+        "cpu_validate.log",
+        "/home/lpy/claude_exp/pa_home_splitclip_20261101/cpu_validate.log"
+      ]
+    ],
+    "env": 3,
+    "setup": [
+      " import asset_cache,std_patch,importlib.util,runtime_audit",
+      " # Construct random weights independently of how much RNG the asset loader used."
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T16:26:34.054724+08:00",
+  "finished": "2026-11-26T16:26:34.591662+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "meta": {
+      "tail_names": [
+        "tcp_xyz",
+        "cube_xyz",
+        "arm_target_q",
+        "q_actual",
+        "root_pose",
+        "arm_action"
+      ],
+      "tail_widths": [
+        3,
+        3,
+        7,
+        13,
+        7,
+        7
+      ],
+      "joints": [
+        "joint_1",
+        "joint_2",
+        "joint_3",
+        "joint_4",
+        "joint_5",
+        "joint_6",
+        "joint_7",
+        "gripper_Left_1_Joint",
+        "gripper_Left_2_Joint",
+        "gripper_Right_1_Joint",
+        "gripper_Right_2_Joint",
+        "gripper_Left_Support_Joint",
+        "gripper_Right_Support_Joint"
+      ],
+      "tcp_link": "gripper_tcp",
+      "root_link": "base_link",
+      "urdf_path": "/home/lpy/.maniskill/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.urdf"
+    },
+    "parent_v35.py": {
+      "def _get_arm_target_qpos": [
+        [
+          "",
+          "    def _get_arm_target_qpos(self):",
+          "        controller = getattr(self.agent, \"controller\", None)",
+          "        if controller is not None and hasattr(controller, \"qpos\"):",
+          "            qpos = controller.qpos.clone()",
+          "        else:",
+          "            qpos = self.agent.robot.get_qpos().clone()"
+        ]
+      ],
+      "arm_action_scale": [
+        [
+          "        reset_state_seed: int = 0,",
+          "        arm_action_scale: float = 1.0,",
+          "        # No artificial gripper latency in this sim-to-real ablation.",
+          "        gripper_action_delay_max_steps: int = 0,",
+          "        **kwargs,",
+          "    ):",
+          "        robot_init_qpos_noise = float(kwargs.pop(\"robot_init_qpos_noise\", 0.02))"
+        ],
+        [
+          "        self.reset_state_seed = int(reset_state_seed)",
+          "        self.arm_action_scale = float(arm_action_scale)",
+          "        if not 0.0 < self.arm_action_scale <= 1.0:",
+          "            raise ValueError(\"arm_action_scale must be in (0, 1]\")",
+          "        self.gripper_action_delay_max_steps = max(",
+          "            0, int(gripper_action_delay_max_steps)",
+          "        )"
+        ],
+        [
+          "        self.arm_action_scale = float(arm_action_scale)",
+          "        if not 0.0 < self.arm_action_scale <= 1.0:",
+          "            raise ValueError(\"arm_action_scale must be in (0, 1]\")",
+          "        self.gripper_action_delay_max_steps = max(",
+          "            0, int(gripper_action_delay_max_steps)",
+          "        )",
+          "        self._saved_state_pools: Dict[str, dict] = {}"
+        ],
+        [
+          "        if not 0.0 < self.arm_action_scale <= 1.0:",
+          "            raise ValueError(\"arm_action_scale must be in (0, 1]\")",
+          "        self.gripper_action_delay_max_steps = max(",
+          "            0, int(gripper_action_delay_max_steps)",
+          "        )",
+          "        self._saved_state_pools: Dict[str, dict] = {}",
+          "        self._saved_state_categories: List[str] = []"
+        ],
+        [
+          "        processed_action = action.clone() if torch.is_tensor(action) else np.array(action, copy=True)",
+          "        processed_action[..., :7] *= self.arm_action_scale",
+          "",
+          "        # Randomized command latency is simulation-only: vectorized train/eval",
+          "        # environments delay the gripper action by 0..N control steps.  A",
+          "        # single-environment real deployment gets zero artificial delay since",
+          "        # the physical hand already supplies its own latency."
+        ]
+      ]
+    },
+    "runtime/mani_skill/agents/robots/realman/realman_with_gripper.py": {
+      "arm_pd_joint_target_delta_pos": [
+        [
+          "",
+          "        arm_pd_joint_target_delta_pos = deepcopy(arm_pd_joint_delta_pos)",
+          "        arm_pd_joint_target_delta_pos.use_target = True",
+          "        gripper_pd_joint_target_delta_pos = deepcopy(gripper_pd_joint_delta_pos)",
+          "       # gripper_pd_joint_target_delta_pos.use_target = True",
+          "        ",
+          "        "
+        ],
+        [
+          "        arm_pd_joint_target_delta_pos = deepcopy(arm_pd_joint_delta_pos)",
+          "        arm_pd_joint_target_delta_pos.use_target = True",
+          "        gripper_pd_joint_target_delta_pos = deepcopy(gripper_pd_joint_delta_pos)",
+          "       # gripper_pd_joint_target_delta_pos.use_target = True",
+          "        ",
+          "        ",
+          "        return dict("
+        ],
+        [
+          "            pd_joint_target_delta_pos=dict(",
+          "                arm=arm_pd_joint_target_delta_pos,",
+          "                gripper=gripper_pd_joint_target_delta_pos,",
+          "                gripper_passive=gripper_passive_config,",
+          "            ),",
+          "        )",
+          ""
+        ]
+      ],
+      "use_target=True": [],
+      "gripper_tcp": [
+        [
+          "",
+          "        self.tcp = get_link(\"gripper_tcp\")",
+          "",
+          "    # [FIX] Added is_static method to resolve NotImplementedError",
+          "    def is_static(self, threshold: float = 0.2):",
+          "        qvel = self.robot.get_qvel()",
+          "        return torch.max(torch.abs(qvel), dim=1)[0] <= threshold"
+        ]
+      ]
+    },
+    "runtime/mani_skill/agents/controllers/pd_joint_pos.py": {
+      "def set_action": [
+        [
+          "",
+          "    def set_action(self, action: Array):",
+          "        action = self._preprocess_action(action)",
+          "        self._step = 0",
+          "        self._start_qpos = self.qpos",
+          "        if self.config.use_delta:",
+          "            if self.config.use_target:"
+        ],
+        [
+          "",
+          "    def set_action(self, action: Array):",
+          "        action = self._preprocess_action(action)",
+          "        self._step = 0",
+          "        self._start_qpos = self.qpos",
+          "        if self.config.use_delta:",
+          "            if self.config.use_target:"
+        ]
+      ],
+      "self._target_qpos": [
+        [
+          "            ].clone()",
+          "        if self._target_qpos is None:",
+          "            self._target_qpos = self.qpos.clone()",
+          "        else:",
+          "            self._target_qpos[self.scene._reset_mask] = self.qpos[",
+          "                self.scene._reset_mask",
+          "            ].clone()"
+        ],
+        [
+          "        if self._target_qpos is None:",
+          "            self._target_qpos = self.qpos.clone()",
+          "        else:",
+          "            self._target_qpos[self.scene._reset_mask] = self.qpos[",
+          "                self.scene._reset_mask",
+          "            ].clone()",
+          ""
+        ],
+        [
+          "        else:",
+          "            self._target_qpos[self.scene._reset_mask] = self.qpos[",
+          "                self.scene._reset_mask",
+          "            ].clone()",
+          "",
+          "    def set_drive_targets(self, targets):",
+          "        self.articulation.set_joint_drive_targets("
+        ],
+        [
+          "            if self.config.use_target:",
+          "                self._target_qpos = self._target_qpos + action",
+          "            else:",
+          "                self._target_qpos = self._start_qpos + action",
+          "        else:",
+          "            # Compatible with mimic controllers. Need to clone here otherwise cannot do in-place replacements in the reset function",
+          "            self._target_qpos = torch.broadcast_to("
+        ],
+        [
+          "            else:",
+          "                self._target_qpos = self._start_qpos + action",
+          "        else:",
+          "            # Compatible with mimic controllers. Need to clone here otherwise cannot do in-place replacements in the reset function",
+          "            self._target_qpos = torch.broadcast_to(",
+          "                action, self._start_qpos.shape",
+          "            ).clone()"
+        ]
+      ]
+    }
+  }
+}

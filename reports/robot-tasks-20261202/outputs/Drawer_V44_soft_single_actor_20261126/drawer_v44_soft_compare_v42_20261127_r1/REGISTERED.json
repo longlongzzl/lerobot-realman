@@ -1,0 +1,30 @@
+{
+  "job": "drawer_v44_soft_compare_v42_20261127_r1",
+  "preferred_gpu": 4,
+  "admissions": [
+    [
+      2,
+      false,
+      {
+        "reason": "shared needs budget+8GiB",
+        "free": 24651,
+        "budget": 17700
+      }
+    ],
+    [
+      4,
+      true,
+      {
+        "total": 81920,
+        "free": 64024,
+        "current_used": 17896,
+        "new_budget": 17700,
+        "peak_sum": 17094,
+        "existing": [],
+        "untracked": 17094
+      }
+    ]
+  ],
+  "serial_ready": true,
+  "at": 1795714262.5199792
+}

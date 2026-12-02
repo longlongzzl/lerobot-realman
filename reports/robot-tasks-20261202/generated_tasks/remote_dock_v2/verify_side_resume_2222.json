@@ -1,0 +1,18 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T02:22:08.148787+08:00",
+  "finished": "2026-12-02T02:22:11.084804+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "gpu": 3,
+    "verified": true,
+    "tensors": 60,
+    "values": 1715490,
+    "parent_sha256": "37548c1b2a814b610edfb27e219b8d6904331805f5019f692732509006c11207",
+    "train_steps": 16384,
+    "adam_updates": 256,
+    "native_rebuilds": 8
+  }
+}

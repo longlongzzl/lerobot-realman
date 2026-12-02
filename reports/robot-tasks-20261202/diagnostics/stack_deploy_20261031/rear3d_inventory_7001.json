@@ -1,0 +1,21 @@
+{
+  "host": "7001",
+  "started": "2026-11-30T21:59:02.601460+08:00",
+  "finished": "2026-11-30T21:59:04.182587+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "home": "/home/lpy",
+    "disk": 7041118208,
+    "opts": [
+      "/home/lpy/baseline_cache",
+      "/home/lpy/frozen_baselines",
+      "/home/lpy/baseline_suite",
+      "/home/lpy/baseline_resources",
+      "/home/lpy/baseline_b6_20261027",
+      "/home/lpy/claude_gpu_leases",
+      "/home/lpy/claude_exp",
+      "/home/lpy/claude_tmp"
+    ]
+  }
+}

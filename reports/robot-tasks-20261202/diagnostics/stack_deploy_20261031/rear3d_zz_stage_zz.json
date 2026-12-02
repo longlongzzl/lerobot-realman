@@ -1,0 +1,25 @@
+{
+  "host": "zz",
+  "started": "2026-11-30T22:06:45.354805+08:00",
+  "finished": "2026-11-30T22:06:56.461914+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "passed": true,
+    "root": "/data-training/zz/claude_robot_rl/out/broom_rear_3d_510_zz_1130_r1",
+    "shared_a800": true,
+    "actual_dry": true,
+    "ledger_test_on_destination": true,
+    "source_3d_geometry_test": {
+      "ledger_passed": true,
+      "geometry_waypoints_passed": 64,
+      "too_close_rejected": 64,
+      "elevated_waypoints_rejected": 64
+    },
+    "full_sha256": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3",
+    "reward_sha256": "cbf28caecbe0bcb28d7290c22ff43fd623c53e9b3c9379f9b636b4c329c5954e",
+    "height_sha256": "4c42ed2952dd7af8829a5a6bdb16a77cb4a957282aadbb27941f14a2cf59187a",
+    "parent_iteration": 753,
+    "steps": 10002432
+  }
+}

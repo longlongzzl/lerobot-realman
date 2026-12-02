@@ -1,0 +1,12 @@
+{
+  "host": "7001",
+  "started": "2026-11-30T21:56:28.984414+08:00",
+  "finished": "2026-11-30T21:56:30.085622+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "cards": "0, NVIDIA GeForce RTX 4090, 24564, 15452, 51\n1, NVIDIA GeForce RTX 4090, 24564, 14640, 27\n2, NVIDIA GeForce RTX 4090, 24564, 15124, 42\n3, NVIDIA GeForce RTX 4090, 24564, 15345, 9",
+    "staged": false,
+    "host": "7001"
+  }
+}

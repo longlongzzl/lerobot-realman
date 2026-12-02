@@ -1,0 +1,33 @@
+{
+  "host": "zz",
+  "started": "2026-11-26T22:59:46.018918+08:00",
+  "finished": "2026-11-26T22:59:46.576557+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": [
+    {
+      "iteration": 354,
+      "training_completed": 1812480,
+      "training_metrics": {
+        "ever_grasp": 2.0,
+        "ever_lift": 1.0,
+        "hold_end": 1.0,
+        "first_attempt_lift": 0,
+        "verified_first_failure": 9,
+        "reopened_after_failure": 9,
+        "reclosed_after_failure": 9,
+        "regrasped_after_failure": 2,
+        "stable_lift_after_retry": 1,
+        "episodes": 16,
+        "no_monitored_attempt": 7,
+        "first_attempt_unresolved": 0,
+        "first_failure_by_reason": {
+          "empty_close": 0,
+          "lost_before_lift": 0,
+          "abandoned_before_lift": 9
+        },
+        "median_retry_success_tick": 290
+      }
+    }
+  ]
+}

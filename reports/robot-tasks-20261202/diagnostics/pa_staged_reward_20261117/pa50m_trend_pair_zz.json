@@ -1,0 +1,231 @@
+{
+  "host": "zz",
+  "started": "2026-11-27T23:20:56.212141+08:00",
+  "finished": "2026-11-27T23:20:56.801883+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "blocks": [
+      {
+        "steps": 1024000,
+        "rounds": 200,
+        "n": 3200,
+        "tries": 716,
+        "grasp": 34.0,
+        "lift": 0.0,
+        "actor": 12380,
+        "critic": 379
+      },
+      {
+        "steps": 2048000,
+        "rounds": 200,
+        "n": 3200,
+        "tries": 463,
+        "grasp": 12.0,
+        "lift": 1.0,
+        "actor": 10414,
+        "critic": 2012
+      },
+      {
+        "steps": 3072000,
+        "rounds": 200,
+        "n": 3200,
+        "tries": 1735,
+        "grasp": 149.0,
+        "lift": 0.0,
+        "actor": 10833,
+        "critic": 3771
+      },
+      {
+        "steps": 4096000,
+        "rounds": 200,
+        "n": 3200,
+        "tries": 1944,
+        "grasp": 136.0,
+        "lift": 0.0,
+        "actor": 9671,
+        "critic": 2205
+      },
+      {
+        "steps": 5120000,
+        "rounds": 200,
+        "n": 3200,
+        "tries": 2578,
+        "grasp": 365.0,
+        "lift": 0.0,
+        "actor": 8586,
+        "critic": 783
+      },
+      {
+        "steps": 6144000,
+        "rounds": 200,
+        "n": 3200,
+        "tries": 2413,
+        "grasp": 279.0,
+        "lift": 0.0,
+        "actor": 8807,
+        "critic": 2460
+      },
+      {
+        "steps": 7168000,
+        "rounds": 200,
+        "n": 3200,
+        "tries": 2211,
+        "grasp": 261.0,
+        "lift": 0.0,
+        "actor": 7769,
+        "critic": 1177
+      },
+      {
+        "steps": 8192000,
+        "rounds": 200,
+        "n": 3200,
+        "tries": 2829,
+        "grasp": 704.0,
+        "lift": 0.0,
+        "actor": 6048,
+        "critic": 677
+      },
+      {
+        "steps": 9216000,
+        "rounds": 200,
+        "n": 3200,
+        "tries": 2576,
+        "grasp": 235.0,
+        "lift": 0.0,
+        "actor": 7655,
+        "critic": 926
+      },
+      {
+        "steps": 10240000,
+        "rounds": 200,
+        "n": 3200,
+        "tries": 2526,
+        "grasp": 106.0,
+        "lift": 0.0,
+        "actor": 7730,
+        "critic": 2567
+      },
+      {
+        "steps": 11264000,
+        "rounds": 200,
+        "n": 3200,
+        "tries": 1158,
+        "grasp": 31.0,
+        "lift": 0.0,
+        "actor": 8032,
+        "critic": 3190
+      },
+      {
+        "steps": 11893760,
+        "rounds": 123,
+        "n": 1968,
+        "tries": 1831,
+        "grasp": 128.0,
+        "lift": 0.0,
+        "actor": 4633,
+        "critic": 668
+      }
+    ],
+    "recent200": {
+      "steps": 11893760,
+      "rounds": 200,
+      "n": 3200,
+      "tries": 2821,
+      "grasp": 158.0,
+      "lift": 0.0,
+      "actor": 7625,
+      "critic": 2525
+    },
+    "previous200": {
+      "steps": 10869760,
+      "rounds": 200,
+      "n": 3200,
+      "tries": 1183,
+      "grasp": 42.0,
+      "lift": 0.0,
+      "actor": 7841,
+      "critic": 1835
+    },
+    "fixed": [
+      [
+        7004160,
+        0.0,
+        45,
+        0.0
+      ],
+      [
+        8002560,
+        3.0,
+        51,
+        0.0
+      ],
+      [
+        9000960,
+        1.0,
+        51,
+        0.0
+      ],
+      [
+        10004480,
+        2.0,
+        47,
+        0.0
+      ],
+      [
+        11002880,
+        1.0,
+        60,
+        0.0
+      ]
+    ],
+    "best_vs_latest": {
+      "shared": 64,
+      "kept": [],
+      "lost": [
+        [
+          300102,
+          11,
+          "xt0eyo4x"
+        ],
+        [
+          300101,
+          7,
+          "3q783q28"
+        ],
+        [
+          300103,
+          12,
+          "2heuqu29"
+        ]
+      ],
+      "gained": [
+        [
+          300104,
+          15,
+          "15vf293h"
+        ]
+      ]
+    },
+    "latest_stats": {
+      "ever_grasp": 1.0,
+      "ever_lift": 0.0,
+      "hold_end": 0.0,
+      "first_attempt_lift": 0,
+      "verified_first_failure": 60,
+      "reopened_after_failure": 0,
+      "reclosed_after_failure": 0,
+      "regrasped_after_failure": 0,
+      "stable_lift_after_retry": 0,
+      "episodes": 64,
+      "no_monitored_attempt": 4,
+      "first_attempt_unresolved": 0,
+      "first_failure_by_reason": {
+        "empty_close": 60,
+        "lost_before_lift": 0,
+        "abandoned_before_lift": 0
+      },
+      "median_retry_success_tick": null
+    }
+  }
+}

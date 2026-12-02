@@ -1,0 +1,9 @@
+{
+  "mode": "reference",
+  "manifest": {
+    "ppo.npz": "e81f84487294669c7720f6cd7640cd455dfe36c38ed7e886044c3a2ce2acb408",
+    "reference_arm.npz": "19a457451fdf46a46eb82e78b0943222b88347363c137aaebfa59212081a3e3d",
+    "reference_jaw.npz": "1388028ebe412ba25bb5f82e8f5d97bf52336f1359c5f94956341c34b51be3dd",
+    "reference.npz": "fdf9bc4c4671128d5b31581611f8736403b4105827747f847637b35243449410"
+  }
+}

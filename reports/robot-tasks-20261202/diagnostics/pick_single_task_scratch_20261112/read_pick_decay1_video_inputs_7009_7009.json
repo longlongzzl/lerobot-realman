@@ -1,0 +1,24 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T17:08:57.163847+08:00",
+  "finished": "2026-12-01T17:08:57.894174+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "gpus": [
+      "0, 24576, 8727, 49",
+      "1, 24576, 24257, 0"
+    ],
+    "files": [
+      "runs/ours_pick_dense_home_decay1_finetune_7009_20261201_r1_1/final_ckpt.pt",
+      "runs/ours_pick_dense_home_decay1_finetune_7009_20261201_r1_1/ckpt_26_success0.000.pt"
+    ],
+    "active": [
+      [
+        "ours_pick_episode_home_step_progress_7009_20261130_r1",
+        0
+      ]
+    ]
+  }
+}

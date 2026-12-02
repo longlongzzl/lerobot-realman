@@ -1,0 +1,63 @@
+{
+  "host": "7009",
+  "started": "2026-11-30T20:18:56.824788+08:00",
+  "finished": "2026-11-30T20:18:57.559716+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "stage": "acquire",
+    "pins": {
+      "train.py": true,
+      "home_task.py": true,
+      "runtime/pick_anything_v11_contact_approach_20261018/pick_anything.py": true,
+      "staged_reward.py": true,
+      "runtime/pick_anything_v11_contact_approach_20261018/grasp_logic.py": true
+    },
+    "lines": {
+      "train.py": [
+        "68 hs=importlib.util.spec_from_file_location('fresh_home_patch',ROOT/'home_task.py');hm=importlib.util.module_from_spec(hs);hs.loader.exec_module(hm)",
+        "95 u=env.unwrapped;u.reward_training_stage=c['training_reward_stage'];dev=u.device;sensor_binding=dict(reads=0,control_reads=0,physical_right_joint=9,actor_state_index=22,left_preserved_index=7,old22_preserved=True,max_right_error=0.,actor_state_width=23)",
+        "96 assert type(u).compute_dense_reward is environment_dense_reward",
+        "134 reward_binding=dict(controls=0,training_controls=0,evaluation_controls=0,max_reward_error=0.,max_grip_target_error=0.,normalization_divisor=6.)",
+        "153 expected_raw=effective['acquisition']-effective['reach_removed']+sum(u.home_reward_terms.values())",
+        "154 reward_error=float((out[1]-expected_raw/6.).abs().max())",
+        "155 assert reward_error<2e-5 and all(bool((x==0).all()) for x in u.home_reward_terms.values())",
+        "156 out[1]=out[1]+opening_target_cost(preheld,q_grip,grip._target_qpos)/6.",
+        "160 reward_binding['max_reward_error']=max(reward_binding['max_reward_error'],reward_error)"
+      ],
+      "home_task.py": [
+        "28 err=(self.agent.robot.get_qpos()[:,:7]-self.rest_qpos[:7]).abs()",
+        "78 return old-info['home_reward']+sum(self.home_reward_terms.values())",
+        "85 correction=(~info['touching_table']).float()*info['approach_penalty']",
+        "86 self.airborne_descent_correction=correction",
+        "87 return result+correction",
+        "111 acquisition=result-sum(original_home.values())",
+        "134 E.compute_dense_reward = reward_with_held_lift_bonus"
+      ],
+      "runtime/pick_anything_v11_contact_approach_20261018/pick_anything.py": [
+        "189 self.initial_arm_qpos = getattr(self, \"initial_arm_qpos\", self.rest_qpos[:7].repeat(self.num_envs, 1))",
+        "190 self.initial_arm_qpos[env_idx] = qpos[:, :7]",
+        "221 touching = (table_forces[0] >= 0.01) | (table_forces[1] >= 0.01)",
+        "226 descent_cost=approach_penalty(pad_height,pad_vz)",
+        "240 self.initial_arm_qpos, pair, self._events.grasp_steps)",
+        "248 grasp_bilateral_contact=pair, touching_table=touching,",
+        "249 left_table_contact_force_N=table_forces[0],right_table_contact_force_N=table_forces[1],",
+        "250 table_contact_force_N=table_force,",
+        "265 return physical_reward(distance, height, info) + info['home_reward'] - info['approach_penalty']",
+        "268 return self.compute_dense_reward(obs, action, info) / 6.0"
+      ],
+      "staged_reward.py": [
+        "16 enabled = mode == 'staged'",
+        "17 effective_home = {k: v if enabled else torch.zeros_like(v) for k, v in home_terms.items()}"
+      ],
+      "runtime/pick_anything_v11_contact_approach_20261018/grasp_logic.py": [
+        "49 return touching.float() * (4.0 + .2*force.clamp(max=100) + 10*torch.log1p((force-100).clamp(min=0)/100))",
+        "55 fast=((-vertical_velocity-.04)/.10).clamp(0,1)",
+        "56 return 2.0*near*fast.square()",
+        "67 + 4 * info['grasp_event'].float() + 8 * info['lift_event'].float()"
+      ]
+    },
+    "config_steps": 4116480
+  }
+}

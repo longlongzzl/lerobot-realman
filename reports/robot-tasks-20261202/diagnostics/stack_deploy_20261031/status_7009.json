@@ -1,0 +1,242 @@
+{
+  "host": "7009",
+  "started": "2026-12-02T01:04:19.100376+08:00",
+  "finished": "2026-12-02T01:04:19.853478+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "ours_pick_episode_home_step_progress_7009_20261130_r1": {
+      "id": "ours_pick_episode_home_step_progress_7009_20261130_r1",
+      "status": "failed",
+      "reason": "owner_stop",
+      "gpu": 0,
+      "model_training_cap": 125829120,
+      "worker_pid": 53236,
+      "max_runtime_seconds": 205200,
+      "supervisor_pid": 53223,
+      "lease_status": "idle",
+      "lease_worker_pid": 53236,
+      "last_update": {
+        "iteration": 2112,
+        "step": 86507520,
+        "actual": 128,
+        "planned": 128,
+        "approx_kl": 0.016467461362481117,
+        "kl_limit": 0.05,
+        "learning_rate": 2.593333333333334e-05
+      },
+      "log_tail": [
+        "Epoch: 2111, global_step=86425600",
+        "SPS: 995",
+        "Epoch: 2112, global_step=86466560",
+        "SPS: 995",
+        "Epoch: 2113, global_step=86507520"
+      ],
+      "init": {
+        "checkpoint": null,
+        "fresh_adam": true,
+        "model_sha256": "49a3b7e0fd73dada9fcf5e7922749a4a161b299474696b6c1386716d75ec1092",
+        "planned_training_steps": 125829120,
+        "optimizer_groups": 1
+      },
+      "result": {
+        "status": "failed",
+        "worker_pid": 53236,
+        "exit_code": -15,
+        "reason": "owner_stop",
+        "observed_peak_mib": 15497,
+        "finished": 1796134333.2697287
+      },
+      "final_exists": false,
+      "last_eval": {
+        "iteration": 2101,
+        "n": 32,
+        "seed": 20261010,
+        "grasp": 32,
+        "held": 23,
+        "home": 0,
+        "recovered": 0
+      }
+    },
+    "ours_pick_home_liftshare_7009_20261201_r1": {
+      "id": "ours_pick_home_liftshare_7009_20261201_r1",
+      "status": "completed",
+      "reason": null,
+      "gpu": 1,
+      "model_training_cap": 2048000,
+      "worker_pid": 12036,
+      "max_runtime_seconds": 14400,
+      "supervisor_pid": 11975,
+      "lease_status": "idle",
+      "lease_worker_pid": 12036,
+      "last_update": {
+        "iteration": 50,
+        "step": 2048000,
+        "actual": 73,
+        "planned": 128,
+        "approx_kl": 0.052141763269901276,
+        "kl_limit": 0.05,
+        "learning_rate": 2e-05
+      },
+      "log_tail": [
+        "GRASP99_HELDOUT_SCENE_COMPLETE 941214",
+        " \"home_error_l2\": 1.867142677307129, \"held_lift_fraction\": 0.717968761920929, \"touch_table\": 0.014941406436264515, \"tcp_distance\": 0.039915554225444794}, \"reopen_given_failed\": 0.6666666666666666, \"regrasp_given_reopened\": 0.5, \"time_unix\": 1796135120.6124153}",
+        "GRASP99_HELDOUT_SCENE_COMPLETE 941216",
+        "model saved to runs/ours_pick_home_liftshare_7009_20261201_r1_1/final_ckpt.pt",
+        "FLEET_PPO_RETURNED_SUCCESSFULLY finetune_dense_home absolute reflong_full_hold"
+      ],
+      "init": {
+        "checkpoint": "/myhome/lpy/claude_exp_queue_20261027/pick_home_liftshare_7009_20261201_r1/parent_model.pt",
+        "checkpoint_sha256": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+        "fresh_adam": true,
+        "new_training_steps": 2048000,
+        "policy_alpha": 1.0,
+        "learning_rate": 2e-05
+      },
+      "result": {
+        "status": "completed",
+        "worker_pid": 12036,
+        "exit_code": 0,
+        "reason": null,
+        "observed_peak_mib": 15493,
+        "finished": 1796135125.9586349
+      },
+      "final_exists": true,
+      "last_eval": {
+        "iteration": null,
+        "n": 32,
+        "seed": 941216,
+        "grasp": 29,
+        "held": 27,
+        "home": 0,
+        "recovered": 3
+      }
+    },
+    "ours_pick_liftshare_physical_home_scratch_7009_20261201_r1": {
+      "id": "ours_pick_liftshare_physical_home_scratch_7009_20261201_r1",
+      "status": "running",
+      "reason": null,
+      "gpu": 0,
+      "model_training_cap": 135864320,
+      "worker_pid": null,
+      "max_runtime_seconds": 259200,
+      "supervisor_pid": 8967,
+      "lease_status": "running",
+      "lease_worker_pid": 8980,
+      "last_update": {
+        "iteration": 253,
+        "step": 10362880,
+        "actual": 128,
+        "planned": 128,
+        "approx_kl": 0.020808378234505653,
+        "kl_limit": 0.05,
+        "learning_rate": 0.0001
+      },
+      "log_tail": [
+        "Epoch: 252, global_step=10280960",
+        "SPS: 848",
+        "Epoch: 253, global_step=10321920",
+        "SPS: 848",
+        "Epoch: 254, global_step=10362880"
+      ],
+      "init": {
+        "checkpoint": null,
+        "fresh_adam": true,
+        "model_sha256": "49a3b7e0fd73dada9fcf5e7922749a4a161b299474696b6c1386716d75ec1092",
+        "planned_training_steps": 135864320,
+        "optimizer_groups": 1
+      },
+      "final_exists": false,
+      "last_eval": {
+        "iteration": 251,
+        "n": 32,
+        "seed": 20261010,
+        "grasp": 7,
+        "held": 0,
+        "home": 0,
+        "recovered": 0
+      }
+    },
+    "ours_pick_liftshare_continue_10m_7009_20261201_r1": {
+      "id": "ours_pick_liftshare_continue_10m_7009_20261201_r1",
+      "status": "completed",
+      "reason": null,
+      "gpu": 1,
+      "model_training_cap": 7987200,
+      "worker_pid": 39947,
+      "max_runtime_seconds": 43200,
+      "supervisor_pid": 39934,
+      "lease_status": "idle",
+      "lease_worker_pid": 39947,
+      "last_update": {
+        "iteration": 195,
+        "step": 7987200,
+        "actual": 128,
+        "planned": 128,
+        "approx_kl": 0.016908425837755203,
+        "kl_limit": 0.05,
+        "learning_rate": 2e-05
+      },
+      "log_tail": [
+        "GRASP99_HELDOUT_SCENE_COMPLETE 941214",
+        "046846747398376, \"home_error_l2\": 1.6465450525283813, \"held_lift_fraction\": 0.658007800579071, \"touch_table\": 0.01943359337747097, \"tcp_distance\": 0.05267404392361641}, \"reopen_given_failed\": 0.5, \"regrasp_given_reopened\": 0.25, \"time_unix\": 1796146105.908629}",
+        "GRASP99_HELDOUT_SCENE_COMPLETE 941216",
+        "model saved to runs/ours_pick_liftshare_continue_10m_7009_20261201_r1_1/final_ckpt.pt",
+        "FLEET_PPO_RETURNED_SUCCESSFULLY finetune_dense_home absolute reflong_full_hold"
+      ],
+      "init": {
+        "checkpoint": "/myhome/lpy/claude_exp_queue_20261027/pick_liftshare_continue_10m_7009_20261201_r1/parent_model.pt",
+        "checkpoint_sha256": "d8d737b906ea67a92f430f33d177d9d0e575130920b13eb09f53a1df82ca19ae",
+        "fresh_adam": true,
+        "new_training_steps": 7987200,
+        "policy_alpha": 1.0,
+        "learning_rate": 2e-05
+      },
+      "result": {
+        "status": "completed",
+        "worker_pid": 39947,
+        "exit_code": 0,
+        "reason": null,
+        "observed_peak_mib": 15493,
+        "finished": 1796146113.4279952
+      },
+      "final_exists": true,
+      "last_eval": {
+        "iteration": null,
+        "n": 32,
+        "seed": 941216,
+        "grasp": 28,
+        "held": 25,
+        "home": 0,
+        "recovered": 2
+      }
+    },
+    "eval_pick_home_liftshare_paired_7009_20261201_r1": {
+      "id": "eval_pick_home_liftshare_paired_7009_20261201_r1",
+      "status": "completed",
+      "reason": null,
+      "gpu": 1,
+      "model_training_cap": 0,
+      "worker_pid": 21949,
+      "max_runtime_seconds": 1800,
+      "supervisor_pid": 21930,
+      "lease_status": "idle",
+      "lease_worker_pid": 21949,
+      "last_update": null,
+      "log_tail": [
+        "{\"parent\": [0, \"8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215\"], \"A\": [1228800, \"92a1546a0d8f57730db88bedde418d3aeaa637c37095bb64af9c270162c144ab\"], \"B\": [1843200, \"8314f6bf1746f07944de1aa0da2aa832cfb19e588e1f6432d26f28cc53aabec4\"]}",
+        "PICK_LIFTSHARE_HOLDOUT_COMPLETE"
+      ],
+      "result": {
+        "status": "completed",
+        "worker_pid": 21949,
+        "exit_code": 0,
+        "reason": null,
+        "observed_peak_mib": 7119,
+        "finished": 1796135480.4857478
+      },
+      "final_exists": false
+    },
+    "gpu": "0, NVIDIA GeForce RTX 3090, 8857 MiB\n1, NVIDIA GeForce RTX 3090, 24257 MiB\n"
+  }
+}

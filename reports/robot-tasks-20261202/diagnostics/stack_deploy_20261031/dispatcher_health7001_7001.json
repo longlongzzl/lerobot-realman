@@ -1,0 +1,52 @@
+{
+  "host": "7001",
+  "started": "2026-12-01T21:37:47.188179+08:00",
+  "finished": "2026-12-01T21:37:48.371390+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "now": 1796133196.327233,
+    "uptime": "2376352.33 126404155.53\n",
+    "pid": 1146207,
+    "owner": null,
+    "lock_held": false,
+    "processes": [],
+    "storage_ok": true,
+    "diskFreeGiB": 40,
+    "config": {
+      "host": "7001",
+      "lease_root": "/home/lpy/claude_gpu_leases"
+    },
+    "source": [
+      " accounted=set();peaks=[]",
+      " for p,d in others:",
+      "  ids=set()",
+      "  for key in ['worker_pid','supervisor_pid']:",
+      "   if live(d.get(key)):ids.update(proc_tree(d[key]))",
+      "  actual=sum(v for pid,v in apps if pid in ids and pid not in accounted);accounted.update(ids)",
+      "  peak=measured(d)",
+      "  # A starting worker has not allocated CUDA yet: reserve its NEW budget until observable.",
+      "  if d.get('status')=='starting' or (d.get('owner')=='ops13' and time.time()-d.get('started',0)<120):peak=max(peak or 0,budget(d))",
+      "  peaks.append(dict(lease=str(p),peak_mib=max(peak or actual,actual)))",
+      " untracked=sum(v for pid,v in apps if pid not in accounted)",
+      " peak_sum=sum(x['peak_mib'] for x in peaks)+untracked",
+      " estimate=j['measured_peak_mib']; b=j['peak_mib']",
+      " detail=dict(total=total,free=free,current_used=total-free,new_budget=b,peak_sum=peak_sum,existing=peaks,untracked=untracked)",
+      " return free>=estimate+2048 and total-free+b+1536<=total and peak_sum+b+1536<=total,detail",
+      "",
+      "if __name__=='__main__':",
+      " if len(sys.argv)>1 and sys.argv[1]=='--worker':worker(sys.argv[2])",
+      " else:",
+      "  instance=(R/'dispatcher.lock').open('a');fcntl.flock(instance,fcntl.LOCK_EX|fcntl.LOCK_NB)",
+      "  atomic(R/'dispatcher.pid.json',dict(pid=os.getpid(),started=time.time(),host=C['host']))",
+      "  if '--once' in sys.argv:tick()",
+      "  else:",
+      "   emit('dispatcher_started',pid=os.getpid(),nice=os.nice(0))",
+      "   while True:",
+      "    try:tick()",
+      "    except Exception as e:emit('tick_error',error=repr(e))",
+      "    time.sleep(30)"
+    ],
+    "uuid": "ea5168d4-76fd-4d37-a551-be815a45b0d6"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "pick_liftshare_continue_10m_7009_20261201_r1": {
+    "plan": {
+      "parent_sha256": "d8d737b906ea67a92f430f33d177d9d0e575130920b13eb09f53a1df82ca19ae",
+      "parent_path": "/myhome/lpy/claude_exp_queue_20261027/pick_home_liftshare_7009_20261201_r1/runs/ours_pick_home_liftshare_7009_20261201_r1_1/final_ckpt.pt",
+      "parent_id": "ours_pick_home_liftshare_7009_20261201_r1",
+      "parent_steps_in_liftshare": 2048000,
+      "new_ppo_steps": 7987200,
+      "total_liftshare_steps": 10035200,
+      "lr": 2E-05,
+      "fixed_eval_every_steps": 204800,
+      "optimizer": "new Adam: original terminal checkpoint stores model only",
+      "reward_sha": "392ea479b3f94cfbbf65c16a270e5d144bd7243a786ee6171485e3f26ab6b0f6",
+      "ppo_sha": "24c809bd5780b98c66669964f7ee91f87f0cba26e6c2285724c5c57c20218caf",
+      "seed": 1
+    },
+    "gpu": 1,
+    "status": "running",
+    "pid": 39947,
+    "initialization": {
+      "checkpoint": "/myhome/lpy/claude_exp_queue_20261027/pick_liftshare_continue_10m_7009_20261201_r1/parent_model.pt",
+      "checkpoint_sha256": "d8d737b906ea67a92f430f33d177d9d0e575130920b13eb09f53a1df82ca19ae",
+      "fresh_adam": true,
+      "new_training_steps": 7987200,
+      "policy_alpha": 1.0,
+      "learning_rate": 2E-05
+    },
+    "cpu": "PASS original liftshare production CPU tests and final parent SHA; 60 state entries\n",
+    "actual_update": {
+      "iteration": 12,
+      "step": 491520,
+      "actual": 128,
+      "planned": 128,
+      "approx_kl": 0.01894552819430828,
+      "kl_limit": 0.05,
+      "learning_rate": 2E-05
+    },
+    "evaluation": {
+      "grasp": 27,
+      "held": 26,
+      "strict_home": 0,
+      "verified_recovered": 2,
+      "n": 32,
+      "step": 409600
+    },
+    "sources": {
+      "task.py": "392ea479b3f94cfbbf65c16a270e5d144bd7243a786ee6171485e3f26ab6b0f6",
+      "reflong_grasp_reward.py": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f",
+      "home_budget_reward.py": "e61930108788b411005ee5f34f05ca6678adb342da488da032d4920fa8fa4841",
+      "runtime/lerobot_sim2real/rl/ppo_rgb.py": "24c809bd5780b98c66669964f7ee91f87f0cba26e6c2285724c5c57c20218caf"
+    }
+  },
+  "pick_liftshare_physical_home_scratch_7009_20261201_r1": {
+    "plan": {
+      "initial_weights": null,
+      "seed": 1,
+      "grasp_training_reference": 125829120,
+      "first_verified_regrasp_and_lift_step": 83968000,
+      "extra_steps": 10035200,
+      "total_steps": 135864320,
+      "single_task": true,
+      "early": "original grasp and liftshare alpha=0.5",
+      "carry": "current bilateral 3+ controls, gripper clear, actual box bottom >1mm and cube table support force <0.05N; no episode switching bonus",
+      "distance": "measured seven joints vs each original reset, Euclidean rad",
+      "home_raw": "6exp(-d) plus 6 * clamp(bottom/.04,0,1) * clamp((3-d)/2.8,0,1) while physically carrying; +1 strict and +8 once, all /6",
+      "strict": "physical bottom>4cm, stable, d<0.20 and max abs qvel<0.20 for ten controls",
+      "lr": "0.0001 to 40.96M, linear to 0.00002 by 90.112M, then constant",
+      "reward_hash": "b9181b388a6dfd81b86a09cdbeedbc580dbeaa802aa07e6034c18ef7d8aa4a0e",
+      "ppo_hash": "1b69574f4733190a4c577cebe7157632d67393b40adfdfbc5f6e04ae8a72ccb9"
+    },
+    "gpu": 0,
+    "status": "running",
+    "pid": 8980,
+    "initialization": {
+      "checkpoint": null,
+      "fresh_adam": true,
+      "model_sha256": "49a3b7e0fd73dada9fcf5e7922749a4a161b299474696b6c1386716d75ec1092",
+      "planned_training_steps": 135864320,
+      "optimizer_groups": 1
+    },
+    "cpu": "PASS production reward: reset q_home, far/middle/near ordering, capture, support, rotated clearance, loss, reacquisition, ten-step strict, one-shot, division by six\n",
+    "actual_update": {
+      "iteration": 26,
+      "step": 1064960,
+      "actual": 128,
+      "planned": 128,
+      "approx_kl": 0.0031991905998438597,
+      "kl_limit": 0.05,
+      "learning_rate": 0.0001
+    },
+    "evaluation": {
+      "grasp": 0,
+      "held": 0,
+      "strict_home": 0,
+      "verified_recovered": 0,
+      "n": 32,
+      "step": 0
+    },
+    "sources": {
+      "task.py": "b9181b388a6dfd81b86a09cdbeedbc580dbeaa802aa07e6034c18ef7d8aa4a0e",
+      "reflong_grasp_reward.py": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f",
+      "home_budget_reward.py": "7b369734f1bb704fb229e94690353477ce8b6056521939949c706f0627a68bb8",
+      "runtime/lerobot_sim2real/rl/ppo_rgb.py": "1b69574f4733190a4c577cebe7157632d67393b40adfdfbc5f6e04ae8a72ccb9"
+    }
+  }
+}

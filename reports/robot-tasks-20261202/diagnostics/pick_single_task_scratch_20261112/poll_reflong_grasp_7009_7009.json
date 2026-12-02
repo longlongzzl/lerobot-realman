@@ -1,0 +1,130 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T16:03:34.459446+08:00",
+  "finished": "2026-11-26T16:03:35.186283+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_reflong_grasp_7009_20261125_r1",
+    "status": "completed",
+    "gpu": 1,
+    "preferred_gpu": 1,
+    "pid": null,
+    "reason": null,
+    "last_deferred_reason": null,
+    "hold_reason": null,
+    "exit_code": 0,
+    "model_training_cap": 125829120,
+    "peak_mib": 19621,
+    "lease": "/myhome/lpy/claude_gpu_leases/gpu1_queue_ours_pick_reflong_grasp_7009_20261125_r1/owner.json",
+    "started_at": null,
+    "INITIALIZATION.json": {
+      "checkpoint": null,
+      "fresh_adam": true,
+      "model_sha256": "49a3b7e0fd73dada9fcf5e7922749a4a161b299474696b6c1386716d75ec1092",
+      "planned_training_steps": 125829120,
+      "optimizer_groups": 1
+    },
+    "CPU_PREFLIGHT.json": {
+      "exit_code": 0,
+      "output": "{\"cpu_ok\": true, \"reward_parity_samples\": 8192, \"max_abs_difference\": 0, \"historical_retry_chain\": true, \"no_weight_input\": true, \"optimizer_updates\": 0}\n",
+      "errors": "\u001b[33;1m2026-11-25 02:43:19,961 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n"
+    },
+    "EXPERIMENT.json": {
+      "deployed_model_reference": "0536c20757dc0cc8fa38b0d3b97a0bbe224de9999c8ba26ae4102448dfc24b30",
+      "actor_checkpoint_input": null,
+      "optimizer_parent": null,
+      "curriculum": "within_episode_first_grasp_taper",
+      "training_steps": 125829120,
+      "training_single_task": true,
+      "historical_base_source_sha256": "b5cacabf04a7570cdbf8c82a120e9a90c71f888b6e24bf5315b08ae3812771c8",
+      "migrated_grasp_reward_sha256": "3d7d137e4ee11fa12218711f6543a6c9e437346f3cfa55a5c023a1407f13f403",
+      "normalization": 6,
+      "home_terms": false,
+      "explicit_empty_close_penalty": false,
+      "learning_rate": {
+        "initial": 0.0001,
+        "begin_decay_step": 40960000,
+        "floor_step": 90112000,
+        "floor": 2e-05
+      },
+      "smoke_in_same_training_process": 5,
+      "stable_grasp_target": 507,
+      "evaluation_episodes": 512,
+      "evaluation_seeds": [
+        941201,
+        941202,
+        941203,
+        941204,
+        941205,
+        941206,
+        941207,
+        941208,
+        941209,
+        941210,
+        941211,
+        941212,
+        941213,
+        941214,
+        941215,
+        941216
+      ],
+      "action_intervention": false
+    },
+    "train.log_tail": [
+      "FLEET_EVALUATION {\"control\": \"absolute\", \"reward\": \"reflong_grasp\", \"phase\": \"formal_scratch\", \"evaluation\": 76, \"n\": 32, \"seed\": 941214, \"checkpoint_iteration\": null, \"ever\": {\"retry_failed_close\": 0, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 31, \"lift_ever\": 0, \"current_lift_hold\": 0, \"verified_failed\": 1, \"verified_opened\": 1, \"verified_regrasped\": 1, \"verified_recovered\": 0}, \"at_end\": {\"retry_failed_close\": 0, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 31, \"lift_ever\": 0, \"current_lift_hold\": 0, \"verified_failed\": 1, \"verified_opened\": 1, \"verified_regrasped\": 1, \"verified_recovered\": 0}, \"mean\": {\"action\": -2.1230874061584473, \"close_saturated\": 0.01181640662252903, \"open_command\": 0.970898449420929, \"closed_fraction\": 0.02146291546523571, \"pair\": 0.01572265662252903, \"touch_table\": 0.0, \"tcp_distance\": 0.007046571467071772}, \"reopen_given_failed\": null, \"regrasp_given_reopened\": null, \"time_unix\": 1795679056.0879824}",
+      "GRASP99_HELDOUT_SCENE_COMPLETE 941214",
+      "FLEET_EVALUATION {\"control\": \"absolute\", \"reward\": \"reflong_grasp\", \"phase\": \"formal_scratch\", \"evaluation\": 77, \"n\": 32, \"seed\": 941215, \"checkpoint_iteration\": null, \"ever\": {\"retry_failed_close\": 0, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 32, \"lift_ever\": 0, \"current_lift_hold\": 0, \"verified_failed\": 0, \"verified_opened\": 0, \"verified_regrasped\": 0, \"verified_recovered\": 0}, \"at_end\": {\"retry_failed_close\": 0, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 32, \"lift_ever\": 0, \"current_lift_hold\": 0, \"verified_failed\": 0, \"verified_opened\": 0, \"verified_regrasped\": 0, \"verified_recovered\": 0}, \"mean\": {\"action\": -2.1090545654296875, \"close_saturated\": 0.011425781063735485, \"open_command\": 0.9725586175918579, \"closed_fraction\": 0.01962992548942566, \"pair\": 0.01601562462747097, \"touch_table\": 0.0, \"tcp_distance\": 0.006592493504285812}, \"reopen_given_failed\": null, \"regrasp_given_reopened\": null, \"time_unix\": 1795679082.6488507}",
+      "GRASP99_HELDOUT_SCENE_COMPLETE 941215",
+      "FLEET_EVALUATION {\"control\": \"absolute\", \"reward\": \"reflong_grasp\", \"phase\": \"formal_scratch\", \"evaluation\": 78, \"n\": 32, \"seed\": 941216, \"checkpoint_iteration\": null, \"ever\": {\"retry_failed_close\": 0, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 32, \"lift_ever\": 0, \"current_lift_hold\": 0, \"verified_failed\": 0, \"verified_opened\": 0, \"verified_regrasped\": 0, \"verified_recovered\": 0}, \"at_end\": {\"retry_failed_close\": 0, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 32, \"lift_ever\": 0, \"current_lift_hold\": 0, \"verified_failed\": 0, \"verified_opened\": 0, \"verified_regrasped\": 0, \"verified_recovered\": 0}, \"mean\": {\"action\": -2.1221094131469727, \"close_saturated\": 0.011914062313735485, \"open_command\": 0.9727539420127869, \"closed_fraction\": 0.020325658842921257, \"pair\": 0.01611328125, \"touch_table\": 0.0, \"tcp_distance\": 0.006824152078479528}, \"reopen_given_failed\": null, \"regrasp_given_reopened\": null, \"time_unix\": 1795679109.2961013}",
+      "GRASP99_HELDOUT_SCENE_COMPLETE 941216",
+      "model saved to runs/ours_pick_reflong_grasp_7009_20261125_r1_1/final_ckpt.pt",
+      "FLEET_PPO_RETURNED_SUCCESSFULLY formal_scratch absolute reflong_grasp"
+    ],
+    "progress": "Epoch: 3072, global_step=125788160",
+    "native_preflight": [
+      "REFLONG_GRASP_NATIVE_PREFLIGHT_PASS 204800 640 0.0001"
+    ],
+    "controller_verified": [
+      "FLEET_CONTROLLER_VERIFIED absolute reflong_grasp 32 PDJointPosMimicControllerConfig(joint_names=['gripper_Right_1_Joint', 'gripper_Left_1_Joint'], lower=0.0, upper=0.91, stiffness=1000.0, damping=100, force_limit=5, friction=1, use_delta=False, use_target=False, interpolate=False, normalize_action=True, drive_mode='force', mimic={'gripper_Left_1_Joint': {'joint': 'gripper_Right_1_Joint', 'multiplier': 1.0, 'offset': 0.0}})",
+      "FLEET_CONTROLLER_VERIFIED absolute reflong_grasp 128 PDJointPosMimicControllerConfig(joint_names=['gripper_Right_1_Joint', 'gripper_Left_1_Joint'], lower=0.0, upper=0.91, stiffness=1000.0, damping=100, force_limit=5, friction=1, use_delta=False, use_target=False, interpolate=False, normalize_action=True, drive_mode='force', mimic={'gripper_Left_1_Joint': {'joint': 'gripper_Right_1_Joint', 'multiplier': 1.0, 'offset': 0.0}})"
+    ],
+    "supervisor.log_tail": [],
+    "checkpoint_storage": {
+      "count": 62,
+      "bytes": 426979964
+    },
+    "latest_eval": {
+      "checkpoint_iteration": null,
+      "n": 32,
+      "ever": {
+        "retry_failed_close": 0,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 32,
+        "lift_ever": 0,
+        "current_lift_hold": 0,
+        "verified_failed": 0,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0
+      }
+    },
+    "lease_status": {
+      "status": "idle",
+      "peak_mib": 15493,
+      "pid": null,
+      "birth": null
+    },
+    "heldout": {
+      "episodes": 512,
+      "grasp": 501,
+      "lift": 0,
+      "held": 0,
+      "verified_failed": 3,
+      "verified_opened": 3,
+      "verified_regrasped": 1,
+      "verified_recovered": 0
+    }
+  }
+}

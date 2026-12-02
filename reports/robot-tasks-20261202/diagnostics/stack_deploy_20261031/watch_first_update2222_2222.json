@@ -1,0 +1,61 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T21:07:08.508017+08:00",
+  "finished": "2026-11-30T21:07:46.071995+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "gpu": 2,
+    "steps": 12288,
+    "adam": 256,
+    "own_guard": {
+      "id": "ours_tower_open_plateau_ppo_s1_2222_20261130_r2",
+      "at": 1796043532.7776706,
+      "pid": 2612363,
+      "gpu": 2,
+      "uuid": "GPU-bcd52731-658d-c951-813d-6867131676ca",
+      "prior_used_mib": 3,
+      "prior_util": 0
+    },
+    "native_fields": {
+      "iteration": 1,
+      "terminated_count": 0,
+      "timeout_only_count": 0,
+      "rollout_value_absmax": 0.7544012665748596,
+      "grad_actor": 6.201746819925683,
+      "grad_critic": 0.10623801903679636
+    },
+    "setup": "bsmu_gt1_mb\": 0.0, \"gripper_logstd\": 0.004434955306351185, \"cuda_alloc_MiB\": 294, \"cuda_reserved_MiB\": 1226, \"cuda_max_alloc_MiB\": 841, \"lr_actor\": 0.0003, \"lr_critic\": 0.0003, \"terminated_count\": 0, \"timeout_only_count\": 0, \"rollout_value_absmax\": 0.7544012665748596, \"final_bootstrap_absmax\": 0.0, \"return_absmax\": 2.7290542125701904, \"clip_coef_mean_semantics\": \"hypothetical shared coefficient at the mean total norm\", \"actor_clip_coef_mean\": 0.24356301128864288, \"critic_clip_coef_mean\": 0.9843242168426514}\nSPS: 469\nEpoch: 2, global_step=12288\n",
+    "why": "",
+    "active": [
+      [
+        7,
+        "hanger_v114_squint_s4_20261129_r1"
+      ],
+      [
+        5,
+        "hanger_v114_teacher_s4_20261129_r1"
+      ],
+      [
+        4,
+        "hanger_v114_squint_s5_20261129_r1"
+      ],
+      [
+        3,
+        "hanger_v114_teacher_s5_20261129_r1"
+      ],
+      [
+        6,
+        "broom_rear_control_510_20261129_r1_from_1118"
+      ],
+      [
+        2,
+        "ours_tower_open_plateau_ppo_s1_2222_20261130_r2"
+      ]
+    ],
+    "queue_events": "ateau_ppo_s1_2222_20261130_r2/artifacts/native.log\"}\n{\"time\": 1796043531.9364834, \"event\": \"dispatch_latency\", \"id\": \"ours_tower_open_plateau_ppo_s1_2222_20261130_r2\", \"eligible_at\": 1796043527.91009, \"latency_seconds\": 4.026305198669434, \"order\": [3, 9, true, 90, \"ours_tower_open_plateau_ppo_s1_2222_20261130_r2\"]}\n{\"time\": 1796043786.1742136, \"event\": \"worker_finished\", \"id\": \"broom_rear_clip_c1452_1130_r1\", \"status\": \"completed\", \"worker_pid\": 2510607, \"exit_code\": 0, \"reason\": null, \"observed_peak_mib\": 3764, \"finished\": 1796043786.1731482}\n",
+    "ops_events": "",
+    "checked_at": 1796044066.125051
+  }
+}

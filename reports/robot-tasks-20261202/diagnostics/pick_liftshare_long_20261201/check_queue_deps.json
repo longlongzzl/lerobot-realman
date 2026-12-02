@@ -1,0 +1,34 @@
+{
+  "errors": [
+    [
+      "eval_pick_home_liftshare_paired_7009_20261201_r1",
+      [
+        "ours_pick_home_liftshare_7009_20261201_r1"
+      ],
+      "Traceback (most recent call last):\n  File \"<stdin>\", line 13, in <module>\n  File \"<stdin>\", line 13, in <listcomp>\n  File \"/myhome/lpy/claude_exp_queue_20261027/claude_queue/unified_dispatcher.py\", line 43, in dependency_ok\n    p=pathlib.Path(dep['qualification_path'])\nTypeError: string indices must be integers\n"
+    ]
+  ],
+  "source_dependency": "\n p=pathlib.Path(dep['qualification_path'])\n if not p.is_file():return False\n try:\n  d=json.loads(p.read_text());ck=pathlib.Path(d['checkpoint'])\n  return d['task_version']==dep['task_version'] and d['episodes']>=256 and len(d['scene_seeds'])>=8 and d['deterministic'] is True and d['success_metric']=='success_at_end' and d['success_at_end']>=dep['minimum_success'] and hashlib.sha256(ck.read_bytes()).hexdigest()==d['sha256']\n except Exception:return False\ndef verified(j):\n for n,h in j.get('transfer_manifest',{}).items():\n  p=pathlib.Path(j['workdir'])/n\n  if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=h:return False\n return bool(j.get('transfer_manifest'))\ndef storage_ok():\n if C['host']!='7001':return True\n if shutil.disk_usage('/').free<5*1024**3:return False\n used=int(command(['du','-sb',C['data_root']]).split()[0])\n return used<=25*1024**3\ndef save_queue(rows):\n p=R/'queue.tmp';p.write_text(''.join(json.dumps(j)+'\\n' for j ",
+  "event_tail": [
+    "{\"time\": 1796134635.9119751, \"event\": \"tick_error\", \"error\": \"TypeError('string indices must be integers')\"}",
+    "{\"time\": 1796134666.18424, \"event\": \"tick_error\", \"error\": \"TypeError('string indices must be integers')\"}",
+    "{\"time\": 1796134696.444984, \"event\": \"tick_error\", \"error\": \"TypeError('string indices must be integers')\"}",
+    "{\"time\": 1796134726.7040622, \"event\": \"tick_error\", \"error\": \"TypeError('string indices must be integers')\"}",
+    "{\"time\": 1796134756.9623532, \"event\": \"tick_error\", \"error\": \"TypeError('string indices must be integers')\"}",
+    "{\"time\": 1796134787.2239323, \"event\": \"tick_error\", \"error\": \"TypeError('string indices must be integers')\"}",
+    "{\"time\": 1796134817.4838986, \"event\": \"tick_error\", \"error\": \"TypeError('string indices must be integers')\"}"
+  ],
+  "holdout": [
+    {
+      "id": "eval_pick_home_liftshare_paired_7009_20261201_r1",
+      "status": "queued",
+      "dependencies": [
+        "ours_pick_home_liftshare_7009_20261201_r1"
+      ],
+      "allowed_gpus": [
+        1
+      ],
+      "hold_reason": null
+    }
+  ]
+}

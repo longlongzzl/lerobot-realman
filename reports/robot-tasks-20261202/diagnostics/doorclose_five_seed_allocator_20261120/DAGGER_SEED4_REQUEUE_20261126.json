@@ -1,0 +1,24 @@
+{
+  "id": "doorclose_paper_dagger_s4_20261126_r2",
+  "status": "queued",
+  "workdir": "/data4/py/doorclose_external_students_20261125/doorclose_paper_dagger_s4_20261126_r2",
+  "preferred_gpu": 2,
+  "dependencies": [
+    {
+      "qualification_path": "/data4/py/doorclose_external_students_20261125/teacher_seed4_qualification/qualification.json",
+      "task_version": "OriginalOURS-Full-v16-4731c5-OpenDoor340137-PPO45368e-StdVisual20261030",
+      "minimum_success": 0.8
+    }
+  ],
+  "supersedes": "doorclose_paper_dagger_s4_20261125_r1",
+  "admission": {
+    "total": 24576,
+    "free": 24251,
+    "current_used": 325,
+    "new_budget": 22528,
+    "peak_sum": 0,
+    "existing": [],
+    "untracked": 0
+  },
+  "checked_at": 1795680310.1827605
+}

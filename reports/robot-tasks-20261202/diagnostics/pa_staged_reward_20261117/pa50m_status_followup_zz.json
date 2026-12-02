@@ -1,0 +1,336 @@
+{
+  "host": "zz",
+  "started": "2026-11-27T23:12:45.497844+08:00",
+  "finished": "2026-11-27T23:12:46.177924+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "reason": null,
+    "gpu": 1,
+    "training": 11843584,
+    "budget": 50000000,
+    "last": 2313,
+    "since73": {
+      "rounds": 2240,
+      "actor": 97629,
+      "roi": 7659,
+      "critic": 20774,
+      "metrics": {
+        "episodes": 35840,
+        "ever_grasp": 2431.0,
+        "ever_lift": 1.0,
+        "stable_lift_after_retry": 1,
+        "no_monitored_attempt": 13166
+      }
+    },
+    "recent": {
+      "rounds": 20,
+      "actor": 730,
+      "roi": 73,
+      "critic": 3,
+      "metrics": {
+        "episodes": 320,
+        "ever_grasp": 13.0,
+        "ever_lift": 0.0,
+        "stable_lift_after_retry": 0,
+        "no_monitored_attempt": 29
+      }
+    },
+    "total": {
+      "rounds": 2313,
+      "actor": 102188,
+      "roi": 7944,
+      "critic": 20815,
+      "metrics": {
+        "episodes": 37008,
+        "ever_grasp": 2435.0,
+        "ever_lift": 1.0,
+        "stable_lift_after_retry": 1,
+        "no_monitored_attempt": 14169
+      }
+    },
+    "last_value": 2305,
+    "lastkl": 0.04982315003871918,
+    "evaluations": [
+      {
+        "steps": 102400,
+        "metrics": {
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 0,
+          "reopened_after_failure": 0,
+          "reclosed_after_failure": 0,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 54,
+          "first_attempt_unresolved": 10,
+          "first_failure_by_reason": {
+            "empty_close": 0,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 0
+          },
+          "median_retry_success_tick": null
+        }
+      },
+      {
+        "steps": 1003520,
+        "metrics": {
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 1,
+          "reopened_after_failure": 1,
+          "reclosed_after_failure": 0,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 63,
+          "first_attempt_unresolved": 0,
+          "first_failure_by_reason": {
+            "empty_close": 0,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 1
+          },
+          "median_retry_success_tick": null
+        }
+      },
+      {
+        "steps": 2001920,
+        "metrics": {
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 2,
+          "reopened_after_failure": 0,
+          "reclosed_after_failure": 0,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 58,
+          "first_attempt_unresolved": 4,
+          "first_failure_by_reason": {
+            "empty_close": 2,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 0
+          },
+          "median_retry_success_tick": null
+        }
+      },
+      {
+        "steps": 3000320,
+        "metrics": {
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 14,
+          "reopened_after_failure": 10,
+          "reclosed_after_failure": 5,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 28,
+          "first_attempt_unresolved": 22,
+          "first_failure_by_reason": {
+            "empty_close": 10,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 4
+          },
+          "median_retry_success_tick": null
+        }
+      },
+      {
+        "steps": 4003840,
+        "metrics": {
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 6,
+          "reopened_after_failure": 6,
+          "reclosed_after_failure": 1,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 45,
+          "first_attempt_unresolved": 13,
+          "first_failure_by_reason": {
+            "empty_close": 0,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 6
+          },
+          "median_retry_success_tick": null
+        }
+      },
+      {
+        "steps": 5002240,
+        "metrics": {
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 28,
+          "reopened_after_failure": 28,
+          "reclosed_after_failure": 18,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 36,
+          "first_attempt_unresolved": 0,
+          "first_failure_by_reason": {
+            "empty_close": 27,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 1
+          },
+          "median_retry_success_tick": null
+        }
+      },
+      {
+        "steps": 6000640,
+        "metrics": {
+          "ever_grasp": 1.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 50,
+          "reopened_after_failure": 16,
+          "reclosed_after_failure": 6,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 13,
+          "first_attempt_unresolved": 1,
+          "first_failure_by_reason": {
+            "empty_close": 49,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 1
+          },
+          "median_retry_success_tick": null
+        }
+      },
+      {
+        "steps": 7004160,
+        "metrics": {
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 42,
+          "reopened_after_failure": 42,
+          "reclosed_after_failure": 40,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 19,
+          "first_attempt_unresolved": 3,
+          "first_failure_by_reason": {
+            "empty_close": 6,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 36
+          },
+          "median_retry_success_tick": null
+        }
+      },
+      {
+        "steps": 8002560,
+        "metrics": {
+          "ever_grasp": 3.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 41,
+          "reopened_after_failure": 24,
+          "reclosed_after_failure": 7,
+          "regrasped_after_failure": 1,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 13,
+          "first_attempt_unresolved": 10,
+          "first_failure_by_reason": {
+            "empty_close": 28,
+            "lost_before_lift": 2,
+            "abandoned_before_lift": 11
+          },
+          "median_retry_success_tick": null
+        }
+      },
+      {
+        "steps": 9000960,
+        "metrics": {
+          "ever_grasp": 1.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 51,
+          "reopened_after_failure": 17,
+          "reclosed_after_failure": 4,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 13,
+          "first_attempt_unresolved": 0,
+          "first_failure_by_reason": {
+            "empty_close": 51,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 0
+          },
+          "median_retry_success_tick": null
+        }
+      },
+      {
+        "steps": 10004480,
+        "metrics": {
+          "ever_grasp": 2.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 44,
+          "reopened_after_failure": 0,
+          "reclosed_after_failure": 0,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 17,
+          "first_attempt_unresolved": 3,
+          "first_failure_by_reason": {
+            "empty_close": 44,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 0
+          },
+          "median_retry_success_tick": null
+        }
+      },
+      {
+        "steps": 11002880,
+        "metrics": {
+          "ever_grasp": 1.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 60,
+          "reopened_after_failure": 0,
+          "reclosed_after_failure": 0,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 4,
+          "first_attempt_unresolved": 0,
+          "first_failure_by_reason": {
+            "empty_close": 60,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 0
+          },
+          "median_retry_success_tick": null
+        }
+      }
+    ],
+    "next_eval": 12001280,
+    "failure": null
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "row": {
+    "id": "ops14b_7009_squint_hanger_s2",
+    "status": "completed",
+    "workdir": "/myhome/lpy/claude_exp_queue_20261027/ops14b_resume7009/hanger_squint",
+    "exit_code": 0
+  },
+  "paths": [
+    [
+      "/myhome/lpy/claude_exp_queue_20261027/ops14b_resume7009/hanger_squint/reports/final_heldout.json",
+      "{\n  \"success_at_end\": 0.0,\n  \"step\": 49995264,\n  \"checkpoint\": \"/myhome/lpy/claude_exp_queue_20261027/ops14b_resume7009/hanger_squint/runs/final.pt\",\n  \"sha256\": \"48570e50ca686f2481cfb1b2605907e59c81944a085cf1017f61c534b7922e0a\"\n}"
+    ]
+  ],
+  "last": {
+    "step": 49995264,
+    "seeds": [
+      {
+        "seed": 910001,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      },
+      {
+        "seed": 910002,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      },
+      {
+        "seed": 910003,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      },
+      {
+        "seed": 910004,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      },
+      {
+        "seed": 910005,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      },
+      {
+        "seed": 910006,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      },
+      {
+        "seed": 910007,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      },
+      {
+        "seed": 910008,
+        "n": 32,
+        "success_at_end": 0,
+        "success_once": 0
+      }
+    ],
+    "n": 256,
+    "success_at_end": 0,
+    "success_once": 0
+  },
+  "best": {
+    "success_at_end": 0.0,
+    "step": 5000192,
+    "checkpoint": "/myhome/lpy/claude_exp_queue_20261027/ops14b_resume7009/hanger_squint/runs/best.pt",
+    "sha256": "29e99e4a712f9ee08b32ba01989526aed7a19be961ee23da1efe2fc6a300bb7f"
+  },
+  "filenames": [
+    "gate.json",
+    "rebuilds.json",
+    "native_n32.json",
+    "native_n512.json",
+    "materials.json"
+  ]
+}

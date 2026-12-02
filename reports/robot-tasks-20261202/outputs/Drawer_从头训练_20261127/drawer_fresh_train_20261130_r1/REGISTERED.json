@@ -1,0 +1,34 @@
+{
+  "job": "drawer_fresh_train_20261130_r1",
+  "preferred_gpu": 4,
+  "admissions": [
+    [
+      2,
+      true,
+      {
+        "total": 81920,
+        "free": 43293,
+        "current_used": 38627,
+        "new_budget": 17700,
+        "peak_sum": 39591,
+        "existing": [],
+        "untracked": 39591
+      }
+    ],
+    [
+      4,
+      true,
+      {
+        "total": 81920,
+        "free": 78548,
+        "current_used": 3372,
+        "new_budget": 17700,
+        "peak_sum": 2570,
+        "existing": [],
+        "untracked": 2570
+      }
+    ]
+  ],
+  "serial_ready": true,
+  "at": 1796026126.45834
+}

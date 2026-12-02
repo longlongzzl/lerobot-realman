@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-28T00:05:24.507960+08:00",
+  "finished": "2026-11-28T00:05:25.035335+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "control {'episodes': 64, 'verified_first_failure': 50, 'reopened_after_failure': 26, 'reclosed_after_failure': 20, 'regrasped_after_failure': 2, 'ever_grasp': 3.0, 'ever_lift': 0.0} empty 46\nrepair {'episodes': 64, 'verified_first_failure': 50, 'reopened_after_failure': 24, 'reclosed_after_failure': 20, 'regrasped_after_failure': 1, 'ever_grasp': 3.0, 'ever_lift': 0.0} empty 46\n"
+}

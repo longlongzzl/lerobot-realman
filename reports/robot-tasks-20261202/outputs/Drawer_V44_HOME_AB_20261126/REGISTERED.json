@@ -1,0 +1,34 @@
+{
+  "job": "drawer_v44_home_pair_20261126_r1",
+  "preferred_gpu": 4,
+  "admissions": [
+    [
+      2,
+      true,
+      {
+        "total": 81920,
+        "free": 56135,
+        "current_used": 25785,
+        "new_budget": 17700,
+        "peak_sum": 24980,
+        "existing": [],
+        "untracked": 24980
+      }
+    ],
+    [
+      4,
+      true,
+      {
+        "total": 81920,
+        "free": 64024,
+        "current_used": 17896,
+        "new_budget": 17700,
+        "peak_sum": 17094,
+        "existing": [],
+        "untracked": 17094
+      }
+    ]
+  ],
+  "serial_ready": true,
+  "at": 1795688827.5226302
+}

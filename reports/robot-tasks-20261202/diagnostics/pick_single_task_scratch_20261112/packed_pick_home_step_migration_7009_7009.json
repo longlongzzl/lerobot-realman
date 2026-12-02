@@ -1,0 +1,20 @@
+{
+  "host": "7009",
+  "started": "2026-11-30T21:22:13.136426+08:00",
+  "finished": "2026-11-30T21:22:20.481200+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_episode_home_step_progress_7009_20261130_r1",
+    "status": "queued",
+    "gpu": 0,
+    "budget": 125829120,
+    "source": "ours_pick_episode_home_step_progress_22_20261130_r1",
+    "matched_source_files": 12,
+    "cpu": {
+      "native_task_and_reward_passed": true,
+      "independent_episodes": true,
+      "no_old_weights": true
+    }
+  }
+}

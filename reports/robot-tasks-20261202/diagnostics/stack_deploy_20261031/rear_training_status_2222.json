@@ -1,0 +1,60 @@
+{
+  "id": "rear_training_status",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1795966387.6230917,
+    "jobs": {
+      "stage": {
+        "id": "broom_rear_stage_510_20261129_r1",
+        "status": "queued",
+        "gpu": null,
+        "preferred_gpu": 6,
+        "reason": null,
+        "exit_code": null,
+        "last_iter": 753,
+        "new_steps": 0,
+        "updates": 0,
+        "recent_updates": [],
+        "restore": null,
+        "frozen": {},
+        "pipeline": {},
+        "enabled": true,
+        "start": {},
+        "guard": {},
+        "approach": null,
+        "push": null,
+        "step_calls": null,
+        "log": "",
+        "supervisor": ""
+      },
+      "control": {
+        "id": "broom_rear_control_510_20261129_r1",
+        "status": "queued",
+        "gpu": null,
+        "preferred_gpu": 7,
+        "reason": null,
+        "exit_code": null,
+        "last_iter": 753,
+        "new_steps": 0,
+        "updates": 0,
+        "recent_updates": [],
+        "restore": null,
+        "frozen": {},
+        "pipeline": {},
+        "enabled": false,
+        "start": {},
+        "guard": {},
+        "approach": null,
+        "push": null,
+        "step_calls": null,
+        "log": "",
+        "supervisor": ""
+      }
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:33:02.982294+08:00",
+  "finished": "2026-11-29T23:33:03.169926+08:00",
+  "persistent_connection": true
+}

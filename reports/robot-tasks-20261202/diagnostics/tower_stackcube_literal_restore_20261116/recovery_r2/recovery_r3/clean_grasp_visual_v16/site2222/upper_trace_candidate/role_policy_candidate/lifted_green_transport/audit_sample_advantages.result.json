@@ -1,0 +1,65 @@
+{
+  "id": "48f7d53fc01048eda3da3aab7887e1e7",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "episodes": 1024,
+    "model": "415a2bc3a923e85b02e33c38b5ce2775dd3218cd00e0d481dbdf5ab5136a6bd9",
+    "windows_by_future_controls": {
+      "32": {
+        "windows": 16,
+        "episodes": 7,
+        "approach_adv": {
+          "n": 13,
+          "median": 2.933282300790977
+        },
+        "away_adv": {
+          "n": 1,
+          "median": 2.0684903470099236
+        },
+        "within_episode_approach_minus_away": {
+          "n": 1,
+          "median": -0.22408025068211224
+        },
+        "positive_within_episode": 0
+      },
+      "96": {
+        "windows": 13,
+        "episodes": 6,
+        "approach_adv": {
+          "n": 11,
+          "median": 2.757870962685075
+        },
+        "away_adv": {
+          "n": 1,
+          "median": 2.104816684208368
+        },
+        "within_episode_approach_minus_away": {
+          "n": 1,
+          "median": -0.2440003329168956
+        },
+        "positive_within_episode": 0
+      }
+    },
+    "normalized_entry_change": {
+      "n": 13,
+      "median": -0.06873105974187188
+    },
+    "actual_hold_minus_next_drop": {
+      "n": 35,
+      "median": 0.3485374450683594
+    },
+    "candidate_hold_minus_next_drop": {
+      "n": 35,
+      "median": 0.2774272046904547
+    },
+    "candidate_hold_above_next_drop": 35
+  },
+  "host": "2222",
+  "started": "2026-11-26T17:54:28.227832+08:00",
+  "finished": "2026-11-26T17:54:28.669652+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

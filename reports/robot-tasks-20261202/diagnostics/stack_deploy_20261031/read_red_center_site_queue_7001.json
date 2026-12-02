@@ -1,0 +1,24 @@
+{
+  "host": "7001",
+  "started": "2026-12-01T21:37:17.848798+08:00",
+  "finished": "2026-12-01T21:37:18.522353+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "queue": "/myhome/lpy/claude_exp_7001/claude_queue",
+    "counts": {
+      "held": 27,
+      "migrated": 4,
+      "completed": 33,
+      "failed": 16
+    },
+    "gpu": [
+      "0, 24564, 1, 0",
+      "1, 24564, 1, 0",
+      "2, 24564, 1, 0",
+      "3, 24564, 1, 0"
+    ],
+    "version_rows": [],
+    "waiting": 0
+  }
+}

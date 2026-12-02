@@ -1,0 +1,90 @@
+{
+  "host": "7009",
+  "started": "2026-11-27T12:35:55.232955+08:00",
+  "finished": "2026-11-27T12:35:55.963185+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "gpu0_other_jobs": [],
+    "ours_pick_reflong_grasp_7009_20261125_r1": {
+      "id": "ours_pick_reflong_grasp_7009_20261125_r1",
+      "status": "completed",
+      "gpu": 1,
+      "reason": null,
+      "exit_code": 0,
+      "INITIALIZATION.json": {
+        "checkpoint": null,
+        "fresh_adam": true,
+        "model_sha256": "49a3b7e0fd73dada9fcf5e7922749a4a161b299474696b6c1386716d75ec1092",
+        "planned_training_steps": 125829120,
+        "optimizer_groups": 1
+      },
+      "CPU_PREFLIGHT.json": {
+        "exit_code": 0,
+        "output": "{\"cpu_ok\": true, \"reward_parity_samples\": 8192, \"max_abs_difference\": 0, \"historical_retry_chain\": true, \"no_weight_input\": true, \"optimizer_updates\": 0}\n",
+        "errors": "\u001b[33;1m2026-11-25 02:43:19,961 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n"
+      },
+      "progress": "Epoch: 3072, global_step=125788160",
+      "preflight": "REFLONG_GRASP_NATIVE_PREFLIGHT_PASS 204800 640 0.0001",
+      "tail": [
+        "GRASP99_HELDOUT_SCENE_COMPLETE 941215",
+        "FLEET_EVALUATION {\"control\": \"absolute\", \"reward\": \"reflong_grasp\", \"phase\": \"formal_scratch\", \"evaluation\": 78, \"n\": 32, \"seed\": 941216, \"checkpoint_iteration\": null, \"ever\": {\"retry_failed_close\": 0, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 32, \"lift_ever\": 0, \"current_lift_hold\": 0, \"verified_failed\": 0, \"verified_opened\": 0, \"verified_regrasped\": 0, \"verified_recovered\": 0}, \"at_end\": {\"retry_failed_close\": 0, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 32, \"lift_ever\": 0, \"current_lift_hold\": 0, \"verified_failed\": 0, \"verified_opened\": 0, \"verified_regrasped\": 0, \"verified_recovered\": 0}, \"mean\": {\"action\": -2.1221094131469727, \"close_saturated\": 0.011914062313735485, \"open_command\": 0.9727539420127869, \"closed_fraction\": 0.020325658842921257, \"pair\": 0.01611328125, \"touch_table\": 0.0, \"tcp_distance\": 0.006824152078479528}, \"reopen_given_failed\": null, \"regrasp_given_reopened\": null, \"time_unix\": 1795679109.2961013}",
+        "GRASP99_HELDOUT_SCENE_COMPLETE 941216",
+        "model saved to runs/ours_pick_reflong_grasp_7009_20261125_r1_1/final_ckpt.pt",
+        "FLEET_PPO_RETURNED_SUCCESSFULLY formal_scratch absolute reflong_grasp"
+      ],
+      "latest_eval": {
+        "retry_failed_close": 0,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 32,
+        "lift_ever": 0,
+        "current_lift_hold": 0,
+        "verified_failed": 0,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0
+      }
+    },
+    "ours_pick_reflong_full_hold_7009_20261125_r1": {
+      "id": "ours_pick_reflong_full_hold_7009_20261125_r1",
+      "status": "completed",
+      "gpu": 0,
+      "reason": null,
+      "exit_code": 0,
+      "INITIALIZATION.json": {
+        "checkpoint": null,
+        "fresh_adam": true,
+        "model_sha256": "49a3b7e0fd73dada9fcf5e7922749a4a161b299474696b6c1386716d75ec1092",
+        "planned_training_steps": 125829120,
+        "optimizer_groups": 1
+      },
+      "CPU_PREFLIGHT.json": {
+        "exit_code": 0,
+        "output": "{\"cases\": 8192, \"cpu_finite\": true, \"physical_hold_dominates_release\": true, \"home\": 0, \"training_weight_input\": null}\n",
+        "errors": "\u001b[33;1m2026-11-25 22:33:27,166 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n"
+      },
+      "progress": "Epoch: 3072, global_step=125788160",
+      "preflight": "REFLONG_GRASP_NATIVE_PREFLIGHT_PASS 204800 640 0.0001",
+      "tail": [
+        "GRASP99_HELDOUT_SCENE_COMPLETE 941215",
+        "FLEET_EVALUATION {\"control\": \"absolute\", \"reward\": \"reflong_full_hold\", \"phase\": \"formal_scratch\", \"evaluation\": 78, \"n\": 32, \"seed\": 941216, \"checkpoint_iteration\": null, \"ever\": {\"retry_failed_close\": 3, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 29, \"lift_ever\": 29, \"current_lift_hold\": 29, \"verified_failed\": 3, \"verified_opened\": 2, \"verified_regrasped\": 0, \"verified_recovered\": 0}, \"at_end\": {\"retry_failed_close\": 3, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 29, \"lift_ever\": 29, \"current_lift_hold\": 28, \"verified_failed\": 3, \"verified_opened\": 2, \"verified_regrasped\": 0, \"verified_recovered\": 0}, \"mean\": {\"action\": 1.5904128551483154, \"close_saturated\": 0.85009765625, \"open_command\": 0.0751953125, \"closed_fraction\": 0.7682263255119324, \"pair\": 0.80810546875, \"touch_table\": 0.010449218563735485, \"tcp_distance\": 0.04215613380074501}, \"reopen_given_failed\": 0.0, \"regrasp_given_reopened\": null, \"time_unix\": 1795732390.198858}",
+        "GRASP99_HELDOUT_SCENE_COMPLETE 941216",
+        "model saved to runs/ours_pick_reflong_full_hold_7009_20261125_r1_1/final_ckpt.pt",
+        "FLEET_PPO_RETURNED_SUCCESSFULLY formal_scratch absolute reflong_full_hold"
+      ],
+      "latest_eval": {
+        "retry_failed_close": 3,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 29,
+        "lift_ever": 29,
+        "current_lift_hold": 29,
+        "verified_failed": 3,
+        "verified_opened": 2,
+        "verified_regrasped": 0,
+        "verified_recovered": 0
+      }
+    }
+  }
+}

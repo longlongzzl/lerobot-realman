@@ -1,0 +1,28 @@
+{
+  "host": "22",
+  "started": "2026-11-30T16:11:02.572440+08:00",
+  "finished": "2026-11-30T16:11:03.227376+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "protocol": {
+      "evaluation_protocol_sha256": "167f185bd0f7cd33a26c1187e87e50dca76e17a790441277668071d9f8b249a5",
+      "native_argv": [],
+      "native_entry": "/home/lpy/claude_exp/eval_tower_sixstage_home_2441_baseline_fixed_22_20261130/native_replay.py",
+      "native_entry_sha256": "7c012a7566c5f7c31001b8a5d11e93f7f37aa1c87a0d1b9d9d11f33c188d950a",
+      "native_report": "/home/lpy/claude_exp/eval_tower_sixstage_home_2441_baseline_fixed_22_20261130/artifacts/NATIVE_REPORT.json"
+    },
+    "similar": [],
+    "partial": [
+      "REPORT.json",
+      "upper_geometry_30002.npz",
+      "ppo_30002_lane10.mp4",
+      "release_30002.npz",
+      "upper_geometry_30001.npz",
+      "ppo_30001_lane17.mp4",
+      "release_30001.npz",
+      "native.log"
+    ],
+    "free": "0, 6939 MiB, 95 %\n1, 26726 MiB, 54 %\n"
+  }
+}

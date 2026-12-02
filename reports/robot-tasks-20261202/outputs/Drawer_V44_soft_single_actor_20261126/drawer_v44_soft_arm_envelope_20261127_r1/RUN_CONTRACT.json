@@ -1,0 +1,11 @@
+{
+  "kind": "v44_arm_envelope_only",
+  "weight": "1e6c12cf96facc1a2ac3f5ae700a2dd9fa3cbf29c0052638133ef19c4f3f780c",
+  "bounds_sha": "ef446de36311d662236b23703a08153043755427a715806415ca65fa8ed1e9b2",
+  "training_cap_per_arm": 0,
+  "eval_seeds": [
+    761101,
+    761102
+  ],
+  "evaluation_steps": 15360
+}

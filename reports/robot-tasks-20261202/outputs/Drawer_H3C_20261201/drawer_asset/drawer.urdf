@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="h3c_wide_handle_drawer">
+  <material name="cabinet">
+    <color rgba="0.85 0.85 0.82 1" />
+  </material>
+  <material name="grip">
+    <color rgba="0.18 0.19 0.20 1" />
+  </material>
+  <link name="frame">
+    <visual>
+      <geometry>
+        <mesh filename="frame.stl" />
+      </geometry>
+      <material name="cabinet" />
+    </visual>
+    <collision>
+      <origin xyz="-0.153 -0.041 0.096" />
+      <geometry>
+        <box size="0.004 0.252 0.192" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.153 -0.041 0.096" />
+      <geometry>
+        <box size="0.004 0.252 0.192" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 -0.165 0.096" />
+      <geometry>
+        <box size="0.302 0.004 0.192" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 -0.039 0.002" />
+      <geometry>
+        <box size="0.302 0.248 0.004" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 -0.039 0.096" />
+      <geometry>
+        <box size="0.302 0.248 0.004" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 -0.039 0.19" />
+      <geometry>
+        <box size="0.302 0.248 0.004" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="lower_drawer">
+    <visual>
+      <geometry>
+        <mesh filename="lower_drawer.stl" />
+      </geometry>
+      <material name="cabinet" />
+    </visual>
+    <collision>
+      <origin xyz="0 -0.1235 0.002" />
+      <geometry>
+        <box size="0.3004 0.247 0.004" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 -0.002 0.0455" />
+      <geometry>
+        <box size="0.3004 0.004 0.083" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 -0.245 0.0455" />
+      <geometry>
+        <box size="0.3004 0.004 0.083" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.1482 -0.1235 0.0455" />
+      <geometry>
+        <box size="0.004 0.239 0.083" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.1482 -0.1235 0.0455" />
+      <geometry>
+        <box size="0.004 0.239 0.083" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lower_drawer_fixed" type="fixed">
+    <parent link="frame" />
+    <child link="lower_drawer" />
+    <origin xyz="0 0.085 0.00435" />
+  </joint>
+  <link name="door">
+    <visual>
+      <geometry>
+        <mesh filename="door.stl" />
+      </geometry>
+      <material name="cabinet" />
+    </visual>
+    <collision>
+      <origin xyz="0 -0.1235 0.002" />
+      <geometry>
+        <box size="0.3004 0.247 0.004" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 -0.002 0.0455" />
+      <geometry>
+        <box size="0.3004 0.004 0.083" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 -0.245 0.0455" />
+      <geometry>
+        <box size="0.3004 0.004 0.083" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.1482 -0.1235 0.0455" />
+      <geometry>
+        <box size="0.004 0.239 0.083" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.1482 -0.1235 0.0455" />
+      <geometry>
+        <box size="0.004 0.239 0.083" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="door_joint" type="prismatic">
+    <parent link="frame" />
+    <child link="door" />
+    <origin xyz="0 0.085 0.09835" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper=".080" effort="80" velocity=".35" />
+    <dynamics damping=".35" friction=".25" />
+  </joint>
+  <link name="handle">
+    <visual>
+      <geometry>
+        <mesh filename="handle.stl" />
+      </geometry>
+      <material name="grip" />
+    </visual>
+    <collision>
+      <origin xyz="0 0.041 0.044" />
+      <geometry>
+        <box size="0.1 0.014 0.016" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="handle_fixed" type="fixed">
+    <parent link="door" />
+    <child link="handle" />
+    <origin xyz="0 0 0" />
+  </joint>
+  <link name="left_handle_post">
+    <visual>
+      <geometry>
+        <mesh filename="left_handle_post.stl" />
+      </geometry>
+      <material name="grip" />
+    </visual>
+    <collision>
+      <origin xyz="-0.057 0.024 0.044" />
+      <geometry>
+        <box size="0.014 0.048 0.016" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_handle_post_fixed" type="fixed">
+    <parent link="door" />
+    <child link="left_handle_post" />
+    <origin xyz="0 0 0" />
+  </joint>
+  <link name="right_handle_post">
+    <visual>
+      <geometry>
+        <mesh filename="right_handle_post.stl" />
+      </geometry>
+      <material name="grip" />
+    </visual>
+    <collision>
+      <origin xyz="0.057 0.024 0.044" />
+      <geometry>
+        <box size="0.014 0.048 0.016" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_handle_post_fixed" type="fixed">
+    <parent link="door" />
+    <child link="right_handle_post" />
+    <origin xyz="0 0 0" />
+  </joint>
+</robot>

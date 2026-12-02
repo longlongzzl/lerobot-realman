@@ -1,0 +1,20 @@
+{
+  "absolute": {
+    "grasp": 0,
+    "opened": 0,
+    "released": 0,
+    "final": 0,
+    "displaced": 1,
+    "n": 64,
+    "max_base_mm": 69.83582305908203
+  },
+  "current_delta": {
+    "grasp": 0,
+    "opened": 0,
+    "released": 0,
+    "final": 0,
+    "displaced": 0,
+    "n": 64,
+    "max_base_mm": 1.000261902809143
+  }
+}

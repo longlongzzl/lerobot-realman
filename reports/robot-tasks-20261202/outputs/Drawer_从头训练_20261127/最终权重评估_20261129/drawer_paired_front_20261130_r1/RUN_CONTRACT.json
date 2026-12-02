@@ -1,0 +1,21 @@
+{
+  "training_cap_per_arm": 0,
+  "evaluation_steps": 30720,
+  "seeds": [
+    741913
+  ],
+  "weights": {
+    "record": {
+      "checkpoint": "/data-training/zz/claude_robot_rl/out/drawer_fresh_train_20261130_r1/runs/fresh_clean_drawer_714302/ckpt_129_success0.000.pt",
+      "sha256": "0d849fe4f76aafd830e31fbfed14314f65c196844b177c2288bb1399eedf0d82"
+    },
+    "previous": {
+      "checkpoint": "/data-training/zz/claude_robot_rl/out/drawer_fresh_train_20261129_r1/runs/fresh_clean_drawer_714302/ckpt_129_success0.000.pt",
+      "sha256": "0f1a473d3d0659a716b885364c0e9d002f184570eab207c756384b8b77b837bd"
+    },
+    "v44": {
+      "checkpoint": "/data-training/zz/claude_robot_rl/out/drawer_v44_home_pair_20261126_r1/legacy.pt",
+      "sha256": "1e6c12cf96facc1a2ac3f5ae700a2dd9fa3cbf29c0052638133ef19c4f3f780c"
+    }
+  }
+}

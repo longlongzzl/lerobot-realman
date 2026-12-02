@@ -1,0 +1,35 @@
+{
+  "host": "zz",
+  "started": "2026-11-30T15:37:03.340462+08:00",
+  "finished": "2026-11-30T15:37:04.454728+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "controls": 29303152,
+    "age": 60551,
+    "n": 16,
+    "horizon": 320,
+    "rounds": 5723,
+    "all": {
+      "sps": 107.48,
+      "seconds": 47.12,
+      "elapsed_hours": 75.718
+    },
+    "last50": {
+      "sps": 110.79,
+      "seconds": 46.32,
+      "elapsed_hours": 0.642
+    },
+    "matched": {
+      "sps": 147.08,
+      "seconds": 34.42,
+      "elapsed_hours": 5.115
+    },
+    "first_hour": {
+      "sps": 99.68,
+      "seconds": 49.03,
+      "elapsed_hours": 0.442
+    },
+    "evaluation": 614400
+  }
+}

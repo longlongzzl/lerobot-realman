@@ -1,0 +1,17 @@
+{
+  "id": "cc2a5916308344f3a05ce531ad66190f",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "torch": "2.6.0+cu124",
+    "kinematics": "/data4/py/baseline_validation_22/venv/lib/python3.9/site-packages/pytorch_kinematics/__init__.py",
+    "jacobian": "(self, th, locations=None, **kwargs)"
+  },
+  "host": "2222",
+  "started": "2026-11-26T16:47:01.112298+08:00",
+  "finished": "2026-11-26T16:47:03.307778+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

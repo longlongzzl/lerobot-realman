@@ -1,0 +1,14 @@
+{
+  "kind": "train",
+  "training_cap_per_arm": 41943040,
+  "random_initialization": true,
+  "checkpoint": null,
+  "tcl_weight": 0,
+  "absolute_gripper": true,
+  "cabinet_mass_kg": 5,
+  "clean_open_m": 0.06,
+  "hold_controls": 3,
+  "forbid_base_translation_m": 0.01,
+  "forbid_base_lift_m": 0.005,
+  "forbid_base_rotation_degrees": 3
+}

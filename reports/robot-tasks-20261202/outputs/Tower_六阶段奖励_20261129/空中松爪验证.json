@@ -1,0 +1,206 @@
+{
+  "cpu": {
+    "original": {
+      "trial": "centered_clean_freefall",
+      "initial_gap_mm": [
+        10.0,
+        15.0,
+        20.0,
+        30.0,
+        50.0
+      ],
+      "first_unheld_gap_mm": [
+        0.0,
+        2.73749977350235,
+        7.737499661743641,
+        17.737500369548798,
+        37.73749992251396
+      ],
+      "handoff": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "collision": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "candidate": {
+      "trial": "centered_clean_freefall",
+      "initial_gap_mm": [
+        10.0,
+        15.0,
+        20.0,
+        30.0,
+        50.0
+      ],
+      "first_unheld_gap_mm": [
+        0.0,
+        2.73749977350235,
+        7.737499661743641,
+        17.737500369548798,
+        37.73749992251396
+      ],
+      "handoff": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "collision": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "negative": {
+      "trial": "centered_clean_freefall",
+      "initial_gap_mm": [
+        40.0,
+        40.0,
+        40.0,
+        75.0,
+        40.0
+      ],
+      "first_unheld_gap_mm": [
+        27.73749828338623,
+        27.73749828338623,
+        27.73749828338623,
+        62.73750215768814,
+        27.73749828338623
+      ],
+      "handoff": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "collision": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "regression": {
+      "passed": true,
+      "CPU_only": true,
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "lane_controls": 285,
+      "natural_contact_exempt": true,
+      "early_drop_rejected": true,
+      "pregrasp_wrong_contact_penalized": true,
+      "actual_aperture_used": true,
+      "partial_reset": true,
+      "repeated_reads": true,
+      "normalization_divisor": 8
+    }
+  },
+  "same_physical_steps": {
+    "status": "completed",
+    "episodes_completed": 256,
+    "gpu": 1,
+    "rc": 0,
+    "totals": {
+      "original": 28,
+      "proposed": 40,
+      "physical_clean10": 155,
+      "original_tower": 0,
+      "proposed_tower": 0,
+      "centered_path": 68
+    },
+    "added": [
+      [
+        30001,
+        25
+      ],
+      [
+        30002,
+        11
+      ],
+      [
+        30003,
+        1
+      ],
+      [
+        30004,
+        15
+      ],
+      [
+        30004,
+        19
+      ],
+      [
+        30005,
+        9
+      ],
+      [
+        30006,
+        16
+      ],
+      [
+        30006,
+        24
+      ],
+      [
+        30006,
+        27
+      ],
+      [
+        30007,
+        25
+      ],
+      [
+        30007,
+        27
+      ],
+      [
+        30008,
+        3
+      ]
+    ],
+    "lost": [],
+    "model": "90d9fe4b7552ae90589568c872735a38986755c5c435ec69f80f4ccc541947f2",
+    "passed": true
+  },
+  "previous_policy_geometry_on_22": {
+    "iteration": 2441,
+    "group": "baseline_fixed",
+    "counts": {
+      "episodes": 256,
+      "green_role": 35,
+      "red_lift_then_lower_stable10": 156,
+      "both": 35,
+      "physical_pregrasp_eligible": 156,
+      "physical_pregrasp_touch": 4,
+      "physical_without_handoff": 121,
+      "ever_held_above_center": 70,
+      "ever_held_in_release_window": 70,
+      "last_held_high_over_center": 25,
+      "last_held_in_release_window": 64,
+      "first_unheld_still_high_after_centered_grasp": 18,
+      "first_unheld_physically_open": 0,
+      "opening_progress_or_open": 18,
+      "no_blue_finger_during_last_release": 18
+    },
+    "last_held_sample_count": 121
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "host": "22",
+  "started": "2026-12-01T21:55:55.371657+08:00",
+  "finished": "2026-12-01T21:55:55.922153+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "assets": [
+      [
+        "urdf",
+        true
+      ],
+      [
+        "texture",
+        true
+      ],
+      [
+        "move.glb",
+        false
+      ]
+    ],
+    "parts": {
+      "std_patch.py": [
+        "from mani_skill.envs.tasks.digital_twins.base_env import BaseDigitalTwinEnv  # noqa: E402"
+      ],
+      "pick_anything.py": [
+        "            import mani_skill.envs.tasks.digital_twins.so101_arm_with_two_cameras as tasks",
+        "        parent.VISDEX_URDF_ROOT = root / \"urdf\"",
+        "        parent.VISDEX_TEXTURE_ROOT = root / \"texture\""
+      ]
+    },
+    "n": 140
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "4c54f86c48d341169b5083779ad76d3c",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "gpu": 6,
+    "exit_code": 0,
+    "scenes": 4,
+    "counts": {
+      "active": 38111,
+      "transport": 350,
+      "original": 37761,
+      "top_pose": 189,
+      "joint_good": 80,
+      "unexpected_changes": 0
+    },
+    "max_abs_error": 1.1920928955078125e-07,
+    "same_initial_rgb": 64,
+    "same_first_events": 72,
+    "episodes": 128
+  },
+  "host": "2222",
+  "started": "2026-11-26T17:53:38.183052+08:00",
+  "finished": "2026-11-26T17:53:38.362376+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

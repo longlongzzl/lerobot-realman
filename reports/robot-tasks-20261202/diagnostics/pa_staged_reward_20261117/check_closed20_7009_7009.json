@@ -1,0 +1,8 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T22:57:48.840655+08:00",
+  "finished": "2026-11-29T22:57:49.599138+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "6\n0, 11987 MiB\n1, 24258 MiB\n{'command': ['/home/lpy/anaconda3/envs/maniskill3/bin/python', '-B', '-u', '/myhome/lpy/pa_relocated_acquire_first_20261117_r1/mirror/pa_lift_credit_s1_long_7009_20261119_r1/continuation_worker.py'], 'env': {'PYTHONNOUSERSITE': '1', 'WANDB_MODE': 'disabled', 'MS_ASSET_DIR': '/home/lpy/.maniskill', 'OPENBLAS_NUM_THREADS': '1', 'NO_ALBUMENTATIONS_UPDATE': '1', 'PA_CANONICAL_JOB_ID': 'pa_lift_credit_s1_long_7009_20261119_r1'}, 'kind': 'authorized-same-learner-bounded-continuation', 'peak_mib': 11730, 'allowed_gpus': None}\n"
+}

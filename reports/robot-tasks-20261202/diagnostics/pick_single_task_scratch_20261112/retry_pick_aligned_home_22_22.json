@@ -1,0 +1,25 @@
+{
+  "host": "22",
+  "started": "2026-11-27T00:42:45.381174+08:00",
+  "finished": "2026-11-27T00:42:52.947437+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_aligned_home_22_20261127_r4",
+    "gpu": 0,
+    "status": "queued",
+    "cards": [
+      [
+        32485,
+        0
+      ]
+    ],
+    "actual_previous_peak_mib": 21263,
+    "previous_budget": 19621,
+    "current_budget": 26540,
+    "previous_steps": 4751360,
+    "new_training_steps": 125829120,
+    "checkpoint": null,
+    "cpu": "{\"same_native_arm\": true, \"same_joint_observation\": true, \"checkpoint\": null, \"updates\": 0}\n"
+  }
+}

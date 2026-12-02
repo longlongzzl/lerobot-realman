@@ -1,0 +1,323 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T16:57:54.511516+08:00",
+  "finished": "2026-12-01T16:57:55.011728+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "points": [
+      {
+        "step": 0,
+        "decay2": {
+          "n": 32,
+          "grasp": 29,
+          "lift": 27,
+          "held": 26,
+          "home": 0,
+          "median_held_q_error_l2": 2.6751139163970947,
+          "normalized_home_among_stable": 0.008529539970967859
+        },
+        "decay1": {
+          "n": 32,
+          "grasp": 29,
+          "lift": 27,
+          "held": 26,
+          "home": 0,
+          "median_held_q_error_l2": 2.6751139163970947,
+          "normalized_home_among_stable": 0.08780956598268887
+        },
+        "paired": null
+      },
+      {
+        "step": 204800,
+        "decay2": {
+          "n": 32,
+          "grasp": 28,
+          "lift": 25,
+          "held": 25,
+          "home": 0,
+          "median_held_q_error_l2": 2.67183780670166,
+          "normalized_home_among_stable": 0.009006520108520658
+        },
+        "decay1": {
+          "n": 32,
+          "grasp": 27,
+          "lift": 25,
+          "held": 25,
+          "home": 0,
+          "median_held_q_error_l2": 2.6186578273773193,
+          "normalized_home_among_stable": 0.0902916911983468
+        },
+        "paired": {
+          "held_in_all_four": 22,
+          "decay2_median_change": -0.0059299468994140625,
+          "decay1_median_change": -0.05327582359313965,
+          "median_difference_in_changes": -0.053484439849853516,
+          "decay1_closer_than_start": 21,
+          "decay2_closer_than_start": 14
+        }
+      },
+      {
+        "step": 409600,
+        "decay2": {
+          "n": 32,
+          "grasp": 30,
+          "lift": 27,
+          "held": 26,
+          "home": 0,
+          "median_held_q_error_l2": 2.6007239818573,
+          "normalized_home_among_stable": 0.010294483347873334
+        },
+        "decay1": {
+          "n": 32,
+          "grasp": 27,
+          "lift": 23,
+          "held": 23,
+          "home": 0,
+          "median_held_q_error_l2": 2.613609552383423,
+          "normalized_home_among_stable": 0.08971534708341306
+        },
+        "paired": {
+          "held_in_all_four": 20,
+          "decay2_median_change": -0.07201290130615234,
+          "decay1_median_change": -0.061669111251831055,
+          "median_difference_in_changes": 0.013798952102661133,
+          "decay1_closer_than_start": 19,
+          "decay2_closer_than_start": 19
+        }
+      },
+      {
+        "step": 614400,
+        "decay2": {
+          "n": 32,
+          "grasp": 29,
+          "lift": 28,
+          "held": 28,
+          "home": 0,
+          "median_held_q_error_l2": 2.661611795425415,
+          "normalized_home_among_stable": 0.010063148579892942
+        },
+        "decay1": {
+          "n": 32,
+          "grasp": 29,
+          "lift": 26,
+          "held": 25,
+          "home": 0,
+          "median_held_q_error_l2": 2.5580506324768066,
+          "normalized_home_among_stable": 0.10016863834612857
+        },
+        "paired": {
+          "held_in_all_four": 21,
+          "decay2_median_change": -0.015283823013305664,
+          "decay1_median_change": -0.13222885131835938,
+          "median_difference_in_changes": -0.10853219032287598,
+          "decay1_closer_than_start": 21,
+          "decay2_closer_than_start": 19
+        }
+      },
+      {
+        "step": 819200,
+        "decay2": {
+          "n": 32,
+          "grasp": 30,
+          "lift": 28,
+          "held": 27,
+          "home": 0,
+          "median_held_q_error_l2": 2.623108386993408,
+          "normalized_home_among_stable": 0.011995666919470216
+        },
+        "decay1": {
+          "n": 32,
+          "grasp": 29,
+          "lift": 27,
+          "held": 27,
+          "home": 0,
+          "median_held_q_error_l2": 2.357740879058838,
+          "normalized_home_among_stable": 0.10693554610540744
+        },
+        "paired": {
+          "held_in_all_four": 21,
+          "decay2_median_change": -0.0505373477935791,
+          "decay1_median_change": -0.3235454559326172,
+          "median_difference_in_changes": -0.26342296600341797,
+          "decay1_closer_than_start": 21,
+          "decay2_closer_than_start": 20
+        }
+      },
+      {
+        "step": 1024000,
+        "decay2": {
+          "n": 32,
+          "grasp": 28,
+          "lift": 28,
+          "held": 25,
+          "home": 0,
+          "median_held_q_error_l2": 2.6703295707702637,
+          "normalized_home_among_stable": 0.010385939947759718
+        },
+        "decay1": {
+          "n": 32,
+          "grasp": 31,
+          "lift": 29,
+          "held": 27,
+          "home": 0,
+          "median_held_q_error_l2": 2.3330776691436768,
+          "normalized_home_among_stable": 0.10964095768908322
+        },
+        "paired": {
+          "held_in_all_four": 19,
+          "decay2_median_change": -0.005902290344238281,
+          "decay1_median_change": -0.33031463623046875,
+          "median_difference_in_changes": -0.32102036476135254,
+          "decay1_closer_than_start": 19,
+          "decay2_closer_than_start": 15
+        }
+      },
+      {
+        "step": 1228800,
+        "decay2": {
+          "n": 32,
+          "grasp": 30,
+          "lift": 29,
+          "held": 28,
+          "home": 0,
+          "median_held_q_error_l2": 2.707422614097595,
+          "normalized_home_among_stable": 0.010822447836265462
+        },
+        "decay1": {
+          "n": 32,
+          "grasp": 31,
+          "lift": 30,
+          "held": 27,
+          "home": 0,
+          "median_held_q_error_l2": 2.3555490970611572,
+          "normalized_home_among_stable": 0.11609007204929622
+        },
+        "paired": {
+          "held_in_all_four": 21,
+          "decay2_median_change": 0.03618216514587402,
+          "decay1_median_change": -0.32259464263916016,
+          "median_difference_in_changes": -0.3526885509490967,
+          "decay1_closer_than_start": 21,
+          "decay2_closer_than_start": 3
+        }
+      },
+      {
+        "step": 1433600,
+        "decay2": {
+          "n": 32,
+          "grasp": 31,
+          "lift": 31,
+          "held": 30,
+          "home": 0,
+          "median_held_q_error_l2": 2.7332838773727417,
+          "normalized_home_among_stable": 0.009452122039384737
+        },
+        "decay1": {
+          "n": 32,
+          "grasp": 30,
+          "lift": 28,
+          "held": 27,
+          "home": 0,
+          "median_held_q_error_l2": 2.4262168407440186,
+          "normalized_home_among_stable": 0.10438906630155084
+        },
+        "paired": {
+          "held_in_all_four": 22,
+          "decay2_median_change": 0.06175673007965088,
+          "decay1_median_change": -0.2549020051956177,
+          "median_difference_in_changes": -0.32049858570098877,
+          "decay1_closer_than_start": 22,
+          "decay2_closer_than_start": 1
+        }
+      },
+      {
+        "step": 1638400,
+        "decay2": {
+          "n": 32,
+          "grasp": 29,
+          "lift": 24,
+          "held": 24,
+          "home": 0,
+          "median_held_q_error_l2": 2.7196502685546875,
+          "normalized_home_among_stable": 0.010935352290000639
+        },
+        "decay1": {
+          "n": 32,
+          "grasp": 28,
+          "lift": 25,
+          "held": 25,
+          "home": 0,
+          "median_held_q_error_l2": 2.4703543186187744,
+          "normalized_home_among_stable": 0.10464494266390877
+        },
+        "paired": {
+          "held_in_all_four": 20,
+          "decay2_median_change": 0.04359567165374756,
+          "decay1_median_change": -0.1936814785003662,
+          "median_difference_in_changes": -0.23521161079406738,
+          "decay1_closer_than_start": 20,
+          "decay2_closer_than_start": 2
+        }
+      },
+      {
+        "step": 1843200,
+        "decay2": {
+          "n": 32,
+          "grasp": 30,
+          "lift": 28,
+          "held": 28,
+          "home": 0,
+          "median_held_q_error_l2": 2.724541187286377,
+          "normalized_home_among_stable": 0.010149777105999848
+        },
+        "decay1": {
+          "n": 32,
+          "grasp": 29,
+          "lift": 28,
+          "held": 27,
+          "home": 0,
+          "median_held_q_error_l2": 2.518312931060791,
+          "normalized_home_among_stable": 0.10549949697798605
+        },
+        "paired": {
+          "held_in_all_four": 22,
+          "decay2_median_change": 0.05006837844848633,
+          "decay1_median_change": -0.1446070671081543,
+          "median_difference_in_changes": -0.2022918462753296,
+          "decay1_closer_than_start": 22,
+          "decay2_closer_than_start": 1
+        }
+      },
+      {
+        "step": 2048000,
+        "decay2": {
+          "n": 32,
+          "grasp": 30,
+          "lift": 29,
+          "held": 27,
+          "home": 0,
+          "median_held_q_error_l2": 2.6978213787078857,
+          "normalized_home_among_stable": 0.010191297169420742
+        },
+        "decay1": {
+          "n": 32,
+          "grasp": 30,
+          "lift": 27,
+          "held": 26,
+          "home": 0,
+          "median_held_q_error_l2": 2.498612642288208,
+          "normalized_home_among_stable": 0.10428326984749973
+        },
+        "paired": {
+          "held_in_all_four": 22,
+          "decay2_median_change": 0.024904966354370117,
+          "decay1_median_change": -0.1679908037185669,
+          "median_difference_in_changes": -0.19152796268463135,
+          "decay1_closer_than_start": 22,
+          "decay2_closer_than_start": 2
+        }
+      }
+    ]
+  }
+}

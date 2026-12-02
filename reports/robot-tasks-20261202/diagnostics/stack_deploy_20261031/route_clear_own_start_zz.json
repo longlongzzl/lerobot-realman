@@ -1,0 +1,12 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T20:52:46.618188+08:00",
+  "finished": "2026-12-01T20:52:47.435050+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "archived": "/data-training/zz/claude_robot_rl/out/dispatcher_ops16/broom_route_safe_path_1348_1201_r1_from1455.terminal_start_archived.json",
+    "ready": true,
+    "restored": "eval_broom_route_1412_1201_r1"
+  }
+}

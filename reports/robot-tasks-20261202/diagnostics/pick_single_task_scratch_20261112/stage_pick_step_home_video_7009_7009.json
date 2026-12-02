@@ -1,0 +1,13 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T14:24:47.191829+08:00",
+  "finished": "2026-12-01T14:24:48.572932+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_pick_step_home_61440000_video_7009_20261201",
+    "status": "queued",
+    "episodes": 32,
+    "source_step": 61440000
+  }
+}

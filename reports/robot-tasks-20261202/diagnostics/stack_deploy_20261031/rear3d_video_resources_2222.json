@@ -1,0 +1,20 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T14:24:56.176300+08:00",
+  "finished": "2026-12-01T14:24:58.559979+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "smi": "0, NVIDIA GeForce RTX 3090, 13812\n1, NVIDIA GeForce RTX 3090, 24251\n2, NVIDIA GeForce RTX 3090, 24251\n3, NVIDIA GeForce RTX 3090, 15735\n4, NVIDIA GeForce RTX 3090, 14928\n5, NVIDIA GeForce RTX 3090, 15751\n6, NVIDIA GeForce RTX 3090, 13730\n7, NVIDIA GeForce RTX 3090, 15062\n",
+    "serial": null,
+    "ffmpeg": true,
+    "pending": [
+      "doorclose_paper_bc_s5_20261125_r1",
+      "doorclose_paper_dagger_s5_20261125_r1",
+      "hanger_v114_bc_s1_20261126_r1",
+      "hanger_v114_bc_s2_20261126_r1",
+      "hanger_v114_bc_s3_20261126_r1"
+    ],
+    "job": []
+  }
+}

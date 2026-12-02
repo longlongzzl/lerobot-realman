@@ -1,0 +1,16 @@
+{
+  "original": {
+    "aligned_ten_degree_progress": 0.0,
+    "moving_normalized_reward": 0.01882481575012207,
+    "static_reward": 0.0,
+    "lateral_70mm_progress": 0.0,
+    "below_rim_progress": 0.0
+  },
+  "candidate": {
+    "aligned_ten_degree_progress": 0.06666667014360428,
+    "moving_normalized_reward": 0.05645179748535156,
+    "static_reward": 0.0,
+    "lateral_70mm_progress": 0.0,
+    "below_rim_progress": 0.0
+  }
+}

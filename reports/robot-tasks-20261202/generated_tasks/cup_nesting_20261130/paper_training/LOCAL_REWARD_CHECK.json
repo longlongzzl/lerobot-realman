@@ -1,0 +1,22 @@
+{
+  "semantic_states": true,
+  "native_rollouts": false,
+  "gamma": 0.99,
+  "values": {
+    "reach": 0.950041651725769,
+    "grasp": 2.4500417709350586,
+    "lift": 4.949077606201172,
+    "carry": 7.09175968170166,
+    "insert": 10.148426055908203,
+    "released_seat": 12.0,
+    "stable_seat": 14.0,
+    "drop_outside": 0.11464834213256836,
+    "gripper_hits_receiver": -1.049958348274231
+  },
+  "discounted_returns": {
+    "no_grasp": 6.453219712286968,
+    "held_at_source": 13.853143293062086,
+    "lift_and_drop": 10.017016886754975,
+    "complete": 42.891550367603315
+  }
+}

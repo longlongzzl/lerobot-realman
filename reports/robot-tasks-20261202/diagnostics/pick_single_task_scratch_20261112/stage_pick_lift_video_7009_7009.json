@@ -1,0 +1,14 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T16:37:39.986378+08:00",
+  "finished": "2026-11-26T16:37:41.228679+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job": "eval_pick_reflong_lift_video_7009_20261126_r2",
+    "status": "queued",
+    "gpu": 1,
+    "lane": 17,
+    "updates": 0
+  }
+}

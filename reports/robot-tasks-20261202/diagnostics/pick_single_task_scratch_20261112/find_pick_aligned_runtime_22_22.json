@@ -1,0 +1,219 @@
+{
+  "host": "22",
+  "started": "2026-11-26T22:34:58.685923+08:00",
+  "finished": "2026-11-26T22:35:01.011853+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "base": "/home/lpy/claude_exp_queue_20261027",
+    "queue_files": [
+      "unified_dispatcher.before_ops10.py",
+      "unified_dispatcher.before_ops13.py",
+      "unified_dispatcher.py"
+    ],
+    "roots": {
+      "/home/lpy/claude_exp_queue_20261027": [
+        "b8_pick_adapter",
+        "ops14b_bundlepick.py",
+        "ops14b_pick_deps.tar.gz",
+        "ops14b_pick_deps_manifest.json",
+        "ops14b_pick_s1.tar.gz",
+        "ops14b_pick_source_job.json",
+        "ops14b_pick_transfer_manifest.json",
+        "ops14b_pickdeps.py",
+        "ops14b_pickdeps2.py",
+        "ops14b_pickdeps3.py",
+        "ops14b_pickdeps4.py",
+        "ops14b_rollbackpick.py",
+        "pick_single_task_v2_p16_20261112",
+        "pickppo_final_20261029",
+        "ppo_pick_s1",
+        "ppo_pick_s1_ops10_lr1e5",
+        "ppo_pick_s2",
+        "ppo_pick_s2_ops10_lr1e5",
+        "ppo_pick_s3",
+        "ppo_pick_s3_ops10_lr1e5",
+        "squint_pick_s1",
+        "squint_pick_s2",
+        "squint_pick_s3",
+        "teacher_pick",
+        "teacher_pick_control_main_20261104_2055",
+        "teacher_pick_reconcile_tools_20261104_r2"
+      ],
+      "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010": [
+        "runtime"
+      ]
+    },
+    "candidates": [
+      {
+        "job": "squint_pick_s1",
+        "status": "placed_elsewhere",
+        "root": "/home/lpy/claude_exp_queue_20261027/squint_pick_s1",
+        "method": null,
+        "owner": null,
+        "runtime": false,
+        "allowed_gpus": null
+      },
+      {
+        "job": "ppo_pick_s1",
+        "status": "completed",
+        "root": "/home/lpy/claude_exp_queue_20261027/ppo_pick_s1_ops10_lr1e5",
+        "method": null,
+        "owner": "ops13",
+        "runtime": false,
+        "allowed_gpus": null
+      },
+      {
+        "job": "squint_pick_s2",
+        "status": "placed_elsewhere",
+        "root": "/home/lpy/claude_exp_queue_20261027/squint_pick_s2",
+        "method": null,
+        "owner": null,
+        "runtime": false,
+        "allowed_gpus": null
+      },
+      {
+        "job": "ppo_pick_s2",
+        "status": "completed",
+        "root": "/home/lpy/claude_exp_queue_20261027/ppo_pick_s2_ops10_lr1e5",
+        "method": null,
+        "owner": "ops13",
+        "runtime": false,
+        "allowed_gpus": null
+      },
+      {
+        "job": "squint_pick_s3",
+        "status": "blocked",
+        "root": "/home/lpy/claude_exp_queue_20261027/squint_pick_s3",
+        "method": null,
+        "owner": null,
+        "runtime": false,
+        "allowed_gpus": null
+      },
+      {
+        "job": "ppo_pick_s3",
+        "status": "held",
+        "root": "/home/lpy/claude_exp_queue_20261027/ops22/pick_s3/pick",
+        "method": null,
+        "owner": "ops22",
+        "runtime": false,
+        "allowed_gpus": null
+      },
+      {
+        "job": "b8_pick_environment_smoke",
+        "status": "completed",
+        "root": "/home/lpy/claude_exp_queue_20261027/b8_pick_adapter",
+        "method": null,
+        "owner": null,
+        "runtime": false,
+        "allowed_gpus": null
+      },
+      {
+        "job": "teacher_pick",
+        "status": "placed_elsewhere",
+        "root": "/home/lpy/claude_exp_queue_20261027/teacher_pick",
+        "method": null,
+        "owner": "ops10",
+        "runtime": false,
+        "allowed_gpus": null
+      },
+      {
+        "job": "pick_v2_p16_zeroopt_memory_22_20261112_r1",
+        "status": "failed",
+        "root": "/home/lpy/claude_exp_queue_20261027/pick_single_task_v2_p16_20261112",
+        "method": "original PPO forward/backward without optimizer updates",
+        "owner": "ops13",
+        "runtime": false,
+        "allowed_gpus": [
+          0,
+          1
+        ]
+      },
+      {
+        "job": "pick_v2_p16_zeroopt_memory_22_20261112_r2",
+        "status": "failed",
+        "root": "/home/lpy/claude_exp_queue_20261027/pick_single_task_v2_p16_20261112",
+        "method": "original PPO forward/backward without optimizer updates",
+        "owner": "ops13",
+        "runtime": false,
+        "allowed_gpus": [
+          0,
+          1
+        ]
+      },
+      {
+        "job": "pick_v2_p16_zeroopt_memory_22_20261112_r3",
+        "status": "completed",
+        "root": "/home/lpy/claude_exp_queue_20261027/pick_single_task_v2_p16_20261112",
+        "method": "original PPO forward/backward without optimizer updates",
+        "owner": "ops13",
+        "runtime": false,
+        "allowed_gpus": [
+          0,
+          1
+        ]
+      },
+      {
+        "job": "pick_v2_p16_zeroopt_memory_22_20261112_r4",
+        "status": "completed",
+        "root": "/home/lpy/claude_exp_queue_20261027/pick_single_task_v2_p16_20261112",
+        "method": "original PPO forward/backward without optimizer updates",
+        "owner": "ops13",
+        "runtime": false,
+        "allowed_gpus": [
+          0,
+          1
+        ]
+      },
+      {
+        "job": "ours_pick_single_task_s1_v2_p16_22_20261112_r1",
+        "status": "held",
+        "root": "/home/lpy/claude_exp_queue_20261027/pick_single_task_v2_p16_20261112",
+        "method": "Ours",
+        "owner": "ops13",
+        "runtime": false,
+        "allowed_gpus": [
+          0,
+          1
+        ]
+      },
+      {
+        "job": "eval_tower_green_pickup_handoff_v19_1640_22_20261122",
+        "status": "completed",
+        "root": "/home/lpy/claude_exp/eval_tower_green_pickup_handoff_v19_1640_22_20261122",
+        "method": "From a naturally completed first layer, use its real red grasp pose to physically stage a green pickup. Factor measured arm holding and absolute jaw closing over twelve controls, then hand all eight axes to the frozen actor.",
+        "owner": "ops13",
+        "runtime": false,
+        "allowed_gpus": [
+          1
+        ]
+      },
+      {
+        "job": "eval_tower_pickup_visual_roles_v19_1640_22_20261122",
+        "status": "completed",
+        "root": "/home/lpy/claude_exp/eval_tower_pickup_visual_roles_v19_1640_22_20261122",
+        "method": "At equal physically graspable poses compare native original and task-role RGB inputs to the same frozen actor for its seven arm outputs and absolute jaw. Real fixed colors and scene physics stay intact.",
+        "owner": "ops13",
+        "runtime": false,
+        "allowed_gpus": [
+          0
+        ]
+      },
+      {
+        "job": "eval_tower_background_pickup_v19_1640_22_20261122",
+        "status": "completed",
+        "root": "/home/lpy/claude_exp/eval_tower_background_pickup_v19_1640_22_20261122",
+        "method": "Probe eight real training-pool background crops at identical observations before green pickup. Hold all renderer foreground pixels, native actions and physical paths fixed.",
+        "owner": "ops13",
+        "runtime": false,
+        "allowed_gpus": [
+          1
+        ]
+      }
+    ],
+    "dispatcher_pids": [
+      "44599"
+    ],
+    "torch_runtime": "2.6.0+cu124 12.4"
+  }
+}

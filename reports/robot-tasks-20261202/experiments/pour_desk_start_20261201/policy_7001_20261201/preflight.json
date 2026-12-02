@@ -1,0 +1,146 @@
+[
+  {
+    "k": 0,
+    "materials": 1536,
+    "dr": {
+      "greenscreen_keep": true,
+      "camera_offset": true,
+      "light_elevation": true,
+      "fov_within": true,
+      "fov_noise": true,
+      "textures": true
+    },
+    "process_vram_mib": 3497,
+    "min_object_gap_m": 0.03938663378357887,
+    "hand_distance_m": [
+      0.07944861799478531,
+      0.2695889174938202
+    ]
+  },
+  {
+    "k": 1,
+    "materials": 1536,
+    "dr": {
+      "greenscreen_keep": true,
+      "camera_offset": true,
+      "light_elevation": true,
+      "fov_within": true,
+      "fov_noise": true,
+      "textures": true
+    },
+    "process_vram_mib": 4853,
+    "min_object_gap_m": 0.03487444296479225,
+    "hand_distance_m": [
+      0.08146369457244873,
+      0.2752330005168915
+    ]
+  },
+  {
+    "k": 2,
+    "materials": 1536,
+    "dr": {
+      "greenscreen_keep": true,
+      "camera_offset": true,
+      "light_elevation": true,
+      "fov_within": true,
+      "fov_noise": true,
+      "textures": true
+    },
+    "process_vram_mib": 4853,
+    "min_object_gap_m": 0.045043136924505234,
+    "hand_distance_m": [
+      0.10246546566486359,
+      0.3005782663822174
+    ]
+  },
+  {
+    "k": 3,
+    "materials": 1536,
+    "dr": {
+      "greenscreen_keep": true,
+      "camera_offset": true,
+      "light_elevation": true,
+      "fov_within": true,
+      "fov_noise": true,
+      "textures": true
+    },
+    "process_vram_mib": 4853,
+    "min_object_gap_m": 0.0332496203482151,
+    "hand_distance_m": [
+      0.08746739476919174,
+      0.2975151538848877
+    ]
+  },
+  {
+    "k": 4,
+    "materials": 1536,
+    "dr": {
+      "greenscreen_keep": true,
+      "camera_offset": true,
+      "light_elevation": true,
+      "fov_within": true,
+      "fov_noise": true,
+      "textures": true
+    },
+    "process_vram_mib": 4981,
+    "min_object_gap_m": 0.03628380224108696,
+    "hand_distance_m": [
+      0.08794809877872467,
+      0.2720505893230438
+    ]
+  },
+  {
+    "k": 5,
+    "materials": 1536,
+    "dr": {
+      "greenscreen_keep": true,
+      "camera_offset": true,
+      "light_elevation": true,
+      "fov_within": true,
+      "fov_noise": true,
+      "textures": true
+    },
+    "process_vram_mib": 4981,
+    "min_object_gap_m": 0.03028423711657524,
+    "hand_distance_m": [
+      0.07894974946975708,
+      0.2594384551048279
+    ]
+  },
+  {
+    "k": 6,
+    "materials": 1536,
+    "dr": {
+      "greenscreen_keep": true,
+      "camera_offset": true,
+      "light_elevation": true,
+      "fov_within": true,
+      "fov_noise": true,
+      "textures": true
+    },
+    "process_vram_mib": 4981,
+    "min_object_gap_m": 0.03398114815354347,
+    "hand_distance_m": [
+      0.09549940377473831,
+      0.28163251280784607
+    ]
+  },
+  {
+    "k": 7,
+    "materials": 1536,
+    "dr": {
+      "greenscreen_keep": true,
+      "camera_offset": true,
+      "light_elevation": true,
+      "fov_within": true,
+      "fov_noise": true,
+      "textures": true
+    },
+    "process_vram_mib": 4981,
+    "min_object_gap_m": 0.030995752662420273,
+    "hand_distance_m": [
+      0.0801638811826706,
+      0.2553023099899292
+    ]
+  }
+]

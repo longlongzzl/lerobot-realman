@@ -1,0 +1,77 @@
+{
+  "host": "zz",
+  "started": "2026-11-30T16:06:36.833914+08:00",
+  "finished": "2026-11-30T16:06:39.106835+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "cards": [
+      [
+        0,
+        false,
+        "exclusive GPU is not idle",
+        []
+      ],
+      [
+        1,
+        false,
+        "exclusive GPU has an active lease",
+        [
+          [
+            "gpu1_claude_pa_home_v9r_s1",
+            "running"
+          ]
+        ]
+      ],
+      [
+        2,
+        false,
+        "exclusive GPU is not idle",
+        []
+      ],
+      [
+        3,
+        false,
+        "exclusive GPU is not idle",
+        []
+      ],
+      [
+        4,
+        false,
+        "exclusive GPU has an active lease",
+        [
+          [
+            "gpu4_queue_drawer_fresh_geometry_20261130_r1",
+            "running"
+          ]
+        ]
+      ],
+      [
+        5,
+        false,
+        "exclusive GPU is not idle",
+        []
+      ],
+      [
+        6,
+        false,
+        "exclusive GPU is not idle",
+        []
+      ],
+      [
+        7,
+        false,
+        "exclusive GPU is not idle",
+        []
+      ]
+    ],
+    "constraints": [
+      "for g,u,t,f in sorted(cards,key=lambda c:(c[0]!=j.get('preferred_gpu'),c[0])):",
+      "if j.get('allowed_gpus') is not None and g not in j['allowed_gpus']:return False,dict(reason='explicit diagnostic GPU selection')",
+      "if j['id']=='base3s_ppo_pa_s3' and not (g in (1,7) and g in j.get('allowed_gpus',[]) and pa_verified_resume(j)):"
+    ],
+    "budget": "    def new_budget(j):\n        if j.get('id') not in IDS:return old['new_budget'](j)\n        # Historical SAME SEED 7001 process peak is a reference, not zz full peak.\n        peak=j.get('zz_measured_peak_mib') or j.get('source_reference_peak_mib')\n        b=ns['peak_budget'](peak)\n        if b is None:return False\n        j['cold_start_estimate_mib']=peak;j['peak_mib']=b\n        j['budget_basis']='same-seed 7001 observed peak reference *1.2+2048; zz rebuild/evaluation peak unmeasured' if not j.get('zz_measured_peak_mib') else 'zz actual observed peak *1.2+2048'\n        return True\n",
+    "verified": "def verified(j):\n for n,h in j.get('transfer_manifest',{}).items():\n  p=pathlib.Path(j['workdir'])/n\n  if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=h:return False\n return bool(j.get('transfer_manifest'))\n",
+    "gpu_proc": "0, 18964\n1, 47924\n2, 40644\n3, 55035\n4, 76605\n5, 15380\n6, 69835\n7, 67207\n"
+  }
+}

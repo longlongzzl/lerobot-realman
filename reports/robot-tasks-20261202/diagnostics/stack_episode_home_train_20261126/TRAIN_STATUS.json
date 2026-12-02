@@ -1,0 +1,440 @@
+{
+  "id": "stack_episode_home_train_22_20261126_r1",
+  "host": "22",
+  "status": "completed",
+  "gpu": 0,
+  "at": 1795703164.5566638,
+  "worker_alive": false,
+  "result": {
+    "status": "completed",
+    "worker_pid": 64303,
+    "exit_code": 0,
+    "reason": null,
+    "observed_peak_mib": 14556,
+    "finished": 1795701149.8584995
+  },
+  "failure": null,
+  "steps": 2998272,
+  "charged": 2998272,
+  "updates": 62092,
+  "dr": true,
+  "native": true,
+  "rebuilds": 8,
+  "reuse": 64,
+  "random_init": {
+    "parent_checkpoint": null,
+    "seed": 20261125,
+    "model_steps": 0,
+    "adam_states": 0,
+    "tensors": 60,
+    "sha256": "7d1d294ad21a0f8215879d87110fa866bd02340a69baf9c3aa05d4d45aa5de04"
+  },
+  "zero_kl": 0.0,
+  "checkpoint": {
+    "sha256": "fe8c23871874c482d0f4b8e51627051e3b377a5fa14215735ee8882ee33379fd",
+    "step": 2998272,
+    "iteration": 244
+  },
+  "checkpoint_sha_verified": true,
+  "last_health": [
+    {
+      "iteration": 241,
+      "step": 2961408,
+      "actual": 256,
+      "planned": 256,
+      "healthy": true,
+      "model_finite": true,
+      "gradient_finite": true,
+      "kl_finite": true,
+      "sps": 588.4993540647394,
+      "elapsed_seconds": 20.880226826295257,
+      "opening_samples": 11035,
+      "closing_samples": 1253,
+      "full_open_samples": 4834,
+      "full_close_samples": 41,
+      "actor_lr": 0.0003,
+      "effective_gripper_std": 0.6316559910774231,
+      "definition": "actual optimizer updates>=50% planned and finite model; no outer-loop stop or LR change"
+    },
+    {
+      "iteration": 242,
+      "step": 2973696,
+      "actual": 256,
+      "planned": 256,
+      "healthy": true,
+      "model_finite": true,
+      "gradient_finite": true,
+      "kl_finite": true,
+      "sps": 583.8234459556144,
+      "elapsed_seconds": 21.047458928078413,
+      "opening_samples": 10851,
+      "closing_samples": 1437,
+      "full_open_samples": 4471,
+      "full_close_samples": 39,
+      "actor_lr": 0.0003,
+      "effective_gripper_std": 0.6268686056137085,
+      "definition": "actual optimizer updates>=50% planned and finite model; no outer-loop stop or LR change"
+    },
+    {
+      "iteration": 243,
+      "step": 2985984,
+      "actual": 256,
+      "planned": 256,
+      "healthy": true,
+      "model_finite": true,
+      "gradient_finite": true,
+      "kl_finite": true,
+      "sps": 585.0768056168656,
+      "elapsed_seconds": 21.002370769158006,
+      "opening_samples": 10830,
+      "closing_samples": 1458,
+      "full_open_samples": 4310,
+      "full_close_samples": 46,
+      "actor_lr": 0.0003,
+      "effective_gripper_std": 0.6295081973075867,
+      "definition": "actual optimizer updates>=50% planned and finite model; no outer-loop stop or LR change"
+    },
+    {
+      "iteration": 244,
+      "step": 2998272,
+      "actual": 256,
+      "planned": 256,
+      "healthy": true,
+      "model_finite": true,
+      "gradient_finite": true,
+      "kl_finite": true,
+      "sps": 574.1557740665619,
+      "elapsed_seconds": 21.40185739658773,
+      "opening_samples": 10980,
+      "closing_samples": 1308,
+      "full_open_samples": 4761,
+      "full_close_samples": 30,
+      "actor_lr": 0.0003,
+      "effective_gripper_std": 0.6280320882797241,
+      "definition": "actual optimizer updates>=50% planned and finite model; no outer-loop stop or LR change"
+    }
+  ],
+  "action_domain": {
+    "mean_min": -0.003503150772303343,
+    "mean_max": 0.005272201728075743,
+    "effective_gripper_std": 1.0,
+    "closing_samples": 62,
+    "opening_samples": 66,
+    "samples": 128
+  },
+  "cpu": {
+    "passed": true,
+    "reward_cases": 8,
+    "synthetic_cpu_optimizer_steps": 1,
+    "hardware_or_simulation_steps": 0
+  },
+  "final": {
+    "normal": {
+      "opened": 0,
+      "fully_open": 0,
+      "grasped": 0,
+      "held_5": 0,
+      "reopened_and_held_5": 0,
+      "reopened_grasp_and_lift": 0,
+      "grasp_and_lift": 0,
+      "stable_released_stack": 0,
+      "stack_home": 0,
+      "bilateral_hold_3": 0,
+      "bilateral_hold_5": 0,
+      "bilateral_lift_hold_10": 0,
+      "reached_capture_22mm": 30,
+      "asked_to_close_at_capture": 0,
+      "grasp_held_5_by_step50": 0,
+      "stack_home_end": 0,
+      "stable_released_stack_end": 0,
+      "episodes": 256,
+      "bilateral_grasp_end": 0,
+      "raw_full_open_commands": 0,
+      "raw_full_closed_commands": 0,
+      "capture_controls": 695,
+      "bilateral_lift_hold_10_end": 0,
+      "held_at_least_1cm": 0,
+      "held_at_least_2cm": 0,
+      "held_at_least_3cm": 0,
+      "held_at_least_4cm": 0
+    },
+    "empty": {
+      "opened": 256,
+      "fully_open": 256,
+      "grasped": 0,
+      "held_5": 0,
+      "reopened_and_held_5": 0,
+      "reopened_grasp_and_lift": 0,
+      "grasp_and_lift": 0,
+      "stable_released_stack": 0,
+      "stack_home": 0,
+      "bilateral_hold_3": 0,
+      "bilateral_hold_5": 0,
+      "bilateral_lift_hold_10": 0,
+      "reached_capture_22mm": 34,
+      "asked_to_close_at_capture": 0,
+      "grasp_held_5_by_step50": 0,
+      "stack_home_end": 0,
+      "stable_released_stack_end": 0,
+      "episodes": 256,
+      "bilateral_grasp_end": 0,
+      "raw_full_open_commands": 0,
+      "raw_full_closed_commands": 0,
+      "capture_controls": 1141,
+      "bilateral_lift_hold_10_end": 0,
+      "held_at_least_1cm": 0,
+      "held_at_least_2cm": 0,
+      "held_at_least_3cm": 0,
+      "held_at_least_4cm": 0
+    }
+  },
+  "final_geometry": {
+    "normal": {
+      "closest_pad_m": 0.014775547198951244,
+      "median_closest_pad_m": 0.03082871437072754,
+      "raw_gripper_mean": -0.791970357298851
+    },
+    "empty": {
+      "closest_pad_m": 0.013805046677589417,
+      "median_closest_pad_m": 0.02894962579011917,
+      "raw_gripper_mean": -0.7900000438094139
+    }
+  },
+  "evaluations": [
+    {
+      "step": 12288,
+      "normal": {
+        "episodes": 32,
+        "bilateral_hold_3": 0,
+        "held_5": 0,
+        "grasp_and_lift": 0,
+        "bilateral_hold_5": 0,
+        "bilateral_lift_hold_10": 0,
+        "bilateral_lift_hold_10_end": 0,
+        "stable_released_stack": 0,
+        "stack_home_end": 0,
+        "reached_capture_22mm": 0,
+        "asked_to_close_at_capture": 0,
+        "raw_full_open_commands": 0,
+        "raw_full_closed_commands": 0,
+        "capture_controls": 0
+      }
+    },
+    {
+      "step": 294912,
+      "normal": {
+        "episodes": 128,
+        "bilateral_hold_3": 0,
+        "held_5": 0,
+        "grasp_and_lift": 0,
+        "bilateral_hold_5": 0,
+        "bilateral_lift_hold_10": 0,
+        "bilateral_lift_hold_10_end": 0,
+        "stable_released_stack": 0,
+        "stack_home_end": 0,
+        "reached_capture_22mm": 0,
+        "asked_to_close_at_capture": 0,
+        "raw_full_open_commands": 0,
+        "raw_full_closed_commands": 0,
+        "capture_controls": 0
+      }
+    },
+    {
+      "step": 589824,
+      "normal": {
+        "episodes": 128,
+        "bilateral_hold_3": 0,
+        "held_5": 0,
+        "grasp_and_lift": 0,
+        "bilateral_hold_5": 0,
+        "bilateral_lift_hold_10": 0,
+        "bilateral_lift_hold_10_end": 0,
+        "stable_released_stack": 0,
+        "stack_home_end": 0,
+        "reached_capture_22mm": 0,
+        "asked_to_close_at_capture": 0,
+        "raw_full_open_commands": 0,
+        "raw_full_closed_commands": 0,
+        "capture_controls": 0
+      }
+    },
+    {
+      "step": 884736,
+      "normal": {
+        "episodes": 128,
+        "bilateral_hold_3": 0,
+        "held_5": 0,
+        "grasp_and_lift": 0,
+        "bilateral_hold_5": 0,
+        "bilateral_lift_hold_10": 0,
+        "bilateral_lift_hold_10_end": 0,
+        "stable_released_stack": 0,
+        "stack_home_end": 0,
+        "reached_capture_22mm": 5,
+        "asked_to_close_at_capture": 0,
+        "raw_full_open_commands": 0,
+        "raw_full_closed_commands": 0,
+        "capture_controls": 366
+      }
+    },
+    {
+      "step": 1179648,
+      "normal": {
+        "episodes": 128,
+        "bilateral_hold_3": 0,
+        "held_5": 0,
+        "grasp_and_lift": 0,
+        "bilateral_hold_5": 0,
+        "bilateral_lift_hold_10": 0,
+        "bilateral_lift_hold_10_end": 0,
+        "stable_released_stack": 0,
+        "stack_home_end": 0,
+        "reached_capture_22mm": 2,
+        "asked_to_close_at_capture": 0,
+        "raw_full_open_commands": 0,
+        "raw_full_closed_commands": 0,
+        "capture_controls": 75
+      }
+    },
+    {
+      "step": 1474560,
+      "normal": {
+        "episodes": 128,
+        "bilateral_hold_3": 0,
+        "held_5": 0,
+        "grasp_and_lift": 0,
+        "bilateral_hold_5": 0,
+        "bilateral_lift_hold_10": 0,
+        "bilateral_lift_hold_10_end": 0,
+        "stable_released_stack": 0,
+        "stack_home_end": 0,
+        "reached_capture_22mm": 1,
+        "asked_to_close_at_capture": 0,
+        "raw_full_open_commands": 0,
+        "raw_full_closed_commands": 0,
+        "capture_controls": 67
+      }
+    },
+    {
+      "step": 1769472,
+      "normal": {
+        "episodes": 128,
+        "bilateral_hold_3": 0,
+        "held_5": 0,
+        "grasp_and_lift": 0,
+        "bilateral_hold_5": 0,
+        "bilateral_lift_hold_10": 0,
+        "bilateral_lift_hold_10_end": 0,
+        "stable_released_stack": 0,
+        "stack_home_end": 0,
+        "reached_capture_22mm": 5,
+        "asked_to_close_at_capture": 2,
+        "raw_full_open_commands": 0,
+        "raw_full_closed_commands": 0,
+        "capture_controls": 165
+      }
+    },
+    {
+      "step": 2064384,
+      "normal": {
+        "episodes": 128,
+        "bilateral_hold_3": 1,
+        "held_5": 1,
+        "grasp_and_lift": 0,
+        "bilateral_hold_5": 1,
+        "bilateral_lift_hold_10": 0,
+        "bilateral_lift_hold_10_end": 0,
+        "stable_released_stack": 0,
+        "stack_home_end": 0,
+        "reached_capture_22mm": 1,
+        "asked_to_close_at_capture": 1,
+        "raw_full_open_commands": 0,
+        "raw_full_closed_commands": 0,
+        "capture_controls": 14
+      }
+    },
+    {
+      "step": 2359296,
+      "normal": {
+        "episodes": 128,
+        "bilateral_hold_3": 1,
+        "held_5": 1,
+        "grasp_and_lift": 0,
+        "bilateral_hold_5": 1,
+        "bilateral_lift_hold_10": 0,
+        "bilateral_lift_hold_10_end": 0,
+        "stable_released_stack": 0,
+        "stack_home_end": 0,
+        "reached_capture_22mm": 8,
+        "asked_to_close_at_capture": 1,
+        "raw_full_open_commands": 0,
+        "raw_full_closed_commands": 0,
+        "capture_controls": 113
+      }
+    },
+    {
+      "step": 2654208,
+      "normal": {
+        "episodes": 128,
+        "bilateral_hold_3": 0,
+        "held_5": 0,
+        "grasp_and_lift": 0,
+        "bilateral_hold_5": 0,
+        "bilateral_lift_hold_10": 0,
+        "bilateral_lift_hold_10_end": 0,
+        "stable_released_stack": 0,
+        "stack_home_end": 0,
+        "reached_capture_22mm": 14,
+        "asked_to_close_at_capture": 0,
+        "raw_full_open_commands": 0,
+        "raw_full_closed_commands": 0,
+        "capture_controls": 806
+      }
+    },
+    {
+      "step": 2949120,
+      "normal": {
+        "episodes": 128,
+        "bilateral_hold_3": 0,
+        "held_5": 0,
+        "grasp_and_lift": 0,
+        "bilateral_hold_5": 0,
+        "bilateral_lift_hold_10": 0,
+        "bilateral_lift_hold_10_end": 0,
+        "stable_released_stack": 0,
+        "stack_home_end": 0,
+        "reached_capture_22mm": 13,
+        "asked_to_close_at_capture": 0,
+        "raw_full_open_commands": 0,
+        "raw_full_closed_commands": 0,
+        "capture_controls": 218
+      }
+    }
+  ],
+  "terminal_private_128": {
+    "passed": true,
+    "shape": [
+      128,
+      21
+    ],
+    "episode_length": 320,
+    "source": "pre-reset final_info poses"
+  },
+  "env_counts": {
+    "training_calls_attempted": 23424,
+    "training_calls_returned": 23424,
+    "evaluation_calls_attempted": 18240,
+    "evaluation_calls_returned": 18240,
+    "training_transition_attempts": 2998272,
+    "evaluation_transition_attempts": 583680
+  },
+  "complete": {
+    "model_steps": 2998272,
+    "charged": 2998272,
+    "optimizer_updates": 62092,
+    "scientific_acceptance": false,
+    "independent_normal_start_evaluation_pending": false
+  },
+  "tail": "\"retained_model_steps\": 2998272, \"added_retained_model_steps\": 2998272, \"checkpoint\": {\"sha256\": \"fe8c23871874c482d0f4b8e51627051e3b377a5fa14215735ee8882ee33379fd\", \"step\": 2998272, \"iteration\": 244}, \"normal_start_uses_no_bank\": true, \"deterministic\": true, \"evaluation_optimizer_updates\": 0, \"startup_check\": false, \"scoring_controls\": 163840, \"totals\": {\"normal\": {\"opened\": 0, \"fully_open\": 0, \"grasped\": 0, \"held_5\": 0, \"reopened_and_held_5\": 0, \"reopened_grasp_and_lift\": 0, \"grasp_and_lift\": 0, \"stable_released_stack\": 0, \"stack_home\": 0, \"bilateral_hold_3\": 0, \"bilateral_hold_5\": 0, \"bilateral_lift_hold_10\": 0, \"reached_capture_22mm\": 30, \"asked_to_close_at_capture\": 0, \"grasp_held_5_by_step50\": 0, \"stack_home_end\": 0, \"stable_released_stack_end\": 0, \"episodes\": 256, \"bilateral_grasp_end\": 0, \"raw_full_open_commands\": 0, \"raw_full_closed_commands\": 0, \"capture_controls\": 695, \"bilateral_lift_hold_10_end\": 0, \"held_at_least_1cm\": 0, \"held_at_least_2cm\": 0, \"held_at_least_3cm\": 0, \"held_at_least_4cm\": 0}, \"empty\": {\"opened\": 256, \"fully_open\": 256, \"grasped\": 0, \"held_5\": 0, \"reopened_and_held_5\": 0, \"reopened_grasp_and_lift\": 0, \"grasp_and_lift\": 0, \"stable_released_stack\": 0, \"stack_home\": 0, \"bilateral_hold_3\": 0, \"bilateral_hold_5\": 0, \"bilateral_lift_hold_10\": 0, \"reached_capture_22mm\": 34, \"asked_to_close_at_capture\": 0, \"grasp_held_5_by_step50\": 0, \"stack_home_end\": 0, \"stable_released_stack_end\": 0, \"episodes\": 256, \"bilateral_grasp_end\": 0, \"raw_full_open_commands\": 0, \"raw_full_closed_commands\": 0, \"capture_controls\": 1141, \"bilateral_lift_hold_10_end\": 0, \"held_at_least_1cm\": 0, \"held_at_least_2cm\": 0, \"held_at_least_3cm\": 0, \"held_at_least_4cm\": 0}}}\nSPS: 451",
+  "events": []
+}

@@ -1,0 +1,69 @@
+{
+  "id": "rear_wait_launch",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1795967163.9017794,
+    "jobs": {
+      "stage": {
+        "id": "broom_rear_stage_510_20261129_r1",
+        "status": "queued",
+        "gpu": null,
+        "preferred_gpu": 6,
+        "reason": null,
+        "exit_code": null,
+        "last_iter": 753,
+        "new_steps": 0,
+        "updates": 0,
+        "recent_updates": [],
+        "restore": null,
+        "frozen": {},
+        "pipeline": {},
+        "enabled": true,
+        "start": {},
+        "guard": {},
+        "approach": null,
+        "push": null,
+        "step_calls": null,
+        "log": "",
+        "supervisor": ""
+      },
+      "control": {
+        "id": "broom_rear_control_510_20261129_r1",
+        "status": "running",
+        "gpu": 7,
+        "preferred_gpu": 7,
+        "reason": null,
+        "exit_code": null,
+        "last_iter": 753,
+        "new_steps": 0,
+        "updates": 0,
+        "recent_updates": [],
+        "restore": 753,
+        "frozen": {
+          "passed": true,
+          "detector": "old",
+          "roi_updates_during_PPO": 0
+        },
+        "pipeline": {},
+        "enabled": false,
+        "start": {
+          "at": 1795966826.341503,
+          "gpu": "GPU-59740857-68b0-e9ff-82c0-197f564059a0",
+          "start": 754,
+          "end": 1974
+        },
+        "guard": {},
+        "approach": null,
+        "push": null,
+        "step_calls": null,
+        "log": "vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nPLATFORM13 {\"n\": 7, \"seconds\": 4.051464796066284, \"process_mib\": 7981, \"allocated_mib\": 186.10546875, \"reserved_mib\": 354.0, \"fov\": 0.7541922471135379, \"light\": {\"ambient\": 0.49351134508704664, \"direction\": [-0.2726385153124334, 0.741048229670431, -0.613608801493714], \"elevation_deg\": 37.85090273803719, \"shadow\": 1.9839483081564913, \"directional_intensity\": 2.7076600112591795, \"ambient_rgb\": [0.49351134508704664, 0.49351134508704664, 0.49351134508704664], \"directional_rgb\": [2.7076600112591795, 2.7076600112591795, 2.7076600112591795], \"tint_family\": \"neutral\"}}\n/data4/py/broom_20261023/codex_stage19_20261025/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nS2_DR_NATIVE_GATE_PASSED\nV60STD_MANIFEST {\"mismatches\": [], \"fov\": 0.7541922471135379, \"textures\": 647, \"backgrounds\": 40670}\n",
+        "supervisor": ""
+      }
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:36:49.926339+08:00",
+  "finished": "2026-11-29T23:45:59.460166+08:00",
+  "persistent_connection": true
+}

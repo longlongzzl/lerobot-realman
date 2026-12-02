@@ -1,0 +1,13 @@
+{
+  "id": "rear_restore_comparison_1130",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "pid": 1340474,
+    "output": "/data4/py/broom_size_profile_5to10_20261126/rear_sweep_sources_20261129/PAIRED_EVAL.json"
+  },
+  "host": "2222",
+  "started": "2026-11-30T15:42:40.127698+08:00",
+  "finished": "2026-11-30T15:42:40.807772+08:00",
+  "persistent_connection": true
+}

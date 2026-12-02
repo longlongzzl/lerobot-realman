@@ -1,0 +1,567 @@
+{
+  "id": "de746b8fe115460593eb0a29bc8a54e6",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "rows": [
+      {
+        "iteration": 82,
+        "steps": 1007616,
+        "same_model": true,
+        "same_256_episode_flags": 256,
+        "updates_current": 20966,
+        "updates_reference": 20966,
+        "upper_exposure_interval": 0,
+        "upper_exposure_total": 0,
+        "upper_supported_total": 0,
+        "current": {
+          "red_grasp": 142,
+          "red_lift": 0,
+          "lower": 0,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 142,
+          "red_lift": 0,
+          "lower": 0,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 164,
+        "steps": 2015232,
+        "same_model": true,
+        "same_256_episode_flags": 256,
+        "updates_current": 41958,
+        "updates_reference": 41958,
+        "upper_exposure_interval": 0,
+        "upper_exposure_total": 0,
+        "upper_supported_total": 0,
+        "current": {
+          "red_grasp": 177,
+          "red_lift": 0,
+          "lower": 0,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 177,
+          "red_lift": 0,
+          "lower": 0,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 246,
+        "steps": 3022848,
+        "same_model": true,
+        "same_256_episode_flags": 256,
+        "updates_current": 55602,
+        "updates_reference": 55602,
+        "upper_exposure_interval": 0,
+        "upper_exposure_total": 0,
+        "upper_supported_total": 0,
+        "current": {
+          "red_grasp": 241,
+          "red_lift": 0,
+          "lower": 0,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 241,
+          "red_lift": 0,
+          "lower": 0,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 328,
+        "steps": 4030464,
+        "same_model": true,
+        "same_256_episode_flags": 256,
+        "updates_current": 66857,
+        "updates_reference": 66857,
+        "upper_exposure_interval": 0,
+        "upper_exposure_total": 0,
+        "upper_supported_total": 0,
+        "current": {
+          "red_grasp": 247,
+          "red_lift": 0,
+          "lower": 0,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 247,
+          "red_lift": 0,
+          "lower": 0,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 410,
+        "steps": 5038080,
+        "same_model": false,
+        "same_256_episode_flags": 216,
+        "updates_current": 78239,
+        "updates_reference": 78154,
+        "upper_exposure_interval": 164,
+        "upper_exposure_total": 164,
+        "upper_supported_total": 10,
+        "current": {
+          "red_grasp": 246,
+          "red_lift": 233,
+          "lower": 0,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 232,
+          "red_lift": 222,
+          "lower": 0,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 492,
+        "steps": 6045696,
+        "same_model": false,
+        "same_256_episode_flags": 238,
+        "updates_current": 89555,
+        "updates_reference": 87515,
+        "upper_exposure_interval": 3478,
+        "upper_exposure_total": 3642,
+        "upper_supported_total": 1624,
+        "current": {
+          "red_grasp": 251,
+          "red_lift": 242,
+          "lower": 0,
+          "green_grasp": 1,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 252,
+          "red_lift": 247,
+          "lower": 0,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 574,
+        "steps": 7053312,
+        "same_model": false,
+        "same_256_episode_flags": 228,
+        "updates_current": 99950,
+        "updates_reference": 99161,
+        "upper_exposure_interval": 12398,
+        "upper_exposure_total": 16040,
+        "upper_supported_total": 6145,
+        "current": {
+          "red_grasp": 249,
+          "red_lift": 240,
+          "lower": 0,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 241,
+          "red_lift": 234,
+          "lower": 1,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 656,
+        "steps": 8060928,
+        "same_model": false,
+        "same_256_episode_flags": 214,
+        "updates_current": 110289,
+        "updates_reference": 112591,
+        "upper_exposure_interval": 10469,
+        "upper_exposure_total": 26509,
+        "upper_supported_total": 10551,
+        "current": {
+          "red_grasp": 251,
+          "red_lift": 246,
+          "lower": 1,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 240,
+          "red_lift": 229,
+          "lower": 13,
+          "green_grasp": 1,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 738,
+        "steps": 9068544,
+        "same_model": false,
+        "same_256_episode_flags": 227,
+        "updates_current": 120815,
+        "updates_reference": 122895,
+        "upper_exposure_interval": 10324,
+        "upper_exposure_total": 36833,
+        "upper_supported_total": 16290,
+        "current": {
+          "red_grasp": 245,
+          "red_lift": 238,
+          "lower": 2,
+          "green_grasp": 1,
+          "green_lift": 1,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 251,
+          "red_lift": 247,
+          "lower": 4,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 820,
+        "steps": 10076160,
+        "same_model": false,
+        "same_256_episode_flags": 227,
+        "updates_current": 133310,
+        "updates_reference": 133424,
+        "upper_exposure_interval": 34388,
+        "upper_exposure_total": 71221,
+        "upper_supported_total": 40134,
+        "current": {
+          "red_grasp": 249,
+          "red_lift": 247,
+          "lower": 7,
+          "green_grasp": 5,
+          "green_lift": 3,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 249,
+          "red_lift": 242,
+          "lower": 3,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 902,
+        "steps": 11083776,
+        "same_model": false,
+        "same_256_episode_flags": 160,
+        "updates_current": 144356,
+        "updates_reference": 144467,
+        "upper_exposure_interval": 67907,
+        "upper_exposure_total": 139128,
+        "upper_supported_total": 88089,
+        "current": {
+          "red_grasp": 242,
+          "red_lift": 235,
+          "lower": 58,
+          "green_grasp": 25,
+          "green_lift": 23,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 249,
+          "red_lift": 240,
+          "lower": 13,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 984,
+        "steps": 12091392,
+        "same_model": false,
+        "same_256_episode_flags": 105,
+        "updates_current": 156993,
+        "updates_reference": 153694,
+        "upper_exposure_interval": 168483,
+        "upper_exposure_total": 307611,
+        "upper_supported_total": 236378,
+        "current": {
+          "red_grasp": 245,
+          "red_lift": 228,
+          "lower": 120,
+          "green_grasp": 25,
+          "green_lift": 19,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 253,
+          "red_lift": 243,
+          "lower": 3,
+          "green_grasp": 1,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 1066,
+        "steps": 13099008,
+        "same_model": false,
+        "same_256_episode_flags": 126,
+        "updates_current": 167510,
+        "updates_reference": 163727,
+        "upper_exposure_interval": 204959,
+        "upper_exposure_total": 512570,
+        "upper_supported_total": 419047,
+        "current": {
+          "red_grasp": 246,
+          "red_lift": 240,
+          "lower": 118,
+          "green_grasp": 21,
+          "green_lift": 19,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 251,
+          "red_lift": 248,
+          "lower": 3,
+          "green_grasp": 2,
+          "green_lift": 1,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 1148,
+        "steps": 14106624,
+        "same_model": false,
+        "same_256_episode_flags": 90,
+        "updates_current": 180543,
+        "updates_reference": 173059,
+        "upper_exposure_interval": 223220,
+        "upper_exposure_total": 735790,
+        "upper_supported_total": 623263,
+        "current": {
+          "red_grasp": 249,
+          "red_lift": 244,
+          "lower": 155,
+          "green_grasp": 58,
+          "green_lift": 45,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 252,
+          "red_lift": 249,
+          "lower": 4,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 1230,
+        "steps": 15114240,
+        "same_model": false,
+        "same_256_episode_flags": 95,
+        "updates_current": 192812,
+        "updates_reference": 183035,
+        "upper_exposure_interval": 278140,
+        "upper_exposure_total": 1013930,
+        "upper_supported_total": 876954,
+        "current": {
+          "red_grasp": 250,
+          "red_lift": 245,
+          "lower": 167,
+          "green_grasp": 30,
+          "green_lift": 19,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 248,
+          "red_lift": 246,
+          "lower": 58,
+          "green_grasp": 3,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 1312,
+        "steps": 16121856,
+        "same_model": false,
+        "same_256_episode_flags": 82,
+        "updates_current": 206028,
+        "updates_reference": 193770,
+        "upper_exposure_interval": 283932,
+        "upper_exposure_total": 1297862,
+        "upper_supported_total": 1136230,
+        "current": {
+          "red_grasp": 248,
+          "red_lift": 236,
+          "lower": 138,
+          "green_grasp": 30,
+          "green_lift": 19,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 247,
+          "red_lift": 242,
+          "lower": 143,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 1394,
+        "steps": 17129472,
+        "same_model": false,
+        "same_256_episode_flags": 93,
+        "updates_current": 215719,
+        "updates_reference": 205964,
+        "upper_exposure_interval": 288692,
+        "upper_exposure_total": 1586554,
+        "upper_supported_total": 1397316,
+        "current": {
+          "red_grasp": 250,
+          "red_lift": 238,
+          "lower": 182,
+          "green_grasp": 71,
+          "green_lift": 43,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 240,
+          "red_lift": 226,
+          "lower": 161,
+          "green_grasp": 1,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 1476,
+        "steps": 18137088,
+        "same_model": false,
+        "same_256_episode_flags": 68,
+        "updates_current": 227848,
+        "updates_reference": 213917,
+        "upper_exposure_interval": 259842,
+        "upper_exposure_total": 1846396,
+        "upper_supported_total": 1634194,
+        "current": {
+          "red_grasp": 248,
+          "red_lift": 233,
+          "lower": 162,
+          "green_grasp": 86,
+          "green_lift": 66,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 243,
+          "red_lift": 233,
+          "lower": 148,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      },
+      {
+        "iteration": 1558,
+        "steps": 19144704,
+        "same_model": false,
+        "same_256_episode_flags": 97,
+        "updates_current": 240491,
+        "updates_reference": 224641,
+        "upper_exposure_interval": 297407,
+        "upper_exposure_total": 2143803,
+        "upper_supported_total": 1907744,
+        "current": {
+          "red_grasp": 240,
+          "red_lift": 233,
+          "lower": 168,
+          "green_grasp": 30,
+          "green_lift": 19,
+          "upper": 0,
+          "full": 0
+        },
+        "reference": {
+          "red_grasp": 244,
+          "red_lift": 239,
+          "lower": 119,
+          "green_grasp": 0,
+          "green_lift": 0,
+          "upper": 0,
+          "full": 0
+        }
+      }
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T16:05:46.142433+08:00",
+  "finished": "2026-11-26T16:05:46.247656+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

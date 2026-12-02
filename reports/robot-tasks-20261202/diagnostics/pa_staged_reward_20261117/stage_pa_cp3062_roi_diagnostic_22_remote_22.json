@@ -1,0 +1,28 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:33:50.011372+08:00",
+  "finished": "2026-11-26T18:33:50.819274+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "staged": true,
+    "directory": "/home/lpy/claude_exp/pa_cp3062_roi_diagnostic_22_20261126_r2",
+    "pinned": 52,
+    "budget": {
+      "physical_attempted": 0,
+      "physical_completed": 0,
+      "evaluation_attempted": 0,
+      "evaluation_completed": 0,
+      "training_attempted": 0,
+      "training_completed": 0,
+      "optimizer_attempted": 0,
+      "optimizer_completed": 0,
+      "physical_cap": 15360,
+      "evaluation_cap": 15360,
+      "training_cap": 0,
+      "optimizer_cap": 0,
+      "phase": 0,
+      "updated": 0
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T15:12:01.048869+08:00",
+  "finished": "2026-12-01T15:12:02.233018+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "path": "/data-training/zz/claude_robot_rl/out/broom_rear_3d_510_zz_1130_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1348.pt",
+    "model": "/data-training/zz/claude_robot_rl/out/broom_rear_3d_510_zz_1130_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1348_model.pt",
+    "completed_iteration": 1348,
+    "sha256": "2798a6b9882e162863596a80884abe94200c524828604aed63e5ac382284d5c4",
+    "model_sha256": "32845c337207a25ea900909a500a20820dda079b7349af92866770d9e2d8911e",
+    "adam_states": 40,
+    "roi_adam_states": 18,
+    "rng": [
+      "torch",
+      "cuda",
+      "numpy",
+      "python"
+    ]
+  }
+}

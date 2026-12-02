@@ -1,0 +1,102 @@
+{
+  "status": "completed",
+  "exit_code": 0,
+  "gpu": 1,
+  "video": {
+    "file": "dock_policy_rollout.mp4",
+    "control_fps": 20,
+    "frames": 300,
+    "lane": 4,
+    "scene_seed": 160401,
+    "sha256": "e9739a3fdc0307db166f164e1c01ac6483739f7b859bf33db5e3700e46970b69",
+    "episode": {
+      "seed": 160401,
+      "lane": 4,
+      "side_grip_step": null,
+      "side_lift_step": null,
+      "first_grasp": null,
+      "first_held_lift": null,
+      "first_insert": null,
+      "first_stable_seat": null,
+      "success_at_end": false,
+      "min_reach_m": 0.03670117259025574
+    },
+    "panels": [
+      {
+        "lane": 4,
+        "roughness": 0.5660771727561951,
+        "specular": 0.389695405960083,
+        "episode": {
+          "seed": 160401,
+          "lane": 4,
+          "side_grip_step": null,
+          "side_lift_step": null,
+          "first_grasp": null,
+          "first_held_lift": null,
+          "first_insert": null,
+          "first_stable_seat": null,
+          "success_at_end": false,
+          "min_reach_m": 0.03670117259025574
+        }
+      },
+      {
+        "lane": 11,
+        "roughness": 0.769879937171936,
+        "specular": 0.36905133724212646,
+        "episode": {
+          "seed": 160401,
+          "lane": 11,
+          "side_grip_step": null,
+          "side_lift_step": null,
+          "first_grasp": null,
+          "first_held_lift": null,
+          "first_insert": null,
+          "first_stable_seat": null,
+          "success_at_end": false,
+          "min_reach_m": 0.042126838117837906
+        }
+      },
+      {
+        "lane": 8,
+        "roughness": 0.37212517857551575,
+        "specular": 0.6992813944816589,
+        "episode": {
+          "seed": 160401,
+          "lane": 8,
+          "side_grip_step": null,
+          "side_lift_step": null,
+          "first_grasp": null,
+          "first_held_lift": null,
+          "first_insert": null,
+          "first_stable_seat": null,
+          "success_at_end": false,
+          "min_reach_m": 0.03396940231323242
+        }
+      }
+    ],
+    "material_check": {
+      "black": 0,
+      "white": 16,
+      "dock_parts_read": 16,
+      "remote_scale_range": [
+        0.8999999761581421,
+        1.0713669061660767
+      ],
+      "dock_scale_range": [
+        0.907466471195221,
+        1.0965529680252075
+      ],
+      "min_total_clearance_mm": [
+        4.096784591674805,
+        7.448246002197266
+      ],
+      "base_color_range": [
+        0.8600000143051147,
+        0.8600000143051147
+      ]
+    },
+    "camera": "raw calibrated RGB before pixel augmentation"
+  },
+  "checkpoint_sha256": "8239800af691d93f8ca09d017d2b4bb00c527d021517b2253c7eed87f8b5d0fd",
+  "selection": "Same camera, seed and lanes as the R4 white-only video."
+}

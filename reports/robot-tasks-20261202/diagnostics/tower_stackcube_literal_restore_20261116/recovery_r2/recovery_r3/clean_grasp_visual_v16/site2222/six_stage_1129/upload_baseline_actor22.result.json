@@ -1,0 +1,13 @@
+{
+  "host": "22",
+  "started": "2026-11-30T16:03:39.493792+08:00",
+  "finished": "2026-11-30T16:03:40.398435+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "file_sha": "8b85f8c4814b15053b9d831abd225a9a36d9b46c97c5f19bb8e9c844fe1b0e19",
+    "original_sha": "b924dc09ee06c826e8c45f3037584660635068f7826a448f3ed4a3cbebe3afd8",
+    "model": "90d9fe4b7552ae90589568c872735a38986755c5c435ec69f80f4ccc541947f2",
+    "step": 29995008
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T03:13:02.858277+08:00",
+  "finished": "2026-11-26T03:13:03.707567+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "result": "occupied",
+    "id": "diag_tower_history_chronology_1230_7009_20261126",
+    "priority": 90
+  }
+}

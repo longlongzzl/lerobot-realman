@@ -1,0 +1,14 @@
+{
+  "host": "zz",
+  "started": "2026-11-29T22:34:32.774608+08:00",
+  "finished": "2026-11-29T22:34:33.837909+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "queued",
+    "exit": null,
+    "gpu": null,
+    "eval": 0,
+    "reason": null
+  }
+}

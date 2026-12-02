@@ -1,0 +1,13 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T16:40:31.915212+08:00",
+  "finished": "2026-11-26T16:40:34.304982+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "capture_job_status": "failed",
+    "encode_exit_code": 0,
+    "output": "PICK_LIFT_VIDEO_VERIFIED\n{\"encoder\": \"/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2\"}\n",
+    "error": ""
+  }
+}

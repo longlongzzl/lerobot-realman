@@ -1,0 +1,15 @@
+{
+  "host": "22",
+  "started": "2026-11-30T20:55:03.058546+08:00",
+  "finished": "2026-11-30T20:55:03.668360+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "failed",
+    "worker_pid": 5260,
+    "exit_code": -11,
+    "reason": null,
+    "observed_peak_mib": 6723,
+    "finished": 1796043350.3119707
+  }
+}

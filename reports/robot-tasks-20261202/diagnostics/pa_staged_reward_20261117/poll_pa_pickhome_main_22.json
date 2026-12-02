@@ -1,0 +1,87 @@
+{
+  "host": "22",
+  "started": "2026-12-02T15:07:44.212817+08:00",
+  "finished": "2026-12-02T15:07:44.926704+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "pa_cp2262_pickhome_scratch_20261201_r1",
+    "host": "22",
+    "gpu": 1,
+    "status": "running",
+    "reason": null,
+    "budget": {
+      "training_attempted": 7659520,
+      "training_completed": 7659520,
+      "evaluation_attempted": 184320,
+      "evaluation_completed": 184320,
+      "physical_attempted": 7843840,
+      "physical_completed": 7843840,
+      "main_attempted": 95744,
+      "main_completed": 75864,
+      "critic_attempted": 95744,
+      "critic_completed": 11601,
+      "roi_attempted": 5014,
+      "roi_completed": 4155,
+      "optimizer_attempted": 196502,
+      "optimizer_completed": 91620,
+      "training_cap": 50000000,
+      "evaluation_cap": 1064960,
+      "optimizer_cap": 1289112,
+      "physical_cap": 51064960,
+      "phase": "train",
+      "updated": 1796195328.73179
+    },
+    "init": {
+      "from_scratch": true,
+      "seed": 1,
+      "checkpoint_loads": [],
+      "model_digest": "e7f5c5b943ba4c7e27609334a1b23f180f97f4fca53cfb499950ea2eb325fc29",
+      "optimizer_states": [
+        0,
+        0,
+        0
+      ],
+      "training_controls": 0
+    },
+    "health": {
+      "iteration": 1496,
+      "training_completed": 7659520,
+      "actor_updates": 5,
+      "physical_carry_frames": 0,
+      "home_end": 0,
+      "near_15mm_frames": 114,
+      "table_frames": 190
+    },
+    "eval": [
+      {
+        "steps": 7004160,
+        "stats": {
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 2,
+          "reopened_after_failure": 2,
+          "reclosed_after_failure": 1,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 41,
+          "first_attempt_unresolved": 21,
+          "first_failure_by_reason": {
+            "empty_close": 0,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 2
+          },
+          "median_retry_success_tick": null,
+          "home_end": 0,
+          "home_ever": 0,
+          "carry_frames": 0
+        }
+      }
+    ],
+    "tail": "3 7336960 53 4\nPPO 1434 7342080 46 4\nPPO 1435 7347200 41 4\nPPO 1436 7352320 41 3\nPPO 1437 7357440 38 2\nPPO 1438 7362560 59 4\nPPO 1439 7367680 32 4\nPPO 1440 7372800 49 3\nPPO 1441 7377920 55 4\nPPO 1442 7383040 36 4\nPPO 1443 7388160 56 3\nPPO 1444 7393280 62 4\nPPO 1445 7398400 58 2\nPPO 1446 7403520 53 4\nPPO 1447 7408640 19 2\nPPO 1448 7413760 59 4\nPPO 1449 7418880 62 1\nPPO 1450 7424000 36 2\nPPO 1451 7429120 19 4\nPPO 1452 7434240 32 4\nPPO 1453 7439360 51 3\nPPO 1454 7444480 42 2\nPPO 1455 7449600 46 4\nPPO 1456 7454720 60 4\nPPO 1457 7459840 59 4\nPPO 1458 7464960 54 4\nPPO 1459 7470080 41 4\nPPO 1460 7475200 58 4\nPPO 1461 7480320 18 4\nPPO 1462 7485440 30 4\nPPO 1463 7490560 19 4\nPPO 1464 7495680 35 4\nPPO 1465 7500800 37 4\nPPO 1466 7505920 44 4\nPPO 1467 7511040 48 3\nPPO 1468 7516160 41 4\nPPO 1469 7521280 26 4\nPPO 1470 7526400 34 4\nPPO 1471 7531520 27 2\nPPO 1472 7536640 35 3\nPPO 1473 7541760 36 4\nPPO 1474 7546880 46 4\nPPO 1475 7552000 49 4\nPPO 1476 7557120 25 2\nPPO 1477 7562240 35 4\nPPO 1478 7567360 43 4\nPPO 1479 7572480 15 4\nPPO 1480 7577600 29 4\nPPO 1481 7582720 30 1\nPPO 1482 7587840 51 2\nPPO 1483 7592960 60 4\nPPO 1484 7598080 22 3\nPPO 1485 7603200 54 4\nPPO 1486 7608320 54 4\nPPO 1487 7613440 48 3\nPPO 1488 7618560 28 4\nPPO 1489 7623680 28 4\nPPO 1490 7628800 46 2\nPPO 1491 7633920 34 3\nPPO 1492 7639040 51 4\nPPO 1493 7644160 29 4\nPPO 1494 7649280 46 4\nPPO 1495 7654400 16 1\nPPO 1496 7659520 5 4\n",
+    "fail": null
+  }
+}

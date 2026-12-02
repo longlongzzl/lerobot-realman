@@ -1,0 +1,26 @@
+{
+  "path": "/myhome/lpy/lerobot-sim2real/logs/coathanger_v12_rewardfix_gpu2.log",
+  "sha256": "0f011a271a4e17c2c4a5189930bbfa05b26fafae2af2e851499938cdba0c9e29",
+  "lines": [
+    "args.num_iterations=325 args.num_envs(per_rank)=128 args.total_envs=128 args.num_eval_envs(per_rank)=16 args.total_eval_envs=16",
+    "Epoch: 325, global_step=4976640",
+    "model saved to runs/CoatHanger_v12_rewardfix_gpu2_1/final_ckpt.pt"
+  ],
+  "run": "CoatHanger_v12_rewardfix_gpu2_1",
+  "starting_checkpoint": "runs/CoatHanger_height4mm_v11_gpu2_1/final_ckpt.pt",
+  "scratch_ancestor": "V10",
+  "historical_policy_seed": 1,
+  "nominal_budget": 5000000,
+  "source_sha256": "a7ee4ee187d0e1e2a104b7f1f4428cb33102fb1527462ac7af6d5ec2b1d24e04",
+  "source_recovered_from": "42 successful recorded task patches through the V12 launch; full hash matched",
+  "launch_message_line": 4016,
+  "behavior_message_line": 4022,
+  "observed_behavior": "已经夹住 有一些已经抬起来了",
+  "behavior_evidence": "contemporaneous visual report; no measured episode pickup rate",
+  "origin_audit": "diagnostics/hanger_v77/GRASP_ORIGIN.md",
+  "historical_trainer_and_flags": "lerobot_sim2real/scripts/train_ppo_rgb.py --env-id=RM75CoatHangerOnPegboard-v1 --env-kwargs-json-path=650_dex_env_config.json --net-type=4 --choice=10 --z_detach=0 --use_attn=1 --critic_use_pi=1 --ppo.alpha=0.2 --ppo.end_alpha=0.4 --ppo.sigma=0.2 --ppo.tcl_weight=1.0 --ppo.tcl_choice=5 --ppo.search_entropy=1 --ppo.ent_coef=0.0 --ppo.target_kl=0.2 --ppo.act_type=1 --ppo.gamma=0.95 --ppo.gae_lambda=0.95 --ppo.control_mode=pd_joint_target_delta_pos --ppo.seed=1 --ppo.num_envs=128 --ppo.num-steps=120 --ppo.update_epochs=4 --ppo.num_minibatches=16 --ppo.total_timesteps=5000000 --ppo.num_eval_envs=16 --ppo.num-eval-steps=120 --ppo.reconfiguration-freq=0 --ppo.eval-reconfiguration-freq=0 --ppo.exp-name=CoatHanger_v12_rewardfix_gpu2 --ppo.checkpoint=runs/CoatHanger_height4mm_v11_gpu2_1/final_ckpt.pt",
+  "behavior_message": "已经夹住 有一些已经抬起来了 我觉得可以搞长训练了 现在已经final输出就停止了 还得练",
+  "log_reported_iterations": 325,
+  "last_epoch_start_global_step": 4976640,
+  "comparison": "V12 used V11 weights and its spatial/auxiliary trainer. The new run uses fresh ordinary RGB PPO seed 2, current task and V50 deployment view with standard randomization; only the training reward uses the original measurements and definition of stable hanging."
+}

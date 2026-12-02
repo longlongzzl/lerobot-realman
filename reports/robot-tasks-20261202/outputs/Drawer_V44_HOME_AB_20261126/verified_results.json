@@ -1,0 +1,94 @@
+{
+  "absolute": {
+    "heldout": {
+      "n": 16,
+      "indices": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        106,
+        107,
+        108,
+        109,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "valid_start": 16,
+      "final": 16,
+      "ever": 16,
+      "closed_again": 0,
+      "recontact": 0,
+      "forbidden": 0,
+      "start_error": 0.3572986125946045,
+      "final_error": 0.002124190330505371,
+      "final_gap": 0.09549088776111603,
+      "final_speed": 0.0006030799704603851
+    },
+    "full": {
+      "n": 64,
+      "grasp": 58,
+      "opened": 58,
+      "handoff": 24,
+      "ever_home": 22,
+      "final_home": 22,
+      "reclosed": 0,
+      "recontact": 0,
+      "forbidden": 2
+    }
+  },
+  "current_delta": {
+    "heldout": {
+      "n": 16,
+      "indices": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        106,
+        107,
+        108,
+        109,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "valid_start": 16,
+      "final": 16,
+      "ever": 16,
+      "closed_again": 0,
+      "recontact": 0,
+      "forbidden": 0,
+      "start_error": 0.3572993278503418,
+      "final_error": 0.00042128562927246094,
+      "final_gap": 0.1009947881102562,
+      "final_speed": 0.0001886758691398427
+    },
+    "full": {
+      "n": 64,
+      "grasp": 58,
+      "opened": 58,
+      "handoff": 24,
+      "ever_home": 22,
+      "final_home": 22,
+      "reclosed": 0,
+      "recontact": 1,
+      "forbidden": 2
+    }
+  },
+  "same_home_seed_761101": true,
+  "same_home_seed_761102": true,
+  "controls_per_arm": 98304,
+  "job": "drawer_v44_home_pair_20261126_r1"
+}

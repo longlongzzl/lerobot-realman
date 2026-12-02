@@ -1,0 +1,40 @@
+{
+  "red": {
+    "sha": "7d0f7f02686230aedfecb26e63c183255b142e12939eae47e460a25e8b704a22",
+    "seed": 30001,
+    "lane": 0,
+    "frames": 75,
+    "first_ticks": {
+      "lower10": 0,
+      "green_grasp3": 0,
+      "green_lift10": 0,
+      "full20": 0,
+      "red_grasp3": 40,
+      "red_lift10": 68,
+      "carried_lower10": 0,
+      "carried_green_grasp3": 0,
+      "carried_green_lift10": 0,
+      "carried_full20": 0
+    },
+    "file": "D:\\codex_project\\机器人\\outputs\\Tower_六阶段奖励_20261129\\指腹闭爪修复\\红块锁臂闭爪对照.mp4"
+  },
+  "natural": {
+    "sha": "b26ec5c2a50e7dd1498b0fdef65285d47c54952f0ac848d02866ba0dbb6cefd6",
+    "seed": 30002,
+    "lane": 0,
+    "frames": 75,
+    "first_ticks": {
+      "lower10": 138,
+      "green_grasp3": 0,
+      "green_lift10": 0,
+      "full20": 0,
+      "red_grasp3": 17,
+      "red_lift10": 30,
+      "carried_lower10": 138,
+      "carried_green_grasp3": 0,
+      "carried_green_lift10": 0,
+      "carried_full20": 0
+    },
+    "file": "D:\\codex_project\\机器人\\outputs\\Tower_六阶段奖励_20261129\\指腹闭爪修复\\冻结1127自然回放.mp4"
+  }
+}

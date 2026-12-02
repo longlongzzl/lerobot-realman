@@ -1,0 +1,399 @@
+{
+  "host": "22",
+  "started": "2026-11-29T22:34:37.209496+08:00",
+  "finished": "2026-11-29T22:34:37.969078+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "attempts": [
+      {
+        "id": "ours_pick_aligned_home_22_20261126_r1",
+        "status": "failed",
+        "gpu": 1,
+        "reason": "vram",
+        "exit_code": -15,
+        "peak_mib": 19621,
+        "measured_peak_mib": 15497,
+        "model_training_cap": 125829120,
+        "INITIALIZATION.json": {
+          "checkpoint": null,
+          "fresh_adam": true,
+          "model_sha256": "c104582be5b80deb4ae5008d4517db1206f2e7eae822cd8e9f1a5b370d17d81b",
+          "planned_training_steps": 125829120,
+          "optimizer_groups": 1
+        },
+        "NATIVE_HOME_RESET.json": {
+          "goal_is_actual_reset": true,
+          "episodes": 32,
+          "max_error": 0.0
+        },
+        "source_matches_initial_aligned_recipe": {
+          "task.py": true,
+          "reflong_grasp_reward.py": true,
+          "pick_carry_home_reward.py": true,
+          "parent_v35.py": true,
+          "env_config.json": true
+        },
+        "progress": "Epoch: 117, global_step=4751360",
+        "native_gate": "REFLONG_GRASP_NATIVE_PREFLIGHT_PASS 204800 640 0.0001",
+        "last_five": [
+          "Epoch: 115, global_step=4669440",
+          "SPS: 799",
+          "Epoch: 116, global_step=4710400",
+          "SPS: 802",
+          "Epoch: 117, global_step=4751360"
+        ],
+        "update_accounting": {
+          "rounds": 116,
+          "actual": 14698,
+          "planned": 14848,
+          "shortened": 2,
+          "last": {
+            "iteration": 116,
+            "step": 4751360,
+            "actual": 6,
+            "planned": 128,
+            "approx_kl": 0.055129170417785645,
+            "kl_limit": 0.05,
+            "learning_rate": 0.0001
+          }
+        },
+        "latest_eval": {
+          "control": "absolute",
+          "reward": "pick_carry_home",
+          "phase": "formal_scratch",
+          "evaluation": 3,
+          "n": 32,
+          "seed": 20261010,
+          "checkpoint_iteration": 101,
+          "ever": {
+            "retry_failed_close": 0,
+            "retry_opened": 0,
+            "retry_regrasped": 0,
+            "grasp_ever": 0,
+            "lift_ever": 0,
+            "current_lift_hold": 0,
+            "verified_failed": 0,
+            "verified_opened": 0,
+            "verified_regrasped": 0,
+            "verified_recovered": 0,
+            "home_success_ever": 0,
+            "home_current": 0
+          },
+          "at_end": {
+            "retry_failed_close": 0,
+            "retry_opened": 0,
+            "retry_regrasped": 0,
+            "grasp_ever": 0,
+            "lift_ever": 0,
+            "current_lift_hold": 0,
+            "verified_failed": 0,
+            "verified_opened": 0,
+            "verified_regrasped": 0,
+            "verified_recovered": 0,
+            "home_success_ever": 0,
+            "home_current": 0
+          },
+          "mean": {
+            "action": -0.6290409564971924,
+            "close_saturated": 0.0,
+            "open_command": 0.9007812738418579,
+            "closed_fraction": 0.18468177318572998,
+            "pair": 0.0,
+            "home_error_l2": 1.4280587434768677,
+            "touch_table": 0.0,
+            "tcp_distance": 0.0775991752743721
+          },
+          "reopen_given_failed": null,
+          "regrasp_given_reopened": null,
+          "time_unix": 1795709097.2575903
+        },
+        "native_result": {
+          "status": "failed",
+          "worker_pid": 52932,
+          "exit_code": -15,
+          "reason": "vram",
+          "observed_peak_mib": 21263,
+          "finished": 1795709890.1205266
+        },
+        "lease": {
+          "status": "idle",
+          "peak_mib": 21263,
+          "guard_mib": 19621
+        }
+      },
+      {
+        "id": "ours_pick_aligned_home_22_20261127_r2",
+        "status": "failed",
+        "gpu": 1,
+        "reason": null,
+        "exit_code": 1,
+        "peak_mib": 26540,
+        "measured_peak_mib": 21263,
+        "model_training_cap": 125829120,
+        "source_matches_initial_aligned_recipe": {
+          "task.py": true,
+          "reflong_grasp_reward.py": true,
+          "pick_carry_home_reward.py": true,
+          "parent_v35.py": true,
+          "env_config.json": true
+        },
+        "progress": null,
+        "native_gate": null,
+        "last_five": [
+          "  File \"/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r2/runtime/mani_skill/utils/assets/data.py\", line 82, in initialize_data_sources",
+          "    model_ids = set(io_utils.load_json(model_json).keys())",
+          "  File \"/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r2/runtime/mani_skill/utils/io_utils.py\", line 31, in load_json",
+          "    f = open(filename, \"rt\")",
+          "FileNotFoundError: [Errno 2] No such file or directory: '/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r2/runtime/mani_skill/assets/partnet_mobility/meta/info_cabinet_drawer_train.json'"
+        ],
+        "native_result": {
+          "status": "failed",
+          "worker_pid": 26933,
+          "exit_code": 1,
+          "reason": null,
+          "observed_peak_mib": 0,
+          "finished": 1795711240.2730067
+        },
+        "lease": {
+          "status": "idle",
+          "peak_mib": 0,
+          "guard_mib": 26540
+        }
+      },
+      {
+        "id": "ours_pick_aligned_home_22_20261127_r3",
+        "status": "completed",
+        "gpu": 1,
+        "reason": null,
+        "exit_code": 0,
+        "peak_mib": 26540,
+        "measured_peak_mib": 21263,
+        "model_training_cap": 125829120,
+        "INITIALIZATION.json": {
+          "checkpoint": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r3/parent_model.pt",
+          "fresh_adam": true,
+          "charged_steps": 4751360,
+          "model_sha256": "ec17bfa5f914744cddf0cf9face8c2959cc2601aa7fcd2ecca6934f1d1daf4d7",
+          "planned_training_steps": 125829120,
+          "optimizer_groups": 1
+        },
+        "NATIVE_HOME_RESET.json": {
+          "goal_is_actual_reset": true,
+          "episodes": 32,
+          "max_error": 0.0
+        },
+        "source_matches_initial_aligned_recipe": {
+          "task.py": true,
+          "reflong_grasp_reward.py": true,
+          "pick_carry_home_reward.py": true,
+          "parent_v35.py": true,
+          "env_config.json": true
+        },
+        "progress": "Epoch: 3072, global_step=125788160",
+        "native_gate": "REFLONG_GRASP_NATIVE_PREFLIGHT_PASS 4956160 640 0.0001",
+        "last_five": [
+          "GRASP99_HELDOUT_SCENE_COMPLETE 941215",
+          "FLEET_EVALUATION {\"control\": \"absolute\", \"reward\": \"pick_carry_home\", \"phase\": \"model_only_continuation\", \"evaluation\": 75, \"n\": 32, \"seed\": 941216, \"checkpoint_iteration\": null, \"ever\": {\"retry_failed_close\": 0, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 0, \"lift_ever\": 0, \"current_lift_hold\": 0, \"verified_failed\": 0, \"verified_opened\": 0, \"verified_regrasped\": 0, \"verified_recovered\": 0, \"home_success_ever\": 0, \"home_current\": 0}, \"at_end\": {\"retry_failed_close\": 0, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 0, \"lift_ever\": 0, \"current_lift_hold\": 0, \"verified_failed\": 0, \"verified_opened\": 0, \"verified_regrasped\": 0, \"verified_recovered\": 0, \"home_success_ever\": 0, \"home_current\": 0}, \"mean\": {\"action\": -2.906614065170288, \"close_saturated\": 0.0, \"open_command\": 1.0, \"closed_fraction\": 0.0011391866719350219, \"pair\": 0.0, \"home_error_l2\": 1.5941482782363892, \"touch_table\": 0.0, \"tcp_distance\": 0.007063192315399647}, \"reopen_given_failed\": null, \"regrasp_given_reopened\": null, \"time_unix\": 1795823205.5864098}",
+          "GRASP99_HELDOUT_SCENE_COMPLETE 941216",
+          "model saved to runs/ours_pick_aligned_home_22_20261127_r3_1/final_ckpt.pt",
+          "FLEET_PPO_RETURNED_SUCCESSFULLY model_only_continuation absolute pick_carry_home"
+        ],
+        "update_accounting": {
+          "rounds": 2956,
+          "actual": 159363,
+          "planned": 378368,
+          "shortened": 2403,
+          "last": {
+            "iteration": 3072,
+            "step": 125829120,
+            "actual": 97,
+            "planned": 128,
+            "approx_kl": 0.05006005987524986,
+            "kl_limit": 0.05,
+            "learning_rate": 2e-05
+          }
+        },
+        "latest_eval": {
+          "control": "absolute",
+          "reward": "pick_carry_home",
+          "phase": "model_only_continuation",
+          "evaluation": 75,
+          "n": 32,
+          "seed": 941216,
+          "checkpoint_iteration": null,
+          "ever": {
+            "retry_failed_close": 0,
+            "retry_opened": 0,
+            "retry_regrasped": 0,
+            "grasp_ever": 0,
+            "lift_ever": 0,
+            "current_lift_hold": 0,
+            "verified_failed": 0,
+            "verified_opened": 0,
+            "verified_regrasped": 0,
+            "verified_recovered": 0,
+            "home_success_ever": 0,
+            "home_current": 0
+          },
+          "at_end": {
+            "retry_failed_close": 0,
+            "retry_opened": 0,
+            "retry_regrasped": 0,
+            "grasp_ever": 0,
+            "lift_ever": 0,
+            "current_lift_hold": 0,
+            "verified_failed": 0,
+            "verified_opened": 0,
+            "verified_regrasped": 0,
+            "verified_recovered": 0,
+            "home_success_ever": 0,
+            "home_current": 0
+          },
+          "mean": {
+            "action": -2.906614065170288,
+            "close_saturated": 0.0,
+            "open_command": 1.0,
+            "closed_fraction": 0.0011391866719350219,
+            "pair": 0.0,
+            "home_error_l2": 1.5941482782363892,
+            "touch_table": 0.0,
+            "tcp_distance": 0.007063192315399647
+          },
+          "reopen_given_failed": null,
+          "regrasp_given_reopened": null,
+          "time_unix": 1795823205.5864098
+        },
+        "native_result": {
+          "status": "completed",
+          "worker_pid": 28315,
+          "exit_code": 0,
+          "reason": null,
+          "observed_peak_mib": 21263,
+          "finished": 1795823210.8490844
+        },
+        "lease": {
+          "status": "idle",
+          "peak_mib": 21263,
+          "guard_mib": 26540
+        }
+      },
+      {
+        "id": "ours_pick_aligned_home_22_20261127_r4",
+        "status": "completed",
+        "gpu": 0,
+        "reason": null,
+        "exit_code": 0,
+        "peak_mib": 26540,
+        "measured_peak_mib": 21263,
+        "model_training_cap": 125829120,
+        "INITIALIZATION.json": {
+          "checkpoint": null,
+          "fresh_adam": true,
+          "model_sha256": "c104582be5b80deb4ae5008d4517db1206f2e7eae822cd8e9f1a5b370d17d81b",
+          "planned_training_steps": 125829120,
+          "optimizer_groups": 1
+        },
+        "NATIVE_HOME_RESET.json": {
+          "goal_is_actual_reset": true,
+          "episodes": 32,
+          "max_error": 0.0
+        },
+        "source_matches_initial_aligned_recipe": {
+          "task.py": true,
+          "reflong_grasp_reward.py": true,
+          "pick_carry_home_reward.py": true,
+          "parent_v35.py": true,
+          "env_config.json": true
+        },
+        "progress": "Epoch: 3072, global_step=125788160",
+        "native_gate": "REFLONG_GRASP_NATIVE_PREFLIGHT_PASS 204800 640 0.0001",
+        "last_five": [
+          "GRASP99_HELDOUT_SCENE_COMPLETE 941215",
+          "FLEET_EVALUATION {\"control\": \"absolute\", \"reward\": \"pick_carry_home\", \"phase\": \"formal_scratch\", \"evaluation\": 78, \"n\": 32, \"seed\": 941216, \"checkpoint_iteration\": null, \"ever\": {\"retry_failed_close\": 0, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 0, \"lift_ever\": 0, \"current_lift_hold\": 0, \"verified_failed\": 0, \"verified_opened\": 0, \"verified_regrasped\": 0, \"verified_recovered\": 0, \"home_success_ever\": 0, \"home_current\": 0}, \"at_end\": {\"retry_failed_close\": 0, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 0, \"lift_ever\": 0, \"current_lift_hold\": 0, \"verified_failed\": 0, \"verified_opened\": 0, \"verified_regrasped\": 0, \"verified_recovered\": 0, \"home_success_ever\": 0, \"home_current\": 0}, \"mean\": {\"action\": -2.2544665336608887, \"close_saturated\": 0.0, \"open_command\": 1.0, \"closed_fraction\": 0.0005771800060756505, \"pair\": 0.0, \"home_error_l2\": 2.276195764541626, \"touch_table\": 0.0, \"tcp_distance\": 0.008262443356215954}, \"reopen_given_failed\": null, \"regrasp_given_reopened\": null, \"time_unix\": 1795833182.9417138}",
+          "GRASP99_HELDOUT_SCENE_COMPLETE 941216",
+          "model saved to runs/ours_pick_aligned_home_22_20261127_r4_1/final_ckpt.pt",
+          "FLEET_PPO_RETURNED_SUCCESSFULLY formal_scratch absolute pick_carry_home"
+        ],
+        "update_accounting": {
+          "rounds": 3072,
+          "actual": 195561,
+          "planned": 393216,
+          "shortened": 2201,
+          "last": {
+            "iteration": 3072,
+            "step": 125829120,
+            "actual": 36,
+            "planned": 128,
+            "approx_kl": 0.0514751560986042,
+            "kl_limit": 0.05,
+            "learning_rate": 2e-05
+          }
+        },
+        "latest_eval": {
+          "control": "absolute",
+          "reward": "pick_carry_home",
+          "phase": "formal_scratch",
+          "evaluation": 78,
+          "n": 32,
+          "seed": 941216,
+          "checkpoint_iteration": null,
+          "ever": {
+            "retry_failed_close": 0,
+            "retry_opened": 0,
+            "retry_regrasped": 0,
+            "grasp_ever": 0,
+            "lift_ever": 0,
+            "current_lift_hold": 0,
+            "verified_failed": 0,
+            "verified_opened": 0,
+            "verified_regrasped": 0,
+            "verified_recovered": 0,
+            "home_success_ever": 0,
+            "home_current": 0
+          },
+          "at_end": {
+            "retry_failed_close": 0,
+            "retry_opened": 0,
+            "retry_regrasped": 0,
+            "grasp_ever": 0,
+            "lift_ever": 0,
+            "current_lift_hold": 0,
+            "verified_failed": 0,
+            "verified_opened": 0,
+            "verified_regrasped": 0,
+            "verified_recovered": 0,
+            "home_success_ever": 0,
+            "home_current": 0
+          },
+          "mean": {
+            "action": -2.2544665336608887,
+            "close_saturated": 0.0,
+            "open_command": 1.0,
+            "closed_fraction": 0.0005771800060756505,
+            "pair": 0.0,
+            "home_error_l2": 2.276195764541626,
+            "touch_table": 0.0,
+            "tcp_distance": 0.008262443356215954
+          },
+          "reopen_given_failed": null,
+          "regrasp_given_reopened": null,
+          "time_unix": 1795833182.9417138
+        },
+        "native_result": {
+          "status": "completed",
+          "worker_pid": 33759,
+          "exit_code": 0,
+          "reason": null,
+          "observed_peak_mib": 21269,
+          "finished": 1795833190.7187085
+        },
+        "lease": {
+          "status": "idle",
+          "peak_mib": 21269,
+          "guard_mib": 26540
+        }
+      }
+    ]
+  }
+}

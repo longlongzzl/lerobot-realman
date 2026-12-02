@@ -1,0 +1,16 @@
+{
+  "host": "22",
+  "started": "2026-12-01T21:53:47.834595+08:00",
+  "finished": "2026-12-01T21:53:48.511228+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "active": [
+      [
+        "ours_tower_carry_pad_target_s1_22_20261201_r1",
+        0
+      ]
+    ],
+    "apps": "GPU-31cfeec2-d467-3b7a-1ad4-f29cd58de446, 9487 MiB"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "host": "22",
+  "started": "2026-11-30T20:21:40.931086+08:00",
+  "finished": "2026-11-30T20:21:41.469080+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "original_stack_stats.jsonl": {
+      "latest": {
+        "iteration": 296,
+        "global_step": 3637248,
+        "n_minibatch_updates": 256,
+        "n_minibatch_expected": 256,
+        "early_stopped": false,
+        "clipfrac_mean": 0.4187520440827939,
+        "approx_kl_last": 0.045151423662900925,
+        "grad_actor": 6.960606159220437,
+        "grad_critic": 0.012462279772211897,
+        "grad_total": 6.960623329432908,
+        "clip_coef_mean": 0.07183263689231965,
+        "bound_loss": null,
+        "gripper_frac_absmu_gt1_mb": 0.0,
+        "gripper_logstd": -0.9162907600402832,
+        "cuda_alloc_MiB": 308,
+        "cuda_reserved_MiB": 1676,
+        "cuda_max_alloc_MiB": 1065,
+        "lr_actor": 0.0003,
+        "lr_critic": 0.0003
+      },
+      "keys": [
+        "iteration",
+        "global_step",
+        "n_minibatch_updates",
+        "n_minibatch_expected",
+        "early_stopped",
+        "clipfrac_mean",
+        "approx_kl_last",
+        "grad_actor",
+        "grad_critic",
+        "grad_total",
+        "clip_coef_mean",
+        "bound_loss",
+        "gripper_frac_absmu_gt1_mb",
+        "gripper_logstd",
+        "cuda_alloc_MiB",
+        "cuda_reserved_MiB",
+        "cuda_max_alloc_MiB",
+        "lr_actor",
+        "lr_critic"
+      ],
+      "n": 296
+    },
+    "health.jsonl": {
+      "latest": {
+        "Adam_returned": 73006,
+        "actual_updates_this_iteration": 256,
+        "counts": {
+          "Adam_attempts": 73006,
+          "Adam_returned": 73006,
+          "actual_attempts": {
+            "eval": {
+              "lane_controls": 230400,
+              "reconfigurations": 26,
+              "reset_once": 26,
+              "scene_steps": 38600
+            },
+            "train": {
+              "lane_controls": 3637248,
+              "reconfigurations": 20,
+              "reset_once": 98,
+              "scene_steps": 151884
+            }
+          },
+          "actual_returned": {
+            "eval": {
+              "lane_controls": 230400,
+              "reconfigurations": 26,
+              "reset_once": 26,
+              "scene_steps": 38600
+            },
+            "train": {
+              "lane_controls": 3637248,
+              "reconfigurations": 20,
+              "reset_once": 98,
+              "scene_steps": 151884
+            }
+          },
+          "charged_training_controls": 3637248,
+          "fresh_model_Adam": 73006,
+          "historical_charged_training_controls": 0,
+          "lifetime_completed_Adam": 73006,
+          "model_step": 3637248,
+          "new_scratch_charged_training_controls": 3637248,
+          "original_training_cap": 29995008,
+          "parent_checkpoint": null,
+          "physical_limits": {
+            "eval": {
+              "lane_controls": 2304000,
+              "reconfigurations": 242,
+              "reset_once": 6050,
+              "scene_steps": 505200
+            },
+            "train": {
+              "lane_controls": 29995008,
+              "reconfigurations": 490,
+              "reset_once": 5870675,
+              "scene_steps": 142067880
+            }
+          },
+          "total_lanephysics_cap": 18200855040,
+          "total_scene_cap": 142573080
+        },
+        "elapsed_seconds": 16303.135892445222,
+        "iteration": 296,
+        "model_step": 3637248,
+        "planned_updates_this_iteration": 256,
+        "zero_update_external_stop": false
+      },
+      "keys": [
+        "Adam_returned",
+        "actual_updates_this_iteration",
+        "counts",
+        "elapsed_seconds",
+        "iteration",
+        "model_step",
+        "planned_updates_this_iteration",
+        "zero_update_external_stop"
+      ],
+      "n": 296
+    },
+    "files": [
+      "rollout_attempts.jsonl",
+      "SIX_STAGE_EXPOSURE.jsonl",
+      "RELEASE_EXPOSURE.jsonl",
+      "health.jsonl",
+      "original_stack_stats.jsonl"
+    ]
+  }
+}

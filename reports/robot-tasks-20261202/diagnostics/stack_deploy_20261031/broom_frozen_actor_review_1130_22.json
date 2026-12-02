@@ -1,0 +1,47 @@
+{
+  "host": "22",
+  "started": "2026-11-30T20:31:00.437386+08:00",
+  "finished": "2026-11-30T20:31:03.334938+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "model": "resume_1444_model.pt",
+    "scenes": 64,
+    "box_differences": 0,
+    "archived_native_action_replay_max_error": null,
+    "result": {
+      "gripper": {
+        "median_arm_peak_abs_delta": 0.043609827756881714,
+        "p90_arm_peak_abs_delta": 0.10215510427951813,
+        "median_arm_mae": 0.0185474194586277,
+        "median_baseline_arm_peak": 1.1719850301742554,
+        "median_angle_deg": 1.9794843196868896,
+        "median_arm_clipped_mae": 0.014695131219923496
+      },
+      "paper": {
+        "median_arm_peak_abs_delta": 0.04353184252977371,
+        "p90_arm_peak_abs_delta": 0.08266784995794296,
+        "median_arm_mae": 0.018695872277021408,
+        "median_baseline_arm_peak": 1.1719850301742554,
+        "median_angle_deg": 2.1507465839385986,
+        "median_arm_clipped_mae": 0.015291783958673477
+      },
+      "dustpan": {
+        "median_arm_peak_abs_delta": 0.03818047419190407,
+        "p90_arm_peak_abs_delta": 0.08751485496759415,
+        "median_arm_mae": 0.016450073570013046,
+        "median_baseline_arm_peak": 1.1719850301742554,
+        "median_angle_deg": 1.9354043006896973,
+        "median_arm_clipped_mae": 0.013791844248771667
+      },
+      "all": {
+        "median_arm_peak_abs_delta": 0.07639499008655548,
+        "p90_arm_peak_abs_delta": 0.14667853713035583,
+        "median_arm_mae": 0.031623080372810364,
+        "median_baseline_arm_peak": 1.1719850301742554,
+        "median_angle_deg": 3.6184487342834473,
+        "median_arm_clipped_mae": 0.02586190588772297
+      }
+    }
+  }
+}

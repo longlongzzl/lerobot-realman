@@ -1,0 +1,8 @@
+{
+  "host": "22",
+  "started": "2026-11-29T22:48:43.695744+08:00",
+  "finished": "2026-11-29T22:48:44.435822+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "/home/lpy/claude_exp/pa_home_splitclip_20261101/train/latest_ckpt.pt fc7fed301013aa6674277a035fd5aabc2c6efb1b3fd6e26d09ac7e971e80a2f9\n/home/lpy/claude_exp/pa_home_splitclip_20261101/runs/PA_Home_Urgent_train_1/final_ckpt.pt afd88cb2fd82d3bc1264db67a48bf6504c161bc6d0292362c47af2e49d57c7d4\n/home/lpy/claude_exp/pa_home_splitclip_20261101/before_resume_r16/train/latest_ckpt.pt 0b19d1e4aca4b2735f3561d4bc3177683c3f2860da8b54865ef4c80d3569877d\n"
+}

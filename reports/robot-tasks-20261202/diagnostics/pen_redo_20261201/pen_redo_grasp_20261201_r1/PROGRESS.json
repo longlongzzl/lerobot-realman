@@ -1,0 +1,16 @@
+{
+  "steps": 8210688,
+  "iteration": 1003,
+  "updates": 126738,
+  "at": 1796113583.9004416,
+  "transitions": 8192.0,
+  "ready": 246.0,
+  "center_ready": 175.0,
+  "added_ready": 71.0,
+  "ready_closed_sum": 178.96585470438004,
+  "held_ticks": 109.0,
+  "finger_table_ticks": 3820.0,
+  "arm_table_ticks": 0.0,
+  "raw_reward_difference": 41.814785197377205,
+  "off_gate_mismatches": 0.0
+}

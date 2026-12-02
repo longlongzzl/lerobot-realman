@@ -1,0 +1,33 @@
+{
+  "host": "7009",
+  "started": "2026-11-27T23:34:54.469609+08:00",
+  "finished": "2026-11-27T23:34:54.961845+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "first_nonzero": {
+      "step": 10240000,
+      "grasp": 4,
+      "lift": 0,
+      "held": 0
+    },
+    "perfect_grasp_dev": [
+      {
+        "step": 79872000,
+        "grasp": 32,
+        "lift": 0,
+        "held": 0
+      }
+    ],
+    "baseline_initial": {
+      "action": 0.002600888255983591,
+      "close_saturated": 0.0,
+      "open_command": 0.0,
+      "closed_fraction": 0.4988662898540497,
+      "pair": 0.0,
+      "touch_table": 0.0,
+      "tcp_distance": 0.1661328822374344
+    },
+    "n": 62
+  }
+}

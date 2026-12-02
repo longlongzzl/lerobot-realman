@@ -1,0 +1,188 @@
+{
+  "candidate": "ours_tower_six_stage_contact_s1_2222_20261129_r3",
+  "source_sha256": "7feb31dbcaad103c963ef548ca150de4adf1f3782a12e954f049036218030ea4",
+  "training_steps": 0,
+  "optimizer_steps": 0,
+  "prior_policy_green_pickup_contacts": {
+    "fixed": {
+      "episodes": 256,
+      "after_lower_before_grip": 156,
+      "touched_before_grip": 33,
+      "red_only": 20,
+      "blue_only": 2,
+      "both": 11,
+      "steps": 895,
+      "upright": 584
+    },
+    "heldout": {
+      "episodes": 256,
+      "after_lower_before_grip": 156,
+      "touched_before_grip": 42,
+      "red_only": 19,
+      "blue_only": 6,
+      "both": 17,
+      "steps": 945,
+      "upright": 825
+    }
+  },
+  "cpu": {
+    "passed": true,
+    "CPU_only": true,
+    "stages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "lane_controls": 285,
+    "natural_contact_exempt": true,
+    "early_drop_rejected": true,
+    "pregrasp_wrong_contact_penalized": true,
+    "actual_aperture_used": true,
+    "partial_reset": true,
+    "repeated_reads": true,
+    "normalization_divisor": 8
+  },
+  "frozen_prior_policy_evaluation": {
+    "episodes": 64,
+    "checkpoint": "ours_tower_green_postlift_red_topple_s1_2222_20261127_r1/2441",
+    "simulated_controls": 19200,
+    "status": "completed",
+    "rc": 0,
+    "gpu": 1,
+    "scenes": [
+      [
+        7434,
+        134,
+        1198,
+        717,
+        65,
+        52,
+        2274,
+        325,
+        413,
+        1,
+        1,
+        40,
+        0,
+        1957,
+        1949
+      ],
+      [
+        7981,
+        117,
+        799,
+        561,
+        37,
+        105,
+        920,
+        110,
+        446,
+        37,
+        37,
+        31,
+        0,
+        830,
+        810
+      ]
+    ],
+    "receipt": true,
+    "counts": {
+      "red_reach": 15415,
+      "red_close": 251,
+      "red_place": 1997,
+      "green_reach": 1278,
+      "green_close": 102,
+      "green_place": 157,
+      "collision": 3194,
+      "wrong_gripper": 435,
+      "before_green_grasp": 859,
+      "wrong_before_green_grasp": 38,
+      "wrong_while_red_upright": 38,
+      "legal_release_controls": 71,
+      "arm_hit": 0,
+      "wrong_block": 2787,
+      "wrong_block_only": 2759
+    }
+  },
+  "native_training_start": {
+    "job": "ours_tower_six_stage_contact_s1_22_20261130_r1",
+    "server": "22",
+    "gpu": 0,
+    "initial": {
+      "path": "/home/lpy/claude_exp/ours_tower_six_stage_contact_s1_22_20261130_r1/artifacts/inputs/phase_handoff_step0.pt",
+      "sha256": "8e9567013e3fe5a62d181503165eba01c898d621b1c252e691c843115fff43fe",
+      "bytes": 7762017,
+      "model_digest": "fca69146984fdbdcaa68d9aa255b1a59076b25d0413b2dda950f5d6d7c4aafd3",
+      "model_step": 0,
+      "optimizer_steps": 0,
+      "optimizer_states": 0,
+      "parent_checkpoint": null
+    },
+    "assets": {
+      "background_images_dir": 40670,
+      "table_texture_dir": 647
+    },
+    "six_stage_cpu": {
+      "passed": true,
+      "CPU_only": true,
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "lane_controls": 285,
+      "natural_contact_exempt": true,
+      "early_drop_rejected": true,
+      "pregrasp_wrong_contact_penalized": true,
+      "actual_aperture_used": true,
+      "partial_reset": true,
+      "repeated_reads": true,
+      "normalization_divisor": 8
+    },
+    "guard": {
+      "id": "ours_tower_six_stage_contact_s1_22_20261130_r1",
+      "at": 1796025032.2914138,
+      "pid": 57247,
+      "gpu": 0,
+      "uuid": "GPU-31cfeec2-d467-3b7a-1ad4-f29cd58de446",
+      "prior_used_mib": 8,
+      "prior_util": 0
+    },
+    "native_reward": {
+      "passed": true,
+      "version": "tower_six_stage_contact_v1",
+      "max_error": 0.0
+    },
+    "home": {
+      "actual_arm_qpos": [
+        1.564871072769165,
+        0.05352594703435898,
+        -0.0028353878296911716,
+        -1.5876126289367676,
+        0.005610990803688765,
+        -1.5765293836593628,
+        1.018318772315979
+      ],
+      "iteration": 1,
+      "max_actual_target_error": 0.00040018558502197266,
+      "nominal_HOME_plus_original_joint_noise_rad": 0.02,
+      "parent_checkpoint": null,
+      "policy_actions": 0,
+      "target": [
+        1.564870834350586,
+        0.053528960794210434,
+        -0.002816924126818776,
+        -1.58767831325531,
+        0.005810769274830818,
+        -1.5764729976654053,
+        1.018128514289856
+      ]
+    }
+  }
+}

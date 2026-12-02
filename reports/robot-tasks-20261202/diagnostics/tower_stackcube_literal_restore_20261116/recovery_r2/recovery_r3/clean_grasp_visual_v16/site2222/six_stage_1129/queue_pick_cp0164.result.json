@@ -1,0 +1,19 @@
+{
+  "id": "6cbe67a9874447278ee5a9c939ec751a",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_tower_sixstage_pick_cp0164_2222_20261130_r1",
+    "status": "queued",
+    "priority": 90,
+    "gpu": 1,
+    "episodes": 64
+  },
+  "host": "2222",
+  "started": "2026-11-30T18:30:05.610148+08:00",
+  "finished": "2026-11-30T18:30:08.391957+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "v44_arm_motion_evaluation",
+  "weight": "1e6c12cf96facc1a2ac3f5ae700a2dd9fa3cbf29c0052638133ef19c4f3f780c",
+  "training_cap_per_arm": 0,
+  "calibration_seeds": [
+    762201,
+    762202
+  ],
+  "eval_seeds": [
+    761101,
+    761102
+  ],
+  "native_horizon": 120,
+  "stress_horizon": 240,
+  "evaluation_steps": 69120
+}

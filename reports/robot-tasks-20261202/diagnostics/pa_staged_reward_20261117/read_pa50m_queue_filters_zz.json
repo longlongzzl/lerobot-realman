@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-26T19:01:44.350293+08:00",
+  "finished": "2026-11-26T19:01:44.876361+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "      gg,uu,tt,ff=[x.strip() for x in line.split(',')];cards.append((int(gg),uu,int(tt),int(ff)))\n     break\n    if j['status']=='queued':emit('not_dispatched',id=j['id'],reasons=reasons,order=job_order(j))\n  save_queue(rows)\ndef proc_tree(root):\n parents={}\n for p in pathlib.Path('/proc').glob('[0-9]*'):\n  try:\n   tail=(p/'stat').read_text().rsplit(')',1)[1].split();parents[int(p.name)]=int(tail[1])\n  except (OSError,ValueError,IndexError):pass\n result={root}\n\n\ndef pa_trial_eligible(j,g,others):\n if j.get('id')!='base3s_ppo_pa_s3' or g!=6 or j.get('pa_colocation_trial') is not True:return False\n peers=[d for lp,d in others if d.get('task')=='base3s_ppo_pa_s2']\n return len(peers)==1 and pa_peer_ready(peers[0])\n\n_before_trial_sps=sps\n_before_trial_round_count=round_count\ndef pa_interval_rows(path):\n if not path or '/pa_external_ppo_20261102/' not in str(path):return None\n"
+}

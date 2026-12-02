@@ -1,0 +1,144 @@
+{
+  "id": "f42032cc3c4b410da34d71b43128fa30",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "gpu": 2,
+    "rc": 0,
+    "guard": {
+      "id": "ours_tower_open_plateau_ppo_s1_2222_20261130_r2",
+      "at": 1796043532.7776706,
+      "pid": 2612363,
+      "gpu": 2,
+      "uuid": "GPU-bcd52731-658d-c951-813d-6867131676ca",
+      "prior_used_mib": 3,
+      "prior_util": 0
+    },
+    "init": {
+      "actor_first_linear_input": 512,
+      "fresh_CPU_model_sha256": "fca69146984fdbdcaa68d9aa255b1a59076b25d0413b2dda950f5d6d7c4aafd3",
+      "fresh_file_sha256": "8e9567013e3fe5a62d181503165eba01c898d621b1c252e691c843115fff43fe",
+      "gripper_std_floor": 0.4,
+      "mean_protocol": "all8_Gaussian_means_tanh_v12",
+      "model_step": 0,
+      "named_camera_box_features": 20,
+      "old_Adam_loaded": false,
+      "old_RNG_loaded": false,
+      "old_policy_loaded": false,
+      "optimizer_states": 0,
+      "optimizer_steps": 0,
+      "parent_checkpoint": null,
+      "phase_handoff_actor_input": 1,
+      "policy_protocol": "Tower_recorded_release_roles_v1",
+      "random_seed": 1,
+      "scope": "Fresh seed-one tensors and empty Adam; release history selects camera roles for the actor.",
+      "std_protocol": "gripper_Normal_std_floor0p4_v12"
+    },
+    "home": {
+      "actual_arm_qpos": [
+        1.564871072769165,
+        0.05352594703435898,
+        -0.0028353878296911716,
+        -1.5876126289367676,
+        0.005610990803688765,
+        -1.5765293836593628,
+        1.018318772315979
+      ],
+      "iteration": 1,
+      "max_actual_target_error": 0.00040018558502197266,
+      "nominal_HOME_plus_original_joint_noise_rad": 0.02,
+      "parent_checkpoint": null,
+      "policy_actions": 0,
+      "target": [
+        1.564870834350586,
+        0.053528960794210434,
+        -0.002816924126818776,
+        -1.58767831325531,
+        0.005810769274830818,
+        -1.5764729976654053,
+        1.018128514289856
+      ]
+    },
+    "steps": 29995008,
+    "adam": 521664,
+    "phase_exposure": {
+      "controls": 29995008,
+      "counts": {
+        "arm_hit": 4986,
+        "full_ordered": 0,
+        "hit_stack_during_green_pickup": 0,
+        "near_goal": 0,
+        "red_toppled": 0,
+        "stage_1": 28594945,
+        "stage_2": 1398333,
+        "stage_3": 1730,
+        "stage_4": 0,
+        "stage_5": 0,
+        "stage_6": 0,
+        "valid_release": 0,
+        "wrong_block": 25870,
+        "wrong_gripper": 60080
+      },
+      "iteration": 2441
+    },
+    "native_reward": {
+      "passed": true,
+      "version": "tower_six_stage_open_plateau_v2",
+      "max_error": 0.0
+    },
+    "site": "2222",
+    "job": "ours_tower_open_plateau_ppo_s1_2222_20261130_r2",
+    "eval_count": 30,
+    "latest": {
+      "step": 29995008,
+      "it": 2441,
+      "episodes": 256,
+      "now": {
+        "red_grip": 0,
+        "red_lift": 0,
+        "lower": 0,
+        "lower_end": 0,
+        "green_grip": 0,
+        "green_lift": 0,
+        "upper_pose": 0,
+        "upper_load": 0,
+        "lower_with_green_grip": 0,
+        "lower_with_green_lift": 0,
+        "both10": 0,
+        "full": 0
+      },
+      "seed": [
+        30001,
+        30002,
+        30003,
+        30004,
+        30005,
+        30006,
+        30007,
+        30008
+      ],
+      "optimizer_updates": 521664,
+      "red_toppled_after_stable10": 0
+    },
+    "ppo_numerics": {
+      "iteration": 2441,
+      "terminated_count": 0,
+      "timeout_only_count": 128,
+      "rollout_value_absmax": 0.13072530925273895,
+      "return_absmax": 1.64696204662323,
+      "final_bootstrap_absmax": 0.0038923174142837524,
+      "grad_actor": 9.992328069464039,
+      "grad_critic": 0.005967034304884153,
+      "actor_clip_coef_mean": 0.056466810405254364,
+      "critic_clip_coef_mean": 1.0
+    }
+  },
+  "host": "2222",
+  "started": "2026-12-01T13:43:16.008173+08:00",
+  "finished": "2026-12-01T13:43:16.233684+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

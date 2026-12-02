@@ -1,0 +1,19 @@
+{
+  "id": "2128787e38d34a73b27b343eab613339",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_tower_green_postlift_2441_fixed_2222_20261126",
+    "status": "queued",
+    "priority": 90,
+    "gpu": 1,
+    "episodes": 256
+  },
+  "host": "2222",
+  "started": "2026-11-27T11:36:40.843105+08:00",
+  "finished": "2026-11-27T11:36:43.871282+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

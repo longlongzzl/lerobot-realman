@@ -1,0 +1,16 @@
+{
+  "host": "7001",
+  "started": "2026-12-01T16:11:31.337652+08:00",
+  "finished": "2026-12-01T16:11:32.102547+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "host": "7001",
+    "queue": "/myhome/lpy/claude_exp_7001/claude_queue",
+    "locked": false,
+    "free_gib": 40.61726379394531,
+    "storage_ok": true,
+    "active": [],
+    "gpus": null
+  }
+}

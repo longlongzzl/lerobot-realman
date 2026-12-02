@@ -1,0 +1,20 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:36:14.385089+08:00",
+  "finished": "2026-11-26T18:36:15.332209+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "video_lane_results_exact": true,
+    "files": {
+      "CP3062_six_no_attempt_ROI.png": {
+        "sha256": "2729ff648e0793b1899fe664cbc617e3f23c43fde7492a449cc6085add0a28b0",
+        "bytes": 246412
+      },
+      "ROI_TRACE.npz": {
+        "sha256": "3b5ea662f3c61f3620f9f1ae97626674eea8616269c3994742e0ec4ca7b63781",
+        "bytes": 8883529
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T23:01:31.506397+08:00",
+  "finished": "2026-11-29T23:01:32.061807+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "['summary', 'trace']\n{'summary': ['seed', 'episodes', 'grasp', 'lift', 'strict_ever', 'strict_end', 'hold_end', 'mean_final_error', 'minimum_held_error'], 'trace': (320, ['t', 'grasp', 'lift', 'held', 'home_error', 'home_speed', 'home_speed_raw', 'legacy_strict', 'strict', 'action', 'pair', 'object_height', 'tcp_height', 'table_contact', 'grip_open_cost', 'lift_bonus', 'policy_source'])}\n"
+}

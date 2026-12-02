@@ -1,0 +1,13 @@
+{
+  "id": "554bffbfeadf42b78ab4b20e29c2c05c",
+  "rc": 1,
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 10, in <module>\n  File \"<tower_owner_rpc>\", line 45, in <module>\nAssertionError: The exact official learner has not been preserved\n",
+  "stdout": "",
+  "host": "2222",
+  "started": "2026-11-26T23:50:02.188993+08:00",
+  "finished": "2026-11-26T23:50:02.272555+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

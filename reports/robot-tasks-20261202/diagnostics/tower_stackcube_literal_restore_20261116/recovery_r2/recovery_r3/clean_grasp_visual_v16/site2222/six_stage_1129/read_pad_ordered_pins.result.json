@@ -1,0 +1,58 @@
+{
+  "id": "0de5c0bc08094403b01dd32eb6b68d53",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "pins": {
+      "literal_two_placements.py": "e3cb9f1f4cc9e6aa10d59ea5e34999f5b87c9ce8af3ffb32c2c44194a1721ed3",
+      "grasp_alignment.py": "fb206aa7f5b7fbefe61ac50b8e5551eee6014525376a959bc807f8467fe05b95",
+      "full_task_factory.py": "3ced5afd86a1f02a836046bf328195e92ad7bd5560c1a80421ab2f664814bcc4",
+      "full_task_contract.py": "7ffeaf88fd0c744e92cf2da6f3d886516937d8a6f16a8bb1d0c7a1ad4396014b",
+      "native_reference_gate.py": "baa6dbfb5ff6e504582d753812007a06c5a21f641faaefb785a03610d2c61584",
+      "action_domain_training_bridge.py": "c589104ac895763f7ee06b38b020a5a6de8a1483143ace772416ade648f7a246"
+    },
+    "pad_geometry": {
+      "passed": true,
+      "CPU_only": true,
+      "centered_red": true,
+      "one_sided_rejected": true,
+      "beside_rejected": true,
+      "high_rejected": true,
+      "width_sensitive": true,
+      "rotated_cube_checked": true,
+      "world_rotation_equivariant": true
+    },
+    "stages": {
+      "passed": true,
+      "CPU_only": true,
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "lane_controls": 390,
+      "unordered_terminal_rejected": true,
+      "natural_contact_exempt": true,
+      "early_drop_rejected": true,
+      "pregrasp_wrong_contact_penalized": true,
+      "actual_aperture_used": true,
+      "partial_reset": true,
+      "repeated_reads": true,
+      "normalization_divisor": 8
+    },
+    "default_path": "/data4/py/codex_tower_green_postlift_red_topple_s1_2222_20261127_r1",
+    "long_in_queue": false,
+    "workdir": "/data4/py/codex_tower_pad_closure_s1_2222_20261201_r3",
+    "row_id": "ours_tower_pad_closure_s1_2222_20261201_r3"
+  },
+  "host": "2222",
+  "started": "2026-12-01T15:34:37.430770+08:00",
+  "finished": "2026-12-01T15:34:37.639225+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

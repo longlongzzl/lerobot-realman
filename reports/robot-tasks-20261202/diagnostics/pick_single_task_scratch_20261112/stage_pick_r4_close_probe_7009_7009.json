@@ -1,0 +1,13 @@
+{
+  "host": "7009",
+  "started": "2026-11-27T23:31:45.713059+08:00",
+  "finished": "2026-11-27T23:31:47.154008+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_pick_aligned_r4_close_probe_7009_20261127",
+    "status": "queued",
+    "training_steps": 0,
+    "episodes": 32
+  }
+}

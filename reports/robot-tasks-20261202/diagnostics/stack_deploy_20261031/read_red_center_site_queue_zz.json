@@ -1,0 +1,53 @@
+{
+  "host": "zz",
+  "started": "2026-12-02T02:25:00.146132+08:00",
+  "finished": "2026-12-02T02:25:01.382062+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "queue": "/data-training/zz/claude_robot_rl/out/dispatcher_ops16",
+    "counts": {
+      "queued": 5,
+      "placed_elsewhere": 16,
+      "placed_by_ops28": 2,
+      "placed_by_ops30": 1,
+      "completed": 101,
+      "failed": 71,
+      "held": 12,
+      "cancelled": 2,
+      "running": 6
+    },
+    "gpu": [
+      "0, 81920, 62159, 0",
+      "1, 81920, 12419, 98",
+      "2, 81920, 28363, 73",
+      "3, 81920, 35158, 78",
+      "4, 81920, 21411, 99",
+      "5, 81920, 65774, 0",
+      "6, 81920, 15308, 26",
+      "7, 81920, 22998, 0"
+    ],
+    "version_rows": [
+      {
+        "id": "ours_tower_red_center_distance_s1_zz_20261202_r1",
+        "status": "queued",
+        "priority": 90,
+        "allowed_gpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "gpu": null,
+        "training_steps": 29995008,
+        "reward_version": "tower_six_stage_red_center_distance_v5",
+        "hold_reason": null
+      }
+    ],
+    "waiting": 5
+  }
+}

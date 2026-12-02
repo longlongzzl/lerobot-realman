@@ -1,0 +1,45 @@
+{
+  "id": "f635c91770c446d89d16d02e2e959b19",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "FIRST_ACTUAL_POLICY_BATCH": {
+      "actual_batch": 128,
+      "effective_gripper_std": 1.0,
+      "passed": true
+    },
+    "FIRST_ONPOLICY_RECOMPUTATION": {
+      "actual_original_first_minibatch": 384,
+      "max_abs_logprob_difference": 9.5367431640625e-07,
+      "passed": true
+    },
+    "INITIALIZATION": {
+      "fresh_CPU_model_sha256": "fca69146984fdbdcaa68d9aa255b1a59076b25d0413b2dda950f5d6d7c4aafd3",
+      "model_step": 0,
+      "old_Adam_loaded": false,
+      "old_RNG_loaded": false,
+      "old_policy_loaded": false,
+      "optimizer_states": 0,
+      "optimizer_steps": 0
+    },
+    "TRAIN_START_HOME": {
+      "max_actual_target_error": 0.00040018558502197266,
+      "policy_actions": 0
+    },
+    "NATIVE_REWARD_GATE": {
+      "passed": true,
+      "policy_actions": 0,
+      "reward_max_abs_error": 0.0,
+      "reward_version": "tower_green_postlift_stack_v1"
+    },
+    "native.log": "_ITER {\"iteration\": 1, \"global_step\": 12288, \"n_minibatch_updates\": 256, \"n_minibatch_expected\": 256, \"early_stopped\": false, \"clipfrac_mean\": 0.034118653242330765, \"approx_kl_last\": 0.003954730927944183, \"grad_actor\": 18.558722048573017, \"grad_critic\": 0.15674400933010207, \"grad_total\": 18.582378570589768, \"clip_coef_mean\": 0.026907210570133185, \"bound_loss\": null, \"gripper_frac_absmu_gt1_mb\": 0.0, \"gripper_logstd\": -0.003095061518251896, \"cuda_alloc_MiB\": 294, \"cuda_reserved_MiB\": 1226, \"cuda_max_alloc_MiB\": 841, \"lr_actor\": 0.0003, \"lr_critic\": 0.0003}\nSPS: 443\nEpoch: 2, global_step=12288\nSTACK_ITER {\"iteration\": 2, \"global_step\": 24576, \"n_minibatch_updates\": 256, \"n_minibatch_expected\": 256, \"early_stopped\": false, \"clipfrac_mean\": 0.04143269973974384, \"approx_kl_last\": 0.007885332219302654, \"grad_actor\": 42.45102252202107, \"grad_critic\": 1.1557354085580513, \"grad_total\": 42.75233581804439, \"clip_coef_mean\": 0.011695267141256382, \"bound_loss\": null, \"gripper_frac_absmu_gt1_mb\": 0.0, \"gripper_logstd\": -0.0008665858767926693, \"cuda_alloc_MiB\": 294, \"cuda_reserved_MiB\": 1226, \"cuda_max_alloc_MiB\": 841, \"lr_actor\": 0.0003, \"lr_critic\": 0.0003}\nSPS: 461\nEpoch: 3, global_step=24576\n",
+    "supervisor.log": ""
+  },
+  "host": "2222",
+  "started": "2026-11-26T18:47:20.149624+08:00",
+  "finished": "2026-11-26T18:47:20.204567+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,13 @@
+{
+  "checkpoint": {
+    "sha256": "3c3365032e324413f178f582d7fa6faa07473763981550b9880b190292704682",
+    "step": 3035136,
+    "iteration": 247
+  },
+  "restored_from": "9ee2d0824fe46ca2a144130b22f2b8bb20f72514fb850fd1420995f3b4a529fb",
+  "optimizer_updates": 63232,
+  "new_updates": 768,
+  "new_steps": 36864,
+  "gripper_output_weight_delta_max": 0.03975668549537659,
+  "model_and_adam_exact_at_load": true
+}

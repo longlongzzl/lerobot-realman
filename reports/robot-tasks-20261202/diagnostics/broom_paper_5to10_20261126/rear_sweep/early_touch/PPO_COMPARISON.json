@@ -1,0 +1,293 @@
+{
+  "parent_iteration": 1348,
+  "parent_sha256": "2798a6b9882e162863596a80884abe94200c524828604aed63e5ac382284d5c4",
+  "seed": 965127,
+  "matching_starts_out_of_8": {
+    "rgb": 8,
+    "mesh": 8,
+    "paper": 8,
+    "pan": 8,
+    "brush": 8,
+    "joints": 8,
+    "diameters": 8,
+    "diameter_m": 8
+  },
+  "no_penalty": {
+    "episodes": 8,
+    "counts": {
+      "success": 3,
+      "fail": 4,
+      "timeout": 1,
+      "early_touch": 8,
+      "no_touch": 0,
+      "first_contact_median_control": 45.5,
+      "staged": 0,
+      "staged_push_ge_2mm": 0,
+      "success_without_staging": 3
+    },
+    "PPO_samples": 131072,
+    "optimizer_updates": 1789,
+    "detector_updates": 0,
+    "iteration": 1364,
+    "model_sha256": "58596c434121d6eb217b6c93b224738c28a4cbd769c5374fbb179d26e426d3e1",
+    "training_first_touch_charges": 0,
+    "training_push_reward_lane_controls": 2,
+    "training_approach_reward_lane_controls": 20752
+  },
+  "first_contact_penalty": {
+    "episodes": 8,
+    "counts": {
+      "success": 0,
+      "fail": 7,
+      "timeout": 1,
+      "early_touch": 8,
+      "no_touch": 0,
+      "first_contact_median_control": 49.5,
+      "staged": 0,
+      "staged_push_ge_2mm": 0,
+      "success_without_staging": 0
+    },
+    "PPO_samples": 131072,
+    "optimizer_updates": 1836,
+    "detector_updates": 0,
+    "iteration": 1364,
+    "model_sha256": "9ac04130df9cd8f8c028790399a02ed5f3a0491309877455f466a1a125088af3",
+    "training_first_touch_charges": 759,
+    "training_push_reward_lane_controls": 0,
+    "training_approach_reward_lane_controls": 19406
+  },
+  "paired_lanes": [
+    {
+      "lane": 0,
+      "diameter_cm": 7.06,
+      "no_penalty": {
+        "lane": 0,
+        "first_touch": 46,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 119,
+        "success": true,
+        "fail": false
+      },
+      "first_contact_penalty": {
+        "lane": 0,
+        "first_touch": 52,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          52
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 65,
+        "success": false,
+        "fail": true
+      }
+    },
+    {
+      "lane": 1,
+      "diameter_cm": 6.59,
+      "no_penalty": {
+        "lane": 1,
+        "first_touch": 42,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 121,
+        "success": true,
+        "fail": false
+      },
+      "first_contact_penalty": {
+        "lane": 1,
+        "first_touch": 44,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          44
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 96,
+        "success": false,
+        "fail": true
+      }
+    },
+    {
+      "lane": 2,
+      "diameter_cm": 8.02,
+      "no_penalty": {
+        "lane": 2,
+        "first_touch": 45,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 122,
+        "success": true,
+        "fail": false
+      },
+      "first_contact_penalty": {
+        "lane": 2,
+        "first_touch": 49,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          49
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 110,
+        "success": false,
+        "fail": true
+      }
+    },
+    {
+      "lane": 3,
+      "diameter_cm": 6.95,
+      "no_penalty": {
+        "lane": 3,
+        "first_touch": 43,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 99,
+        "success": false,
+        "fail": true
+      },
+      "first_contact_penalty": {
+        "lane": 3,
+        "first_touch": 46,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          46
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 100,
+        "success": false,
+        "fail": true
+      }
+    },
+    {
+      "lane": 4,
+      "diameter_cm": 6.17,
+      "no_penalty": {
+        "lane": 4,
+        "first_touch": 49,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 63,
+        "success": false,
+        "fail": true
+      },
+      "first_contact_penalty": {
+        "lane": 4,
+        "first_touch": 52,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          52
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 66,
+        "success": false,
+        "fail": true
+      }
+    },
+    {
+      "lane": 5,
+      "diameter_cm": 9.3,
+      "no_penalty": {
+        "lane": 5,
+        "first_touch": 45,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 96,
+        "success": false,
+        "fail": true
+      },
+      "first_contact_penalty": {
+        "lane": 5,
+        "first_touch": 50,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          50
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 68,
+        "success": false,
+        "fail": true
+      }
+    },
+    {
+      "lane": 6,
+      "diameter_cm": 9.29,
+      "no_penalty": {
+        "lane": 6,
+        "first_touch": 46,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      "first_contact_penalty": {
+        "lane": 6,
+        "first_touch": 51,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          51
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      }
+    },
+    {
+      "lane": 7,
+      "diameter_cm": 8.08,
+      "no_penalty": {
+        "lane": 7,
+        "first_touch": 46,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 94,
+        "success": false,
+        "fail": true
+      },
+      "first_contact_penalty": {
+        "lane": 7,
+        "first_touch": 49,
+        "stage": null,
+        "early_touch": true,
+        "charged_steps": [
+          49
+        ],
+        "push_m": 0.0,
+        "done": true,
+        "step": 96,
+        "success": false,
+        "fail": true
+      }
+    }
+  ]
+}

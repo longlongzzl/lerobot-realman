@@ -1,0 +1,53 @@
+{
+  "id": "79dd8519abab4911907b9f3fc4b08519",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "ledger": false,
+    "fields": [
+      "active",
+      "supported",
+      "grip",
+      "clearance",
+      "xy",
+      "z",
+      "top_pose",
+      "top_load",
+      "good",
+      "jaw",
+      "base_pose",
+      "red_contact",
+      "blue_contact",
+      "table_contact"
+    ],
+    "scene_fields": [
+      "seed",
+      "episodes",
+      "success",
+      "success_flags",
+      "original_episode_end_steps",
+      "physical_quality",
+      "first_actions",
+      "first_ticks",
+      "verified_high_discount_ticks",
+      "release_trace",
+      "release_trace_sha",
+      "first_rgb_sha256",
+      "nearest_held_goal_m",
+      "clip",
+      "clip_sha256",
+      "lane",
+      "clip_criteria",
+      "lane_controls",
+      "upper_trace",
+      "upper_trace_sha"
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-28T04:39:57.017828+08:00",
+  "finished": "2026-11-28T04:39:57.268704+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,683 @@
+{
+  "id": "588d5b775e544651bc79fb53ffcb9a6b",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "gpu": 3,
+    "rc": 0,
+    "groups": 32,
+    "scenes": 56,
+    "model": "415a2bc3a923e85b02e33c38b5ce2775dd3218cd00e0d481dbdf5ab5136a6bd9",
+    "episodes": 1792,
+    "baseline_episodes": 1024,
+    "candidates": 13,
+    "per_pair": {
+      "jaw_mean": {
+        "n": 13,
+        "hold_median": [
+          6.0,
+          21.0
+        ],
+        "paired_hold_gain_median": 8.0,
+        "longer": 11,
+        "shorter": 2,
+        "best_xy_median_mm": [
+          81.64713531732559,
+          54.94244024157524
+        ],
+        "paired_best_xy_gain_median_mm": 6.5780580043792725,
+        "upper_xy20": [
+          0,
+          0
+        ],
+        "pose": [
+          0,
+          0
+        ],
+        "full": [
+          0,
+          0
+        ]
+      },
+      "arm_mean": {
+        "n": 13,
+        "hold_median": [
+          6.0,
+          7.0
+        ],
+        "paired_hold_gain_median": 0.0,
+        "longer": 3,
+        "shorter": 5,
+        "best_xy_median_mm": [
+          81.64713531732559,
+          82.09261298179626
+        ],
+        "paired_best_xy_gain_median_mm": -6.719812750816345,
+        "upper_xy20": [
+          0,
+          0
+        ],
+        "pose": [
+          0,
+          0
+        ],
+        "full": [
+          0,
+          0
+        ]
+      }
+    },
+    "common": {
+      "jaw_mean": {
+        "n": 13,
+        "hold_median": [
+          6.0,
+          21.0
+        ],
+        "paired_hold_gain_median": 8.0,
+        "longer": 11,
+        "shorter": 2,
+        "best_xy_median_mm": [
+          81.64713531732559,
+          54.94244024157524
+        ],
+        "paired_best_xy_gain_median_mm": 6.5780580043792725,
+        "upper_xy20": [
+          0,
+          0
+        ],
+        "pose": [
+          0,
+          0
+        ],
+        "full": [
+          0,
+          0
+        ]
+      },
+      "arm_mean": {
+        "n": 13,
+        "hold_median": [
+          6.0,
+          7.0
+        ],
+        "paired_hold_gain_median": 0.0,
+        "longer": 3,
+        "shorter": 5,
+        "best_xy_median_mm": [
+          81.64713531732559,
+          82.09261298179626
+        ],
+        "paired_best_xy_gain_median_mm": -6.719812750816345,
+        "upper_xy20": [
+          0,
+          0
+        ],
+        "pose": [
+          0,
+          0
+        ],
+        "full": [
+          0,
+          0
+        ]
+      }
+    },
+    "rows": [
+      {
+        "seed": 411032,
+        "lane": 4,
+        "baseline": {
+          "first_hold": 18,
+          "end_from_lift": 189,
+          "retained_end": false,
+          "upper_xy20": false,
+          "upper_pose": false,
+          "full": false,
+          "best_xy_mm": 44.471375644207,
+          "max_z_mm": -7.19933956861496,
+          "remaining_after_qualification": 188,
+          "hold_steps": 18
+        },
+        "paired": {
+          "jaw_mean": {
+            "first_hold": 13,
+            "end_from_lift": 189,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 44.085461646318436,
+            "max_z_mm": -6.361939013004303,
+            "remaining_after_qualification": 188,
+            "hold_steps": 18
+          },
+          "arm_mean": {
+            "first_hold": 20,
+            "end_from_lift": 189,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 61.806418001651764,
+            "max_z_mm": -12.193471193313599,
+            "remaining_after_qualification": 188,
+            "hold_steps": 20
+          }
+        }
+      },
+      {
+        "seed": 411033,
+        "lane": 17,
+        "baseline": {
+          "first_hold": 4,
+          "end_from_lift": 141,
+          "retained_end": false,
+          "upper_xy20": false,
+          "upper_pose": false,
+          "full": false,
+          "best_xy_mm": 81.64713531732559,
+          "max_z_mm": -18.15260946750641,
+          "remaining_after_qualification": 140,
+          "hold_steps": 41
+        },
+        "paired": {
+          "jaw_mean": {
+            "first_hold": 2,
+            "end_from_lift": 141,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 91.25947952270508,
+            "max_z_mm": -20.220674574375153,
+            "remaining_after_qualification": 140,
+            "hold_steps": 17
+          },
+          "arm_mean": {
+            "first_hold": 4,
+            "end_from_lift": 141,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 62.690459191799164,
+            "max_z_mm": -14.161154627799988,
+            "remaining_after_qualification": 140,
+            "hold_steps": 34
+          }
+        }
+      },
+      {
+        "seed": 411035,
+        "lane": 11,
+        "baseline": {
+          "first_hold": 5,
+          "end_from_lift": 149,
+          "retained_end": false,
+          "upper_xy20": false,
+          "upper_pose": false,
+          "full": false,
+          "best_xy_mm": 82.98221230506897,
+          "max_z_mm": -18.627911806106567,
+          "remaining_after_qualification": 148,
+          "hold_steps": 5
+        },
+        "paired": {
+          "jaw_mean": {
+            "first_hold": 6,
+            "end_from_lift": 149,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 83.1996500492096,
+            "max_z_mm": -18.627911806106567,
+            "remaining_after_qualification": 148,
+            "hold_steps": 6
+          },
+          "arm_mean": {
+            "first_hold": 5,
+            "end_from_lift": 149,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 78.85271310806274,
+            "max_z_mm": -18.627911806106567,
+            "remaining_after_qualification": 148,
+            "hold_steps": 6
+          }
+        }
+      },
+      {
+        "seed": 411037,
+        "lane": 18,
+        "baseline": {
+          "first_hold": 6,
+          "end_from_lift": 154,
+          "retained_end": false,
+          "upper_xy20": false,
+          "upper_pose": false,
+          "full": false,
+          "best_xy_mm": 117.31076240539551,
+          "max_z_mm": -24.268127977848053,
+          "remaining_after_qualification": 153,
+          "hold_steps": 21
+        },
+        "paired": {
+          "jaw_mean": {
+            "first_hold": 86,
+            "end_from_lift": 154,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 48.00582677125931,
+            "max_z_mm": -1.4401301741600037,
+            "remaining_after_qualification": 153,
+            "hold_steps": 86
+          },
+          "arm_mean": {
+            "first_hold": 6,
+            "end_from_lift": 154,
+            "retained_end": true,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 122.06663936376572,
+            "max_z_mm": -21.785348653793335,
+            "remaining_after_qualification": 153,
+            "hold_steps": 25
+          }
+        }
+      },
+      {
+        "seed": 411038,
+        "lane": 12,
+        "baseline": {
+          "first_hold": 27,
+          "end_from_lift": 119,
+          "retained_end": false,
+          "upper_xy20": false,
+          "upper_pose": false,
+          "full": false,
+          "best_xy_mm": 63.459090888500214,
+          "max_z_mm": -11.75566017627716,
+          "remaining_after_qualification": 118,
+          "hold_steps": 28
+        },
+        "paired": {
+          "jaw_mean": {
+            "first_hold": 47,
+            "end_from_lift": 119,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 54.94244024157524,
+            "max_z_mm": -13.375207781791687,
+            "remaining_after_qualification": 118,
+            "hold_steps": 51
+          },
+          "arm_mean": {
+            "first_hold": 10,
+            "end_from_lift": 119,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 82.09261298179626,
+            "max_z_mm": -17.90706068277359,
+            "remaining_after_qualification": 118,
+            "hold_steps": 10
+          }
+        }
+      },
+      {
+        "seed": 411039,
+        "lane": 27,
+        "baseline": {
+          "first_hold": 2,
+          "end_from_lift": 180,
+          "retained_end": false,
+          "upper_xy20": false,
+          "upper_pose": false,
+          "full": false,
+          "best_xy_mm": 95.21514922380447,
+          "max_z_mm": -34.40503031015396,
+          "remaining_after_qualification": 179,
+          "hold_steps": 15
+        },
+        "paired": {
+          "jaw_mean": {
+            "first_hold": 3,
+            "end_from_lift": 180,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 89.03992176055908,
+            "max_z_mm": -29.35708314180374,
+            "remaining_after_qualification": 179,
+            "hold_steps": 104
+          },
+          "arm_mean": {
+            "first_hold": 2,
+            "end_from_lift": 180,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 111.6190180182457,
+            "max_z_mm": -41.55842214822769,
+            "remaining_after_qualification": 179,
+            "hold_steps": 2
+          }
+        }
+      },
+      {
+        "seed": 411042,
+        "lane": 8,
+        "baseline": {
+          "first_hold": 13,
+          "end_from_lift": 194,
+          "retained_end": false,
+          "upper_xy20": false,
+          "upper_pose": false,
+          "full": false,
+          "best_xy_mm": 67.66469776630402,
+          "max_z_mm": -21.535389125347137,
+          "remaining_after_qualification": 193,
+          "hold_steps": 13
+        },
+        "paired": {
+          "jaw_mean": {
+            "first_hold": 46,
+            "end_from_lift": 194,
+            "retained_end": true,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 46.076152473688126,
+            "max_z_mm": -6.056077778339386,
+            "remaining_after_qualification": 193,
+            "hold_steps": 192
+          },
+          "arm_mean": {
+            "first_hold": 2,
+            "end_from_lift": 194,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 79.02687042951584,
+            "max_z_mm": -24.751290678977966,
+            "remaining_after_qualification": 193,
+            "hold_steps": 12
+          }
+        }
+      },
+      {
+        "seed": 411050,
+        "lane": 13,
+        "baseline": {
+          "first_hold": 25,
+          "end_from_lift": 149,
+          "retained_end": false,
+          "upper_xy20": false,
+          "upper_pose": false,
+          "full": false,
+          "best_xy_mm": 71.81566208600998,
+          "max_z_mm": -16.665734350681305,
+          "remaining_after_qualification": 148,
+          "hold_steps": 39
+        },
+        "paired": {
+          "jaw_mean": {
+            "first_hold": 149,
+            "end_from_lift": 149,
+            "retained_end": true,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 44.25656050443649,
+            "max_z_mm": 3.9122775197029114,
+            "remaining_after_qualification": 148,
+            "hold_steps": 149
+          },
+          "arm_mean": {
+            "first_hold": 12,
+            "end_from_lift": 149,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 115.88165909051895,
+            "max_z_mm": -18.482595682144165,
+            "remaining_after_qualification": 148,
+            "hold_steps": 40
+          }
+        }
+      },
+      {
+        "seed": 411055,
+        "lane": 21,
+        "baseline": {
+          "first_hold": 4,
+          "end_from_lift": 105,
+          "retained_end": false,
+          "upper_xy20": false,
+          "upper_pose": false,
+          "full": false,
+          "best_xy_mm": 67.59005039930344,
+          "max_z_mm": -35.96160560846329,
+          "remaining_after_qualification": 104,
+          "hold_steps": 17
+        },
+        "paired": {
+          "jaw_mean": {
+            "first_hold": 6,
+            "end_from_lift": 105,
+            "retained_end": true,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 61.011992394924164,
+            "max_z_mm": -0.7271990180015564,
+            "remaining_after_qualification": 104,
+            "hold_steps": 69
+          },
+          "arm_mean": {
+            "first_hold": 7,
+            "end_from_lift": 105,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 64.00931626558304,
+            "max_z_mm": -28.633370995521545,
+            "remaining_after_qualification": 104,
+            "hold_steps": 19
+          }
+        }
+      },
+      {
+        "seed": 411056,
+        "lane": 20,
+        "baseline": {
+          "first_hold": 28,
+          "end_from_lift": 209,
+          "retained_end": false,
+          "upper_xy20": false,
+          "upper_pose": false,
+          "full": false,
+          "best_xy_mm": 55.054813623428345,
+          "max_z_mm": -33.12811255455017,
+          "remaining_after_qualification": 208,
+          "hold_steps": 31
+        },
+        "paired": {
+          "jaw_mean": {
+            "first_hold": 67,
+            "end_from_lift": 209,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 43.03182289004326,
+            "max_z_mm": -13.490937650203705,
+            "remaining_after_qualification": 208,
+            "hold_steps": 106
+          },
+          "arm_mean": {
+            "first_hold": 15,
+            "end_from_lift": 209,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 77.8794214129448,
+            "max_z_mm": -28.408095240592957,
+            "remaining_after_qualification": 208,
+            "hold_steps": 17
+          }
+        }
+      },
+      {
+        "seed": 411056,
+        "lane": 12,
+        "baseline": {
+          "first_hold": 3,
+          "end_from_lift": 188,
+          "retained_end": false,
+          "upper_xy20": false,
+          "upper_pose": false,
+          "full": false,
+          "best_xy_mm": 124.13892894983292,
+          "max_z_mm": -23.040883243083954,
+          "remaining_after_qualification": 187,
+          "hold_steps": 19
+        },
+        "paired": {
+          "jaw_mean": {
+            "first_hold": 11,
+            "end_from_lift": 188,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 123.13370406627655,
+            "max_z_mm": -20.82851529121399,
+            "remaining_after_qualification": 187,
+            "hold_steps": 11
+          },
+          "arm_mean": {
+            "first_hold": 3,
+            "end_from_lift": 188,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 109.65240746736526,
+            "max_z_mm": -23.18638563156128,
+            "remaining_after_qualification": 187,
+            "hold_steps": 17
+          }
+        }
+      },
+      {
+        "seed": 411060,
+        "lane": 2,
+        "baseline": {
+          "first_hold": 3,
+          "end_from_lift": 182,
+          "retained_end": false,
+          "upper_xy20": false,
+          "upper_pose": false,
+          "full": false,
+          "best_xy_mm": 162.72611916065216,
+          "max_z_mm": -26.156418025493622,
+          "remaining_after_qualification": 181,
+          "hold_steps": 6
+        },
+        "paired": {
+          "jaw_mean": {
+            "first_hold": 66,
+            "end_from_lift": 182,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 53.612906485795975,
+            "max_z_mm": -12.096226215362549,
+            "remaining_after_qualification": 181,
+            "hold_steps": 66
+          },
+          "arm_mean": {
+            "first_hold": 15,
+            "end_from_lift": 182,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 108.6491048336029,
+            "max_z_mm": -23.835644125938416,
+            "remaining_after_qualification": 181,
+            "hold_steps": 33
+          }
+        }
+      },
+      {
+        "seed": 411062,
+        "lane": 22,
+        "baseline": {
+          "first_hold": 15,
+          "end_from_lift": 63,
+          "retained_end": false,
+          "upper_xy20": false,
+          "upper_pose": false,
+          "full": false,
+          "best_xy_mm": 86.9203507900238,
+          "max_z_mm": -16.67894423007965,
+          "remaining_after_qualification": 62,
+          "hold_steps": 16
+        },
+        "paired": {
+          "jaw_mean": {
+            "first_hold": 21,
+            "end_from_lift": 63,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 86.4110216498375,
+            "max_z_mm": -19.00147646665573,
+            "remaining_after_qualification": 62,
+            "hold_steps": 21
+          },
+          "arm_mean": {
+            "first_hold": 9,
+            "end_from_lift": 63,
+            "retained_end": false,
+            "upper_xy20": false,
+            "upper_pose": false,
+            "full": false,
+            "best_xy_mm": 93.64016354084015,
+            "max_z_mm": -15.5801922082901,
+            "remaining_after_qualification": 62,
+            "hold_steps": 9
+          }
+        }
+      }
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T18:35:35.503721+08:00",
+  "finished": "2026-11-26T18:35:36.064801+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

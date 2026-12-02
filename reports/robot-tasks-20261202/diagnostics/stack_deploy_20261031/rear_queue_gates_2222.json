@@ -1,0 +1,54 @@
+{
+  "id": "rear_queue_gates",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "policy": [
+      "if str(d.get('task','')).startswith(('teacher_','baseline_','ppo_','squint_','ours_','bc_','dagger_')) and d.get('priority_tier')==3:return False",
+      "return d.get('priority_tier')==1 or any(t in text for t in ['drawer','domino','peninholder','tower','抓笔','抽屉','多米诺','tier1','priority1']) or bool(re.search(r'(^|[/_\\s])pen(?:\\d|[_\\s]|$)',text))",
+      "atomic(lease/'owner.json',dict(status='starting',task=j['id'],priority_tier=j.get('priority_tier_requested',3),peak_budget_mib=j['peak_mib'],gpu_index=gpu,gpu_uuid=uuid,expected_peak_mib=j['peak_mib'],guard_mib=guard,shared_with=shared,disp",
+      "if C['host']=='2222' and time.time()-float((R/'last_gpu_start').read_text() if (R/'last_gpu_start').exists() else 0)<310:",
+      "if C['host']=='2222':(R/'last_gpu_start').write_text(str(time.time()))",
+      "# Numeric priority identifies the existing scheduling band; resumes lead inside that band.",
+      "band=int(j['priority'])//10",
+      "return (j.get('priority_tier_requested',3),band,not resume,int(j['priority']),j['id'])",
+      "if any(tier1(lp,ld) or ld.get('priority_tier')==2 for lp,ld in others):",
+      "atomic(request,dict(requested=time.time(),reason='higher priority needs card',checkpoint=j.get('resume_checkpoint')))",
+      "d=json.loads(lease.read_text());d.update(supervisor_pid=os.getpid(),priority_tier=j.get('priority_tier_requested',3),peak_budget_mib=j['peak_mib'],expected_peak_mib=j['peak_mib'],guard_mib=j['guard_mib'])",
+      "history=R/'gpu_starts.jsonl'"
+    ],
+    "memory": {
+      "time": 1795966518.1247272,
+      "MemAvailable_kib": 469544472,
+      "MemTotal_kib": 527990552,
+      "available_fraction": 0.8893046858914249,
+      "load": [
+        5.37,
+        4.42,
+        3.21
+      ],
+      "project_process_count": 12,
+      "project_rss_bytes": 39007969280,
+      "pids": {
+        "3131989": 1000517632,
+        "3094950": 14739120128,
+        "2920893": 394543104,
+        "2920900": 11540586496,
+        "3048929": 395395072,
+        "3048932": 10700963840,
+        "451098": 15052800,
+        "3809934": 121659392,
+        "3131982": 40013824,
+        "3094945": 15970304,
+        "2920888": 22089728,
+        "3048921": 22056960
+      },
+      "admission_allowed": true
+    },
+    "events": "1129_r1\", \"output\": \"procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----\\n r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st\\n 3  0      0 326379552 12165660 157803696    0    0     5   118    0    0  4  1 95  0  0\\n 2  0      0 326390048 12165660 157803680    0    0     0     4 4051 5116  2  0 97  0  0\\n 2  0      0 326392288 12165660 157803680    0    0     0    76 3803 4810  2  0 97  0  0\\n 2  0      0 326389088 12165660 157803872    0    0     0   376 6178 7636  2  1 97  0  0\\n 2  0      0 326387840 12165660 157803904    0    0     0    40 3640 4825  2  0 98  0  0\\n\"}\n{\"time\": 1795966147.173274, \"event\": \"dispatched\", \"id\": \"pen_oracle_ppo_20261129_r1\", \"gpu\": 4, \"pid\": 3094945, \"log\": \"/data4/py/pen_oracle_ppo_20261129_r1/train.log\"}\n{\"time\": 1795966147.1736379, \"event\": \"dispatch_latency\", \"id\": \"pen_oracle_ppo_20261129_r1\", \"eligible_at\": 1795966143.1475983, \"latency_seconds\": 4.0259599685668945, \"order\": [1, 1, true, 10, \"pen_oracle_ppo_20261129_r1\"]}\n{\"time\": 1795966486.2857506, \"event\": \"ops14c_vmstat_before_start\", \"id\": \"eval_tower_sixstage_reward_readback_2222_20261129_r3\", \"output\": \"procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----\\n r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st\\n 3  0      0 313873248 12166384 160536256    0    0     5   118    0    0  4  1 95  0  0\\n 3  0      0 313871936 12166384 160536256    0    0     8   220 4846 5992  3  0 97  0  0\\n 3  0      0 313873472 12166384 160536304    0    0     0     8 6038 7637  3  0 97  0  0\\n 3  0      0 313881536 12166384 160536480    0    0     0  1208 5314 5607  3  0 97  0  0\\n 3  0      0 313880608 12166384 160536480    0    0     0    84 4164 5062  3  0 97  0  0\\n\"}\n{\"time\": 1795966486.297575, \"event\": \"dispatched\", \"id\": \"eval_tower_sixstage_reward_readback_2222_20261129_r3\", \"gpu\": 1, \"pid\": 3131982, \"log\": \"/data4/py/eval_tower_sixstage_reward_readback_2222_20261129_r3/artifacts/native.log\"}\n{\"time\": 1795966486.2978046, \"event\": \"dispatch_latency\", \"id\": \"eval_tower_sixstage_reward_readback_2222_20261129_r3\", \"eligible_at\": 1795966482.2709908, \"latency_seconds\": 4.026782751083374, \"order\": [2, 9, true, 90, \"eval_tower_sixstage_reward_readback_2222_20261129_r3\"]}\n"
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:35:22.483989+08:00",
+  "finished": "2026-11-29T23:35:22.617932+08:00",
+  "persistent_connection": true
+}

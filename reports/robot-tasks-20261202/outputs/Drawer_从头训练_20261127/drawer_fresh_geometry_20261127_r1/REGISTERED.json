@@ -1,0 +1,30 @@
+{
+  "job": "drawer_fresh_geometry_20261127_r1",
+  "preferred_gpu": 2,
+  "admissions": [
+    [
+      2,
+      true,
+      {
+        "total": 81920,
+        "free": 56135,
+        "current_used": 25785,
+        "new_budget": 17700,
+        "peak_sum": 24980,
+        "existing": [],
+        "untracked": 24980
+      }
+    ],
+    [
+      4,
+      false,
+      {
+        "reason": "shared needs budget+8GiB",
+        "free": 7556,
+        "budget": 17700
+      }
+    ]
+  ],
+  "serial_ready": true,
+  "at": 1795768202.8226717
+}

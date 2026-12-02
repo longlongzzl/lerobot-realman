@@ -1,0 +1,42 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T17:05:49.855206+08:00",
+  "finished": "2026-11-26T17:05:50.816435+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "queued",
+    "gpu": null,
+    "slot_1_peers": [
+      {
+        "id": "eval_dooropen_seed45_R042_256_7009_20261126_r1",
+        "status": "running",
+        "max_runtime_seconds": 1800,
+        "progress": [
+          "SCENE {\"seed\": 920003, \"k\": 28, \"once\": 28, \"n\": 32, \"seconds\": 34.62443089997396, \"process_mib\": 5521}",
+          "SCENE {\"seed\": 920004, \"k\": 30, \"once\": 30, \"n\": 32, \"seconds\": 35.70249223103747, \"process_mib\": 5521}",
+          "SCENE {\"seed\": 920005, \"k\": 29, \"once\": 29, \"n\": 32, \"seconds\": 38.23401618585922, \"process_mib\": 5521}",
+          "SCENE {\"seed\": 920006, \"k\": 31, \"once\": 31, \"n\": 32, \"seconds\": 37.12191722402349, \"process_mib\": 5521}",
+          "SCENE {\"seed\": 920007, \"k\": 32, \"once\": 32, \"n\": 32, \"seconds\": 36.931628711055964, \"process_mib\": 5649}"
+        ]
+      }
+    ],
+    "admission": [
+      false,
+      {
+        "total": 24576,
+        "free": 18588,
+        "current_used": 5988,
+        "new_budget": 19621,
+        "peak_sum": 5649.0,
+        "existing": [
+          {
+            "lease": "/myhome/lpy/claude_gpu_leases/gpu1_queue_eval_dooropen_seed45_R042_256_7009_20261126_r1/owner.json",
+            "peak_mib": 5649.0
+          }
+        ],
+        "untracked": 0
+      }
+    ]
+  }
+}

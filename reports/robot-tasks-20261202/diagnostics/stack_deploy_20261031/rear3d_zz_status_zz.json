@@ -1,0 +1,64 @@
+{
+  "host": "zz",
+  "started": "2026-11-30T22:10:15.077251+08:00",
+  "finished": "2026-11-30T22:10:16.156058+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "ts": 1796047816.247789,
+    "id": "broom_rear_3d_510_zz_1130_r1",
+    "status": "queued",
+    "gpu": null,
+    "start": {},
+    "result": {},
+    "serial": {
+      "id": "drawer_grasp_handoff_20261130_r1",
+      "started": 1796043503.3437297,
+      "workdir": "/data-training/zz/claude_robot_rl/out/drawer_grasp_handoff_20261130_r1"
+    },
+    "serial_ready": true,
+    "restore": {},
+    "roi": {},
+    "progress": {},
+    "completed": {},
+    "steps": 0,
+    "updates": 0,
+    "scene": {},
+    "reward_bind": {},
+    "lease": null,
+    "log": "",
+    "sup": "",
+    "health": "",
+    "events": ", \"event\": \"admission_paused\", \"ram\": 0.8314214785317701, \"storage_ok\": true}\n{\"time\": 1796047661.064715, \"event\": \"admission_paused\", \"ram\": 0.8314457338393136, \"storage_ok\": true}\n{\"time\": 1796047691.3706741, \"event\": \"admission_paused\", \"ram\": 0.8315825546712058, \"storage_ok\": true}\n{\"time\": 1796047721.6563637, \"event\": \"admission_paused\", \"ram\": 0.8314815735453407, \"storage_ok\": true}\n{\"time\": 1796047751.9441364, \"event\": \"admission_paused\", \"ram\": 0.8313785291851051, \"storage_ok\": true}\n{\"time\": 1796047782.19022, \"event\": \"admission_paused\", \"ram\": 0.8312771694841261, \"storage_ok\": true}\n",
+    "latest": [
+      {
+        "id": "drawer_v68b_joints_20261130_r1",
+        "start": 1796042477.9492764,
+        "status": "completed",
+        "health": "al_evaluated\": 7680, \"artifacts_sha256\": {\"joints_1.npz\": \"58ba2637d6fddc40d6a8271fc292b9c29e8e2f5a7ac3724c4b983ad829be0750\", \"joints_23.npz\": \"3b8bcd90291f6dcb991f9d235b8014087db9579dc5688494abb6cd67d8999125\"}, \"time\": 1796043453.1351488}\n",
+        "launch": true
+      },
+      {
+        "id": "drawer_grasp_handoff_20261130_r1",
+        "start": 1796043503.3437297,
+        "status": "completed",
+        "health": "group3_6\", \"time\": 1796043924.4318025}\n{\"healthy\": true, \"block\": \"group3_7\", \"time\": 1796043927.8988543}\n{\"healthy\": true, \"block\": \"group3_8\", \"time\": 1796043930.7907844}\n{\"healthy\": true, \"block\": \"group3_9\", \"time\": 1796043933.5608644}\n",
+        "launch": true
+      },
+      {
+        "id": "drawer_fresh_train_20261130_r3",
+        "start": 1796044137.879421,
+        "status": "failed",
+        "health": "17002242058516, \"time\": 1796047102.4068418, \"healthy\": true}\n{\"iteration\": 62, \"training_steps\": 1269760, \"optimizer_steps\": 0, \"kl\": 0.011319478042423725, \"policy_loss\": -0.0035917002242058516, \"time\": 1796047140.626364, \"healthy\": false}\n",
+        "launch": true
+      },
+      {
+        "id": "pa_closed20_migrated_zz_20261130_r1",
+        "start": 1796044401.4217176,
+        "status": "running",
+        "health": "",
+        "launch": true
+      }
+    ]
+  }
+}

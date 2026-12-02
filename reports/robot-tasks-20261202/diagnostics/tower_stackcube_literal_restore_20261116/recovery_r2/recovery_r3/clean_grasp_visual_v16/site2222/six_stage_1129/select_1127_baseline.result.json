@@ -1,0 +1,49 @@
+{
+  "id": "c684bf0ebb734fa19c491c30c9485302",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "scope": "Tower",
+    "site": "2222",
+    "selected_directory": "/data4/py/codex_tower_green_postlift_red_topple_s1_2222_20261127_r1",
+    "current_directory": "/data4/py/codex_tower_current",
+    "checkpoint": "/data4/py/codex_tower_current/artifacts/native/milestone_2441.pt",
+    "checkpoint_sha256": "b924dc09ee06c826e8c45f3037584660635068f7826a448f3ed4a3cbebe3afd8",
+    "native_entry": "/data4/py/codex_tower_current/green_carry_training.py",
+    "reward_file": "/data4/py/codex_tower_current/literal_two_placements.py",
+    "reward_sha256": "68befbe184dc44876b842a3f63d16d84963aa390a44dcafe49c9499f56d75797",
+    "reward": "tower_green_postlift_red_topple_v1",
+    "ppo": "original_R3",
+    "trainer_sha256": "8b1b1197ebe92ed7c5492b1b18bd87ec248b917606d56367b356d05cb8b1af96",
+    "verified_files": 75,
+    "verification": {
+      "model": "90d9fe4b7552ae90589568c872735a38986755c5c435ec69f80f4ccc541947f2",
+      "actions_match": true,
+      "action_shape": [
+        4,
+        8
+      ],
+      "penalty_test": {
+        "passed": true,
+        "CPU_only": true,
+        "comparisons": 32,
+        "raw_penalty": 2,
+        "normalized_penalty": 0.25,
+        "original_threshold_degrees": 30,
+        "gate_steps": 10,
+        "preserved_pair_rewards": true,
+        "partial_reset": true,
+        "correct_actor": true,
+        "still_penalized_when_lower_support_lost": true
+      },
+      "step": 29995008
+    }
+  },
+  "host": "2222",
+  "started": "2026-12-01T14:27:58.316526+08:00",
+  "finished": "2026-12-01T14:28:05.804284+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,32 @@
+{
+  "host": "2222",
+  "started": "2026-11-26T18:07:41.231803+08:00",
+  "finished": "2026-11-26T18:07:47.291788+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "time": 1795687666.9300466,
+    "free_cards": [
+      6,
+      7
+    ],
+    "jobs": [
+      {
+        "id": "broom_original_5to10",
+        "preferred_gpu": 6,
+        "checkpoint_sha256": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3",
+        "training_steps": 10002432,
+        "workdir": "/data4/py/broom_size_profile_5to10_20261126/broom_original_5to10",
+        "evaluation_steps": 32000
+      },
+      {
+        "id": "broom_terminal_5to10",
+        "preferred_gpu": 7,
+        "checkpoint_sha256": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3",
+        "training_steps": 10002432,
+        "workdir": "/data4/py/broom_size_profile_5to10_20261126/broom_terminal_5to10",
+        "evaluation_steps": 32000
+      }
+    ]
+  }
+}

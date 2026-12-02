@@ -1,0 +1,27 @@
+{
+  "id": "fd062c7252fc42d9b5665849243a84a0",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "site_entry.py": [],
+    "long_entry.py": [
+      " if rq.get('id')!=c['id'] or not yielded.get('requires_root_review') or yielded['iteration']!=ctx.iteration:raise",
+      " io.emit('CONTROLLED_YIELD_RESULT.json',dict(passed=True,controlled_yield=True,full_stage_completed=False,iteration=ctx.iteration,checkpoint=yielded['checkpoint'],budget=ctx.budget.snapshot(),no_refund=True,requires_root_review=True,task_success_not_implied=True))"
+    ],
+    "native_phase_preflight.py": [
+      "p=w/'artifacts/inputs/phase_handoff_step0.pt';b=p.read_bytes();cp=torch.load(p,map_location='cpu',weights_only=False)",
+      "assert cp['schema']=='tower_phase_handoff_fresh_cpu_v1' and cp['model_step']==cp['optimizer_steps']==0",
+      "assert cp['parent_checkpoint'] is None and not cp['optimizer']['state'] and cp['policy_protocol']=='Tower_phase_handoff_named_boxes_v1' and spec['policy_protocol']==PROTOCOL",
+      "assert cp['architecture']['named_camera_box_features']==20 and cp['architecture']['phase_handoff_actor_input']==1",
+      "assert len(train.state_dict())==66 and train.uses_named_camera_boxes and train.uses_phase_handoff",
+      "print(json.dumps(dict(passed=True,CPU_only=True,checkpoint_architecture_tensors=66,named_predicted_box_features=20,phase_handoff_parameter_shape=[256,1],phase_handoff_zero_initialized=True,training_and_evaluation_factories_match=True,private_swap_invariant=True,new_controls=0,new_Adam=0,fresh_initializer=dict(path=str(p),sha256=spec['checkpoint_sha256'],bytes=p.stat().st_size,model_digest=cp['model_digest'],model_step=0,optimizer_steps=0,optimizer_states=0,parent_checkpoint=None))))"
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-29T22:53:17.816510+08:00",
+  "finished": "2026-11-29T22:53:17.874005+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

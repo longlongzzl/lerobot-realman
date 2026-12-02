@@ -1,0 +1,13 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T06:54:09.670542+08:00",
+  "finished": "2026-11-26T06:54:11.360733+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job": "diag_tower_history_chronology_1230_7009_20261126",
+    "status": "occupied",
+    "rc": null,
+    "gpu": null
+  }
+}

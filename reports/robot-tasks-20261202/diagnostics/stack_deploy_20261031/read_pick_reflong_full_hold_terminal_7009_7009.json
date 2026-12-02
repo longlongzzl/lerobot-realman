@@ -1,0 +1,53 @@
+{
+  "host": "7009",
+  "started": "2026-11-27T06:03:52.518040+08:00",
+  "finished": "2026-11-27T06:03:53.130171+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "exit_code": 0,
+    "episodes": 512,
+    "seeds": [
+      941201,
+      941202,
+      941203,
+      941204,
+      941205,
+      941206,
+      941207,
+      941208,
+      941209,
+      941210,
+      941211,
+      941212,
+      941213,
+      941214,
+      941215,
+      941216
+    ],
+    "scores": {
+      "ever": {
+        "grasp_ever": 473,
+        "lift_ever": 431,
+        "home_success_ever": 0,
+        "home_current": 0,
+        "current_lift_hold": 462
+      },
+      "at_end": {
+        "grasp_ever": 473,
+        "lift_ever": 431,
+        "home_success_ever": 0,
+        "home_current": 0,
+        "current_lift_hold": 424
+      }
+    },
+    "tail": [
+      "GRASP99_HELDOUT_SCENE_COMPLETE 941215",
+      "FLEET_EVALUATION {\"control\": \"absolute\", \"reward\": \"reflong_full_hold\", \"phase\": \"formal_scratch\", \"evaluation\": 78, \"n\": 32, \"seed\": 941216, \"checkpoint_iteration\": null, \"ever\": {\"retry_failed_close\": 3, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 29, \"lift_ever\": 29, \"current_lift_hold\": 29, \"verified_failed\": 3, \"verified_opened\": 2, \"verified_regrasped\": 0, \"verified_recovered\": 0}, \"at_end\": {\"retry_failed_close\": 3, \"retry_opened\": 0, \"retry_regrasped\": 0, \"grasp_ever\": 29, \"lift_ever\": 29, \"current_lift_hold\": 28, \"verified_failed\": 3, \"verified_opened\": 2, \"verified_regrasped\": 0, \"verified_recovered\": 0}, \"mean\": {\"action\": 1.5904128551483154, \"close_saturated\": 0.85009765625, \"open_command\": 0.0751953125, \"closed_fraction\": 0.7682263255119324, \"pair\": 0.80810546875, \"touch_table\": 0.010449218563735485, \"tcp_distance\": 0.04215613380074501}, \"reopen_given_failed\": 0.0, \"regrasp_given_reopened\": null, \"time_unix\": 1795732390.198858}",
+      "GRASP99_HELDOUT_SCENE_COMPLETE 941216",
+      "model saved to runs/ours_pick_reflong_full_hold_7009_20261125_r1_1/final_ckpt.pt",
+      "FLEET_PPO_RETURNED_SUCCESSFULLY formal_scratch absolute reflong_full_hold"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "host": "7001",
+  "started": "2026-11-26T22:34:29.977034+08:00",
+  "finished": "2026-11-26T22:34:30.640429+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1795704598.795741,
+    "memory_available_fraction": 0.2851666334721729,
+    "memory_available_bytes": 67443359744,
+    "swap_free": 75325440,
+    "gpu_rc": 0,
+    "gpus": [
+      "0, GPU-2a1e9bd5-bd46-9e58-d901-5a95262f7c98, NVIDIA GeForce RTX 4090, 24564, 24091, 0",
+      "1, GPU-028db440-ca6e-8d55-17ee-bc772e77b6ea, NVIDIA GeForce RTX 4090, 24564, 24091, 0",
+      "2, GPU-cbb7e193-f4cf-0fe1-83a3-fec765571eb9, NVIDIA GeForce RTX 4090, 24564, 24091, 0",
+      "3, GPU-f440fbb2-7aac-3a52-d9de-65eaf6c4800c, NVIDIA GeForce RTX 4090, 24564, 22603, 26"
+    ],
+    "stderr": ""
+  }
+}

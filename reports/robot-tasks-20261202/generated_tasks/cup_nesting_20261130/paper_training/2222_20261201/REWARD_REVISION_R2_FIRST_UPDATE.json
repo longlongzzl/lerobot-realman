@@ -1,0 +1,205 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T18:31:07.642893+08:00",
+  "finished": "2026-12-01T18:31:08.881183+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "jobs": {
+      "eval_cup_nesting_final_2222_20261201_r2": {
+        "id": "eval_cup_nesting_final_2222_20261201_r2",
+        "status": "failed",
+        "gpu": 2,
+        "exit_code": -11,
+        "observed_peak_mib": 5391,
+        "start_time": 1796120088.954026,
+        "finished": 1796120473.0002282,
+        "reason": null,
+        "lease": {
+          "status": "idle",
+          "worker_pid": 1778027,
+          "peak_mib": 5391,
+          "gpu_index": 2
+        },
+        "logs": [
+          "{}",
+          "✓ 已加载 647 个桌面纹理文件",
+          "✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）",
+          "/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.",
+          "  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):",
+          "[ROI] discovered roi keys: ('gripper', 'small_cup', 'large_cup')",
+          "CUP_EVAL_SEED_COMPLETE 160401 16 300",
+          "CUP_EVAL_SEED_COMPLETE 160402 16 300",
+          "CUP_EVAL_SEED_COMPLETE 160403 16 300",
+          "CUP_EVAL_DONE {\"checkpoint\": \"/data4/py/cup_nesting_final_2222_20261201_r2/final_ckpt.pt\", \"checkpoint_sha256\": \"83849cbefb6db5f6101f79af1c42aafa4a6047fc1d3a982a769415f95356d3fb\", \"episodes\": 48, \"scene_seeds\": [160401, 160402, 160403], \"max_episode_steps\": 300, \"deterministic\": true, \"optimizer_steps\": 0, \"training_steps\": 0, \"passed\": true, \"task\": \"RM75CupNestingPaper-v1\", \"task_version\": \"RM75CupNestingPaper-v1\", \"method\": \"frozen paper PPO\", \"seed\": 160401, \"evaluation_episodes\": 48, \"success_metric\": \"success_at_end\", \"successes\": 0, \"counts\": {\"first_within_25mm\": 0, \"first_bilateral_contact\": 0, \"first_sustained_grasp\": 0, \"first_held_lift\": 0, \"first_insert_geometry\": 0, \"first_insert_after_lift\": 0, \"first_released_seat\": 0, \"first_stable_success\": 0, \"success_at_end\": 0}, \"invocation\": {\"schema\": \"short-eval-invocation-v1\", \"id\": \"eval_cup_nesting_final_2222_20261201_r2\", \"nonce\": \"9388ce93629af152e8287f546e157d7e85cfaf317168bf96b5596e6905ba8fe0\", \"executor_pid\": 1778027, \"launch_sha256\": \"9f25d868567a8f0d6496c1f236373d71cfe8eedf5f7f41b9787a97e9c0ba999d\", \"evaluation_protocol_sha256\": \"c408cfe00372f983b62a24cef6ddecaf1e1a8b47589cf84305fdf2738ea71372\"}}"
+        ],
+        "last_health": null,
+        "report": {
+          "checkpoint": "/data4/py/cup_nesting_final_2222_20261201_r2/final_ckpt.pt",
+          "checkpoint_sha256": "83849cbefb6db5f6101f79af1c42aafa4a6047fc1d3a982a769415f95356d3fb",
+          "episodes": 48,
+          "scene_seeds": [
+            160401,
+            160402,
+            160403
+          ],
+          "max_episode_steps": 300,
+          "deterministic": true,
+          "optimizer_steps": 0,
+          "training_steps": 0,
+          "passed": true,
+          "task": "RM75CupNestingPaper-v1",
+          "task_version": "RM75CupNestingPaper-v1",
+          "method": "frozen paper PPO",
+          "seed": 160401,
+          "evaluation_episodes": 48,
+          "success_metric": "success_at_end",
+          "successes": 0,
+          "counts": {
+            "first_within_25mm": 0,
+            "first_bilateral_contact": 0,
+            "first_sustained_grasp": 0,
+            "first_held_lift": 0,
+            "first_insert_geometry": 0,
+            "first_insert_after_lift": 0,
+            "first_released_seat": 0,
+            "first_stable_success": 0,
+            "success_at_end": 0
+          },
+          "trace_summary": {
+            "min_reach_m": {
+              "min": 0.034860312938690186,
+              "median": 0.04031291976571083,
+              "max": 0.04841361194849014
+            },
+            "max_height_m": {
+              "min": 1.0058283805847168e-07,
+              "median": 3.7122517824172974e-06,
+              "max": 2.3655593395233154e-05
+            },
+            "longest_hold": {
+              "min": 0,
+              "median": 0.0,
+              "max": 0
+            },
+            "min_gripper_command": {
+              "min": -0.07256505638360977,
+              "median": -0.06232629157602787,
+              "max": -0.05483708530664444
+            },
+            "max_gripper_command": {
+              "min": -0.018252884969115257,
+              "median": -0.00609427853487432,
+              "max": 0.01520199328660965
+            }
+          }
+        },
+        "revision": null,
+        "adapter_receipt": true
+      },
+      "pipeline_cup_nesting_revision_2222_20261201_r2": {
+        "id": "pipeline_cup_nesting_revision_2222_20261201_r2",
+        "status": "running",
+        "gpu": 3,
+        "exit_code": null,
+        "observed_peak_mib": null,
+        "start_time": 1796120914.1749902,
+        "finished": null,
+        "reason": null,
+        "lease": {
+          "status": "running",
+          "worker_pid": 1990890,
+          "peak_mib": 9529,
+          "gpu_index": 3
+        },
+        "process": {
+          "state": "S",
+          "cpu_ticks": 3
+        },
+        "device_util_and_mib": "84, 18072",
+        "logs": [
+          "eval_success_once_mean=0.0",
+          "eval_return_mean=12.933215141296387",
+          "eval_episode_len_mean=300.0",
+          "eval_reward_mean=0.043110720813274384",
+          "eval_success_at_end_mean=0.0",
+          "model saved to runs/cup_nesting_paper_revision_113002/ckpt_1_success0.000.pt",
+          "NATIVE_FIRST_BATCH_KL {\"zero_update_kl\": 1.1901590823981678e-13, \"minibatch_kl_scan\": {\"actor_head\": {\"0.0003\": 0.00119462248403579, \"0.0001\": 0.00013288849731907248, \"3e-05\": 1.1966925740125589e-05, \"1e-05\": 1.3180197129258886e-06, \"3e-06\": 6.165396371216048e-08}, \"visual_and_state_backbone\": {\"0.0003\": 0.018305202946066856, \"0.0001\": 0.0028103843796998262, \"3e-05\": 0.0005231036338955164, \"1e-05\": 0.00012436648830771446, \"3e-06\": 3.810180351138115e-05}, \"all_parameters\": {\"0.0003\": 0.024624276906251907, \"0.0001\": 0.003577006747946143, \"3e-05\": 0.0006067794747650623, \"1e-05\": 0.00013320610742084682, \"3e-06\": 3.8851823774166405e-05}}, \"selected_learning_rate\": 0.0001, \"exact_weights_restored\": true}",
+          "SPS: 78",
+          "PAPER_PPO_UPDATE {\"steps\": 8192, \"adam_updates_total\": 128, \"metrics\": {\"losses/pos_sim_mean\": 0.30729466676712036, \"losses/hard_neg_sim\": 0.41437670588493347, \"losses/top1_acc_row\": 0.05859375, \"losses/top1_acc_col\": 0.09375, \"losses/aw_sigma\": 0.20000000298023224, \"losses/aw_used\": 1.0, \"losses/logit_scale\": 2.8853838443756104, \"losses/value_loss\": 0.05830547586083412, \"losses/roi_loss\": 0.38110828399658203, \"losses/vis_loss\": 0.0766235738992691, \"losses/alpha\": 1.0, \"losses/tcl_loss\": 4.099239349365234, \"losses/policy_loss\": -0.00673818401992321, \"losses/entropy\": 11.203030586242676, \"losses/old_approx_kl\": 0.0024623237550258636, \"losses/approx_kl\": 0.007942749187350273, \"losses/clipfrac\": 0.143310546875, \"losses/explained_variance\": 0.2899709939956665}, \"most_recent_eval\": {\"at_train_steps\": 0, \"metrics\": {\"eval/success_once\": 0.0, \"eval/return\": 12.933215141296387, \"eval/episode_len\": 300.0, \"eval/reward\": 0.043110720813274384, \"eval/success_at_end\": 0.0}}, \"time\": 1796121045.6892958}",
+          "Epoch: 2, global_step=8192"
+        ],
+        "last_health": {
+          "steps": 8192,
+          "adam_updates_total": 128,
+          "metrics": {
+            "losses/pos_sim_mean": 0.30729466676712036,
+            "losses/hard_neg_sim": 0.41437670588493347,
+            "losses/top1_acc_row": 0.05859375,
+            "losses/top1_acc_col": 0.09375,
+            "losses/aw_sigma": 0.20000000298023224,
+            "losses/aw_used": 1.0,
+            "losses/logit_scale": 2.8853838443756104,
+            "losses/value_loss": 0.05830547586083412,
+            "losses/roi_loss": 0.38110828399658203,
+            "losses/vis_loss": 0.0766235738992691,
+            "losses/alpha": 1.0,
+            "losses/tcl_loss": 4.099239349365234,
+            "losses/policy_loss": -0.00673818401992321,
+            "losses/entropy": 11.203030586242676,
+            "losses/old_approx_kl": 0.0024623237550258636,
+            "losses/approx_kl": 0.007942749187350273,
+            "losses/clipfrac": 0.143310546875,
+            "losses/explained_variance": 0.2899709939956665
+          },
+          "most_recent_eval": {
+            "at_train_steps": 0,
+            "metrics": {
+              "eval/success_once": 0.0,
+              "eval/return": 12.933215141296387,
+              "eval/episode_len": 300.0,
+              "eval/reward": 0.043110720813274384,
+              "eval/success_at_end": 0.0
+            }
+          },
+          "time": 1796121045.6892958
+        },
+        "report": null,
+        "revision": {
+          "focus": "approach_grasp",
+          "checked_bonus": [
+            0.45042166113853455,
+            0.9117149114608765,
+            1.5230646133422852,
+            2.1714539527893066
+          ],
+          "cuda_initialized": false,
+          "baseline_eval": "eval_cup_nesting_final_2222_20261201_r2",
+          "baseline_stages": {
+            "first_within_25mm": 0,
+            "first_bilateral_contact": 0,
+            "first_sustained_grasp": 0,
+            "first_held_lift": 0,
+            "first_insert_geometry": 0,
+            "first_insert_after_lift": 0,
+            "first_released_seat": 0,
+            "first_stable_success": 0,
+            "success_at_end": 0
+          },
+          "baseline_teardown_exit_code": -11,
+          "input_checkpoint_sha256": "83849cbefb6db5f6101f79af1c42aafa4a6047fc1d3a982a769415f95356d3fb",
+          "ppo_source_sha256": "45368e05a7da0b9658019c677d26be1b48a6aff879a728f0d0e6082a399ec939",
+          "environment_source_sha256": "fe06cb656612c1dacaf271eb528ca1304ccb50e4843e563cfe5247f8251da35f",
+          "camera_source_sha256": "af6eed408a8720a920e6f874cb787d3e31e14821b998bda0cf873e8588764920",
+          "train_steps": 131072,
+          "warm_start": "model weights only, new Adam",
+          "independent_final_episodes": 48
+        },
+        "adapter_receipt": false
+      }
+    },
+    "markers": {
+      "last_gpu_start": 155.1
+    }
+  }
+}

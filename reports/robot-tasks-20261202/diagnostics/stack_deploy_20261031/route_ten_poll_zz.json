@@ -1,0 +1,92 @@
+{
+  "host": "zz",
+  "started": "2026-12-02T15:01:36.616351+08:00",
+  "finished": "2026-12-02T15:01:37.191481+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "utc": "2026-12-02T07:01:38Z",
+    "arms": {
+      "safe_path": {
+        "job": "broom_route_ten_safe_path_1476_r1",
+        "status": "running",
+        "gpu": 3,
+        "rounds": 525,
+        "latest_round": 2001,
+        "new_steps": 4300800,
+        "total_steps": 5349376,
+        "new_updates": 62344,
+        "last_updates": 128,
+        "parent": 1476,
+        "end": 2568,
+        "limit": 10000000,
+        "additional": 8945664,
+        "planned_total": 9994240,
+        "restore": true,
+        "detector_frozen": true,
+        "reward_check": true,
+        "zero_update_kl": -2.3283064365386963e-09,
+        "saved": 2001,
+        "model_sha": "afb524f22f0d8589ba7426fa957d4e64cd2214e5a4a5fcc8a4e6c111644e8f95",
+        "stage_ready": true,
+        "train_contact_charges": 73,
+        "train_push_paid_steps": 0,
+        "milestones": {
+          "1604": {
+            "status": "completed",
+            "batches": 4,
+            "evaluated": 32
+          },
+          "1860": {
+            "status": "queued",
+            "batches": 0,
+            "evaluated": 0
+          }
+        },
+        "final_eval": 0,
+        "guard": null,
+        "log": ""
+      },
+      "straight_path": {
+        "job": "broom_route_ten_straight_path_1476_r1",
+        "status": "running",
+        "gpu": 4,
+        "rounds": 421,
+        "latest_round": 1897,
+        "new_steps": 3448832,
+        "total_steps": 4497408,
+        "new_updates": 53680,
+        "last_updates": 128,
+        "parent": 1476,
+        "end": 2568,
+        "limit": 10000000,
+        "additional": 8945664,
+        "planned_total": 9994240,
+        "restore": true,
+        "detector_frozen": true,
+        "reward_check": true,
+        "zero_update_kl": -2.561137080192566e-09,
+        "saved": 1897,
+        "model_sha": "fc4ce720dda46e0ade0aed3dad5b79de7339de52511408a5c2bb78e6f8096dbd",
+        "stage_ready": true,
+        "train_contact_charges": 55,
+        "train_push_paid_steps": 0,
+        "milestones": {
+          "1604": {
+            "status": "failed",
+            "batches": 0,
+            "evaluated": 0
+          },
+          "1860": {
+            "status": "queued",
+            "batches": 0,
+            "evaluated": 0
+          }
+        },
+        "final_eval": 0,
+        "guard": null,
+        "log": ""
+      }
+    }
+  }
+}

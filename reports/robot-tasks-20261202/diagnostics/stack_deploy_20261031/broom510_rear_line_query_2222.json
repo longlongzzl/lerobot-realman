@@ -1,0 +1,533 @@
+{
+  "host": "2222",
+  "started": "2026-11-29T23:23:34.960253+08:00",
+  "finished": "2026-11-29T23:23:38.189086+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "evaluation": "terminal 5-10 cm C1974, 64 saved initial poses; static geometry only",
+    "receiving_target": "center of largest inscribed circle of pan collection floor",
+    "floor_radius_cm": 5.278528886070938,
+    "rear_extent_cm": [
+      2.0962993834768633,
+      5.072951415354076
+    ],
+    "old_target_short_count": 32,
+    "max_abs_lip_offset_cm": 5.459041929488823,
+    "in_exit_gate_count": 64,
+    "rows": [
+      {
+        "seed": 970001,
+        "lane": 0,
+        "diameter_cm": 7.059333588239765,
+        "rear_support_cm": 3.007564455476198,
+        "old_target_short": false,
+        "lip_offset_cm": 3.455395983828466
+      },
+      {
+        "seed": 970001,
+        "lane": 1,
+        "diameter_cm": 6.594255539458254,
+        "rear_support_cm": 3.0727609062397865,
+        "old_target_short": false,
+        "lip_offset_cm": 2.1488893706915007
+      },
+      {
+        "seed": 970001,
+        "lane": 2,
+        "diameter_cm": 8.019968892917888,
+        "rear_support_cm": 3.510654250338686,
+        "old_target_short": true,
+        "lip_offset_cm": -5.228010217755133
+      },
+      {
+        "seed": 970001,
+        "lane": 3,
+        "diameter_cm": 6.950233509551753,
+        "rear_support_cm": 3.4959801883720574,
+        "old_target_short": false,
+        "lip_offset_cm": 1.4618189421999828
+      },
+      {
+        "seed": 970001,
+        "lane": 4,
+        "diameter_cm": 6.174458377974329,
+        "rear_support_cm": 2.6929879933438277,
+        "old_target_short": false,
+        "lip_offset_cm": 4.28818587517073
+      },
+      {
+        "seed": 970001,
+        "lane": 5,
+        "diameter_cm": 9.3004085774296,
+        "rear_support_cm": 4.107411592478297,
+        "old_target_short": true,
+        "lip_offset_cm": -5.459041929488823
+      },
+      {
+        "seed": 970001,
+        "lane": 6,
+        "diameter_cm": 9.287922588449053,
+        "rear_support_cm": 3.543877901049427,
+        "old_target_short": true,
+        "lip_offset_cm": -2.325737931703531
+      },
+      {
+        "seed": 970001,
+        "lane": 7,
+        "diameter_cm": 8.08462816755106,
+        "rear_support_cm": 3.19130848075476,
+        "old_target_short": false,
+        "lip_offset_cm": 1.024305093104766
+      },
+      {
+        "seed": 971001,
+        "lane": 0,
+        "diameter_cm": 9.384120757524407,
+        "rear_support_cm": 4.674604278404269,
+        "old_target_short": true,
+        "lip_offset_cm": 2.3872190185332736
+      },
+      {
+        "seed": 971001,
+        "lane": 1,
+        "diameter_cm": 7.454880997565539,
+        "rear_support_cm": 3.294113305843998,
+        "old_target_short": false,
+        "lip_offset_cm": -2.826571860799787
+      },
+      {
+        "seed": 971001,
+        "lane": 2,
+        "diameter_cm": 8.892831727764117,
+        "rear_support_cm": 4.522389041287507,
+        "old_target_short": true,
+        "lip_offset_cm": 3.8308831790125177
+      },
+      {
+        "seed": 971001,
+        "lane": 3,
+        "diameter_cm": 5.824424714506797,
+        "rear_support_cm": 2.5972839117206004,
+        "old_target_short": false,
+        "lip_offset_cm": 0.9191489796062935
+      },
+      {
+        "seed": 971001,
+        "lane": 4,
+        "diameter_cm": 7.719890381276525,
+        "rear_support_cm": 3.817820405133306,
+        "old_target_short": true,
+        "lip_offset_cm": 3.2700586831774707
+      },
+      {
+        "seed": 971001,
+        "lane": 5,
+        "diameter_cm": 9.993707401643869,
+        "rear_support_cm": 4.802588553886531,
+        "old_target_short": true,
+        "lip_offset_cm": 0.9440524609271667
+      },
+      {
+        "seed": 971001,
+        "lane": 6,
+        "diameter_cm": 9.468248632923002,
+        "rear_support_cm": 4.480271743167337,
+        "old_target_short": true,
+        "lip_offset_cm": 0.6833061461446022
+      },
+      {
+        "seed": 971001,
+        "lane": 7,
+        "diameter_cm": 8.94522569517237,
+        "rear_support_cm": 4.253767771283408,
+        "old_target_short": true,
+        "lip_offset_cm": -4.161557868527662
+      },
+      {
+        "seed": 970002,
+        "lane": 0,
+        "diameter_cm": 5.878222436809033,
+        "rear_support_cm": 2.7137197149912025,
+        "old_target_short": false,
+        "lip_offset_cm": -1.594184286464112
+      },
+      {
+        "seed": 970002,
+        "lane": 1,
+        "diameter_cm": 7.887612064195728,
+        "rear_support_cm": 3.850636464302854,
+        "old_target_short": true,
+        "lip_offset_cm": 0.8258888349523347
+      },
+      {
+        "seed": 970002,
+        "lane": 2,
+        "diameter_cm": 8.513565290505829,
+        "rear_support_cm": 3.729003174630569,
+        "old_target_short": true,
+        "lip_offset_cm": 0.29113483422745223
+      },
+      {
+        "seed": 970002,
+        "lane": 3,
+        "diameter_cm": 9.120605907127858,
+        "rear_support_cm": 4.365687288694933,
+        "old_target_short": true,
+        "lip_offset_cm": -1.4358562767626841
+      },
+      {
+        "seed": 970002,
+        "lane": 4,
+        "diameter_cm": 7.776110298204475,
+        "rear_support_cm": 3.6363262533502345,
+        "old_target_short": true,
+        "lip_offset_cm": -1.5190441678912507
+      },
+      {
+        "seed": 970002,
+        "lane": 5,
+        "diameter_cm": 9.913648060648047,
+        "rear_support_cm": 4.040099466840863,
+        "old_target_short": true,
+        "lip_offset_cm": 4.077084321827263
+      },
+      {
+        "seed": 970002,
+        "lane": 6,
+        "diameter_cm": 6.508765783189389,
+        "rear_support_cm": 3.263808605430169,
+        "old_target_short": false,
+        "lip_offset_cm": -3.6038288193755847
+      },
+      {
+        "seed": 970002,
+        "lane": 7,
+        "diameter_cm": 8.265704853351718,
+        "rear_support_cm": 3.878955862475438,
+        "old_target_short": true,
+        "lip_offset_cm": -1.9997797297083508
+      },
+      {
+        "seed": 970003,
+        "lane": 0,
+        "diameter_cm": 8.840345965194988,
+        "rear_support_cm": 3.184678440774195,
+        "old_target_short": false,
+        "lip_offset_cm": -1.2219616401091455
+      },
+      {
+        "seed": 970003,
+        "lane": 1,
+        "diameter_cm": 5.141908353961793,
+        "rear_support_cm": 2.143998576206867,
+        "old_target_short": false,
+        "lip_offset_cm": -1.2110761033567896
+      },
+      {
+        "seed": 970003,
+        "lane": 2,
+        "diameter_cm": 6.680755389340585,
+        "rear_support_cm": 3.252230166026096,
+        "old_target_short": false,
+        "lip_offset_cm": 0.9641780330549882
+      },
+      {
+        "seed": 970003,
+        "lane": 3,
+        "diameter_cm": 6.110326422045229,
+        "rear_support_cm": 2.633178271893586,
+        "old_target_short": false,
+        "lip_offset_cm": 2.3052326639364464
+      },
+      {
+        "seed": 970003,
+        "lane": 4,
+        "diameter_cm": 5.729410634066341,
+        "rear_support_cm": 2.7366365543066853,
+        "old_target_short": false,
+        "lip_offset_cm": -4.8270068635418575
+      },
+      {
+        "seed": 970003,
+        "lane": 5,
+        "diameter_cm": 9.642387296168126,
+        "rear_support_cm": 4.6456506822874735,
+        "old_target_short": true,
+        "lip_offset_cm": -4.985204572483232
+      },
+      {
+        "seed": 970003,
+        "lane": 6,
+        "diameter_cm": 5.99067305256659,
+        "rear_support_cm": 2.584259151659663,
+        "old_target_short": false,
+        "lip_offset_cm": -4.388177185871872
+      },
+      {
+        "seed": 970003,
+        "lane": 7,
+        "diameter_cm": 9.838941457849284,
+        "rear_support_cm": 4.75583473605294,
+        "old_target_short": true,
+        "lip_offset_cm": -5.3643901069380995
+      },
+      {
+        "seed": 970004,
+        "lane": 0,
+        "diameter_cm": 6.199286712019862,
+        "rear_support_cm": 2.275640828148533,
+        "old_target_short": false,
+        "lip_offset_cm": -4.624954240068524
+      },
+      {
+        "seed": 970004,
+        "lane": 1,
+        "diameter_cm": 5.5048967809924605,
+        "rear_support_cm": 2.661379383001187,
+        "old_target_short": false,
+        "lip_offset_cm": -1.2208999291896838
+      },
+      {
+        "seed": 970004,
+        "lane": 2,
+        "diameter_cm": 7.478574612528738,
+        "rear_support_cm": 3.6183524942491196,
+        "old_target_short": true,
+        "lip_offset_cm": -0.13156604877044842
+      },
+      {
+        "seed": 970004,
+        "lane": 3,
+        "diameter_cm": 6.8595138172584145,
+        "rear_support_cm": 3.366605560171787,
+        "old_target_short": false,
+        "lip_offset_cm": 0.525927954871544
+      },
+      {
+        "seed": 970004,
+        "lane": 4,
+        "diameter_cm": 9.590380077560223,
+        "rear_support_cm": 4.778147334281131,
+        "old_target_short": true,
+        "lip_offset_cm": -0.07363300670042705
+      },
+      {
+        "seed": 970004,
+        "lane": 5,
+        "diameter_cm": 9.655903527891839,
+        "rear_support_cm": 4.060208268676236,
+        "old_target_short": true,
+        "lip_offset_cm": -3.00730682843533
+      },
+      {
+        "seed": 970004,
+        "lane": 6,
+        "diameter_cm": 5.738801763000521,
+        "rear_support_cm": 2.763384906230546,
+        "old_target_short": false,
+        "lip_offset_cm": 1.8504549808317754
+      },
+      {
+        "seed": 970004,
+        "lane": 7,
+        "diameter_cm": 7.321380812551609,
+        "rear_support_cm": 3.5872923397975454,
+        "old_target_short": true,
+        "lip_offset_cm": -0.6398279808794038
+      },
+      {
+        "seed": 970005,
+        "lane": 0,
+        "diameter_cm": 8.545144507034413,
+        "rear_support_cm": 3.1130106738552343,
+        "old_target_short": false,
+        "lip_offset_cm": -1.4068738864988328
+      },
+      {
+        "seed": 970005,
+        "lane": 1,
+        "diameter_cm": 8.466342063557716,
+        "rear_support_cm": 3.850007985153825,
+        "old_target_short": true,
+        "lip_offset_cm": 3.8846400506037106
+      },
+      {
+        "seed": 970005,
+        "lane": 2,
+        "diameter_cm": 9.031870510390242,
+        "rear_support_cm": 4.38773033634779,
+        "old_target_short": true,
+        "lip_offset_cm": -1.0469018768619747
+      },
+      {
+        "seed": 970005,
+        "lane": 3,
+        "diameter_cm": 6.12543084619583,
+        "rear_support_cm": 3.098244047598072,
+        "old_target_short": false,
+        "lip_offset_cm": 0.7096947832905598
+      },
+      {
+        "seed": 970005,
+        "lane": 4,
+        "diameter_cm": 5.387509413255171,
+        "rear_support_cm": 2.2796816961388573,
+        "old_target_short": false,
+        "lip_offset_cm": 0.7642886392101644
+      },
+      {
+        "seed": 970005,
+        "lane": 5,
+        "diameter_cm": 5.685973045716392,
+        "rear_support_cm": 2.4957589668635345,
+        "old_target_short": false,
+        "lip_offset_cm": 2.8660288387891253
+      },
+      {
+        "seed": 970005,
+        "lane": 6,
+        "diameter_cm": 6.109235989061956,
+        "rear_support_cm": 2.866645485606317,
+        "old_target_short": false,
+        "lip_offset_cm": -2.1550647448845024
+      },
+      {
+        "seed": 970005,
+        "lane": 7,
+        "diameter_cm": 5.216020431540192,
+        "rear_support_cm": 2.0962993834768633,
+        "old_target_short": false,
+        "lip_offset_cm": -1.007981388686413
+      },
+      {
+        "seed": 970006,
+        "lane": 0,
+        "diameter_cm": 8.301481398416614,
+        "rear_support_cm": 3.7472514792987828,
+        "old_target_short": true,
+        "lip_offset_cm": 0.46178113855439573
+      },
+      {
+        "seed": 970006,
+        "lane": 1,
+        "diameter_cm": 7.341627553737011,
+        "rear_support_cm": 3.6185560754275072,
+        "old_target_short": true,
+        "lip_offset_cm": 1.6437765041957597
+      },
+      {
+        "seed": 970006,
+        "lane": 2,
+        "diameter_cm": 7.571442155102916,
+        "rear_support_cm": 3.103833937601182,
+        "old_target_short": false,
+        "lip_offset_cm": -1.999464067297957
+      },
+      {
+        "seed": 970006,
+        "lane": 3,
+        "diameter_cm": 7.81282738832596,
+        "rear_support_cm": 3.8875146311905917,
+        "old_target_short": true,
+        "lip_offset_cm": -0.20603469476578595
+      },
+      {
+        "seed": 970006,
+        "lane": 4,
+        "diameter_cm": 8.32948791624337,
+        "rear_support_cm": 3.9304342866758857,
+        "old_target_short": true,
+        "lip_offset_cm": -4.284114863351329
+      },
+      {
+        "seed": 970006,
+        "lane": 5,
+        "diameter_cm": 6.958809853630648,
+        "rear_support_cm": 3.091807751752823,
+        "old_target_short": false,
+        "lip_offset_cm": -1.8846683261956292
+      },
+      {
+        "seed": 970006,
+        "lane": 6,
+        "diameter_cm": 9.687000592799992,
+        "rear_support_cm": 5.072951415354076,
+        "old_target_short": true,
+        "lip_offset_cm": -0.9748830334461861
+      },
+      {
+        "seed": 970006,
+        "lane": 7,
+        "diameter_cm": 5.028324907398417,
+        "rear_support_cm": 2.287588380150478,
+        "old_target_short": false,
+        "lip_offset_cm": -3.6553397698211003
+      },
+      {
+        "seed": 970007,
+        "lane": 0,
+        "diameter_cm": 5.355887679354794,
+        "rear_support_cm": 2.67457737566191,
+        "old_target_short": false,
+        "lip_offset_cm": 0.80295209404391
+      },
+      {
+        "seed": 970007,
+        "lane": 1,
+        "diameter_cm": 7.210193102681919,
+        "rear_support_cm": 3.5265075666435686,
+        "old_target_short": false,
+        "lip_offset_cm": -0.7429271555036449
+      },
+      {
+        "seed": 970007,
+        "lane": 2,
+        "diameter_cm": 9.377592236719419,
+        "rear_support_cm": 3.906548971761926,
+        "old_target_short": true,
+        "lip_offset_cm": -0.16145995852658024
+      },
+      {
+        "seed": 970007,
+        "lane": 3,
+        "diameter_cm": 5.766263272852871,
+        "rear_support_cm": 2.448929074935574,
+        "old_target_short": false,
+        "lip_offset_cm": -1.9011026813880172
+      },
+      {
+        "seed": 970007,
+        "lane": 4,
+        "diameter_cm": 5.589916838294473,
+        "rear_support_cm": 2.2720603742560743,
+        "old_target_short": false,
+        "lip_offset_cm": -0.5886207863024795
+      },
+      {
+        "seed": 970007,
+        "lane": 5,
+        "diameter_cm": 8.355232229477213,
+        "rear_support_cm": 3.9147522698600508,
+        "old_target_short": true,
+        "lip_offset_cm": -3.6031354467286225
+      },
+      {
+        "seed": 970007,
+        "lane": 6,
+        "diameter_cm": 7.634943274104511,
+        "rear_support_cm": 3.8618352476159807,
+        "old_target_short": true,
+        "lip_offset_cm": 1.0614628734965714
+      },
+      {
+        "seed": 970007,
+        "lane": 7,
+        "diameter_cm": 8.627363201298389,
+        "rear_support_cm": 3.854339326324933,
+        "old_target_short": true,
+        "lip_offset_cm": -1.3823631486761996
+      }
+    ]
+  }
+}

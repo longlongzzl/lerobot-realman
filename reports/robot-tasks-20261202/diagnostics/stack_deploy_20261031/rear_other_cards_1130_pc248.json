@@ -1,0 +1,12 @@
+{
+  "host": "pc248",
+  "started": "2026-11-30T21:56:28.985416+08:00",
+  "finished": "2026-11-30T21:56:29.686854+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "cards": "0, NVIDIA GeForce RTX 5060 Ti, 8151, 6532, 4",
+    "staged": false,
+    "host": "zhangzhao-H610I-SMART-WIFI-V20"
+  }
+}

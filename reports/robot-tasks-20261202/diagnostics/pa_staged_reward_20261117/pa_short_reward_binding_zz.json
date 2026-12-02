@@ -1,0 +1,12 @@
+{
+  "host": "zz",
+  "started": "2026-11-28T00:06:42.748717+08:00",
+  "finished": "2026-11-28T00:06:43.267616+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "training_file": "/data-training/zz/claude_robot_rl/out/pa_retry_paired_20261127_r1/repair/train.py",
+    "reward_update": "   pre=retry_latched.clone()\n   jaw=(u.agent.controller.controllers['gripper'].qpos/.91).clamp(0,1)\n   pair=info['grasp_bilateral_contact'].bool()\n   contact=(torch.maximum(info['left_object_contact_force'],info['right_object_contact_force'])>=.01)|pair\n   released=(jaw.min(1).values<.68)\n   pre &= ~(contact|released|info['lift_ever'].bool())\n   retry_cost=(a[:,7]+1.)*.5*pre.float()\n   retry_samples+=int(pre.sum())\n   if c['repair']: r=r-2.*retry_cost/6.\n   empty=(info['finger_center_distance']<=.06)&(info['home_height']<=.01)&(~contact)&(~info['touching_table'].bool())&(jaw.min(1).values>=.8)&(~info['lift_ever'].bool())\n   empty_streak=torch.where(empty,empty_streak+1,0)\n   retry_latched=(pre|(empty_streak>=5))&(~info['lift_ever'].bool())\n",
+    "first_line": 221
+  }
+}

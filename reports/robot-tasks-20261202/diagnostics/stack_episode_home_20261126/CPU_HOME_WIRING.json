@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "paired_placement_rows": 219,
+  "gate_test": true,
+  "start_capture_and_observation": true,
+  "speed_and_hold_test": true,
+  "new_simulator_controls": 0,
+  "ppo_updates": 0
+}

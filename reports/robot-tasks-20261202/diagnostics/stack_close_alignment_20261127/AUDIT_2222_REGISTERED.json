@@ -1,0 +1,11 @@
+{
+  "id": "eval_stack_close_alignment_2222_20261127_r1",
+  "status": "queued",
+  "workdir": "/data4/py/eval_stack_close_alignment_2222_20261127_r1",
+  "episodes": 128,
+  "seeds": [
+    41001,
+    41007
+  ],
+  "checkpoint_sha256": "fe8c23871874c482d0f4b8e51627051e3b377a5fa14215735ee8882ee33379fd"
+}

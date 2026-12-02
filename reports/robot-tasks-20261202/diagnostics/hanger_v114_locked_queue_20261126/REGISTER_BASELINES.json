@@ -1,0 +1,98 @@
+{
+  "registered": [
+    {
+      "id": "hanger_v114_priv_teacher_20261126_r1",
+      "status": "queued",
+      "workdir": "/data4/py/hanger_v114_priv_teacher_20261126_r1",
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "dependencies": []
+    },
+    {
+      "id": "hanger_v114_bc_s1_20261126_r1",
+      "status": "queued",
+      "workdir": "/data4/py/hanger_v114_bc_s1_20261126_r1",
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "dependencies": [
+        {
+          "qualification_path": "/data4/py/hanger_v114_priv_teacher_20261126_r1/qualification.json",
+          "task_version": "V114",
+          "minimum_success": 0.9765625
+        }
+      ]
+    },
+    {
+      "id": "hanger_v114_bc_s2_20261126_r1",
+      "status": "queued",
+      "workdir": "/data4/py/hanger_v114_bc_s2_20261126_r1",
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "dependencies": [
+        {
+          "qualification_path": "/data4/py/hanger_v114_priv_teacher_20261126_r1/qualification.json",
+          "task_version": "V114",
+          "minimum_success": 0.9765625
+        }
+      ]
+    },
+    {
+      "id": "hanger_v114_bc_s3_20261126_r1",
+      "status": "queued",
+      "workdir": "/data4/py/hanger_v114_bc_s3_20261126_r1",
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "dependencies": [
+        {
+          "qualification_path": "/data4/py/hanger_v114_priv_teacher_20261126_r1/qualification.json",
+          "task_version": "V114",
+          "minimum_success": 0.9765625
+        }
+      ]
+    },
+    {
+      "id": "hanger_v114_dagger_s1_20261126_r1",
+      "status": "queued",
+      "workdir": "/data4/py/hanger_v114_dagger_s1_20261126_r1",
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "dependencies": [
+        {
+          "qualification_path": "/data4/py/hanger_v114_priv_teacher_20261126_r1/qualification.json",
+          "task_version": "V114",
+          "minimum_success": 0.9765625
+        }
+      ]
+    },
+    {
+      "id": "hanger_v114_dagger_s2_20261126_r1",
+      "status": "queued",
+      "workdir": "/data4/py/hanger_v114_dagger_s2_20261126_r1",
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "dependencies": [
+        {
+          "qualification_path": "/data4/py/hanger_v114_priv_teacher_20261126_r1/qualification.json",
+          "task_version": "V114",
+          "minimum_success": 0.9765625
+        }
+      ]
+    },
+    {
+      "id": "hanger_v114_dagger_s3_20261126_r1",
+      "status": "queued",
+      "workdir": "/data4/py/hanger_v114_dagger_s3_20261126_r1",
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "dependencies": [
+        {
+          "qualification_path": "/data4/py/hanger_v114_priv_teacher_20261126_r1/qualification.json",
+          "task_version": "V114",
+          "minimum_success": 0.9765625
+        }
+      ]
+    }
+  ],
+  "teacher_total_step_cap": 50000000,
+  "qualification_ready": false
+}

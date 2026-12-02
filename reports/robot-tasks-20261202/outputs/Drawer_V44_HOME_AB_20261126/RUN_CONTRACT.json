@@ -1,0 +1,19 @@
+{
+  "frozen_prefix_sha256": "1e6c12cf96facc1a2ac3f5ae700a2dd9fa3cbf29c0052638133ef19c4f3f780c",
+  "frontend": "V44 original deterministic until physical release",
+  "experiment": [
+    "absolute",
+    "current_delta"
+  ],
+  "training_cap_per_arm": 3145728,
+  "heldout_sources": [
+    54,
+    66
+  ],
+  "max_rounds": 768,
+  "paired_training_seed": 4431,
+  "native_seeds": [
+    761101,
+    761102
+  ]
+}

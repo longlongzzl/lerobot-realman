@@ -1,0 +1,61 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T23:47:19.289460+08:00",
+  "finished": "2026-12-01T23:47:20.536680+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "exit_code": 0,
+    "gpu": 2,
+    "at_closest_quartiles": {
+      "reach_m": [
+        30.29,
+        45.314,
+        54.714
+      ],
+      "along_long_m": [
+        -48.572,
+        -35.832,
+        -16.353
+      ],
+      "across_m": [
+        -14.02,
+        2.274,
+        14.984
+      ],
+      "above_grip_m": [
+        12.986,
+        15.434,
+        17.932
+      ],
+      "jaw_alignment": [
+        0.211,
+        0.555,
+        0.938
+      ],
+      "span_m": [
+        53.779,
+        54.119,
+        54.288
+      ],
+      "gripper_command": [
+        0.115,
+        0.12,
+        0.132
+      ]
+    },
+    "within_25mm": 6,
+    "one_or_both_contact": 18,
+    "both_contact": 1,
+    "episodes": 48,
+    "counts": {
+      "first_grasp": 1,
+      "first_held_lift": 0,
+      "first_insert": 0,
+      "first_stable_seat": 0,
+      "success_at_end": 0
+    },
+    "checkpoint_sha256": "8947da456ceb6142abfb63b139c0e58bb394cec086f28ecb923161004ebd695a"
+  }
+}

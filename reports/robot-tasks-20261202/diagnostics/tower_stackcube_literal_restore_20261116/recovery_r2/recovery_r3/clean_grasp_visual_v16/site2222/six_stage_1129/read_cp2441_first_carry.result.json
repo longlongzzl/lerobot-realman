@@ -1,0 +1,167 @@
+{
+  "id": "51cf5fde366c40ee9850a7aa1ffbc768",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "reference_sha": {
+      "literal_two_placements.py": "68befbe184dc44876b842a3f63d16d84963aa390a44dcafe49c9499f56d75797",
+      "green_carry_reward.py": "16752f9c8d8171667e6293caf44c27714b0e0f9d2ba44ce87db26dd41c6b399e",
+      "full_task_contract.py": "a630c6c6641940a787862252ebb4012ae920dc0b942dff87ece824f7151c8b7e",
+      "reference/task_source.py": "7303c897eec9de8639cd6dce43559f978f4e9099b6c118667cd617815e2ff5a1",
+      "inputs/task_source_frozen.py": "7303c897eec9de8639cd6dce43559f978f4e9099b6c118667cd617815e2ff5a1"
+    },
+    "cohort": {
+      "fixed": {
+        "n": 49,
+        "percentiles_0_25_50_75_100": {
+          "start_xy_mm": [
+            48.51,
+            91.49,
+            104.73,
+            128.44,
+            190.78
+          ],
+          "best_xy_mm": [
+            46.16,
+            70.73,
+            87.7,
+            128.22,
+            190.78
+          ],
+          "gain_mm": [
+            0.0,
+            0.0,
+            0.37,
+            21.2,
+            65.12
+          ],
+          "regression_since_best_mm": [
+            0.0,
+            2.03,
+            9.44,
+            109.78,
+            168.41
+          ],
+          "hold_steps_including_lift_tick": [
+            1.0,
+            18.0,
+            53.0,
+            100.0,
+            194.0
+          ],
+          "end_minus_start_xy_mm": [
+            -63.7,
+            -19.17,
+            7.42,
+            103.92,
+            168.41
+          ]
+        },
+        "improvement_at_least_mm": {
+          "1": 24,
+          "5": 21,
+          "10": 18,
+          "20": 14,
+          "40": 4,
+          "60": 2
+        },
+        "closest_within_mm": {
+          "10": 0,
+          "20": 0,
+          "30": 0,
+          "40": 0,
+          "50": 3,
+          "75": 17,
+          "100": 30
+        },
+        "at_least_20mm_gain_then_10mm_retreat": 1,
+        "did_not_gain_5mm": 28,
+        "hold_steps_at_least": {
+          "11": 38,
+          "21": 34,
+          "51": 26,
+          "101": 11
+        }
+      },
+      "heldout": {
+        "n": 53,
+        "percentiles_0_25_50_75_100": {
+          "start_xy_mm": [
+            62.39,
+            98.05,
+            114.8,
+            131.94,
+            252.75
+          ],
+          "best_xy_mm": [
+            44.68,
+            62.47,
+            89.57,
+            109.42,
+            252.75
+          ],
+          "gain_mm": [
+            0.0,
+            0.0,
+            13.2,
+            43.37,
+            131.19
+          ],
+          "regression_since_best_mm": [
+            0.0,
+            0.0,
+            64.38,
+            105.54,
+            202.9
+          ],
+          "hold_steps_including_lift_tick": [
+            2.0,
+            43.0,
+            70.0,
+            111.0,
+            187.0
+          ],
+          "end_minus_start_xy_mm": [
+            -131.19,
+            -34.19,
+            32.3,
+            95.89,
+            202.9
+          ]
+        },
+        "improvement_at_least_mm": {
+          "1": 32,
+          "5": 31,
+          "10": 27,
+          "20": 24,
+          "40": 14,
+          "60": 9
+        },
+        "closest_within_mm": {
+          "10": 0,
+          "20": 0,
+          "30": 0,
+          "40": 0,
+          "50": 7,
+          "75": 17,
+          "100": 38
+        },
+        "at_least_20mm_gain_then_10mm_retreat": 7,
+        "did_not_gain_5mm": 22,
+        "hold_steps_at_least": {
+          "11": 50,
+          "21": 47,
+          "51": 33,
+          "101": 16
+        }
+      }
+    }
+  },
+  "host": "2222",
+  "started": "2026-12-01T15:44:05.967812+08:00",
+  "finished": "2026-12-01T15:44:06.221224+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

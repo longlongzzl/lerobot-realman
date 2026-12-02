@@ -1,0 +1,18 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T02:23:27.924924+08:00",
+  "finished": "2026-12-02T02:23:28.969909+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "fov_rad": 0.0,
+    "light": 0.0,
+    "remote_parameters_max_delta": 1.1920928955078125e-07,
+    "dock_rough_spec_friction_max_delta": 0.0,
+    "robot_table_material_max_delta": 0.0,
+    "same_background_and_table_samples": true,
+    "home_max_error_rad": 4.371139006309477e-08,
+    "fixed_dock_max_pose_error": 8.392333984419409e-07,
+    "max_camera_extrinsic_error": 7.229613507298005e-07
+  }
+}

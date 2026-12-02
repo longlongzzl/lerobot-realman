@@ -1,0 +1,26 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T16:49:35.473505+08:00",
+  "finished": "2026-11-26T16:49:37.033005+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job": "eval_pick_reflong_direct_home_pair_7009_20261126_r1",
+    "admission": {
+      "total": 24576,
+      "free": 24257,
+      "current_used": 319,
+      "new_budget": 10144,
+      "peak_sum": 0,
+      "existing": [
+        {
+          "lease": "/myhome/lpy/claude_gpu_leases/gpu1_queue_eval_dooropen_seed45_R041_256_7009_20261126_r1/owner.json",
+          "peak_mib": 0
+        }
+      ],
+      "untracked": 0
+    },
+    "updates": 0,
+    "rollout_controls": 20480
+  }
+}

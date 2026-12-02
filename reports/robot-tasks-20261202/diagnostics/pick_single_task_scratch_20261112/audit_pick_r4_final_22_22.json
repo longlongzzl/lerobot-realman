@@ -1,0 +1,25 @@
+{
+  "host": "22",
+  "started": "2026-11-29T22:35:07.058004+08:00",
+  "finished": "2026-11-29T22:35:07.708200+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "fixed": {
+      "groups": 62,
+      "episodes": 1984,
+      "grasp": 0,
+      "lift": 0,
+      "home": 0,
+      "min_open_command": 0.0
+    },
+    "heldout": {
+      "groups": 16,
+      "episodes": 512,
+      "grasp": 0,
+      "lift": 0,
+      "home": 0,
+      "min_open_command": 1.0
+    }
+  }
+}

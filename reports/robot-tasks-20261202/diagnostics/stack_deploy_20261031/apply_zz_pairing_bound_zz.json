@@ -1,0 +1,48 @@
+{
+  "host": "zz",
+  "started": "2026-12-02T02:28:17.101854+08:00",
+  "finished": "2026-12-02T02:28:23.138596+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job": "ours_tower_red_center_distance_s1_zz_20261202_r1",
+    "preferred": 6,
+    "project_slots": 2,
+    "eligible": [
+      [
+        0,
+        -18995,
+        0
+      ],
+      [
+        1,
+        -68727,
+        1
+      ],
+      [
+        1,
+        -52791,
+        2
+      ],
+      [
+        1,
+        -45996,
+        3
+      ],
+      [
+        0,
+        -65844,
+        6
+      ],
+      [
+        1,
+        -58155,
+        7
+      ]
+    ],
+    "old_daemon": 367780,
+    "new_daemon": 19299,
+    "archive": "/data-training/zz/claude_robot_rl/out/dispatcher_ops16/zz_pairing_1796149703483771808",
+    "manifest_ok": true
+  }
+}

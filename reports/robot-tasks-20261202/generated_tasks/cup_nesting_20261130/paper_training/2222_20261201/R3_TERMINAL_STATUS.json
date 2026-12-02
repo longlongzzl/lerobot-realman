@@ -1,0 +1,154 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T14:46:15.253854+08:00",
+  "finished": "2026-12-01T14:46:17.305615+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "time": 1796107577.6513467,
+    "row": {
+      "id": "pipeline_cup_nesting_paper_s1_2222_20261201_r3",
+      "status": "failed",
+      "gpu": 2,
+      "worker_pid": 2605250,
+      "supervisor_pid": 2605226,
+      "reason": null,
+      "exit_code": 1,
+      "observed_peak_mib": 8989,
+      "start_time": 1796107387.8014317,
+      "finished": 1796107561.5372436,
+      "hold_reason": null,
+      "worker_proc_exists": false,
+      "lease": {
+        "status": "idle",
+        "worker_pid": 2605250,
+        "peak_mib": 8989,
+        "gpu_index": 2
+      }
+    },
+    "files": {
+      "pipeline.log": "\neval step 182\neval step 183\neval step 184\neval step 185\neval step 186\neval step 187\neval step 188\neval step 189\neval step 190\neval step 191\neval step 192\neval step 193\neval step 194\neval step 195\neval step 196\neval step 197\neval step 198\neval step 199\neval step 200\neval step 201\neval step 202\neval step 203\neval step 204\neval step 205\neval step 206\neval step 207\neval step 208\neval step 209\neval step 210\neval step 211\neval step 212\neval step 213\neval step 214\neval step 215\neval step 216\neval step 217\neval step 218\neval step 219\neval step 220\neval step 221\neval step 222\neval step 223\neval step 224\neval step 225\neval step 226\neval step 227\neval step 228\neval step 229\neval step 230\neval step 231\neval step 232\neval step 233\neval step 234\neval step 235\neval step 236\neval step 237\neval step 238\neval step 239\neval step 240\neval step 241\neval step 242\neval step 243\neval step 244\neval step 245\neval step 246\neval step 247\neval step 248\neval step 249\neval step 250\neval step 251\neval step 252\neval step 253\neval step 254\neval step 255\neval step 256\neval step 257\neval step 258\neval step 259\neval step 260\neval step 261\neval step 262\neval step 263\neval step 264\neval step 265\neval step 266\neval step 267\neval step 268\neval step 269\neval step 270\neval step 271\neval step 272\neval step 273\neval step 274\neval step 275\neval step 276\neval step 277\neval step 278\neval step 279\neval step 280\neval step 281\neval step 282\neval step 283\neval step 284\neval step 285\neval step 286\neval step 287\neval step 288\neval step 289\neval step 290\neval step 291\neval step 292\neval step 293\neval step 294\neval step 295\neval step 296\neval step 297\neval step 298\neval step 299\nEvaluated 4800 steps per rank resulting in 16 episodes on rank 0\nTraceback (most recent call last):\n  File \"run_training_paper.py\", line 12, in <module>\n    main()\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r3/paper_entry.py\", line 292, in main\n    train(args.iterations)\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r3/paper_entry.py\", line 275, in train\n    ppo_rgb.train(args)\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r3/ppo_rgb.py\", line 2686, in train\n    logger.add_scalar(f\"eval/{k}\", mean, global_step)\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r3/paper_entry.py\", line 265, in log\n    if tag.startswith(('losses/', 'eval/')) and np.isfinite(value):\n  File \"/data4/py/baseline_validation_22/venv/lib/python3.9/site-packages/torch/_tensor.py\", line 1194, in __array__\n    return self.numpy()\nTypeError: can't convert cuda:0 device type tensor to numpy. Use Tensor.cpu() to copy the tensor to host memory first.\n\nTraceback (most recent call last):\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r3/run_pipeline.py\", line 25, in <module>\n    guarded(['run_training_paper.py', 'train'], 'train.log')\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r3/run_pipeline.py\", line 16, in guarded\n    raise RuntimeError(f'{command[-1]} returned {process.returncode}')\nRuntimeError: train returned 1\n",
+      "audit.log": "5, 157],\n         [158, 164, 155],\n         [158, 163, 154]]], device='cuda:0', dtype=torch.uint8)}\n✓ 已加载 647 个桌面纹理文件\n✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 1 fov 0.7594876798177216 mib 7239\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 2 fov 0.7355327789900503 mib 9019\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 3 fov 0.7633710231594073 mib 8955\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 4 fov 0.7377368561543468 mib 8957\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 5 fov 0.7881834285980419 mib 8957\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 6 fov 0.7843126001396045 mib 8957\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 7 fov 0.7690179397253529 mib 8957\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 8 fov 0.7338595220539299 mib 8957\n",
+      "train.log": "l step 154\neval step 155\neval step 156\neval step 157\neval step 158\neval step 159\neval step 160\neval step 161\neval step 162\neval step 163\neval step 164\neval step 165\neval step 166\neval step 167\neval step 168\neval step 169\neval step 170\neval step 171\neval step 172\neval step 173\neval step 174\neval step 175\neval step 176\neval step 177\neval step 178\neval step 179\neval step 180\neval step 181\neval step 182\neval step 183\neval step 184\neval step 185\neval step 186\neval step 187\neval step 188\neval step 189\neval step 190\neval step 191\neval step 192\neval step 193\neval step 194\neval step 195\neval step 196\neval step 197\neval step 198\neval step 199\neval step 200\neval step 201\neval step 202\neval step 203\neval step 204\neval step 205\neval step 206\neval step 207\neval step 208\neval step 209\neval step 210\neval step 211\neval step 212\neval step 213\neval step 214\neval step 215\neval step 216\neval step 217\neval step 218\neval step 219\neval step 220\neval step 221\neval step 222\neval step 223\neval step 224\neval step 225\neval step 226\neval step 227\neval step 228\neval step 229\neval step 230\neval step 231\neval step 232\neval step 233\neval step 234\neval step 235\neval step 236\neval step 237\neval step 238\neval step 239\neval step 240\neval step 241\neval step 242\neval step 243\neval step 244\neval step 245\neval step 246\neval step 247\neval step 248\neval step 249\neval step 250\neval step 251\neval step 252\neval step 253\neval step 254\neval step 255\neval step 256\neval step 257\neval step 258\neval step 259\neval step 260\neval step 261\neval step 262\neval step 263\neval step 264\neval step 265\neval step 266\neval step 267\neval step 268\neval step 269\neval step 270\neval step 271\neval step 272\neval step 273\neval step 274\neval step 275\neval step 276\neval step 277\neval step 278\neval step 279\neval step 280\neval step 281\neval step 282\neval step 283\neval step 284\neval step 285\neval step 286\neval step 287\neval step 288\neval step 289\neval step 290\neval step 291\neval step 292\neval step 293\neval step 294\neval step 295\neval step 296\neval step 297\neval step 298\neval step 299\nEvaluated 4800 steps per rank resulting in 16 episodes on rank 0\nTraceback (most recent call last):\n  File \"run_training_paper.py\", line 12, in <module>\n    main()\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r3/paper_entry.py\", line 292, in main\n    train(args.iterations)\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r3/paper_entry.py\", line 275, in train\n    ppo_rgb.train(args)\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r3/ppo_rgb.py\", line 2686, in train\n    logger.add_scalar(f\"eval/{k}\", mean, global_step)\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r3/paper_entry.py\", line 265, in log\n    if tag.startswith(('losses/', 'eval/')) and np.isfinite(value):\n  File \"/data4/py/baseline_validation_22/venv/lib/python3.9/site-packages/torch/_tensor.py\", line 1194, in __array__\n    return self.numpy()\nTypeError: can't convert cuda:0 device type tensor to numpy. Use Tensor.cpu() to copy the tensor to host memory first.\n",
+      "supervisor.log": "",
+      "NATIVE_DR.json": {
+        "passed": true,
+        "bg_count": 40670,
+        "table_count": 647,
+        "nominal_k": [
+          [
+            161.24080199368785,
+            0.0,
+            64.0
+          ],
+          [
+            0.0,
+            161.24080199368785,
+            64.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "calibrated_d435_raw_k": [
+          [
+            604.63,
+            0.0,
+            329.4
+          ],
+          [
+            0.0,
+            604.51,
+            246.73
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "raw_to_policy_crop_resize": [
+          [
+            0.26666666666666666,
+            0.0,
+            -21.7
+          ],
+          [
+            0.0,
+            0.26666666666666666,
+            -0.3666666666666667
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "real_128_crop_k": [
+          [
+            161.23466666666667,
+            0.0,
+            66.13999999999999
+          ],
+          [
+            0.0,
+            161.20266666666666,
+            65.428
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "camera_offset_frames": 2048,
+        "camera_offset_min": [
+          -0.01247623873056003,
+          -0.012498402120598162,
+          -0.012499130998450014
+        ],
+        "camera_offset_max": [
+          0.012495723244537627,
+          0.012495494363776838,
+          0.012493483986062315
+        ],
+        "light_elevation_range_degrees": [
+          30.01529628942839,
+          88.25947761771567
+        ],
+        "concurrent_env_counts": [
+          64,
+          16
+        ],
+        "visibility_pixel_min_max": {
+          "gripper": [
+            206,
+            318
+          ],
+          "small_cup": [
+            81,
+            151
+          ],
+          "large_cup": [
+            193,
+            369
+          ]
+        },
+        "rebuild_count": 8,
+        "peak_mib": 9019,
+        "actual_table_texture_count": 349,
+        "native_max_extrinsic_error": 7.576843832901581e-07
+      }
+    },
+    "events": [
+      "{\"time\": 1796107387.8008983, \"event\": \"ops14c_vmstat_before_start\", \"id\": \"pipeline_cup_nesting_paper_s1_2222_20261201_r3\", \"output\": \"procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----\\n r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st\\n 8  0      0 129307232 8584704 112314624    0    0     5   119    0    0  4  1 95  0  0\\n 7  0      0 129308392 8584704 112314624    0    0     0     0 664427 7559  5  2 93  0  0\\n 6  0      0 129796640 8584704 111778600    0    0     0  1616 611687 7891  4  3 93  0  0\\n 6  1      0 129077968 8584708 112501392    0    0     0 58832 561936 14816  4  3 93  0  0\\n 5  0      0 129217984 8584708 112302304    0    0     0 141220 311502 18040  4  2 93  1  0\\n\"}",
+      "{\"time\": 1796107387.813472, \"event\": \"dispatched\", \"id\": \"pipeline_cup_nesting_paper_s1_2222_20261201_r3\", \"gpu\": 2, \"pid\": 2605226, \"log\": \"/data4/py/cup_nesting_paper_s1_2222_20261201_r3/pipeline.log\"}",
+      "{\"time\": 1796107387.813824, \"event\": \"dispatch_latency\", \"id\": \"pipeline_cup_nesting_paper_s1_2222_20261201_r3\", \"eligible_at\": 1796107383.7875752, \"latency_seconds\": 4.0261969566345215, \"order\": [3, 9, true, 90, \"pipeline_cup_nesting_paper_s1_2222_20261201_r3\"]}",
+      "{\"time\": 1796107561.5381663, \"event\": \"worker_finished\", \"id\": \"pipeline_cup_nesting_paper_s1_2222_20261201_r3\", \"status\": \"failed\", \"worker_pid\": 2605250, \"exit_code\": 1, \"reason\": null, \"observed_peak_mib\": 8989, \"finished\": 1796107561.5372436}"
+    ],
+    "last_gpu_start_age_s": 189.8,
+    "serial_start": {}
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "d8c3c7b97e8442f793c701bb6b481cfb",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_green_postlift_red_topple_s1_2222_20261127_r1",
+    "passed": true,
+    "initial": {
+      "path": "/data4/py/codex_tower_green_postlift_red_topple_s1_2222_20261127_r1/artifacts/inputs/phase_handoff_step0.pt",
+      "sha256": "8e9567013e3fe5a62d181503165eba01c898d621b1c252e691c843115fff43fe",
+      "bytes": 7762017,
+      "model_digest": "fca69146984fdbdcaa68d9aa255b1a59076b25d0413b2dda950f5d6d7c4aafd3",
+      "model_step": 0,
+      "optimizer_steps": 0,
+      "optimizer_states": 0,
+      "parent_checkpoint": null
+    },
+    "carry": {
+      "passed": true,
+      "CPU_only": true,
+      "comparisons": 296,
+      "parent_sha256": "8ad1dc4e90b13d0f70308f138471ebb2f1f3d6a6efaafbe8e95f328402c19145",
+      "before_lift_unchanged": true,
+      "lower_and_release_unchanged": true,
+      "source_transport_matches": true,
+      "partial_reset": true,
+      "repeated_ticks": true,
+      "rollback": true,
+      "gap": true
+    },
+    "red_topple": {
+      "passed": true,
+      "CPU_only": true,
+      "comparisons": 32,
+      "raw_penalty": 2,
+      "normalized_penalty": 0.25,
+      "original_threshold_degrees": 30,
+      "gate_steps": 10,
+      "preserved_pair_rewards": true,
+      "partial_reset": true,
+      "correct_actor": true,
+      "still_penalized_when_lower_support_lost": true
+    },
+    "contact": {
+      "passed": true,
+      "CPU_only": true,
+      "steps": 900,
+      "false_grasp_steps": 167,
+      "old_range": [
+        0.5549395680427551,
+        0.5607879161834717
+      ],
+      "new_range": [
+        -0.02762654423713684,
+        -0.007798120379447937
+      ],
+      "clean_lift_beats_low_grasp": true,
+      "production_pair_routing": true
+    },
+    "visual_assets": {
+      "background_images_dir": 40670,
+      "table_texture_dir": 647
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-27T12:49:06.990734+08:00",
+  "finished": "2026-11-27T12:49:32.301296+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

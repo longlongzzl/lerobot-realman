@@ -1,0 +1,60 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T01:38:46.414724+08:00",
+  "finished": "2026-12-02T01:38:48.659565+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "checkpoint": "caec3f6a87b5ef8755b7671c5cb27d02ce721225f1f1806059630149531f44c7",
+    "episodes": 48,
+    "gripped": 36,
+    "side_grasp_counts_at_assumed_scales": {
+      "0.9": 0,
+      "1.0": 0,
+      "1.1": 0
+    },
+    "side_grasp_upper_bound_across_all_scales": 0,
+    "quartiles_by_episode": {
+      "median_table_force_over_weight": [
+        402.242,
+        546.719,
+        659.775
+      ],
+      "minimum_table_force_over_weight": [
+        220.746,
+        315.85,
+        419.142
+      ],
+      "median_above_nominal_target_mm": [
+        10.799,
+        11.161,
+        11.436
+      ],
+      "median_jaw_alignment": [
+        0.283,
+        0.636,
+        0.941
+      ],
+      "median_pad_span_mm": [
+        21.965,
+        23.206,
+        27.637
+      ],
+      "median_object_rise_mm": [
+        -0.268,
+        -0.187,
+        -0.131
+      ],
+      "max_pad_rise_after_first_grasp_mm": [
+        0.737,
+        2.486,
+        8.752
+      ],
+      "object_height_at_min_table_force_mm": [
+        13.202,
+        13.659,
+        14.529
+      ]
+    }
+  }
+}

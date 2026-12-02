@@ -1,0 +1,178 @@
+{
+  "host": "2222",
+  "started": "2026-11-26T18:06:33.414827+08:00",
+  "finished": "2026-11-26T18:06:34.533163+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "train": "\"\"\"Canonical-worker child only: original S2 learner with the paper DR environment.\"\"\"\nimport builtins\nimport hashlib\nimport json\nimport os\nfrom pathlib import Path\nimport runpy\nimport sys\nimport time\n\nROOT = Path(__file__).resolve().parent\nRUN = ROOT/'runtime'\nPLAN = json.loads((ROOT/'TRAINING_PLAN.json').read_text())\nif os.environ.get('BROOM_DR_CANONICAL_JOB') != ROOT.name:\n    raise RuntimeError('This entry requires the new original-queue worker identity')\nparent = ROOT/'reference/full.pt'\nassert hashlib.sha256(parent.read_bytes()).hexdigest() == PLAN['parent_full_sha256']\ncheckpoint = ROOT/'reference/model.pt'\nassert hashlib.sha256(checkpoint.read_bytes()).hexdigest() == PLAN['parent_model_sha256']\nos.chdir(RUN)\nsys.path[:0] = [str(ROOT),str(RUN)]\nos.environ.update(V60_MODE='bounded_std',BROOM_STOP_REWARD14='1',BROOM_LEARNER='1',BROOM_RECONFIGURE_EVERY='16',\n    BROOM_CRITIC_WARMUP_ITERS='241',BROOM_CRITIC_LR='1e-4',BROOM_GROUP_CLIP='0',BROOM_START_ITER=str(PLAN['start_iteration']),\n    BROOM_RESUME_STATE=str(parent),BROOM_NEW_PHASE='0',BROOM_TF32_OFF='1',\n    BROOM_CHECK_DIR=str(ROOT/'checks'),BROOM_LEARNER_LOG=str(ROOT/'learner'),\n    BROOM_STD_MANIFEST=str(ROOT/'checks/native.json'),BROOM_STD_JSON=str(RUN/'std_camera_dr_v1.json'),\n    SWEEP_TORCH_MEMORY_FRACTION='.85')\nfor name in ['checks','learner','tmp','native_readbacks']:(ROOT/name).mkdir(exist_ok=True)\nimport torch\ntorch.set_num_threads(2)\ntorch.backends.cuda.matmul.allow_tf32=False\ntorch.backends.cudnn.allow_tf32=False\nimport env as paper_env\nimport repair_runtime\nrepair_runtime.install_environment()\nif PLAN['retry_reaim']:\n    import broom_retry_reaim\n    broom_retry_reaim.install()\nfrom scene_accounting import install as install_scene_accounting\ninstall_scene_accounting()\nfrom mani_skill.agents.robots.realman import RM75Robot\nimport xml.etree.ElementTree as ET\nrobot_file=Path(RM75Robot.urdf_path)\nassert robot_file.is_file(), str(robot_file)\nfor mesh in ET.parse(robot_file).iter('mesh'):\n    assert (robot_file.parent/mesh.attrib['filename']).resolve().is_file(), mesh.attrib['filename']\nfor i in range(11):\n    assert (RUN/'assets/physical_handle'/f'part_{i}.obj').is_file(), f'missing handle collision part {i}'\n(ROOT/'ASSET_PREFLIGHT.json').write_text(json.dumps(dict(urdf=str(robot_file),sha256=hashlib.sha256(robot_file.read_bytes()).hexdigest(),all_mesh_references_exist=True)))\nimport stop_reward14\n# env installed the original reward once. The old train entry calls install too.\nstop_reward14.install=lambda:None\nimport train_checks13 as checks\nimport resume17\nnative_load=resume17.load\n\n\ndef equal(a,b):\n    if torch.is_tensor(a):return torch.is_tensor(b) and a.dtype==b.dtype and torch.equal(a.detach().cpu(),b.detach().cpu())\n    if isinstance(a,dict):return a.keys()==b.keys() and all(equal(a[k],b[k]) for k in a)\n    if isinstance(a,(tuple,list)):return len(a)==len(b) and all(equal(x,y) for x,y in zip(a,b))\n    return a==b\n\n\ndef optimizer_equal(actual,expected):\n    # PyTorch 2.8 materializes this Adam default when loading older checkpoints.\n    # False is ordinary coupled Adam; True would change the algorithm and fails.\n    expected=dict(expected,param_groups=[dict(g) for g in expected['param_groups']])\n    if len(actual['param_groups'])!=len(expected['param_groups']):return False\n    for new,old in zip(actual['param_groups'],expected['param_groups']):\n        if 'decoupled_weight_decay' not in old and 'decoupled_weight_decay' in new:\n            if new['decoupled_weight_decay'] is not False:return False\n            old['decoupled_weight_decay']=False\n    return equal(actual,expected)\n\n\ndef load(agent,opt,args):\n    native_load(agent,opt,args)\n    old=torch.load(parent,map_location='cpu',weights_only=False)\n    assert equal(agent.state_dict(),old['model'])\n    assert optimizer_equal(opt.state_dict(),old['optimizer'])\n    assert equal(agent._roi_resume_state,old['roi_optimizer'])\n    import pickle\n    assert torch.equal(torch.get_rng_state(),old['rng']['torch'])\n    assert all(torch.equal(a,b) for a,b in zip(torch.cuda.get_rng_state_all(),old['rng']['cuda']))\n    assert pickle.dumps(__import__('numpy').random.get_state())==pickle.dumps(old['rng']['numpy'])\n    assert __import__('random').getstate()==old['rng']['python']\n    (ROOT/'RNG_RESTORE_EXACT.json').write_text(json.dumps(dict(passed=True,simulation_state_exact=False,completed_iteration=PLAN['parent_iteration'])))\n    checks.SCANNED=True  # retain the actual parent rates, not another LR search\n    (ROOT/'RESTORE_EXACT.json').write_text(json.dumps(dict(model=True,main_adam=True,roi_pending=True,\n        parent_iteration=PLAN['parent_iteration'],new_phase_model_step=PLAN['parent_training_steps'],optimizer_updates=0,parent_sha256=PLAN['parent_full_sha256']),indent=2))\n    print('S2_DR_RESTORE_EXACT',flush=True)\nresume17.load=load\nnative_zero=resume17.zero_check\noriginal_adam_load=torch.optim.Adam.load_state_dict\n\n\ndef audited_adam_load(optimizer,state_dict):\n    out=original_adam_load(optimizer,state_dict)\n    if len(state_dict.get('state',{}))==PLAN['parent_roi_adam_states']:\n        old=torch.load(parent,map_location='cpu',weights_only=False)\n        assert optimizer_equal(optimizer.state_dict(),old['roi_optimizer'])\n        (ROOT/'ROI_RESTORE_EXACT.json').write_text(json.dumps(dict(passed=True,\n            new_roi_updates=0,scope='Actual lazy ROI Adam load, after first PPO batch and before first ROI update')))\n    return out\ntorch.optim.Adam.load_state_dict=audited_adam_load\n\n\ndef zero(agent,opt,args,*a,**kw):\n    old=torch.load(parent,map_location='cpu',weights_only=False)\n    if not hasattr(agent,'_roi_optimizer15'):\n        assert equal(agent._roi_resume_state,old['roi_optimizer'])\n    if not getattr(zero,'pipeline_checked',False):\n        receipt=json.loads((ROOT/'NATIVE_REWARD_PIPELINE.json').read_text())\n        assert args.num_steps==64 and args.num_envs==128 and receipt['controls']==8192 and receipt['passed']\n        assert receipt['candidate']==PLAN['retry_reaim'] and (receipt['affected_lane_controls']>0)==PLAN['retry_reaim']\n        zero.pipeline_checked=True\n    return native_zero(agent,opt,args,*a,**kw)\nresume17.zero_check=zero\nnative_completed=checks.completed\n\n\ndef completed(iteration,actual,planned):\n    native_completed(iteration,actual,planned)\n    from trial_health import record\n    record(ROOT,iteration,actual,PLAN)\n    import ablation_budget\n    ablation_budget.update('complete',iteration,actual)\n    from bounded_material_log import report_all\n    report_all()\n    (ROOT/'TRAINING_PROGRESS.json').write_text(json.dumps(dict(at=time.time(),iteration=iteration,\n        new_model_steps=(iteration-239)*8192,checkpoint_model_steps=iteration*8192,phase_cap=PLAN['arm_training_cap'],\n        recovery_segment_model_steps=(iteration-PLAN['parent_iteration'])*8192,recovery_segment_cap=PLAN['recovery_segment_training_controls'],origin_completed_policy_controls=(PLAN['parent_iteration']-241)*8192,\n        last_main_updates=actual,last_planned_updates=planned,score_stop_enabled=False)))\nchecks.completed=completed\nnative_platform=checks.platform\n\n\ndef platform(envs):\n    b=envs.unwrapped\n    controller=b.agent.controller.controllers\n    arm,grip=controller['arm'].config,controller['gripper'].config\n    assert arm.use_delta and arm.use_target and arm.normalize_action\n    assert grip.use_delta and not grip.use_target and grip.normalize_action\n    assert float(arm.lower)==-.05 and float(arm.upper)==.05\n    assert float(grip.lower)==-.05 and float(grip.upper)==.05\n    assert b.control_freq==20 and b.sim_freq==500\n    (ROOT/'CONTROL_CONTRACT.json').write_text(json.dumps(dict(arm_delta=True,arm_use_target=True,gripper_delta=True,gripper_use_target=False,control_hz=20,simulation_hz=500)))\n    out=native_platform(envs)\n    b=envs.unwrapped\n    assert b.num_envs==128 and b.paper_local_vertices.shape[:2]==(128,162)\n    assert len(b._paper_material_readback)==128\n    poses=b.paper.pose.raw_pose.detach().clone()\n    joints=b.agent.robot.get_qpos().detach().clone()\n    scales=b.paper_scales.clone();vertices=b.paper_local_vertices.clone()\n    out=envs.reset(options={'env_idx':torch.tensor([0],device=b.device)})\n    from paper_tensor import reset_precision_report\n    report=reset_precision_report(poses[1:],b.paper.pose.raw_pose[1:],joints[1:],b.agent.robot.get_qpos()[1:],getattr(b.scene,'scene_offsets',None))\n    (ROOT/'PARTIAL_RESET_AUDIT.json').write_text(json.dumps(report,indent=2))\n    assert report['passed'],report\n    assert torch.equal(scales,b.paper_scales) and torch.equal(vertices,b.paper_local_vertices)\n    (ROOT/'NATIVE_GATE.json').write_text(json.dumps(dict(passed=True,full_rebuilds=8,\n        partial_reset_nonreset_poses_within_float32_roundtrip_bound=True,partial_reset_precision=report,\n        partial_reset_meshes_and_scales_bitwise_unchanged=True,materials_and_cooked_mass_readback=True,\n        paper_shape=[128,162,3],optimizer_updates=0,scope='native reset/geometry/material/platform gate, not a policy success score'),indent=2))\n    print('S2_DR_NATIVE_GATE_PASSED',flush=True)\n    return out\nchecks.platform=platform\n\n# Both envs use identical old kwargs; the evaluation branch has a separate mesh\n# bank seed. No camera labels are fed into deterministic actor inference.\nimport ablation_budget\nablation_budget.install()\nimport gymnasium as gym\nnative_make=gym.make\ndef make(*a,**kw):\n    if a and a[0]=='RM75SweepTableS2PaperDR510-v1':\n        evaluate=kw.get('num_envs')==8\n        if PLAN['retry_reaim'] and not evaluate:\n            kw['retry_reaim_reward']=True\n        lo, hi = PLAN['diameter_m']\n        kw.update(paper_dr={'seed':20261112 if evaluate else 20261117, 'diameter_min_m':lo, 'diameter_max_m':hi},\n                  paper_cache=str(ROOT/'tmp/paper_meshes'),paper_audit_dir=str(ROOT/'native_readbacks'))\n    result=native_make(*a,**kw)\n    if a and a[0]=='RM75SweepTableS2PaperDR510-v1':\n        assert bool(getattr(result.unwrapped,'_retry_reaim_reward_enabled',False))==(PLAN['retry_reaim'] and not evaluate)\n    return result\ngym.make=make\nnative_compile=builtins.compile\ndef compile_dr(source,filename,*a,**kw):\n    if isinstance(source,str) and str(filename).endswith('train_sweep_v32.py') and 'ppo.train(cfg)' in source:\n        anchor='manifest=dict('\n        assert source.count(anchor)==1\n        source=source.replace(anchor,\"cfg.env_id='RM75SweepTableS2PaperDR510-v1'\\n\"+anchor)\n        source=source.replace(\"asset_changes='paper_uniform_scale_only'\",\"asset_changes='paper_shape_size_native_color_light_DR_v1'\")\n        source=source.replace(\"paper_scale_sampling='stratified per parallel scene'\",\"paper_scale_sampling='iid per rebuild, bounded independent mesh bank'\")\n        source=source.replace('ppo.train(cfg)',\"__import__('repair_runtime').start(ppo,cfg)\")\n    return native_compile(source,filename,*a,**kw)\nbuiltins.compile=compile_dr\nsys.argv=['train_entry17.py','--case','paper_dr_ft','--run-label','long','--steps',str(PLAN['new_phase_training_cap']),\n          '--seed','1023','--exp-name','broom_s2_paper_dr_ft','--checkpoint',str(checkpoint),'--no-reset-eval']\nprint('ABLATION_PHASE',json.dumps({k:PLAN[k] for k in ['arm','arm_training_cap','parent_iteration','reward_repair','detector']}),flush=True)\nrunpy.run_path(str(RUN/'train_entry17.py'),run_name='__main__')\n",
+    "geo": "import json\nfrom pathlib import Path\nimport torch\ndef check_reward(root,stats,terms,returned,enabled):\n    if stats['controls']>=64:return\n    dense=(terms['positive_total']-terms['paper']+terms['v60_progress']+terms['reaim_shaping']\n           -terms['v60_soft_charge']-terms['failure_cost']-terms['direct_touch_cost']+terms['v60_success_bonus']+terms['stop14_reward'])\n    assert torch.allclose(dense.reshape(-1)/20,returned.reshape(-1),atol=1e-5,rtol=1e-5)\n    assert ('retry_shaping_delta' in terms)==enabled\n    if enabled:\n        delta=terms['retry_shaping_delta']\n        assert torch.isfinite(delta).all()\n        stats['retry_changed']=stats.get('retry_changed',0)+int((delta.abs()>1e-5).sum())\n    if stats['controls']==63:\n        assert not enabled or stats['retry_changed']>0\n        with (root/'NATIVE_REWARD_PIPELINE.json').open('x') as f:\n            json.dump(dict(passed=True,controls=8192,candidate=enabled,affected_lane_controls=stats.get('retry_changed',0),before_first_ppo=True),f)\n\ndef check(training_env,evaluation_env,plan):\n    b=training_env.unwrapped;e=evaluation_env.unwrapped\n    flags=[bool(getattr(x.reward_ledger,'_retry_reaim_enabled',False)) for x in (b,e)]\n    assert [b.num_envs,e.num_envs]==[128,8] and flags==[plan['retry_reaim'],False]\n    if flags[0]:\n        from broom_retry_reaim import physical_geometry,telemetry\n        with torch.no_grad():\n            g=physical_geometry(b)\n            assert all(torch.isfinite(a).all() and a.shape[0]==128 for a in g.values())\n            assert torch.equal(g['original_score'],b._first_pass_geometry()['first_pass_score'])\n            assert telemetry(b)['enabled'] and not telemetry(e)['enabled']\n    with (Path(__file__).resolve().parent/'NATIVE_RETRY_BINDING.json').open('x') as f:\n        json.dump(dict(train_eval_enabled=flags,env_counts=[128,8],real_geometry_finite=bool(flags[0])),f)\n",
+    "precharges": [
+      "broom_original_5to10"
+    ],
+    "receipt": {
+      "PROGRESS_READY.json": {
+        "job": "broom_original_10m_753_2222_20261125_r1",
+        "checkpoint": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3",
+        "model": "99b8bccd92372e2185f7a7418df275beb0abb06da992146587e43120c581658d",
+        "training_controls": 2097152,
+        "eval_episodes": 64,
+        "retry": false,
+        "reward": "6a6dd0ba7f9225c734cc01a3135f6e2b4c663f24e9208baba00e6a295b88e95d",
+        "ppo": "e63a9f80fb6403c21f3629f17b89227e8c5b5dbf1fe67a3c2247ea0d75bf780f"
+      },
+      "NATIVE_2222_ENV.json": {
+        "BROOM_DR_CANONICAL_JOB": "broom_original_10m_753_2222_20261125_r1",
+        "BROOM_REPAIR_REWARD": "1",
+        "BROOM_ACTION_REPAIR_ARM": "N",
+        "BROOM_STD_RESOURCES": "/data4/py/baseline_resources",
+        "MS_ASSET_DIR": "/data4/py/baseline_resources/maniskill_data",
+        "OPENBLAS_NUM_THREADS": "2",
+        "NO_ALBUMENTATIONS_UPDATE": "1",
+        "PYTHONPATH": "/data4/py/broom_original_10m_753_2222_20261125_r1:/data4/py/broom_original_10m_753_2222_20261125_r1/runtime:/data4/py/broom_20261023/codex_stage19_20261025/vendor",
+        "BROOM_DRY_CONFIG": "0",
+        "BROOM_DR_ALLOWED_GPU_UUIDS": "[\"GPU-08acb409-8727-6471-b25a-d8c2dc6b2b8c\", \"GPU-bcd52731-658d-c951-813d-6867131676ca\", \"GPU-cb9fb717-933e-4c22-b9bb-a4855eab89ea\", \"GPU-2d1fc295-5e80-d8ff-08a7-d3daeec3a2b3\", \"GPU-403257aa-d3d2-50fe-7449-6ec7211ff206\", \"GPU-c51dd04f-0a37-7711-5512-c5f0ae460d2f\", \"GPU-59740857-68b0-e9ff-82c0-197f564059a0\"]",
+        "BROOM_DR_CANONICAL_QUEUE_ROOT": "/data4/py/claude_queue",
+        "CUDA_CACHE_MAXSIZE": "33554432",
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8",
+        "MATERIAL26_OUT": "/data4/py/broom_original_10m_753_2222_20261125_r1/native_readbacks/material26_readbacks.jsonl.gz",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "BROOM_START_ITER": "754",
+        "BROOM_RESUME_STATE": "/data4/py/broom_original_10m_753_2222_20261125_r1/reference/full.pt",
+        "OMP_NUM_THREADS": "2",
+        "TMPDIR": "/data4/py/broom_original_10m_753_2222_20261125_r1/tmp"
+      },
+      "CPU_STAGE.json": {
+        "passed": true,
+        "actual_dry": true,
+        "parent": 753,
+        "end": 1974,
+        "detector_frozen_binding": true,
+        "variant": "original"
+      },
+      "ZZ_RUNTIME_ENV.json": {
+        "HOME": "/data4/py/broom_original_10m_753_2222_20261125_r1/cache",
+        "XDG_CACHE_HOME": "/data4/py/broom_original_10m_753_2222_20261125_r1/cache",
+        "TMPDIR": "/dev/shm/zz_claude_tmp",
+        "MPLCONFIGDIR": "/data4/py/broom_original_10m_753_2222_20261125_r1/cache",
+        "TORCH_HOME": "/data4/py/broom_original_10m_753_2222_20261125_r1/cache",
+        "CUDA_CACHE_PATH": "/data4/py/broom_original_10m_753_2222_20261125_r1/cache",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONNOUSERSITE": "1",
+        "BROOM_DR_CANONICAL_JOB": "broom_original_10m_753_2222_20261125_r1",
+        "BROOM_REPAIR_REWARD": "1",
+        "BROOM_ACTION_REPAIR_ARM": "N",
+        "BROOM_STD_RESOURCES": "/data-training/zz/claude_robot_rl/out/broom_final753_replay_20261120/zz_pair_r3/resources",
+        "MS_ASSET_DIR": "/data-training/zz/claude_robot_rl/assets/reference7009/.maniskill",
+        "OPENBLAS_NUM_THREADS": "2",
+        "OMP_NUM_THREADS": "2",
+        "NO_ALBUMENTATIONS_UPDATE": "1",
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8",
+        "MATERIAL26_OUT": "/data4/py/broom_original_10m_753_2222_20261125_r1/native_readbacks/material26_readbacks.jsonl.gz",
+        "VK_ICD_FILENAMES": "/etc/vulkan/icd.d/nvidia_icd.json",
+        "PYTHONPATH": "/data4/py/broom_original_10m_753_2222_20261125_r1:/data4/py/broom_original_10m_753_2222_20261125_r1/runtime:/data-training/zz/claude_robot_rl/out/ops18/sapien301_from7001:/data-training/zz/claude_robot_rl/assets/reference7009/lerobot-sim2real:/data-training/zz/claude_robot_rl/code/zz_env"
+      },
+      "RELEASE.json": {
+        "joint_approved": true,
+        "scope": "two user requested simulation training jobs",
+        "start": 754,
+        "end": 1974
+      }
+    },
+    "refs": {
+      "ablation_hooks.py": [
+        "add('geometry_vertices',b.paper_local_vertices);add('scales',b.paper_scales)",
+        "diameter_m=[r['actual_diameter_m'] for r in b._paper_recipes],",
+        "stats=dict(counter_semantics='success/fail are lane-control flags, not episode counts',controls=0,natural_success=0,natural_fail=0,natural_time_limit=0,max_elapsed=0,max_finish=0,stop_reward_total=0.,full_scene_rebuild_interval_controls=1024,partial_reset_unchanged=True,diameter_m=PLAN['diameter_m'],arm_std_initial_factor=PLAN['arm_std_initial_factor'])"
+      ],
+      "trial_supervisor.py": [
+        "assert set(map(int,b['completed']))==set(range(754,1975)) and sum(b['eval_completed'].values())==32000"
+      ],
+      "paper_randomization.py": [
+        "diameter_min_m: float = DIAMETER_M[0]",
+        "diameter_max_m: float = DIAMETER_M[1]",
+        "if not (0 < self.diameter_min_m <= self.diameter_max_m and 0 <= self.legacy_fraction <= 1):",
+        "diameter = float(size.uniform(cfg.diameter_min_m,cfg.diameter_max_m))",
+        "metadata = dict(diameter_m=diameter,diameter_definition='maximum pairwise vertex distance (Feret outer diameter)',actual_diameter_m=reference_diameter*scale,family=family, mesh_bank_index=bank_index, legacy_geometry=legacy, scale=scale, yaw_baked_rad=float(yaw),"
+      ],
+      "task_private15.py": [
+        "self._private15_diameters=torch.tensor([r['actual_diameter_m'] for r in self._paper_recipes],device=self.device,dtype=torch.float32)"
+      ],
+      "near_highwater_training_integration.py": [
+        "assert plan['camera_randomization_profile']=='FRAME' and tuple(plan['diameter_m'])==DIAMETER_M"
+      ],
+      "env.py": [
+        "if kwargs.get('paper_scales') is not None:",
+        "raise ValueError('paper_scales would bypass the declared DR distribution')"
+      ],
+      "assess_misses.py": [
+        "key=tuple(round(x,8) for x in initial['diameter_m'])",
+        "matching=[(p,recipes) for p,recipes in manifests if tuple(round(x['actual_diameter_m'],8) for x in recipes)==key]",
+        "rows.append(dict(distinct_resweep=distinct,seed=seed,lane=lane,diameter_m=initial['diameter_m'][lane],"
+      ],
+      "adaptive_height.py": [
+        "paper_top=self.paper.pose.p[:,2]+(scaled_vertices(self.paper_local_vertices,self.paper_scales)@p.transpose(1,2))[:,:,2].amax(1)"
+      ],
+      "sweep_training_observer.py": [
+        "verts = scaled_vertices(b.paper_local_vertices[s],b.paper_scales[s])"
+      ],
+      "qvel_probe_runtime.py": [
+        "recipes=[{k:r[k] for k in ['mesh_bank_index','mesh_sha256','actual_diameter_m','rgba','roughness','specular']} for r in b._paper_recipes]",
+        "episodes=[dict(env=i,diameter_cm=100*recipes[i]['actual_diameter_m'],success=bool(success[i]),landed=bool(landed[i]),qualified_brushed=bool(brushed[i]),qualified_crossed=bool(crossed[i]),direct_touch=bool(touch[i]),finish_max=int(finish[i]),terminal=terminal[i]) for i in range(N)]"
+      ],
+      "arm_driver.py": [
+        "assert len(ledger['eval_completed']) == 8 and sum(ledger['eval_completed'].values()) == 32000"
+      ],
+      "paper_actor.py": [
+        "env.paper_scales = torch.tensor(scales, device=env.device, dtype=torch.float32)"
+      ],
+      "ablation_budget.py": [
+        "execution={}, eval_execution={}, eval_completed={}, calls={},",
+        "require(set(a['eval_completed']) <= set(er), 'unreserved eval completion')",
+        "for field, completed in [('execution', a['completed']), ('eval_execution', a['eval_completed'])]:",
+        "require(all(_integer(v) and v == EVAL_CONTROLS for v in a['eval_completed'].values()),",
+        "actual_eval += sum(a['eval_completed'].values())",
+        "completed = a['eval_completed'] if evaluation else a['completed']"
+      ],
+      "train.py": [
+        "scales=b.paper_scales.clone();vertices=b.paper_local_vertices.clone()",
+        "assert torch.equal(scales,b.paper_scales) and torch.equal(vertices,b.paper_local_vertices)",
+        "lo, hi = PLAN['diameter_m']",
+        "kw.update(paper_dr={'seed':20261112 if evaluate else 20261117, 'diameter_min_m':lo, 'diameter_max_m':hi},"
+      ],
+      "broom_retry_reaim.py": [
+        "vertices = scaled_vertices(env.paper_local_vertices, env.paper_scales)"
+      ],
+      "RM75_sweep_table_v38.py": [
+        "self.broom.pose.to_transformation_matrix(), self.paper_scales)",
+        "self.pan.pose.to_transformation_matrix(), self.paper_scales)"
+      ],
+      "RM75_sweep_table_v49.py": [
+        "return first_pass_geometry(self.broom.pose.raw_pose,self.paper.pose.raw_pose,self.paper_scales,"
+      ],
+      "RM75_sweep_table_v32.py": [
+        "def __init__(self,*args,paper_scale_seed=1023,paper_scales=None,**kwargs):",
+        "self._requested_scales=paper_scales",
+        "self.paper_scales=torch.tensor(scales,device=self.device,dtype=torch.float32)",
+        "p[:,2]=nominal_z+min_z-self._paper_min_z[env_idx]*self.paper_scales[env_idx]",
+        "p[:,2]=nominal_z+min_z*(1-self.paper_scales[env_idx])",
+        "margin=(self.paper_scales-1)[:,None]*radius",
+        "info['paper_scale']=self.paper_scales.clone()"
+      ],
+      "sweep_motion_v40.py": [
+        "local = self.sweep_geometry.paper_in_frame(self.paper.pose.to_transformation_matrix(), tf, self.paper_scales)"
+      ],
+      "RM75_sweep_table_v50.py": [
+        "return landing_geometry(pose, velocity, self.paper_scales, self.pan.pose.raw_pose,"
+      ],
+      "RM75_sweep_table_v15.py": [
+        "self.paper_local_vertices[env_idx], self.paper_scales[env_idx])"
+      ],
+      "RM75_sweep_table_v47.py": [
+        "self.pan.pose.raw_pose,self.paper_scales,self.sweep_geometry.paper_vertices,"
+      ]
+    }
+  }
+}

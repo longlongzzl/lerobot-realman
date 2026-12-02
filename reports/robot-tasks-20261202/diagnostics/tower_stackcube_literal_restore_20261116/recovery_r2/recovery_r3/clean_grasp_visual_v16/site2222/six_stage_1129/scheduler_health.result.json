@@ -1,0 +1,81 @@
+{
+  "id": "4116402df8ec460c9a384e3e67d8308b",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "tick": [
+      [
+        "memory_state.json",
+        4
+      ],
+      [
+        "memory_watchdog.jsonl",
+        4
+      ],
+      [
+        "queue.jsonl",
+        25
+      ],
+      [
+        "gpu_starts.jsonl",
+        55
+      ],
+      [
+        "events.jsonl",
+        56
+      ],
+      [
+        "last_gpu_start",
+        56
+      ],
+      [
+        "eval_tower_sixstage_reward_readback_2222_20261129_r2.launch.json",
+        56
+      ],
+      [
+        "pen_align_sensitivity_20261129_r2.result.json",
+        116
+      ],
+      [
+        "pen_align_sensitivity_20261129_r2.launch.json",
+        395
+      ],
+      [
+        "pen_align_sensitivity_20261129_r1.result.json",
+        481
+      ],
+      [
+        "pen_align_sensitivity_20261129_r1.launch.json",
+        734
+      ],
+      [
+        "eval_tower_sixstage_reward_readback_2222_20261129.result.json",
+        820
+      ],
+      [
+        "eval_tower_sixstage_reward_readback_2222_20261129.launch.json",
+        1073
+      ],
+      [
+        "hanger_v114_ours_s4_20261129_r1.launch.json",
+        1412
+      ],
+      [
+        "hanger_v114_priv_teacher_20261126_r1.result.json",
+        123409
+      ]
+    ],
+    "running": [
+      "   1413 /usr/bin/python3 -B -u /data4/py/claude_queue/ops14c_dispatcher.py --worker /data4/py/claude_queue/hanger_v114_ours_s4_20261129_r1.launch.json",
+      "     56 /usr/bin/python3 -B -u /data4/py/claude_queue/ops14c_dispatcher.py --worker /data4/py/claude_queue/eval_tower_sixstage_reward_readback_2222_20261129_r2.launch.json",
+      "1801092 /usr/bin/python3 -B -u /data4/py/claude_queue/ops14c_dispatcher.py"
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:18:40.388898+08:00",
+  "finished": "2026-11-29T23:18:40.514422+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

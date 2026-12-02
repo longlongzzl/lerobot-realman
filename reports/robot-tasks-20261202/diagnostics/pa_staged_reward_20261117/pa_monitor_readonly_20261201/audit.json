@@ -1,0 +1,115 @@
+{
+  "read_only_remote": true,
+  "no_jobs_launched": true,
+  "health_iterations": [
+    1037,
+    1056
+  ],
+  "actor_updates": 1050,
+  "closed": {
+    "episodes": 64,
+    "opened": 64,
+    "grasp": 0.0
+  },
+  "eval_steps": 5002240,
+  "eval_stats": {
+    "ever_grasp": 0.0,
+    "ever_lift": 0.0,
+    "hold_end": 0.0,
+    "first_attempt_lift": 0,
+    "verified_first_failure": 0,
+    "reopened_after_failure": 0,
+    "reclosed_after_failure": 0,
+    "regrasped_after_failure": 0,
+    "stable_lift_after_retry": 0,
+    "episodes": 64,
+    "no_monitored_attempt": 64,
+    "first_attempt_unresolved": 0,
+    "first_failure_by_reason": {
+      "empty_close": 0,
+      "lost_before_lift": 0,
+      "abandoned_before_lift": 0
+    },
+    "median_retry_success_tick": null
+  },
+  "physical_frames_persisted": false,
+  "video_artifacts": {
+    "pa_closed20_mixed_video_20261130_r1": [
+      {
+        "name": "ONCE.json",
+        "bytes": 42
+      },
+      {
+        "name": "ARM_BOUNDARY_BINDING.json",
+        "bytes": 341
+      },
+      {
+        "name": "VIDEO.json",
+        "bytes": 2203
+      },
+      {
+        "name": "RESET.json",
+        "bytes": 763
+      },
+      {
+        "name": "CONTROLLER_VARIANT.json",
+        "bytes": 1462
+      },
+      {
+        "name": "INITIAL_JAWS.json",
+        "bytes": 737
+      },
+      {
+        "name": "SIMPLE_REWARD_BINDING.json",
+        "bytes": 189
+      },
+      {
+        "name": "INITIALIZATION.json",
+        "bytes": 226
+      },
+      {
+        "name": "preview.png",
+        "bytes": 588887
+      },
+      {
+        "name": "PA_current_train_view_4x4.mp4",
+        "bytes": 87997836
+      }
+    ],
+    "pa_closed20_video_20261130_r1": [
+      {
+        "name": "ONCE.json",
+        "bytes": 41
+      },
+      {
+        "name": "ARM_BOUNDARY_BINDING.json",
+        "bytes": 342
+      },
+      {
+        "name": "VIDEO.json",
+        "bytes": 1489
+      },
+      {
+        "name": "CONTROLLER_VARIANT.json",
+        "bytes": 1462
+      },
+      {
+        "name": "SIMPLE_REWARD_BINDING.json",
+        "bytes": 189
+      },
+      {
+        "name": "INITIALIZATION.json",
+        "bytes": 226
+      },
+      {
+        "name": "preview.png",
+        "bytes": 536832
+      },
+      {
+        "name": "PA_current_train_view_4x4.mp4",
+        "bytes": 88511372
+      }
+    ]
+  },
+  "note": "No saved physical frame sequence in the inspected current/migrated artifacts or either 4.17792M video. Counters computed in train.py are not emitted in health. Table penalty causation unproven by these records."
+}

@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "CPU_only": true,
+  "source_proof": {
+    "library_full_file_sha256": "ff76ae608f79ba3ea13334e61ccb72f291660f9461895c70e3c30f8390694440",
+    "library_source_path": "/data4/py/codex_paper_pick_s3_2222_sol2535/pick/experiments/pickcube_fleet8_20261010/runtime/mani_skill/envs/tasks/tabletop/stack_cube.py",
+    "original_method_ast_sha256": "b7c9a0d56359458810680b091cf5f82e17735d2fc81627ae1b85dee0207696e8",
+    "adapted_method_ast_sha256": "a20bab8423abcba2a97a18e7897b04989b1f8815d3063b70bc896e9562546f3a",
+    "declared_adaptations": {
+      "cubeA_alias": 4,
+      "cubeB_alias": 1,
+      "height_sum": 1,
+      "remove_Panda_width": 1,
+      "RM75_opening": 1
+    },
+    "original_AST_recovered_exactly": true,
+    "numerical_reward_coefficients_unchanged": true,
+    "normalization_divisor": 8,
+    "empty_close_reward_added": false,
+    "additional_lift_or_table_penalties_added": false,
+    "recovery_wrapper_used": false,
+    "physics_or_actor_changed": false
+  },
+  "adapted_library_eight_branches": [
+    5.0,
+    7.0,
+    7.0,
+    8.0,
+    7.0,
+    5.0,
+    2.0,
+    2.0
+  ],
+  "expected": [
+    5.0,
+    7.0,
+    7.0,
+    8.0,
+    7.0,
+    5.0,
+    2.0,
+    2.0
+  ],
+  "CA_actual": [
+    5.0,
+    7.0,
+    7.0,
+    8.0,
+    7.0,
+    5.0,
+    1.6535297632217407,
+    1.6535297632217407
+  ],
+  "CA_expected": [
+    5.0,
+    7.0,
+    7.0,
+    8.0,
+    7.0,
+    5.0,
+    1.6535296440124512,
+    1.6535296440124512
+  ],
+  "unequal_height_TCP_distance_accounted_for": true,
+  "ordinary_reward_independent_of_empty_closure": true,
+  "held_on_support_opening_reward_matches_library": true,
+  "mixed_active_inactive_phase_fixture_passed": true,
+  "original_library_coefficients_unchanged": true,
+  "normalization_divisor": 8,
+  "physical_state_and_rng_unchanged": true,
+  "training_selected": false,
+  "Native_performance_proven": false,
+  "new_Native": 0,
+  "new_controls": 0,
+  "new_Scene": 0,
+  "new_Adam": 0,
+  "actor_forwards": 0,
+  "task_complete": false
+}

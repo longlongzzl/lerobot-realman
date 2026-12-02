@@ -1,0 +1,72 @@
+{
+  "heldout_postrelease": {
+    "current_delta": {
+      "candidates": 16,
+      "valid": 16,
+      "final": 0,
+      "moved": 2,
+      "ever": 0,
+      "joint_home_end": 0,
+      "live_grip_target_max_error_rad": 0.0
+    },
+    "absolute": {
+      "candidates": 16,
+      "valid": 16,
+      "final": 0,
+      "moved": 1,
+      "ever": 0,
+      "joint_home_end": 0,
+      "live_grip_target_max_error_rad": 0.0
+    }
+  },
+  "reward_audit": {
+    "hold_delta": {
+      "n": 16,
+      "grasp": 0,
+      "moved": 0,
+      "mean_return": -12.742864608764648,
+      "mean_discounted_return": -5.731187343597412,
+      "mean_discounted_body_cost": 6.211429595947266
+    },
+    "hold_absolute": {
+      "n": 16,
+      "grasp": 0,
+      "moved": 0,
+      "mean_return": -12.740938186645508,
+      "mean_discounted_return": -5.730319499969482,
+      "mean_discounted_body_cost": 6.211429595947266
+    },
+    "v44_delta": {
+      "n": 16,
+      "grasp": 14,
+      "moved": 16,
+      "mean_return": -1640.684326171875,
+      "mean_discounted_return": -528.7329711914062,
+      "mean_discounted_body_cost": 430.6458740234375
+    },
+    "v44_absolute": {
+      "n": 16,
+      "grasp": 0,
+      "moved": 0,
+      "mean_return": -24.154932022094727,
+      "mean_discounted_return": -8.038381576538086,
+      "mean_discounted_body_cost": 6.497366905212402
+    },
+    "trained_delta": {
+      "n": 16,
+      "grasp": 0,
+      "moved": 5,
+      "mean_return": -241.38487243652344,
+      "mean_discounted_return": -80.78457641601562,
+      "mean_discounted_body_cost": 81.17620849609375
+    },
+    "trained_absolute": {
+      "n": 16,
+      "grasp": 0,
+      "moved": 0,
+      "mean_return": -25.065223693847656,
+      "mean_discounted_return": -8.09477424621582,
+      "mean_discounted_body_cost": 6.447938442230225
+    }
+  }
+}

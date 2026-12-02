@@ -1,0 +1,12 @@
+{
+  "host": "22",
+  "started": "2026-12-01T20:45:04.892541+08:00",
+  "finished": "2026-12-01T20:45:07.506844+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "result": "queued",
+    "id": "eval_tower_cp0410_carry_pad_height_22_20261201_r1",
+    "priority": 90
+  }
+}

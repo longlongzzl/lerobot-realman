@@ -1,0 +1,66 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T14:25:11.159521+08:00",
+  "finished": "2026-12-01T14:25:11.884687+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "reason": null,
+    "steps": 4843008,
+    "RESUMED.json": {
+      "iteration": 944,
+      "model_digest": "71743098e67ba687304d489317ad332c9ef47f1a8e9fff0b588e5b822532e7bb",
+      "optimizer_states": [
+        35,
+        14,
+        8
+      ],
+      "training_completed": 4833280,
+      "random_states_restored": true
+    },
+    "RESET.json": {
+      "training_scenes": 15136,
+      "closed_total": 3027,
+      "closed_lanes": [
+        0,
+        1,
+        4
+      ]
+    },
+    "before_seconds": 38.009843005612495,
+    "new": [
+      {
+        "iteration": 945,
+        "seconds": 46.26444793865085,
+        "updates": 21
+      }
+    ],
+    "gpu_apps": [
+      "GPU-7b4aa17b-1dd7-9b93-2f14-79f02ac00ff5, 1478203, 416 MiB",
+      "GPU-7b4aa17b-1dd7-9b93-2f14-79f02ac00ff5, 1573245, 6896 MiB",
+      "GPU-7b4aa17b-1dd7-9b93-2f14-79f02ac00ff5, 1573988, 54714 MiB",
+      "GPU-34981d15-d4cf-c01a-6806-cf9ec6fad89d, 1479230, 416 MiB",
+      "GPU-34981d15-d4cf-c01a-6806-cf9ec6fad89d, 1047960, 6462 MiB",
+      "GPU-6ebf0dad-3ec7-7770-e361-bc0cd524011d, 1477250, 416 MiB",
+      "GPU-6ebf0dad-3ec7-7770-e361-bc0cd524011d, 1478102, 416 MiB",
+      "GPU-6ebf0dad-3ec7-7770-e361-bc0cd524011d, 58248, 7456 MiB",
+      "GPU-635e5f6a-94d3-1343-2305-4855401e619e, 1479619, 416 MiB",
+      "GPU-635e5f6a-94d3-1343-2305-4855401e619e, 2745021, 8964 MiB",
+      "GPU-635e5f6a-94d3-1343-2305-4855401e619e, 2422186, 16692 MiB",
+      "GPU-df044d70-bfa8-5b77-067e-16e8451fe9e8, 1471325, 416 MiB",
+      "GPU-df044d70-bfa8-5b77-067e-16e8451fe9e8, 1019043, 2264 MiB",
+      "GPU-05b072a6-c7df-b5ff-fd5e-430955c01aaa, 1479329, 416 MiB",
+      "GPU-05b072a6-c7df-b5ff-fd5e-430955c01aaa, 4109914, 3782 MiB",
+      "GPU-05b072a6-c7df-b5ff-fd5e-430955c01aaa, 178603, 2406 MiB",
+      "GPU-05b072a6-c7df-b5ff-fd5e-430955c01aaa, 2832934, 5250 MiB",
+      "GPU-05b072a6-c7df-b5ff-fd5e-430955c01aaa, 3183701, 53860 MiB",
+      "GPU-878d9d22-834d-c791-2957-c67c72479ed5, 1479441, 416 MiB",
+      "GPU-878d9d22-834d-c791-2957-c67c72479ed5, 2385466, 10832 MiB",
+      "GPU-b8329079-b7eb-db97-10f9-10579c408705, 1479533, 416 MiB",
+      "GPU-b8329079-b7eb-db97-10f9-10579c408705, 498084, 2666 MiB",
+      "GPU-b8329079-b7eb-db97-10f9-10579c408705, 1378007, 10832 MiB",
+      "GPU-b8329079-b7eb-db97-10f9-10579c408705, 3820909, 9022 MiB"
+    ]
+  }
+}

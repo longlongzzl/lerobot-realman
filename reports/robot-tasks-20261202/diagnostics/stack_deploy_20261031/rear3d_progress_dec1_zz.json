@@ -1,0 +1,150 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T14:21:15.310259+08:00",
+  "finished": "2026-12-01T14:21:16.367450+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1796106076.7494736,
+    "status": "running",
+    "gpu": 7,
+    "rounds": 563,
+    "steps": 4612096,
+    "updates": 67559,
+    "recent": [
+      [
+        1305,
+        128
+      ],
+      [
+        1306,
+        128
+      ],
+      [
+        1307,
+        128
+      ],
+      [
+        1308,
+        128
+      ],
+      [
+        1309,
+        128
+      ],
+      [
+        1310,
+        128
+      ],
+      [
+        1311,
+        128
+      ],
+      [
+        1312,
+        128
+      ],
+      [
+        1313,
+        80
+      ],
+      [
+        1314,
+        128
+      ],
+      [
+        1315,
+        128
+      ],
+      [
+        1316,
+        128
+      ]
+    ],
+    "latest_saved": 1316,
+    "ppo": {
+      "at": 1796106076.2521262,
+      "iteration": 1316,
+      "new_model_steps": 8822784,
+      "checkpoint_model_steps": 10780672,
+      "phase_cap": 10002432,
+      "recovery_segment_model_steps": 4612096,
+      "recovery_segment_cap": 10002432,
+      "origin_completed_policy_controls": 4194304,
+      "last_main_updates": 128,
+      "last_planned_updates": 128,
+      "score_stop_enabled": false
+    },
+    "ep": {
+      "counter_semantics": "success/fail are lane-control flags, not episode counts",
+      "controls": 36032,
+      "natural_success": 5536,
+      "natural_fail": 18815,
+      "natural_time_limit": 3462,
+      "max_elapsed": 500,
+      "max_finish": 11,
+      "stop_reward_total": 3824.3801463367417,
+      "full_scene_rebuild_interval_controls": 1024,
+      "partial_reset_unchanged": true,
+      "diameter_m": [
+        0.05,
+        0.1
+      ],
+      "arm_std_initial_factor": 1.0,
+      "rear_approach_pay_lane_controls": 702858,
+      "rear_push_pay_lane_controls": 761,
+      "training_miss_counts_first_8_lanes": {
+        "first_miss": 161,
+        "retreat": 50,
+        "later_brush": 95,
+        "distinct_resweep": 0,
+        "later_success": 6,
+        "successful_distinct_resweep": 0
+      }
+    },
+    "eval": {},
+    "det": {
+      "passed": true,
+      "detector": "old",
+      "roi_updates_during_PPO": 0
+    },
+    "result": {},
+    "health": [
+      {
+        "iteration": 1314,
+        "policy_controls": 4595712,
+        "main_updates": 128,
+        "at": 1796105874.3574812,
+        "healthy": true
+      },
+      {
+        "iteration": 1315,
+        "policy_controls": 4603904,
+        "main_updates": 128,
+        "at": 1796105972.935342,
+        "healthy": true
+      },
+      {
+        "iteration": 1316,
+        "policy_controls": 4612096,
+        "main_updates": 128,
+        "at": 1796106075.0874841,
+        "healthy": true
+      }
+    ],
+    "log": "fied_brushed\": 128, \"qualified_crossed\": 128, \"qualified_success\": 128, \"failed\": 128}, \"invariant_violations\": 0}\nOPTIMIZER_HEALTH13 1316 128/128\nV45_OPTIMIZER {\"samples\": 10780672, \"optimizer_steps\": 128, \"total_optimizer_steps\": 67559, \"scalars\": {\"charts/learning_rate\": 2.5e-05, \"losses/value_loss\": 0.007786300498992205, \"losses/roi_loss\": 0.4605735242366791, \"losses/policy_loss\": -0.017974065616726875, \"losses/entropy\": -5.624481201171875, \"losses/approx_kl\": 0.010668170638382435, \"losses/clipfrac\": 0.086669921875}}\nSPS: 185\nBRAKE17_ITERATION {\"iteration\": 1316, \"c\": 0.3, \"logstd_constraint\": \"qualified arm clamp_max(-4.2); explicit repair branch\", \"post_landing_action_rms\": {\"n\": 704, \"mean\": 0.030085425823926926, \"p50\": 0.02814856730401516, \"p95\": 0.05266318470239639, \"max\": 0.0823286697268486}, \"post_landing_mu_rms\": {\"n\": 704, \"mean\": 0.02628663368523121, \"p50\": 0.02346363663673401, \"p95\": 0.0518394336104393, \"max\": 0.07721515744924545}, \"qualified_sample_frames\": 704, \"finish_distribution\": {\"0\": 8062, \"4\": 15, \"3\": 15, \"5\": 14, \"6\": 12, \"7\": 10, \"8\": 10, \"9\": 10, \"10\": 10, \"1\": 19, \"2\": 15}, \"stop_count_distribution\": {\"0\": 8062, \"4\": 15, \"3\": 15, \"5\": 14, \"6\": 12, \"7\": 10, \"8\": 10, \"9\": 10, \"10\": 10, \"1\": 19, \"2\": 15}, \"stop_reward_controls\": 129, \"stop_reward_control_rate\": 0.0157470703125, \"cumulative\": {\"landed_episodes\": 25338, \"stopped_episodes\": 18382, \"reward_receiver_episodes\": 18382, \"completed_episodes\": 62309}, \"reward_episode_rate\": 0.7254716236482753, \"logstd\": [-2.1405560970306396, -2.0364129543304443, -2.08382248878479, -2.085420846939087, -2.2923390865325928, -2.0486860275268555, -1.871806025505066, -1.4314274787902832], \"time\": 1796106075.1013055, \"process_mib\": 9022, \"allocated_mib\": 257.86669921875, \"reserved_mib\": 1070.0, \"iteration_observed_episodes\": 191, \"iteration_landed_episodes\": 17, \"iteration_reward_receivers\": 14, \"iteration_reward_episode_rate\": 0.07329842931937172, \"iteration_landed_reward_episode_rate\": 0.8235294117647058}\nRESUME15_SAVED {\"path\": \"/data-training/zz/claude_robot_rl/out/broom_rear_3d_510_zz_1130_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1316.pt\", \"model\": \"/data-training/zz/claude_robot_rl/out/broom_rear_3d_510_zz_1130_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1316_model.pt\", \"completed_iteration\": 1316, \"sha256\": \"821a233c2af4299ada9cb31764108fe6664c2752544fe2ba80a4bccf747c83af\", \"model_sha256\": \"8ab0494fc923f1a3bcc9661e3c45ed641d57b1a289e43fb5d408a092ac6793f5\", \"adam_states\": 40, \"roi_adam_states\": 18, \"rng\": [\"torch\", \"cuda\", \"numpy\", \"python\"]}\nEpoch: 1317, global_step=10780672\n",
+    "learner_files": [
+      "learner/steps.jsonl",
+      "learner/grad_norms.jsonl",
+      "learner/reconfigure.jsonl",
+      "learner/precision.jsonl",
+      "learner/learner.jsonl",
+      "learner/kl.jsonl"
+    ],
+    "root_metrics": [
+      "health.jsonl",
+      "HWM_LEARNING_RATE_ACTUAL.jsonl",
+      "CLOSED_LOOP_TARGET_AUDIT.jsonl"
+    ]
+  }
+}

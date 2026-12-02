@@ -1,0 +1,25 @@
+{
+  "id": "stack_capture_aligned_resume_30m_7009_20261130_r1",
+  "status": "queued",
+  "workdir": "/myhome/lpy/claude_exp_queue_20261027/stack_capture_aligned_resume_30m_7009_20261130_r1",
+  "parent": {
+    "sha256": "9ee2d0824fe46ca2a144130b22f2b8bb20f72514fb850fd1420995f3b4a529fb",
+    "step": 2998272,
+    "iteration": 244
+  },
+  "completed_origin_rounds": 244,
+  "additional_steps": 26996736,
+  "target_steps": 29995008,
+  "target_rounds": 2441,
+  "cpu_preflight": {
+    "passed": true,
+    "step": 2998272,
+    "iteration": 244,
+    "adam_states": 59,
+    "previous_updates": 62464,
+    "model_tensors": 61,
+    "cuda_initialized": false
+  },
+  "inherited_evaluation_cadence": 24,
+  "preferred_gpu": 1
+}

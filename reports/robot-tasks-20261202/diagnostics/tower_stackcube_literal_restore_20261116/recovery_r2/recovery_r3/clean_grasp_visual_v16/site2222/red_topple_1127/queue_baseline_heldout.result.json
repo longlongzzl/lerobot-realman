@@ -1,0 +1,19 @@
+{
+  "id": "61fc9753f401494d93a65e5031865b9f",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_tower_red_topple_baseline_2441_heldout_2222_20261127",
+    "status": "queued",
+    "priority": 90,
+    "gpu": 1,
+    "episodes": 256
+  },
+  "host": "2222",
+  "started": "2026-11-28T04:40:27.292519+08:00",
+  "finished": "2026-11-28T04:40:30.399706+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

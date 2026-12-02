@@ -1,0 +1,22 @@
+{
+  "A_to_B": {
+    "e_at_native_stable_rad": -0.0031,
+    "e_at_strict_lift_rad": -0.044,
+    "e_at_end_rad": -0.0317
+  },
+  "parent_to_B": {
+    "e_at_native_stable_rad": -0.0074,
+    "e_at_strict_lift_rad": -0.0518,
+    "e_at_end_rad": -0.0586
+  },
+  "scratch_fixed": {
+    "step": 56115200,
+    "eval_step": 55296000,
+    "n": 32,
+    "strict_held": 26,
+    "clean": 8,
+    "closer020": 2,
+    "strict_home": 0,
+    "median_change": -0.1623
+  }
+}

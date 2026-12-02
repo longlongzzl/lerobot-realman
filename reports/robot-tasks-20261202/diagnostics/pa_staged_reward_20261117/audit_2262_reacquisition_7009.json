@@ -1,0 +1,59 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T23:01:45.227596+08:00",
+  "finished": "2026-11-29T23:01:45.833318+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "episodes": 64,
+    "lost_before_lift": 23,
+    "reestablished": 13,
+    "later_lift": 2,
+    "examples": [
+      {
+        "seed": 300101,
+        "lane": 1,
+        "phase": 3,
+        "steps": [
+          75,
+          90,
+          98
+        ],
+        "lift": false
+      },
+      {
+        "seed": 300101,
+        "lane": 4,
+        "phase": 3,
+        "steps": [
+          165,
+          171,
+          180
+        ],
+        "lift": true
+      },
+      {
+        "seed": 300101,
+        "lane": 8,
+        "phase": 3,
+        "steps": [
+          47,
+          70,
+          75
+        ],
+        "lift": true
+      },
+      {
+        "seed": 300101,
+        "lane": 12,
+        "phase": 3,
+        "steps": [
+          55,
+          59,
+          159
+        ],
+        "lift": false
+      }
+    ]
+  }
+}

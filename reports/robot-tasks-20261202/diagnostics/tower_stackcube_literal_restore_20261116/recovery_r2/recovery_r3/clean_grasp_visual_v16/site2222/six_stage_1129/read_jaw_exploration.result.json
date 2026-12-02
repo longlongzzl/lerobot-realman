@@ -1,0 +1,65 @@
+{
+  "id": "75c97ab01df34016a09054244960b7f3",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "previous82": {
+      "deterministic_command_percentiles": [
+        -0.13620974123477936,
+        0.280772465467453,
+        0.42488712072372437,
+        0.5370129883289337,
+        0.6738016605377197
+      ],
+      "gripper_effective_std": 0.889154314994812,
+      "controls": 38272,
+      "aligned_lanes_all_ticks_range": [
+        -0.11857961863279343,
+        0.6232465505599976
+      ],
+      "close_side_mean_fraction": 0.9968906772575251,
+      "finger_aperture_median": 0.2896119952201843,
+      "expected_fraction_sampled_above_zero_if_replaying_these_observations": 0.678156620217104
+    },
+    "first82": {
+      "deterministic_command_percentiles": [
+        -1.0,
+        -0.9999504089355469,
+        -0.9997895061969757,
+        -0.9987890183925628,
+        -0.9970275163650513
+      ],
+      "gripper_effective_std": 0.4063025116920471,
+      "controls": 38272,
+      "aligned_lanes_all_ticks_range": null,
+      "close_side_mean_fraction": 0.0,
+      "finger_aperture_median": 0.9994925856590271,
+      "expected_fraction_sampled_above_zero_if_replaying_these_observations": 0.006943740263468971
+    },
+    "new164": {
+      "deterministic_command_percentiles": [
+        -0.9999960064888,
+        -0.9972274601459503,
+        -0.9940950274467468,
+        -0.9831521809101105,
+        -0.9470801949501038
+      ],
+      "gripper_effective_std": 0.4,
+      "controls": 19136,
+      "aligned_lanes_all_ticks_range": [
+        -0.9999833703041077,
+        -0.9567338824272156
+      ],
+      "close_side_mean_fraction": 0.0,
+      "finger_aperture_median": 0.9970474541187286,
+      "expected_fraction_sampled_above_zero_if_replaying_these_observations": 0.006579180780300482
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-30T19:44:26.803039+08:00",
+  "finished": "2026-11-30T19:44:28.738650+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

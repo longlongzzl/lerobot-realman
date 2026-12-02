@@ -1,0 +1,91 @@
+{
+  "actual_traces": {
+    "home_0": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5235356615321247
+    },
+    "home_90": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5279559772575995
+    },
+    "home_minus90": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5235276985105006
+    },
+    "no_grasp": {
+      "phase": 0,
+      "success": false,
+      "end": -0.0006777430636176025,
+      "mean": 0.06114975346907204
+    },
+    "no_release": {
+      "phase": 3,
+      "success": false,
+      "end": 0.6494885964123638,
+      "mean": 0.48415687088537135
+    },
+    "early_release": {
+      "phase": 2,
+      "success": false,
+      "end": -0.004708327573586357,
+      "mean": 0.0982493799833399
+    },
+    "rim": {
+      "phase": 2,
+      "success": false,
+      "end": 0.11882753803548356,
+      "mean": 0.3316335683753892
+    },
+    "band_0_0": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.520034919821404
+    },
+    "band_0_90": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5220099474262008
+    },
+    "band_14_0": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5162376292854706
+    },
+    "band_14_90": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5258552082016636
+    },
+    "band_23_0": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5294755126597148
+    },
+    "band_23_90": {
+      "phase": 4,
+      "success": true,
+      "end": 1.0,
+      "mean": 0.5223409596337778
+    }
+  },
+  "ungrasped_contrast": {
+    "home": 0.03211735000467324,
+    "far": -0.10736600029240495
+  },
+  "bilateral_load_transfer_test": {
+    "flat": 0.24852940615485697,
+    "unloaded": 0.29852940054500804,
+    "raised_6mm": 0.34411761339973
+  }
+}

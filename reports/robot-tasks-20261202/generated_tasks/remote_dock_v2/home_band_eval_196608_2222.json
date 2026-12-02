@@ -1,0 +1,18 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T01:26:26.820909+08:00",
+  "finished": "2026-12-02T01:26:35.424584+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_remote_dock_home_band_196608_eval_20261201",
+    "workdir": "/data4/py/remote_dock_home_band_196608_eval_20261201",
+    "status": "queued",
+    "peak": 9479,
+    "sha256": "caec3f6a87b5ef8755b7671c5cb27d02ce721225f1f1806059630149531f44c7",
+    "seed_count": 3,
+    "num_episodes": 48,
+    "ram": 0.4949548036609564,
+    "last_start_age": 1119.680552482605
+  }
+}

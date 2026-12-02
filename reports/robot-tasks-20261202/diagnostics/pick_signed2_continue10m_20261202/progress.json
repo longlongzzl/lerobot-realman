@@ -1,0 +1,72 @@
+{
+  "status": "running",
+  "gpu": 1,
+  "reason": null,
+  "pid": null,
+  "previous_steps": 3072000,
+  "total_target": 10035200,
+  "completed_steps": 4751360,
+  "latest_update": {
+    "iteration": 41,
+    "step": 1679360,
+    "actual": 128,
+    "planned": 128,
+    "approx_kl": 0.023427097126841545,
+    "kl_limit": 0.05,
+    "learning_rate": 2E-05
+  },
+  "actual_updates": 5135,
+  "planned_updates": 5248,
+  "kl_shortened_rounds": 1,
+  "initialization": {
+    "checkpoint": "/myhome/lpy/claude_exp_queue_20261027/pick_signed2_liftshare_continue_to10m_7009_20261202_r1/parent_model.pt",
+    "checkpoint_sha256": "2387e4cb0f8f03a906385b91536a85ba4bb1b9a04799b5915a9d151b3ece94d2",
+    "fresh_adam": true,
+    "new_training_steps": 6963200,
+    "policy_alpha": 1.0,
+    "learning_rate": 2E-05
+  },
+  "eval": [
+    {
+      "step": 3072000,
+      "seed": 20261010,
+      "n": 32,
+      "held": 27,
+      "continuous": 26,
+      "toward020": 0,
+      "toward_median": 0.0776,
+      "end_error": 1.696,
+      "strict_home": 0,
+      "clean_home": 0
+    },
+    {
+      "step": 4096000,
+      "seed": 20261010,
+      "n": 32,
+      "held": 29,
+      "continuous": 28,
+      "toward020": 0,
+      "toward_median": 0.083,
+      "end_error": 1.6582,
+      "strict_home": 0,
+      "clean_home": 0
+    }
+  ],
+  "paired_with_previous_endpoint": {
+    "20261010": {
+      "n": 32,
+      "identical_reset": 32,
+      "changed_clean": 7,
+      "median_abs_change_in_terminal_error": 0.0394
+    }
+  },
+  "heldout": null,
+  "trace_count": 2,
+  "last_log": [
+    "SPS: 818",
+    "Epoch: 41, global_step=1638400",
+    "SPS: 819",
+    "Epoch: 42, global_step=1679360"
+  ],
+  "final_checkpoint": []
+}

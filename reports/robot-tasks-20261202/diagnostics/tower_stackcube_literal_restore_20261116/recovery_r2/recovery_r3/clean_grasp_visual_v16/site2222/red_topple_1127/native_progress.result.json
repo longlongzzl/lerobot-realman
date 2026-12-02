@@ -1,0 +1,25 @@
+{
+  "id": "e2a40c29b7404f23bd131ed4fa018899",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "files": [
+      "TRAIN_START_HOME.json",
+      "FIRST_ACTUAL_POLICY_BATCH.json",
+      "POLICY_ACTION_DOMAIN_NATIVE_BINDING.json",
+      "rollout_attempts.jsonl",
+      "NATIVE_REWARD_GATE.json",
+      "INITIALIZATION.json"
+    ],
+    "progress": "  已加载 29000/40670 张图片...\n  已加载 30000/40670 张图片...\n  已加载 31000/40670 张图片...\n  已加载 32000/40670 张图片...\n  已加载 33000/40670 张图片...\n  已加载 34000/40670 张图片...\n  已加载 35000/40670 张图片...\n  已加载 36000/40670 张图片...\n  已加载 37000/40670 张图片...\n  已加载 38000/40670 张图片...\n  已加载 39000/40670 张图片...\n  已加载 40000/40670 张图片...\n✓ 背景图片加载完成\n✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）\nRunning training\nDict('state': Box(-inf, inf, (23,), float32), 'rgb_0': Box(0, 255, (128, 128, 3), uint8))\n[ROI] discovered roi keys: ('gripper', 'cube_a', 'cube_b', 'cube_c')\n####\nargs.num_iterations=813 args.num_envs=128 args.num_eval_envs=32\nargs.minibatch_size=384 args.batch_size=12288 args.update_epochs=8\n####\nSTACK_OPT actor_params=1379238 critic_params=552961\nSTACK_LOGSTD_ALL [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]\nEpoch: 1, global_step=0\n",
+    "health": "",
+    "supervisor": ""
+  },
+  "host": "2222",
+  "started": "2026-11-27T12:59:22.661535+08:00",
+  "finished": "2026-11-27T12:59:22.719321+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,217 @@
+{
+  "host": "22",
+  "started": "2026-11-30T21:01:04.238199+08:00",
+  "finished": "2026-11-30T21:01:04.781305+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "gpu": 1,
+    "steps": 5120,
+    "VIDEO.json": {
+      "iteration": 816,
+      "training_steps": 4177920,
+      "seed": 300104,
+      "closed_lanes": [
+        16,
+        11,
+        3
+      ],
+      "initial_measured_jaws": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.9100000262260437,
+          0.9100000262260437
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.9100000262260437,
+          0.9100000262260437
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.9100000262260437,
+          0.9100000262260437
+        ]
+      ],
+      "stats": {
+        "ever_grasp": 0.0,
+        "ever_lift": 0.0,
+        "hold_end": 0.0,
+        "first_attempt_lift": 0,
+        "verified_first_failure": 0,
+        "reopened_after_failure": 0,
+        "reclosed_after_failure": 0,
+        "regrasped_after_failure": 0,
+        "stable_lift_after_retry": 0,
+        "episodes": 16,
+        "no_monitored_attempt": 16,
+        "first_attempt_unresolved": 0,
+        "first_failure_by_reason": {
+          "empty_close": 0,
+          "lost_before_lift": 0,
+          "abandoned_before_lift": 0
+        },
+        "median_retry_success_tick": null
+      },
+      "frames": 321,
+      "fps": 20,
+      "source": "actor observation rgb_0",
+      "shape": [
+        16,
+        128,
+        128,
+        3
+      ],
+      "model_digest": "c58e84a9e17dc61438d45ea18ec635ae0a52cb1f4735b074a1721adfcf61d2fb",
+      "sha256": "2f8ae5a918d44bc45e981561083ae4efd6fd3b8217197bb302845a673eb100f3",
+      "bytes": 87997836,
+      "budget": {
+        "training_attempted": 0,
+        "training_completed": 0,
+        "evaluation_attempted": 5120,
+        "evaluation_completed": 5120,
+        "physical_attempted": 5120,
+        "physical_completed": 5120,
+        "main_attempted": 0,
+        "main_completed": 0,
+        "critic_attempted": 0,
+        "critic_completed": 0,
+        "roi_attempted": 0,
+        "roi_completed": 0,
+        "optimizer_attempted": 0,
+        "optimizer_completed": 0,
+        "training_cap": 0,
+        "evaluation_cap": 5120,
+        "physical_cap": 5120,
+        "optimizer_cap": 0,
+        "phase": "evaluation",
+        "updated": 1796043705.7152803
+      }
+    },
+    "INITIAL_JAWS.json": {
+      "seed": 300104,
+      "closed_lanes_zero_based": [
+        15,
+        10,
+        2
+      ],
+      "measured_jaws": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.9100000262260437,
+          0.9100000262260437
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.9100000262260437,
+          0.9100000262260437
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.9100000262260437,
+          0.9100000262260437
+        ]
+      ]
+    },
+    "tail": "G - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n{}\n✓ 已加载 647 个桌面纹理文件\nEXACT_BACKGROUND_CACHE_READY 448b511910d3afd916c654ab7be18d5626c7e7d15e5c9b4d579f632479535f5b 40670\n✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）\n/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n"
+  }
+}

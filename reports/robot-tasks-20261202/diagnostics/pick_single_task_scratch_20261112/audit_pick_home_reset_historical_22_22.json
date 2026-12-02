@@ -1,0 +1,194 @@
+{
+  "host": "22",
+  "started": "2026-12-01T15:34:24.696958+08:00",
+  "finished": "2026-12-01T15:34:25.533240+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "config": {
+      "base_camera_settings": {
+        "pos": [
+          0.7035496563941342,
+          -0.3293347125034253,
+          0.483487136398154
+        ],
+        "target": [
+          -0.62,
+          0.415,
+          -0.205
+        ],
+        "fov": 0.7557
+      },
+      "background_images_dir": "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/data/wood_texture_650",
+      "greenscreen_overlay_path": "/home/lpy/lerobot-sim2real/experiments/pickcube_fleet8_20261010/data/greenscreen.png",
+      "table_texture_dir": "",
+      "spawn_box_pos": [
+        0.25,
+        0.05
+      ],
+      "spawn_box_half_size": 0.1,
+      "domain_randomization_config": {
+        "robot_color": null,
+        "use_background_randomlization": true,
+        "cube_a_friction_range": [
+          0.3,
+          0.9
+        ],
+        "joint_observation_noise": false
+      },
+      "max_episode_steps": 320,
+      "arm_action_scale": 1,
+      "gripper_action_delay_max_steps": 0
+    },
+    "long_train": [
+      [
+        6,
+        "import task_home"
+      ],
+      [
+        25,
+        "print('REFERENCE_CONTROL_VERIFIED', u.num_envs, task_home.VARIANT, flush=True)"
+      ],
+      [
+        26,
+        "reset0, step0 = env.reset, env.step"
+      ],
+      [
+        30,
+        "def reset(**kwargs):"
+      ],
+      [
+        37,
+        "result = reset0(**kwargs)"
+      ],
+      [
+        43,
+        "env.reset = reset"
+      ],
+      [
+        49,
+        "# Eval reset reconfigures the scene and replaces controllers. Never use"
+      ],
+      [
+        50,
+        "# the arm object captured before reset for target reads or interventions."
+      ],
+      [
+        55,
+        "legacy_ever |= info['legacy_home_current']"
+      ],
+      [
+        60,
+        "'legacy_home_current','diag_tcp_distance')"
+      ],
+      [
+        63,
+        "qpos=u.agent.robot.get_qpos()[:,:7].cpu().tolist(),"
+      ],
+      [
+        64,
+        "target=arm._target_qpos.cpu().tolist(), reward=out[1].cpu().tolist(),"
+      ],
+      [
+        70,
+        "'verified_regrasped','verified_recovered','home_success_ever','home_current','legacy_home_current')}"
+      ],
+      [
+        71,
+        "counts['legacy_home_ever'] = int(legacy_ever.sum())"
+      ],
+      [
+        74,
+        "qerr = (u.agent.robot.get_qpos()[:,:7]-u.rest_qpos[:7]).abs()"
+      ],
+      [
+        75,
+        "report = dict(variant=task_home.VARIANT,phase=PHASE,seed=SEED,n=32,evaluation=count,"
+      ],
+      [
+        79,
+        "per_joint_mean_abs_error=qerr.mean(0).cpu().tolist(),"
+      ],
+      [
+        80,
+        "rest_qpos=u.rest_qpos[:7].cpu().tolist(),time_unix=time.time())"
+      ],
+      [
+        92,
+        "dest.with_name(dest.stem+f'_trace_{count}.json').write_text(json.dumps(rows))"
+      ]
+    ],
+    "short_task": [
+      [
+        19,
+        "info['legacy_home_current'] = (info['is_cubeA_grasped'] &"
+      ]
+    ],
+    "native_reset_lines": [
+      "REFERENCE_EVALUATION {\"variant\": \"dense\", \"phase\": \"long\", \"seed\": 20261010, \"n\": 32, \"evaluation\": 1, \"iteration\": 1, \"intervention\": false, \"intervention_count\": 0, \"counts\": {\"grasp_ever\": 31, \"lift_ever\": 31, \"verified_failed\": 5, \"verified_opened\": 4, \"verified_regrasped\": 3, \"verified_recovered\": 3, \"home_success_ever\": 0, \"home_current\": 0, \"legacy_home_current\": 0, \"legacy_home_ever\": 0, \"end_hold\": 31}, \"mean_terminal_held_error\": 0.3699994096832891, \"per_joint_mean_abs_error\": [0.1331387311220169, 0.14282125234603882, 0.06009595841169357, 0.02828531712293625, 0.27664849162101746, 0.13477852940559387, 0.02284950576722622], \"rest_qpos\": [1.5707963705062866, 0.0, 0.0, -1.5707963705062866, 0.0, -1.5707963705062866, 1.0471975803375244], \"time_unix\": 1791967761.8628995, \"regression_flags\": []}",
+      "REFERENCE_EVALUATION {\"variant\": \"dense\", \"phase\": \"long\", \"seed\": 20261010, \"n\": 32, \"evaluation\": 2, \"iteration\": 26, \"intervention\": false, \"intervention_count\": 0, \"counts\": {\"grasp_ever\": 32, \"lift_ever\": 32, \"verified_failed\": 4, \"verified_opened\": 4, \"verified_regrasped\": 4, \"verified_recovered\": 4, \"home_success_ever\": 0, \"home_current\": 0, \"legacy_home_current\": 0, \"legacy_home_ever\": 0, \"end_hold\": 32}, \"mean_terminal_held_error\": 0.332396755926311, \"per_joint_mean_abs_error\": [0.11685676872730255, 0.1207004114985466, 0.05188228189945221, 0.02823532745242119, 0.25295504927635193, 0.11339564621448517, 0.02935963310301304], \"rest_qpos\": [1.5707963705062866, 0.0, 0.0, -1.5707963705062866, 0.0, -1.5707963705062866, 1.0471975803375244], \"time_unix\": 1791969082.546577, \"regression_flags\": []}",
+      "REFERENCE_EVALUATION {\"variant\": \"dense\", \"phase\": \"long\", \"seed\": 20261010, \"n\": 32, \"evaluation\": 3, \"iteration\": 51, \"intervention\": false, \"intervention_count\": 0, \"counts\": {\"grasp_ever\": 32, \"lift_ever\": 32, \"verified_failed\": 4, \"verified_opened\": 4, \"verified_regrasped\": 4, \"verified_recovered\": 4, \"home_success_ever\": 0, \"home_current\": 0, \"legacy_home_current\": 0, \"legacy_home_ever\": 0, \"end_hold\": 32}, \"mean_terminal_held_error\": 0.3047660645097494, \"per_joint_mean_abs_error\": [0.10294254869222641, 0.1114427000284195, 0.04410747438669205, 0.027332119643688202, 0.23650866746902466, 0.09941864013671875, 0.022357257083058357], \"rest_qpos\": [1.5707963705062866, 0.0, 0.0, -1.5707963705062866, 0.0, -1.5707963705062866, 1.0471975803375244], \"time_unix\": 1791970435.8903878, \"regression_flags\": []}",
+      "REFERENCE_EVALUATION {\"variant\": \"dense\", \"phase\": \"long\", \"seed\": 20261010, \"n\": 32, \"evaluation\": 4, \"iteration\": 76, \"intervention\": false, \"intervention_count\": 0, \"counts\": {\"grasp_ever\": 32, \"lift_ever\": 32, \"verified_failed\": 3, \"verified_opened\": 3, \"verified_regrasped\": 3, \"verified_recovered\": 3, \"home_success_ever\": 0, \"home_current\": 0, \"legacy_home_current\": 0, \"legacy_home_ever\": 0, \"end_hold\": 32}, \"mean_terminal_held_error\": 0.280673666857183, \"per_joint_mean_abs_error\": [0.0662280023097992, 0.1061391606926918, 0.027754653245210648, 0.02771022915840149, 0.22025030851364136, 0.10720472037792206, 0.01982877403497696], \"rest_qpos\": [1.5707963705062866, 0.0, 0.0, -1.5707963705062866, 0.0, -1.5707963705062866, 1.0471975803375244], \"time_unix\": 1791971725.796972, \"regression_flags\": []}"
+    ],
+    "Ehome_schema": [
+      "lift_ever",
+      "grasp_ever",
+      "grasp_bilateral_contact",
+      "diag_height",
+      "diag_closed",
+      "grasp_hold_steps",
+      "grasp_lift_hold_steps",
+      "grasp_event",
+      "lift_event",
+      "touching_table",
+      "verified_failed",
+      "verified_opened",
+      "verified_regrasped",
+      "verified_recovered",
+      "home_error",
+      "home_speed",
+      "home_valid_hold",
+      "home_success_ever",
+      "home_current",
+      "legacy_home_current",
+      "diag_tcp_distance",
+      "raw_gripper",
+      "executed_gripper",
+      "qpos",
+      "target",
+      "reward",
+      "reward_terms"
+    ],
+    "Ehome_reset_files": [],
+    "reflong_schema": [
+      "lift_ever",
+      "grasp_ever",
+      "grasp_bilateral_contact",
+      "diag_height",
+      "diag_closed",
+      "grasp_hold_steps",
+      "grasp_lift_hold_steps",
+      "grasp_event",
+      "lift_event",
+      "touching_table",
+      "verified_failed",
+      "verified_opened",
+      "verified_regrasped",
+      "verified_recovered",
+      "home_error",
+      "home_speed",
+      "home_valid_hold",
+      "home_success_ever",
+      "home_current",
+      "legacy_home_current",
+      "diag_tcp_distance",
+      "raw_gripper",
+      "executed_gripper",
+      "qpos",
+      "target",
+      "reward",
+      "reward_terms"
+    ],
+    "reflong_reset_files": []
+  }
+}

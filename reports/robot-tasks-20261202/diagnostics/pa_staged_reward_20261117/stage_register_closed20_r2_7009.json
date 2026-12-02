@@ -1,0 +1,13 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T23:00:18.223216+08:00",
+  "finished": "2026-11-29T23:00:19.227853+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "pa_cp2262_recipe_closed20_scratch50m_7009_20261129_r2",
+    "verified": true,
+    "reward": "v8_acquire_held_height_weight9",
+    "training": 50000000
+  }
+}

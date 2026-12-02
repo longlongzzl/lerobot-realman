@@ -1,0 +1,21 @@
+{
+  "host": "22",
+  "started": "2026-12-01T17:03:37.042531+08:00",
+  "finished": "2026-12-01T17:03:38.324849+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "gpu": "Tesla V100S-PCIE-32GB, 34, 9513",
+    "native_files": [
+      "WATCH_READY.json",
+      "POLICY_ACTION_DOMAIN_NATIVE_BINDING.json",
+      "FIRST_ACTUAL_POLICY_BATCH.json",
+      "FIRST_ONPOLICY_RECOMPUTATION.json",
+      "NATIVE_REWARD_GATE.json",
+      "TRAIN_START_HOME.json",
+      "INITIALIZATION.json"
+    ],
+    "events": [],
+    "end": "l_bootstrap_absmax\": 0.17004936933517456, \"return_absmax\": 1.2035926580429077, \"clip_coef_mean_semantics\": \"hypothetical shared coefficient at the mean total norm\", \"actor_clip_coef_mean\": 0.060154709964990616, \"critic_clip_coef_mean\": 1.0}"
+  }
+}

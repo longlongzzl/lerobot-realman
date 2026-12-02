@@ -1,0 +1,89 @@
+{
+  "host": "22",
+  "started": "2026-11-27T00:39:35.559907+08:00",
+  "finished": "2026-11-27T00:39:36.167020+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": [
+    [
+      "queue.jsonl",
+      1795711235.0156345
+    ],
+    [
+      "events.jsonl",
+      1795711234.9356344
+    ],
+    [
+      "ours_pick_aligned_home_22_20261127_r2.launch.json",
+      1795711234.9316344
+    ],
+    [
+      "ours_pick_aligned_home_22_20261126_r1.result.json",
+      1795709890.1170437
+    ],
+    [
+      "ours_pick_aligned_home_22_20261126_r1.launch.json",
+      1795703945.3335915
+    ],
+    [
+      "stack_episode_home_train_22_20261126_r1.result.json",
+      1795701149.856206
+    ],
+    [
+      "stack_episode_home_train_22_20261126_r1.launch.json",
+      1795694179.4187777
+    ],
+    [
+      "pa_cp3062_tcp_measure_22_20261126_r1.result.json",
+      1795689880.8264968
+    ],
+    [
+      "pa_cp3062_tcp_measure_22_20261126_r1.launch.json",
+      1795689823.926387
+    ],
+    [
+      "pa_cp3062_approach_probe_22_20261126_r1.result.json",
+      1795689728.850204
+    ],
+    [
+      "pa_cp3062_approach_probe_22_20261126_r1.launch.json",
+      1795689672.6220956
+    ],
+    [
+      "pa_cp3062_roi_diagnostic_22_20261126_r2.result.json",
+      1795689416.7096026
+    ],
+    [
+      "pa_cp3062_roi_diagnostic_22_20261126_r2.launch.json",
+      1795689309.5533962
+    ],
+    [
+      "pa_cp3062_roi_diagnostic_22_20261126_r1.result.json",
+      1795689244.6372712
+    ],
+    [
+      "pa_cp3062_roi_diagnostic_22_20261126_r1.launch.json",
+      1795689188.3891628
+    ],
+    [
+      "pa_cp3062_policy_rgb_22_20261126_r1.result.json",
+      1795688609.680048
+    ],
+    [
+      "pa_cp3062_policy_rgb_22_20261126_r1.launch.json",
+      1795688522.8678808
+    ],
+    [
+      "pa_cp3062_grasp_grid_22_20261126_r2.result.json",
+      1795688111.1950877
+    ],
+    [
+      "pa_cp3062_grasp_grid_22_20261126_r2.launch.json",
+      1795688039.246949
+    ],
+    [
+      "pa_cp3062_grasp_grid_22_20261126_r1.result.json",
+      1795687954.4347856
+    ]
+  ]
+}

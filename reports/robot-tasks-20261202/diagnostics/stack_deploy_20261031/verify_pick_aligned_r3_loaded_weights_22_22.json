@@ -1,0 +1,12 @@
+{
+  "host": "22",
+  "started": "2026-11-27T00:42:36.523549+08:00",
+  "finished": "2026-11-27T00:42:38.704743+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "passed": true,
+    "checkpoint_tensor_sha256": "ec17bfa5f914744cddf0cf9face8c2959cc2601aa7fcd2ecca6934f1d1daf4d7",
+    "optimizer_fresh": true
+  }
+}

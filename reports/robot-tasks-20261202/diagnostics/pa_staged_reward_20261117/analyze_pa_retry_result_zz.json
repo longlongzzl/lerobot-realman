@@ -1,0 +1,234 @@
+{
+  "host": "zz",
+  "started": "2026-11-28T00:04:33.714145+08:00",
+  "finished": "2026-11-28T00:04:34.228715+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "parent": {
+      "iteration": 2336,
+      "controls": 11960320,
+      "model_digest": "610fbc46dbd11139d9315cf1eea206e9204ddb367ec5b3a00e3379441f316307"
+    },
+    "initial_exact": true,
+    "initial": [
+      {
+        "stats": {
+          "ever_grasp": 1.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 45,
+          "reopened_after_failure": 0,
+          "reclosed_after_failure": 0,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 19,
+          "first_attempt_unresolved": 0,
+          "first_failure_by_reason": {
+            "empty_close": 45,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 0
+          },
+          "median_retry_success_tick": null
+        },
+        "after_confirmed_empty": {
+          "cases": 45,
+          "reopened": 0,
+          "reclosed": 0,
+          "median": {
+            "target_fraction": 0.9916791915893555,
+            "min_command_fraction": 0.988521933555603,
+            "max_jaw_reopening": 0.00018256902694702148,
+            "std": 0.8000000715255737
+          }
+        }
+      },
+      {
+        "stats": {
+          "ever_grasp": 1.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 45,
+          "reopened_after_failure": 0,
+          "reclosed_after_failure": 0,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 64,
+          "no_monitored_attempt": 19,
+          "first_attempt_unresolved": 0,
+          "first_failure_by_reason": {
+            "empty_close": 45,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 0
+          },
+          "median_retry_success_tick": null
+        },
+        "after_confirmed_empty": {
+          "cases": 45,
+          "reopened": 0,
+          "reclosed": 0,
+          "median": {
+            "target_fraction": 0.9916791915893555,
+            "min_command_fraction": 0.988521933555603,
+            "max_jaw_reopening": 0.00018256902694702148,
+            "std": 0.8000000715255737
+          }
+        }
+      }
+    ],
+    "control": {
+      "stats": {
+        "ever_grasp": 0.0,
+        "ever_lift": 0.0,
+        "hold_end": 0.0,
+        "first_attempt_lift": 0,
+        "verified_first_failure": 43,
+        "reopened_after_failure": 0,
+        "reclosed_after_failure": 0,
+        "regrasped_after_failure": 0,
+        "stable_lift_after_retry": 0,
+        "episodes": 64,
+        "no_monitored_attempt": 21,
+        "first_attempt_unresolved": 0,
+        "first_failure_by_reason": {
+          "empty_close": 43,
+          "lost_before_lift": 0,
+          "abandoned_before_lift": 0
+        },
+        "median_retry_success_tick": null
+      },
+      "after_confirmed_empty": {
+        "cases": 43,
+        "reopened": 0,
+        "reclosed": 0,
+        "median": {
+          "target_fraction": 0.9931181073188782,
+          "min_command_fraction": 0.9905044436454773,
+          "max_jaw_reopening": 8.696317672729492e-05,
+          "std": 0.8000000715255737
+        }
+      }
+    },
+    "repair": {
+      "stats": {
+        "ever_grasp": 0.0,
+        "ever_lift": 0.0,
+        "hold_end": 0.0,
+        "first_attempt_lift": 0,
+        "verified_first_failure": 47,
+        "reopened_after_failure": 0,
+        "reclosed_after_failure": 0,
+        "regrasped_after_failure": 0,
+        "stable_lift_after_retry": 0,
+        "episodes": 64,
+        "no_monitored_attempt": 17,
+        "first_attempt_unresolved": 0,
+        "first_failure_by_reason": {
+          "empty_close": 47,
+          "lost_before_lift": 0,
+          "abandoned_before_lift": 0
+        },
+        "median_retry_success_tick": null
+      },
+      "after_confirmed_empty": {
+        "cases": 47,
+        "reopened": 0,
+        "reclosed": 0,
+        "median": {
+          "target_fraction": 0.9919843673706055,
+          "min_command_fraction": 0.9892758131027222,
+          "max_jaw_reopening": 3.361701965332031e-05,
+          "std": 0.8000000715255737
+        }
+      }
+    },
+    "paired_common_empty": {
+      "control": {
+        "n": 42,
+        "empty": 42,
+        "reopen": 0,
+        "reclose": 0,
+        "regrasp": 0,
+        "grasp": 0.0,
+        "lift": 0.0
+      },
+      "repair": {
+        "n": 42,
+        "empty": 42,
+        "reopen": 0,
+        "reclose": 0,
+        "regrasp": 0,
+        "grasp": 0.0,
+        "lift": 0.0
+      }
+    },
+    "grasp_gained": [],
+    "grasp_lost": [],
+    "logs": {
+      "control": [
+        {
+          "iteration": 1,
+          "retry_samples": 2807,
+          "actor_updates": 31,
+          "roi_updates": 4,
+          "post_KL": 0.04977381229400635
+        },
+        {
+          "iteration": 2,
+          "retry_samples": 1997,
+          "actor_updates": 33,
+          "roi_updates": 4,
+          "post_KL": 0.04977129027247429
+        },
+        {
+          "iteration": 3,
+          "retry_samples": 2836,
+          "actor_updates": 29,
+          "roi_updates": 3,
+          "post_KL": 0.04998696967959404
+        },
+        {
+          "iteration": 4,
+          "retry_samples": 1650,
+          "actor_updates": 49,
+          "roi_updates": 4,
+          "post_KL": 0.04999994859099388
+        }
+      ],
+      "repair": [
+        {
+          "iteration": 1,
+          "retry_samples": 2807,
+          "actor_updates": 52,
+          "roi_updates": 4,
+          "post_KL": 0.04946083575487137
+        },
+        {
+          "iteration": 2,
+          "retry_samples": 1726,
+          "actor_updates": 15,
+          "roi_updates": 4,
+          "post_KL": 0.049983035773038864
+        },
+        {
+          "iteration": 3,
+          "retry_samples": 2301,
+          "actor_updates": 50,
+          "roi_updates": 3,
+          "post_KL": 0.045101433992385864
+        },
+        {
+          "iteration": 4,
+          "retry_samples": 2023,
+          "actor_updates": 34,
+          "roi_updates": 4,
+          "post_KL": 0.049995120614767075
+        }
+      ]
+    },
+    "repair_checkpoint": "/data-training/zz/claude_robot_rl/out/pa_retry_paired_20261127_r1/repair/artifacts/latest.pt"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "scenes": [
+    {
+      "start": 161,
+      "initial_command": 0.1530809998512268,
+      "mean_closure20": 0.15889069437980652,
+      "peak_closure": 0.21245068311691284,
+      "first_contact_after": null,
+      "max_force": 0.0,
+      "held_ticks": 0,
+      "ready_ticks": 139,
+      "max_xy_mm": 0.0,
+      "table_ticks": 0
+    },
+    {
+      "start": 177,
+      "initial_command": 0.16152256727218628,
+      "mean_closure20": 0.1686481386423111,
+      "peak_closure": 0.20644457638263702,
+      "first_contact_after": null,
+      "max_force": 0.0,
+      "held_ticks": 0,
+      "ready_ticks": 123,
+      "max_xy_mm": 0.0,
+      "table_ticks": 0
+    }
+  ],
+  "posttrigger_all_actions": "learned",
+  "force_threshold_N": 0.05
+}

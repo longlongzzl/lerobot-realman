@@ -1,0 +1,326 @@
+{
+  "native": {
+    "overall": {
+      "episodes": 64,
+      "grasp": 59,
+      "opened": 44,
+      "contact_measure": "maximum pair force averaged over a single 0.01 s physics step",
+      "force_threshold_n": 0.05,
+      "first_grasp_tilt_median_deg": 17.3320369720459,
+      "first_grasp_jaw_bar_median_deg": 6.704228401184082,
+      "groups": {
+        "finger_drawer": {
+          "ever": 64,
+          "on_opened_episodes": 44,
+          "by_first_open": 44,
+          "before_first_grasp": 59,
+          "during_grasp": 54,
+          "ever_at_least_1n": 64,
+          "episode_peak_median_n": 615.4559326171875,
+          "abs_peak_n": 1437.2008056640625
+        },
+        "finger_upper": {
+          "ever": 57,
+          "on_opened_episodes": 42,
+          "by_first_open": 41,
+          "before_first_grasp": 32,
+          "during_grasp": 50,
+          "ever_at_least_1n": 57,
+          "episode_peak_median_n": 108.69009399414062,
+          "abs_peak_n": 580.171630859375
+        },
+        "finger_lower": {
+          "ever": 0,
+          "on_opened_episodes": 0,
+          "by_first_open": 0,
+          "before_first_grasp": 0,
+          "during_grasp": 0,
+          "ever_at_least_1n": 0,
+          "episode_peak_median_n": 0.0,
+          "abs_peak_n": 0.0
+        },
+        "finger_frame": {
+          "ever": 64,
+          "on_opened_episodes": 44,
+          "by_first_open": 44,
+          "before_first_grasp": 59,
+          "during_grasp": 42,
+          "ever_at_least_1n": 64,
+          "episode_peak_median_n": 615.4559326171875,
+          "abs_peak_n": 1437.2008056640625
+        },
+        "palm_drawer": {
+          "ever": 0,
+          "on_opened_episodes": 0,
+          "by_first_open": 0,
+          "before_first_grasp": 0,
+          "during_grasp": 0,
+          "ever_at_least_1n": 0,
+          "episode_peak_median_n": 0.0,
+          "abs_peak_n": 0.0
+        },
+        "arm_drawer": {
+          "ever": 0,
+          "on_opened_episodes": 0,
+          "by_first_open": 0,
+          "before_first_grasp": 0,
+          "during_grasp": 0,
+          "ever_at_least_1n": 0,
+          "episode_peak_median_n": 0.0,
+          "abs_peak_n": 0.0
+        },
+        "table": {
+          "ever": 0,
+          "on_opened_episodes": 0,
+          "by_first_open": 0,
+          "before_first_grasp": 0,
+          "during_grasp": 0,
+          "ever_at_least_1n": 0,
+          "episode_peak_median_n": 0.0,
+          "abs_peak_n": 0.0
+        },
+        "finger_posts": {
+          "ever": 0,
+          "on_opened_episodes": 0,
+          "by_first_open": 0,
+          "before_first_grasp": 0,
+          "during_grasp": 0,
+          "ever_at_least_1n": 0,
+          "episode_peak_median_n": 0.0,
+          "abs_peak_n": 0.0
+        },
+        "tip_handle": {
+          "ever": 64,
+          "on_opened_episodes": 44,
+          "by_first_open": 44,
+          "before_first_grasp": 58,
+          "during_grasp": 59,
+          "ever_at_least_1n": 64,
+          "episode_peak_median_n": 568.2593383789062,
+          "abs_peak_n": 743.4022216796875
+        },
+        "off_handle": {
+          "ever": 64,
+          "on_opened_episodes": 44,
+          "by_first_open": 44,
+          "before_first_grasp": 59,
+          "during_grasp": 54,
+          "ever_at_least_1n": 64,
+          "episode_peak_median_n": 615.4559326171875,
+          "abs_peak_n": 1437.2008056640625
+        },
+        "off_crossbar": {
+          "ever": 64,
+          "on_opened_episodes": 44,
+          "by_first_open": 44,
+          "before_first_grasp": 59,
+          "during_grasp": 54,
+          "ever_at_least_1n": 64,
+          "episode_peak_median_n": 615.4559326171875,
+          "abs_peak_n": 1437.2008056640625
+        }
+      },
+      "opened_without_offhandle_through_open": 0,
+      "opened_without_offcrossbar_through_open": 0
+    },
+    "shown": {
+      "first_grasp_s": 1.6,
+      "first_open_s": 2.95,
+      "tilt_at_grasp_deg": 16.36860466003418,
+      "jaw_to_bar_at_grasp_deg": 7.985515594482422,
+      "first_offhandle_s": 0.43,
+      "first_offhandle_pair": "指端 / gripper_Right_Support_Link / 柜框",
+      "peak_n": {
+        "finger_drawer": 603.87255859375,
+        "finger_upper": 123.58273315429688,
+        "finger_lower": 0.0,
+        "finger_frame": 603.87255859375,
+        "palm_drawer": 0.0,
+        "arm_drawer": 0.0,
+        "table": 0.0,
+        "finger_posts": 0.0,
+        "tip_handle": 472.9161682128906,
+        "off_handle": 603.87255859375,
+        "off_crossbar": 603.87255859375
+      },
+      "first_posts_s": null,
+      "first_upper_s": 2.0
+    },
+    "trajectory_delta": [
+      {
+        "q": 0.0,
+        "extension": 0.0,
+        "action": 0.0,
+        "tcp": 0.0
+      },
+      {
+        "q": 0.0,
+        "extension": 0.0,
+        "action": 0.0,
+        "tcp": 0.0
+      }
+    ]
+  },
+  "posts": {
+    "overall": {
+      "episodes": 64,
+      "grasp": 58,
+      "opened": 30,
+      "contact_measure": "maximum pair force averaged over a single 0.01 s physics step",
+      "force_threshold_n": 0.05,
+      "first_grasp_tilt_median_deg": 17.52410888671875,
+      "first_grasp_jaw_bar_median_deg": 5.140707015991211,
+      "groups": {
+        "finger_drawer": {
+          "ever": 64,
+          "on_opened_episodes": 30,
+          "by_first_open": 30,
+          "before_first_grasp": 58,
+          "during_grasp": 48,
+          "ever_at_least_1n": 64,
+          "episode_peak_median_n": 666.60302734375,
+          "abs_peak_n": 1205.14599609375
+        },
+        "finger_upper": {
+          "ever": 56,
+          "on_opened_episodes": 28,
+          "by_first_open": 27,
+          "before_first_grasp": 34,
+          "during_grasp": 44,
+          "ever_at_least_1n": 56,
+          "episode_peak_median_n": 111.63487243652344,
+          "abs_peak_n": 848.9453125
+        },
+        "finger_lower": {
+          "ever": 0,
+          "on_opened_episodes": 0,
+          "by_first_open": 0,
+          "before_first_grasp": 0,
+          "during_grasp": 0,
+          "ever_at_least_1n": 0,
+          "episode_peak_median_n": 0.0,
+          "abs_peak_n": 0.0
+        },
+        "finger_frame": {
+          "ever": 64,
+          "on_opened_episodes": 30,
+          "by_first_open": 30,
+          "before_first_grasp": 58,
+          "during_grasp": 36,
+          "ever_at_least_1n": 64,
+          "episode_peak_median_n": 666.60302734375,
+          "abs_peak_n": 1205.14599609375
+        },
+        "palm_drawer": {
+          "ever": 0,
+          "on_opened_episodes": 0,
+          "by_first_open": 0,
+          "before_first_grasp": 0,
+          "during_grasp": 0,
+          "ever_at_least_1n": 0,
+          "episode_peak_median_n": 0.0,
+          "abs_peak_n": 0.0
+        },
+        "arm_drawer": {
+          "ever": 0,
+          "on_opened_episodes": 0,
+          "by_first_open": 0,
+          "before_first_grasp": 0,
+          "during_grasp": 0,
+          "ever_at_least_1n": 0,
+          "episode_peak_median_n": 0.0,
+          "abs_peak_n": 0.0
+        },
+        "table": {
+          "ever": 0,
+          "on_opened_episodes": 0,
+          "by_first_open": 0,
+          "before_first_grasp": 0,
+          "during_grasp": 0,
+          "ever_at_least_1n": 0,
+          "episode_peak_median_n": 0.0,
+          "abs_peak_n": 0.0
+        },
+        "finger_posts": {
+          "ever": 62,
+          "on_opened_episodes": 30,
+          "by_first_open": 30,
+          "before_first_grasp": 54,
+          "during_grasp": 56,
+          "ever_at_least_1n": 62,
+          "episode_peak_median_n": 506.56072998046875,
+          "abs_peak_n": 773.5625
+        },
+        "tip_handle": {
+          "ever": 64,
+          "on_opened_episodes": 30,
+          "by_first_open": 30,
+          "before_first_grasp": 58,
+          "during_grasp": 58,
+          "ever_at_least_1n": 64,
+          "episode_peak_median_n": 390.605712890625,
+          "abs_peak_n": 725.4957885742188
+        },
+        "off_handle": {
+          "ever": 64,
+          "on_opened_episodes": 30,
+          "by_first_open": 30,
+          "before_first_grasp": 58,
+          "during_grasp": 48,
+          "ever_at_least_1n": 64,
+          "episode_peak_median_n": 666.60302734375,
+          "abs_peak_n": 1205.14599609375
+        },
+        "off_crossbar": {
+          "ever": 64,
+          "on_opened_episodes": 30,
+          "by_first_open": 30,
+          "before_first_grasp": 58,
+          "during_grasp": 58,
+          "ever_at_least_1n": 64,
+          "episode_peak_median_n": 677.0819702148438,
+          "abs_peak_n": 1205.14599609375
+        }
+      },
+      "opened_without_offhandle_through_open": 0,
+      "opened_without_offcrossbar_through_open": 0
+    },
+    "shown": {
+      "first_grasp_s": 1.9,
+      "first_open_s": 5.5,
+      "tilt_at_grasp_deg": 18.35608673095703,
+      "jaw_to_bar_at_grasp_deg": 5.102116584777832,
+      "first_offhandle_s": 0.43,
+      "first_offhandle_pair": "指端 / gripper_Right_Support_Link / 柜框",
+      "peak_n": {
+        "finger_drawer": 646.0245971679688,
+        "finger_upper": 165.49160766601562,
+        "finger_lower": 0.0,
+        "finger_frame": 646.0245971679688,
+        "palm_drawer": 0.0,
+        "arm_drawer": 0.0,
+        "table": 0.0,
+        "finger_posts": 343.4568176269531,
+        "tip_handle": 326.4888000488281,
+        "off_handle": 646.0245971679688,
+        "off_crossbar": 646.0245971679688
+      },
+      "first_posts_s": 0.85,
+      "first_upper_s": 1.75
+    },
+    "trajectory_delta": [
+      {
+        "q": 0.3680201768875122,
+        "extension": 0.07999983429908752,
+        "action": 2.939943790435791,
+        "tcp": 0.1188955307006836
+      },
+      {
+        "q": 0.31257301568984985,
+        "extension": 0.078962542116642,
+        "action": 2.10084867477417,
+        "tcp": 0.07912254333496094
+      }
+    ]
+  }
+}

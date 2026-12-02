@@ -1,0 +1,13 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T21:37:14.988882+08:00",
+  "finished": "2026-12-01T21:37:17.121338+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "path": "/data-training/zz/claude_robot_rl/out/pa_video_export_20261201/source.pt",
+    "steps": 8437760,
+    "iteration": 1648,
+    "sha256": "5a9ac11ceadb7194883ce82612669d59c1aed702b4b84458f80488ffdd350aec"
+  }
+}

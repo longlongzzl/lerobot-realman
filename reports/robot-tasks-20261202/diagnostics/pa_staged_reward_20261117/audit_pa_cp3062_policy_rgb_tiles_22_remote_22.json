@@ -1,0 +1,21 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:23:16.136814+08:00",
+  "finished": "2026-11-26T18:23:17.853482+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "passed": true,
+    "tiles": 16,
+    "verified_video_frame": 160,
+    "source_dtype": "uint8",
+    "source_shape": [
+      16,
+      128,
+      128,
+      3
+    ],
+    "comparison": "Decoded H.264 tile center samples compared to the exact saved policy RGB tensor.",
+    "max_tile_mean_abs_encoding_difference": 3.1272176106770835
+  }
+}

@@ -1,0 +1,70 @@
+def obj(p):return json.loads(p.read_bytes())
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def freeze(p,b):
+    if p.is_file():assert p.read_bytes()==b,p
+    else:
+        with p.open('xb') as f:f.write(b)
+def record(name,doc):
+    p=W/name
+    freeze(p,(json.dumps(doc,sort_keys=True,indent=2)+'\n').encode())
+    return p
+jobrow=obj(D/'row.json')
+longspec=obj(D/'LONG_SPEC.json')
+baseline=group.startswith('baseline_')
+if baseline:
+    folder=D.parent/'diag_tower_prior_sixstage_controls_22_20261130'
+    source=obj(folder/'source.json')
+    cp=folder/'baseline_actor.pt'
+    assert sha(cp)==source['file_sha'] and source['model']=='90d9fe4b7552ae90589568c872735a38986755c5c435ec69f80f4ccc541947f2'
+    assert IT==2441 and source['original_sha']=='b924dc09ee06c826e8c45f3037584660635068f7826a448f3ed4a3cbebe3afd8'
+    ev={'model_digest':source['model']}
+    assert obj(D/'artifacts/native/NATIVE_REWARD_GATE.json')['passed']
+else:
+    ev=obj(D/'artifacts/native'/('evaluation_%04d.json'%IT))
+    assert ev['training_model_step']==IT*12288 and ev['reward_version']==longspec['reward_version']=='tower_six_stage_contact_v1'
+    assert ev['episodes']==256 and obj(D/'artifacts/native/NATIVE_REWARD_GATE.json')['passed']
+    archive=D.parent/'diag_tower_six_stage_checkpoints_22_20261130'
+    cp=D/'artifacts/native'/('milestone_%04d.pt'%IT)
+    if not cp.is_file():
+        found=next((r for r in (obj(p) for p in archive.glob('*.json')) if r['iteration']==IT and r['model']==ev['model_digest']),None)
+        assert found, 'No immutable checkpoint for this iteration'
+        cp=Path(found['checkpoint'])
+        assert sha(cp)==found['sha']
+fixed=longspec['evaluation_seeds'];unseen=[554063,408791,729134,612047,315914,845162,943281,253709]
+seeds=fixed if group.endswith('fixed') else unseen
+assert len(set(fixed))==len(set(unseen))==8 and not set(fixed)&set(unseen)
+for sub in ('artifacts','cache','tmp'):
+    (W/sub).mkdir(exist_ok=True,parents=True)
+old=obj(P/'row.json')
+r=json.loads(json.dumps(old).replace(str(P),str(W)).replace(P.name,job))
+checksum=sha(cp)
+proof_code="import json,torch,sys;from model_runtime import tensor_digest;d=torch.load(sys.argv[1],map_location='cpu',weights_only=False,mmap=True);print(json.dumps([d['model_step'],tensor_digest(d['agent']),torch.cuda.is_available()]))"
+assert json.loads(subprocess.check_output([jobrow['command'][0],'-B','-c',proof_code,str(cp)],cwd=D,env=dict(os.environ,CUDA_VISIBLE_DEVICES='',OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1')))==[IT*12288,ev['model_digest'],False]
+for name in ['entry.py','short_eval_entry.py','short_eval_dispatch.py']:
+    assert sha(P/name)==old['transfer_manifest'][name]
+    freeze(W/name,(P/name).read_bytes())
+nf=W/'native_replay.py'
+freeze(nf,native.encode())
+method='Frozen HOME rollout, ordered red and green placements and per-episode contact with red or blue during green approach'
+if baseline:method='Previous frozen PPO under identical six-stage HOME evaluation and per-episode contact scoring'
+recipe=dict(id=job,queue=str(Q),cards=[0,1],site='22',checkpoint=str(cp),weights_sha256=checksum,iteration=IT,group=group.split('_')[-1],model_digest=ev['model_digest'],seeds=seeds,task=str(D),physx=longspec['physx_shared_library'])
+record('recipe.json',recipe)
+required=['TRAIN_ENV.json','TRAIN_CONFIG.json','full_task_factory.py','full_task_contract.py','literal_two_placements.py','model_runtime.py','lift_quality.py','native_reference_gate.py','release_history.py']
+proto=dict(task='Tower',task_version=jobrow['task_version'],method=method,seed=seeds[0],scene_seeds=seeds,checkpoint_sha256=checksum,evaluation_episodes=len(seeds)*32,max_episode_steps=300,success_metric='success_at_end',deterministic=True,training_steps=0,optimizer_steps=0,same_version_sources=[str(D/k) for k in required]+[str(nf)])
+pr=record('PROTOCOL.json',proto)
+sp=record('EVALUATION_SPEC.json',dict(native_entry=str(nf),native_entry_sha256=sha(nf),native_report=str(W/'artifacts/NATIVE_REPORT.json'),native_argv=[],evaluation_protocol_sha256=sha(pr)))
+record('RESOURCE.json',dict(task_version=jobrow['task_version'],measured_peak_mib=jobrow['measured_peak_mib'],source=str(D/'row.json')))
+record('RUNTIME.json',dict(python=jobrow['command'][0],number_of_envs=32,episodes=256,seconds=r['max_runtime_seconds'],model=ev['model_digest']))
+pins={p.name:sha(p) for p in [W/k for k in ['entry.py','short_eval_entry.py','short_eval_dispatch.py','recipe.json','PROTOCOL.json','EVALUATION_SPEC.json','RESOURCE.json','RUNTIME.json','native_replay.py']]}
+for k,v in longspec['payload_pins'].items():
+    if k.endswith('.py') or k in required:
+        assert sha(D/k)==v
+        pins[str(D/k)]=v
+pins[str(cp)]=checksum
+r.update(proto)
+r.update(checkpoint=str(cp),native_entry=str(nf),evaluation_spec=str(sp),evaluation_protocol_sha256=sha(pr),measured_peak_mib=jobrow['measured_peak_mib'],transfer_manifest=pins)
+r['env']['PYTHONPATH']=':'.join([str(W),str(D),jobrow['env']['PYTHONPATH']])
+r['env']['STACK_GRIPPER']='abs'
+record('row.json',r)
+record('CPU_READY.json',dict(qualified=True,model=ev['model_digest'],weights_sha256=checksum))
+

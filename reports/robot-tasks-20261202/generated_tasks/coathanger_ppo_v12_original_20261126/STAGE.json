@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "seed": 2,
+  "cpu_model_digest": "093e3d4552b7895e7b42901642885280bc644656af18525c38394636391f3b39",
+  "model_tensors": 19,
+  "optimizer_states": 0,
+  "original_delta_gripper": true,
+  "standard_camera": true,
+  "effective_reward": "hanger-ppo-v12-original-realview-r1",
+  "new_optimizer_updates": 0,
+  "new_native_steps": 0,
+  "cuda_initialized": false,
+  "matched_control_cpu_initialization": true,
+  "core_sha256": "ea51c54562a60359c723fc2caec31fb1684f928dfd4e1c404a4b1cfca1b1d824",
+  "adapter_sha256": "80f53dcaa4a3ef95f7517d01b77545433245e33538978fb9473722ee7ca25cae"
+}

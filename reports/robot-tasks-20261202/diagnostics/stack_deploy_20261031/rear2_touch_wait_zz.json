@@ -1,0 +1,14 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T16:15:49.984123+08:00",
+  "finished": "2026-12-01T16:16:01.088436+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "gpu": 2,
+    "ready": true,
+    "log": "first_touch_c1364_1201_r1/runtime/RM75_sweep_table_v56.py:33: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).\n  self._camera_targets=torch.tensor(self.base_camera_settings['target'],device=self.device).float().repeat(self.num_envs,1)\n[sweep] lighting\nV60STD_MANIFEST {\"mismatches\": [], \"fov\": 0.7786656795874484, \"textures\": 647, \"backgrounds\": 40670}\nFIRST_TOUCH_TRACE_SAVED\nFROZEN_REFERENCE_COMPLETE\n",
+    "health": "{\"healthy\": true, \"step\": 1, \"time\": 1796112915.43922}\n{\"healthy\": true, \"step\": 10, \"time\": 1796112923.4391272}\n{\"healthy\": true, \"step\": 20, \"time\": 1796112932.3702817}\n"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T01:19:50.119545+08:00",
+  "finished": "2026-12-02T01:19:51.171858+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "rebuilds": 8,
+    "camera_frames": 2048,
+    "shared_module_sha_match": true,
+    "canonical_ppo_sha256": "45368e05a7da0b9658019c677d26be1b48a6aff879a728f0d0e6082a399ec939",
+    "changed_train_config_keys": [
+      "checkpoint",
+      "env_id",
+      "exp_name",
+      "parent_checkpoint_sha256",
+      "training_start"
+    ],
+    "sampling_max_diffs": {
+      "fov_rad": 0.0,
+      "light": 0.0,
+      "native_material": 0.0,
+      "object_parameters": 0.0,
+      "reset_xy": 0.0,
+      "reset_yaw_rad": 0.0
+    },
+    "materials_and_backgrounds": {
+      "bg_examples": true,
+      "table_texture_names": true
+    },
+    "paired_scene_match": true
+  }
+}

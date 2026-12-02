@@ -1,0 +1,89 @@
+[
+  {
+    "host": "22",
+    "data": {
+      "queue": "/home/lpy/claude_exp_queue_20261027/claude_queue",
+      "suites": [
+        {
+          "path": "/home/lpy/baseline_validation_22",
+          "files": {
+            "vendor/mani_skill": true,
+            "resources/maniskill_data": true,
+            "resources/test2017": true,
+            "resources/wood_texture_650": true,
+            "resources/greenscreen.png": true
+          }
+        }
+      ],
+      "mem": 0.9234662541747981,
+      "storage": true,
+      "cards": [
+        {
+          "gpu": 0,
+          "total": 32768,
+          "free": 11189,
+          "util": 68,
+          "train": false,
+          "audit": true
+        },
+        {
+          "gpu": 1,
+          "total": 32768,
+          "free": 11204,
+          "util": 76,
+          "train": false,
+          "audit": true
+        }
+      ],
+      "prior_audit": {
+        "status": "completed",
+        "worker_pid": 11058,
+        "exit_code": 0,
+        "reason": null,
+        "observed_peak_mib": 7439,
+        "finished": 1795614649.070826
+      },
+      "active_other": "not read"
+    }
+  },
+  {
+    "host": "7009",
+    "data": {
+      "queue": "/myhome/lpy/claude_exp_queue_20261027/claude_queue",
+      "suites": [
+        {
+          "path": "/myhome/lpy/baseline_suite",
+          "files": {
+            "vendor/mani_skill": true,
+            "resources/maniskill_data": true,
+            "resources/test2017": true,
+            "resources/wood_texture_650": true,
+            "resources/greenscreen.png": true
+          }
+        }
+      ],
+      "mem": 0.820173857025316,
+      "storage": true,
+      "cards": [
+        {
+          "gpu": 0,
+          "total": 24576,
+          "free": 24251,
+          "util": 0,
+          "train": true,
+          "audit": true
+        },
+        {
+          "gpu": 1,
+          "total": 24576,
+          "free": 8732,
+          "util": 57,
+          "train": false,
+          "audit": false
+        }
+      ],
+      "prior_audit": null,
+      "active_other": "not read"
+    }
+  }
+]

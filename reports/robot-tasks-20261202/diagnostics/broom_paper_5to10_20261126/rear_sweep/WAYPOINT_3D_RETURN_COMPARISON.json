@@ -1,0 +1,113 @@
+{
+  "checkpoint": 1452,
+  "reward_source_sha256": "cbf28caecbe0bcb28d7290c22ff43fd623c53e9b3c9379f9b636b4c329c5954e",
+  "gamma": 0.99,
+  "control_hz": 20,
+  "scope": "Same logged prefix and brush/paper poses at first control boundary at/after the turn. Back is the full recorded tail rescored with the 3D reward. Goal branch uses a prescribed kinematic brush on CPU PhysX, assumes safe hold, first moves behind and then lowers; stops at native ready latch. Dynamic paper, table and pan geometry, previous reward frontier and peak height included. No push or terminal bonus assigned. Raw units, discounted future relative to branch; not a PPO rollout or value estimate.",
+  "rows": [
+    {
+      "lane": 1,
+      "split_s": 1.75,
+      "prefix": 0.031110970303416252,
+      "turn_total": 0.43392202752875164,
+      "stage_total": 1.9543233019749096,
+      "turn_future": 0.4028110572253354,
+      "stage_future": 1.9232123316714933,
+      "turn_discounted": 0.3925969505812423,
+      "stage_discounted": 1.4905879170464438,
+      "second_to_stage": 1.65,
+      "height_charge": 0.0
+    },
+    {
+      "lane": 2,
+      "split_s": 1.7,
+      "prefix": 0.34027350693941116,
+      "turn_total": 0.7230197079479694,
+      "stage_total": 1.9161408910154023,
+      "turn_future": 0.3827462010085583,
+      "stage_future": 1.5758673840759911,
+      "turn_discounted": 0.3766607193651888,
+      "stage_discounted": 1.2086558740512243,
+      "second_to_stage": 1.6,
+      "height_charge": 0.0
+    },
+    {
+      "lane": 3,
+      "split_s": 1.8,
+      "prefix": 0.41644062101840973,
+      "turn_total": 0.7959925662726164,
+      "stage_total": 1.9249290786747224,
+      "turn_future": 0.37955194525420666,
+      "stage_future": 1.5084884576563127,
+      "turn_discounted": 0.3707532723632091,
+      "stage_discounted": 1.1632268124422525,
+      "second_to_stage": 1.6,
+      "height_charge": 0.0
+    },
+    {
+      "lane": 4,
+      "split_s": 1.7,
+      "prefix": 0.2325367657467723,
+      "turn_total": 0.5851702997460961,
+      "stage_total": 1.9136933101326576,
+      "turn_future": 0.35263353399932384,
+      "stage_future": 1.6811565443858854,
+      "turn_discounted": 0.3453592105418689,
+      "stage_discounted": 1.2970097560877571,
+      "second_to_stage": 1.6,
+      "height_charge": 0.0
+    },
+    {
+      "lane": 5,
+      "split_s": 1.75,
+      "prefix": 0.020992394536733627,
+      "turn_total": 0.6083101378753781,
+      "stage_total": 1.9499541907300681,
+      "turn_future": 0.5873177433386445,
+      "stage_future": 1.9289617961933345,
+      "turn_discounted": 0.5721164471480238,
+      "stage_discounted": 1.47560050685448,
+      "second_to_stage": 1.65,
+      "height_charge": 0.0
+    },
+    {
+      "lane": 6,
+      "split_s": 1.95,
+      "prefix": 0.3662979528307915,
+      "turn_total": 0.6428204933181405,
+      "stage_total": 1.922524231573334,
+      "turn_future": 0.27652254048734903,
+      "stage_future": 1.5562262787425425,
+      "turn_discounted": 0.27151346640314444,
+      "stage_discounted": 1.2043670938206925,
+      "second_to_stage": 1.6,
+      "height_charge": 0.0
+    },
+    {
+      "lane": 7,
+      "split_s": 1.8,
+      "prefix": 0.3612768338061869,
+      "turn_total": 0.7078835652209818,
+      "stage_total": 1.9140231579294777,
+      "turn_future": 0.3466067314147949,
+      "stage_future": 1.5527463241232908,
+      "turn_discounted": 0.3397886533451968,
+      "stage_discounted": 1.1946789693558502,
+      "second_to_stage": 1.6,
+      "height_charge": 0.0
+    },
+    {
+      "lane": 8,
+      "split_s": 1.85,
+      "prefix": 0.0,
+      "turn_total": 0.778866596519947,
+      "stage_total": 1.948705484582888,
+      "turn_future": 0.778866596519947,
+      "stage_future": 1.948705484582888,
+      "turn_discounted": 0.753414218814537,
+      "stage_discounted": 1.4880609017834028,
+      "second_to_stage": 1.65,
+      "height_charge": 0.0
+    }
+  ]
+}

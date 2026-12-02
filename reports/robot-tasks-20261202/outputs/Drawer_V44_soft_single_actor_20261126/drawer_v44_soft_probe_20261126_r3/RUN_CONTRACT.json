@@ -1,0 +1,8 @@
+{
+  "kind": "probe",
+  "weight": "1e6c12cf96facc1a2ac3f5ae700a2dd9fa3cbf29c0052638133ef19c4f3f780c",
+  "mass_kg": 5,
+  "table_mu": 0.5,
+  "single_actor": true,
+  "training_cap_per_arm": 0
+}

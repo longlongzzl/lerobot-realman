@@ -1,0 +1,70 @@
+{
+  "fixed": {
+    "roles": {
+      "episodes": 256,
+      "stable10": 156,
+      "role_seen_by_actor": 156,
+      "ordered_lower10": 149,
+      "ordered_switched": 149,
+      "on_last_tick": 0,
+      "delay_ticks": [
+        1
+      ]
+    },
+    "ordered_grips": 64,
+    "ordered_lifts": 49,
+    "hold_exit": {
+      "grip_lost": 31,
+      "episode_end": 14,
+      "base_unstable": 4
+    },
+    "near20": 0,
+    "near20_gate_off_also": 0,
+    "position_ok": 0,
+    "pose_ok": 0,
+    "full": 0,
+    "episode_medians": {
+      "xy_at_lift_mm": 104.73,
+      "xy_best_mm": 85.55,
+      "max_z_gap_mm": -16.1,
+      "remaining": 148,
+      "held_first_streak": 53
+    },
+    "reached_goal_height": 9,
+    "minimum_xy_best": 44.78
+  },
+  "heldout": {
+    "roles": {
+      "episodes": 256,
+      "stable10": 156,
+      "role_seen_by_actor": 156,
+      "ordered_lower10": 151,
+      "ordered_switched": 151,
+      "on_last_tick": 0,
+      "delay_ticks": [
+        1
+      ]
+    },
+    "ordered_grips": 66,
+    "ordered_lifts": 53,
+    "hold_exit": {
+      "grip_lost": 29,
+      "base_unstable": 6,
+      "episode_end": 18
+    },
+    "near20": 0,
+    "near20_gate_off_also": 0,
+    "position_ok": 0,
+    "pose_ok": 0,
+    "full": 0,
+    "episode_medians": {
+      "xy_at_lift_mm": 114.8,
+      "xy_best_mm": 83.06,
+      "max_z_gap_mm": -14.61,
+      "remaining": 133,
+      "held_first_streak": 70
+    },
+    "reached_goal_height": 9,
+    "minimum_xy_best": 36.33
+  }
+}

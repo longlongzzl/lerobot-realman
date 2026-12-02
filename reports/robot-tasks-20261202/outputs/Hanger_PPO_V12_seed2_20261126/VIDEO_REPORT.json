@@ -1,0 +1,93 @@
+{
+  "report": {
+    "task": "hanger",
+    "task_version": "hanger-ppo-v12-original-realview-r1",
+    "method": "frozen_seed2_deterministic_video",
+    "seed": 2,
+    "checkpoint_sha256": "93b3b91b0c1932f4ba46b494e57af2a54ec1cbfb8ca7067e6716fa0cd6acf119",
+    "evaluation_episodes": 4,
+    "max_episode_steps": 200,
+    "scene_seeds": [
+      700001
+    ],
+    "deterministic": true,
+    "success_metric": "success_at_end",
+    "training_steps": 0,
+    "optimizer_steps": 0,
+    "same_version_sources": [
+      "/data4/py/hanger_v12_realview_video_s2_20261126_r1/hanger/b1_adapter.py",
+      "/data4/py/hanger_v12_realview_video_s2_20261126_r1/hanger/ppo_upstream.py",
+      "/data4/py/hanger_v12_realview_video_s2_20261126_r1/hanger/env/entry.py",
+      "/data4/py/hanger_v12_realview_video_s2_20261126_r1/hanger/hanger_reward.py",
+      "/data4/py/hanger_v12_realview_video_s2_20261126_r1/hanger/v12_reward_core.py",
+      "/data4/py/hanger_v12_realview_video_s2_20261126_r1/hanger/std_camera_dr_v1.json"
+    ],
+    "passed": true,
+    "episodes": 4,
+    "env_closed": true,
+    "cuda_synchronized": true,
+    "native_transitions": 800,
+    "step": 7526400,
+    "per_lane": [
+      {
+        "lane": 1,
+        "grasp_frames": 118,
+        "clear_frames": 52,
+        "max_held_clear_cm": 2.0809276029467583,
+        "success_at_end": false
+      },
+      {
+        "lane": 2,
+        "grasp_frames": 88,
+        "clear_frames": 40,
+        "max_held_clear_cm": 1.0614873841404915,
+        "success_at_end": false
+      },
+      {
+        "lane": 3,
+        "grasp_frames": 1,
+        "clear_frames": 0,
+        "max_held_clear_cm": 0.0,
+        "success_at_end": false
+      },
+      {
+        "lane": 4,
+        "grasp_frames": 0,
+        "clear_frames": 0,
+        "max_held_clear_cm": 0.0,
+        "success_at_end": false
+      }
+    ],
+    "successes": 0,
+    "frames": 200,
+    "fps": 20,
+    "video_sha256": "13b4ca39c6cbbb705d417a53e4f41fc522a0eee20738935ffe88468e743148f4"
+  },
+  "receipt": {
+    "task": "hanger",
+    "task_version": "hanger-ppo-v12-original-realview-r1",
+    "method": "frozen_seed2_deterministic_video",
+    "seed": 2,
+    "checkpoint_sha256": "93b3b91b0c1932f4ba46b494e57af2a54ec1cbfb8ca7067e6716fa0cd6acf119",
+    "evaluation_episodes": 4,
+    "max_episode_steps": 200,
+    "scene_seeds": [
+      700001
+    ],
+    "deterministic": true,
+    "success_metric": "success_at_end",
+    "training_steps": 0,
+    "optimizer_steps": 0,
+    "schema_version": "short-evaluation-v1",
+    "id": "eval_hanger_v12_realview_video_s2_20261126_r1",
+    "passed": true,
+    "started": 1795694328.5597713,
+    "finished": 1795694365.2882214,
+    "executor_pids": [
+      2785335
+    ],
+    "episodes": 4,
+    "native_report": "/data4/py/hanger_v12_realview_video_s2_20261126_r1/artifacts/NATIVE_REPORT.json",
+    "native_report_sha256": "b2b0c608eb9a26f858aebf7794a91f3dedea4a0d9fea8efee78a8a5a0e67733f"
+  }
+}

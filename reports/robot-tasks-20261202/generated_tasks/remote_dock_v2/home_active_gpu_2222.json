@@ -1,0 +1,33 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T00:26:57.969771+08:00",
+  "finished": "2026-12-02T00:26:59.319673+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "jobs": {
+      "pipeline_remote_dock_home_reach_20261201_r3": {
+        "queue_gpu": 2,
+        "status": "running"
+      },
+      "eval_remote_dock_home_reach_720896_eval_20261201": {
+        "queue_gpu": 2,
+        "status": "running"
+      }
+    },
+    "active_processes": [
+      {
+        "work": "remote_dock_home_reach_20261201_r3",
+        "gpu": 2,
+        "memory_mib": 9993,
+        "pid": 2177594
+      },
+      {
+        "work": "remote_dock_home_reach_720896_eval_20261201",
+        "gpu": 2,
+        "memory_mib": 5391,
+        "pid": 3244391
+      }
+    ]
+  }
+}

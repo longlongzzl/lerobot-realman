@@ -1,0 +1,43 @@
+{
+  "host": "22",
+  "started": "2026-11-30T16:06:36.833914+08:00",
+  "finished": "2026-11-30T16:06:37.935669+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "cards": [
+      [
+        0,
+        false,
+        null,
+        [
+          [
+            "gpu0_queue_ours_tower_six_stage_contact_s1_22_20261130_r1",
+            "running"
+          ],
+          [
+            "gpu0_queue_ours_pick_episode_home_step_progress_22_20261130_r1",
+            "running"
+          ]
+        ]
+      ],
+      [
+        1,
+        true,
+        null,
+        [
+          [
+            "gpu1_queue_eval_tower_sixstage_home_2441_baseline_fixed_22_20261130",
+            "running"
+          ]
+        ]
+      ]
+    ],
+    "constraints": [
+      "for g,u,t,f in sorted(cards,key=lambda c:(c[0]!=j.get('preferred_gpu'),c[0])):"
+    ],
+    "budget": "def new_budget(j):\n peak=j.get('measured_peak_mib') or measured(j)\n if not peak:return False\n j['measured_peak_mib']=peak\n j['peak_mib']=int(math.ceil(peak*(1 if j.get('validated_rebuilds',0)>=8 and j.get('evaluation_peak_covered') else 1.2)))+1024\n j['budget_basis']='30b measured peak; validated rebuilds=%s'%j.get('validated_rebuilds',0)\n return True\n",
+    "verified": "def verified(j):\n for n,h in j.get('transfer_manifest',{}).items():\n  p=pathlib.Path(j['workdir'])/n\n  if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=h:return False\n return bool(j.get('transfer_manifest'))\n",
+    "gpu_proc": "0, 6983\n1, 32493\n"
+  }
+}

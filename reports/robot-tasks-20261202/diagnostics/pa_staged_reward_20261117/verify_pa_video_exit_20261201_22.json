@@ -1,0 +1,351 @@
+{
+  "host": "22",
+  "started": "2026-12-01T21:39:56.245004+08:00",
+  "finished": "2026-12-01T21:39:56.850225+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "result": {
+      "status": "completed",
+      "worker_pid": 44528,
+      "exit_code": 0,
+      "reason": null,
+      "observed_peak_mib": 6723,
+      "finished": 1796132428.043624
+    },
+    "trace_bytes": 247748,
+    "lanes": {
+      "lanes": [
+        {
+          "attempts": [
+            {
+              "index": 1,
+              "start_tick": 22,
+              "reopened_tick": null,
+              "grasp_tick": null,
+              "lift_tick": null,
+              "failure_tick": 74,
+              "failure": "abandoned_before_lift",
+              "release_tick": 74
+            }
+          ],
+          "first_attempt_lift": false,
+          "verified_first_failure": true,
+          "reopened_after_failure": true,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [],
+          "first_attempt_lift": false,
+          "verified_first_failure": false,
+          "reopened_after_failure": false,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [],
+          "first_attempt_lift": false,
+          "verified_first_failure": false,
+          "reopened_after_failure": false,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [
+            {
+              "index": 1,
+              "start_tick": 21,
+              "reopened_tick": null,
+              "grasp_tick": null,
+              "lift_tick": null,
+              "failure_tick": 100,
+              "failure": "abandoned_before_lift",
+              "release_tick": 100
+            }
+          ],
+          "first_attempt_lift": false,
+          "verified_first_failure": true,
+          "reopened_after_failure": true,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [
+            {
+              "index": 1,
+              "start_tick": 19,
+              "reopened_tick": null,
+              "grasp_tick": null,
+              "lift_tick": null,
+              "failure_tick": 90,
+              "failure": "abandoned_before_lift",
+              "release_tick": 90
+            }
+          ],
+          "first_attempt_lift": false,
+          "verified_first_failure": true,
+          "reopened_after_failure": true,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [
+            {
+              "index": 1,
+              "start_tick": 46,
+              "reopened_tick": null,
+              "grasp_tick": null,
+              "lift_tick": null,
+              "failure_tick": 90,
+              "failure": "abandoned_before_lift",
+              "release_tick": 90
+            }
+          ],
+          "first_attempt_lift": false,
+          "verified_first_failure": true,
+          "reopened_after_failure": true,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [
+            {
+              "index": 1,
+              "start_tick": 46,
+              "reopened_tick": null,
+              "grasp_tick": null,
+              "lift_tick": null,
+              "failure_tick": 78,
+              "failure": "abandoned_before_lift",
+              "release_tick": 78
+            }
+          ],
+          "first_attempt_lift": false,
+          "verified_first_failure": true,
+          "reopened_after_failure": true,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [
+            {
+              "index": 1,
+              "start_tick": 62,
+              "reopened_tick": null,
+              "grasp_tick": null,
+              "lift_tick": null,
+              "failure_tick": 86,
+              "failure": "abandoned_before_lift",
+              "release_tick": 86
+            }
+          ],
+          "first_attempt_lift": false,
+          "verified_first_failure": true,
+          "reopened_after_failure": true,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [],
+          "first_attempt_lift": false,
+          "verified_first_failure": false,
+          "reopened_after_failure": false,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [
+            {
+              "index": 1,
+              "start_tick": 34,
+              "reopened_tick": null,
+              "grasp_tick": null,
+              "lift_tick": null,
+              "failure_tick": 80,
+              "failure": "abandoned_before_lift",
+              "release_tick": 80
+            }
+          ],
+          "first_attempt_lift": false,
+          "verified_first_failure": true,
+          "reopened_after_failure": true,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [
+            {
+              "index": 1,
+              "start_tick": 34,
+              "reopened_tick": null,
+              "grasp_tick": null,
+              "lift_tick": null,
+              "failure_tick": 75,
+              "failure": "abandoned_before_lift",
+              "release_tick": 75
+            }
+          ],
+          "first_attempt_lift": false,
+          "verified_first_failure": true,
+          "reopened_after_failure": true,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [],
+          "first_attempt_lift": false,
+          "verified_first_failure": false,
+          "reopened_after_failure": false,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [
+            {
+              "index": 1,
+              "start_tick": 66,
+              "reopened_tick": null,
+              "grasp_tick": null,
+              "lift_tick": null,
+              "failure_tick": 95,
+              "failure": "abandoned_before_lift",
+              "release_tick": 95
+            }
+          ],
+          "first_attempt_lift": false,
+          "verified_first_failure": true,
+          "reopened_after_failure": true,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [
+            {
+              "index": 1,
+              "start_tick": 21,
+              "reopened_tick": null,
+              "grasp_tick": null,
+              "lift_tick": null,
+              "failure_tick": 139,
+              "failure": "abandoned_before_lift",
+              "release_tick": 139
+            }
+          ],
+          "first_attempt_lift": false,
+          "verified_first_failure": true,
+          "reopened_after_failure": true,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [
+            {
+              "index": 1,
+              "start_tick": 50,
+              "reopened_tick": null,
+              "grasp_tick": null,
+              "lift_tick": null,
+              "failure_tick": 79,
+              "failure": "abandoned_before_lift",
+              "release_tick": 79
+            }
+          ],
+          "first_attempt_lift": false,
+          "verified_first_failure": true,
+          "reopened_after_failure": true,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        },
+        {
+          "attempts": [],
+          "first_attempt_lift": false,
+          "verified_first_failure": false,
+          "reopened_after_failure": false,
+          "reclosed_after_failure": false,
+          "regrasped_after_failure": false,
+          "stable_lift_after_retry": false,
+          "successful_lift_tick": null,
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0
+        }
+      ]
+    }
+  }
+}

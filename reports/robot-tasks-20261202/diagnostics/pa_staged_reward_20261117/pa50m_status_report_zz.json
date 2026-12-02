@@ -1,0 +1,201 @@
+{
+  "host": "zz",
+  "started": "2026-11-26T19:53:09.459619+08:00",
+  "finished": "2026-11-26T19:53:10.412106+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "gpu": 1,
+    "exit": null,
+    "reason": null,
+    "budget": {
+      "training_attempted": 372640,
+      "training_completed": 372624,
+      "evaluation_attempted": 20480,
+      "evaluation_completed": 20480,
+      "physical_attempted": 393120,
+      "physical_completed": 393104,
+      "main_attempted": 4608,
+      "main_completed": 4495,
+      "critic_attempted": 4608,
+      "critic_completed": 41,
+      "roi_attempted": 285,
+      "roi_completed": 281,
+      "optimizer_attempted": 9501,
+      "optimizer_completed": 4817,
+      "training_cap": 50000000,
+      "evaluation_cap": 1044480,
+      "optimizer_cap": 1289112,
+      "physical_cap": 51044480,
+      "phase": "train",
+      "updated": 1795693990.1297772
+    },
+    "age_seconds": 0.004625558853149414,
+    "health_count": 72,
+    "recent": [
+      {
+        "iteration": 68,
+        "training_completed": 348160,
+        "actor_updates": 64,
+        "roi_updates": 4,
+        "critic_updates": 0,
+        "post_KL": 0.04613771662116051,
+        "training_metrics": {
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 3,
+          "reopened_after_failure": 3,
+          "reclosed_after_failure": 2,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 16,
+          "no_monitored_attempt": 13,
+          "first_attempt_unresolved": 0,
+          "first_failure_by_reason": {
+            "empty_close": 0,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 3
+          },
+          "median_retry_success_tick": null
+        },
+        "seconds": 31.24151304922998
+      },
+      {
+        "iteration": 69,
+        "training_completed": 353280,
+        "actor_updates": 64,
+        "roi_updates": 4,
+        "critic_updates": 0,
+        "post_KL": 0.0313054621219635,
+        "training_metrics": {
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 1,
+          "reopened_after_failure": 1,
+          "reclosed_after_failure": 1,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 16,
+          "no_monitored_attempt": 15,
+          "first_attempt_unresolved": 0,
+          "first_failure_by_reason": {
+            "empty_close": 0,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 1
+          },
+          "median_retry_success_tick": null
+        },
+        "seconds": 29.791171496734023
+      },
+      {
+        "iteration": 70,
+        "training_completed": 358400,
+        "actor_updates": 64,
+        "roi_updates": 4,
+        "critic_updates": 0,
+        "post_KL": 0.031005555763840675,
+        "training_metrics": {
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 3,
+          "reopened_after_failure": 3,
+          "reclosed_after_failure": 3,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 16,
+          "no_monitored_attempt": 13,
+          "first_attempt_unresolved": 0,
+          "first_failure_by_reason": {
+            "empty_close": 0,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 3
+          },
+          "median_retry_success_tick": null
+        },
+        "seconds": 30.69905949383974
+      },
+      {
+        "iteration": 71,
+        "training_completed": 363520,
+        "actor_updates": 33,
+        "roi_updates": 4,
+        "critic_updates": 0,
+        "post_KL": 0.04912634938955307,
+        "training_metrics": {
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 2,
+          "reopened_after_failure": 2,
+          "reclosed_after_failure": 1,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 16,
+          "no_monitored_attempt": 14,
+          "first_attempt_unresolved": 0,
+          "first_failure_by_reason": {
+            "empty_close": 0,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 2
+          },
+          "median_retry_success_tick": null
+        },
+        "seconds": 42.41461558640003
+      },
+      {
+        "iteration": 72,
+        "training_completed": 368640,
+        "actor_updates": 64,
+        "roi_updates": 4,
+        "critic_updates": 0,
+        "post_KL": 0.027872849255800247,
+        "training_metrics": {
+          "ever_grasp": 0.0,
+          "ever_lift": 0.0,
+          "hold_end": 0.0,
+          "first_attempt_lift": 0,
+          "verified_first_failure": 1,
+          "reopened_after_failure": 1,
+          "reclosed_after_failure": 1,
+          "regrasped_after_failure": 0,
+          "stable_lift_after_retry": 0,
+          "episodes": 16,
+          "no_monitored_attempt": 15,
+          "first_attempt_unresolved": 0,
+          "first_failure_by_reason": {
+            "empty_close": 0,
+            "lost_before_lift": 0,
+            "abandoned_before_lift": 1
+          },
+          "median_retry_success_tick": null
+        },
+        "seconds": 33.546484442427754
+      }
+    ],
+    "evaluations": [
+      {
+        "steps": 102400,
+        "stats": {
+          "episodes": 64,
+          "ever_lift": 0.0,
+          "ever_grasp": 0.0,
+          "first_attempt_lift": 0,
+          "stable_lift_after_retry": 0,
+          "verified_first_failure": 0,
+          "no_monitored_attempt": 54,
+          "hold_end": 0.0
+        }
+      }
+    ],
+    "next_eval": 1003520,
+    "failure": null
+  }
+}

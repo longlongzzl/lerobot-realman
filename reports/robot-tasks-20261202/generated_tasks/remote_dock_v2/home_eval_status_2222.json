@@ -1,0 +1,23 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T22:26:03.967552+08:00",
+  "finished": "2026-12-01T22:26:06.007012+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "failed",
+    "gpu": 2,
+    "checkpoint": "e9789cef4918c0a402aa945802c95c0edadf5804355d17568950b64615b8cba9",
+    "episodes": 48,
+    "counts": {
+      "first_grasp": 0,
+      "first_held_lift": 0,
+      "first_insert": 0,
+      "first_stable_seat": 0,
+      "success_at_end": 0
+    },
+    "median_nearest_grip_mm": 122.526865452528,
+    "within_25mm": 0,
+    "log": ", \"first_held_lift\": 0, \"first_insert\": 0, \"first_stable_seat\": 0, \"success_at_end\": 0}, \"invocation\": {\"schema\": \"short-eval-invocation-v1\", \"id\": \"eval_remote_dock_home_131072_eval_20261201\", \"nonce\": \"acf386c179faf85cf83d7cf2eafc73de692fbd7afdcb7649b2042c51c4dc3f7a\", \"executor_pid\": 1321392, \"launch_sha256\": \"d0e3cd9bb0454e2296bf958d7c4e487be7341e9ad27182b96d295bea1f213f12\", \"evaluation_protocol_sha256\": \"64bb2850554690ec492905e0632ce606f4a3e9e0f9f20f6f7765a1c9a7b7593d\"}}\n"
+  }
+}

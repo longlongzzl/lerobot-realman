@@ -1,0 +1,115 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T20:40:21.657924+08:00",
+  "finished": "2026-11-30T20:40:22.763402+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "roots": {
+      "broom_rear_stage_510_20261129_r1_from_1291": {
+        "iteration": 0,
+        "evaluation_keys": {
+          "evaluated_every_iterations": 10,
+          "periodic_eval_max_transitions": 32000,
+          "dev_evaluation_iterations": [
+            1974
+          ],
+          "eval_controls_cap": 32000,
+          "pending_evaluation_iteration": null,
+          "committed_eval369_root": "/data4/py/broom_sufficient_PPO_ORIGINAL_recovery_20261117_r1",
+          "committed_eval369_cpu_audit_path": "/data4/py/broom_sufficient_PPO_comparison_20261115_r1/independent_recovery_audits/broom_sufficient_PPO_ORIGINAL_recovery_20261117_r1_post369_CPU_AUDIT.json",
+          "committed_eval369_cpu_audit_sha256": "ea667413faaed9b9b3fcc5cc4ef7d4aed7f2074d9fec793565ac3cddf4f69109",
+          "remaining_eval_controls": 32000
+        },
+        "eval_batches": 0,
+        "media": [],
+        "audit": [],
+        "results": false,
+        "files": [
+          "ablation_hooks.py",
+          "original_EVAL_RESULT.json",
+          "RELEASE.json"
+        ]
+      },
+      "broom_rear_control_510_20261129_r1": {
+        "iteration": 1118,
+        "evaluation_keys": {
+          "evaluated_every_iterations": 10,
+          "periodic_eval_max_transitions": 32000,
+          "dev_evaluation_iterations": [
+            1974
+          ],
+          "eval_controls_cap": 32000,
+          "pending_evaluation_iteration": null,
+          "committed_eval369_root": "/data4/py/broom_sufficient_PPO_ORIGINAL_recovery_20261117_r1",
+          "committed_eval369_cpu_audit_path": "/data4/py/broom_sufficient_PPO_comparison_20261115_r1/independent_recovery_audits/broom_sufficient_PPO_ORIGINAL_recovery_20261117_r1_post369_CPU_AUDIT.json",
+          "committed_eval369_cpu_audit_sha256": "ea667413faaed9b9b3fcc5cc4ef7d4aed7f2074d9fec793565ac3cddf4f69109",
+          "remaining_eval_controls": 32000
+        },
+        "eval_batches": 0,
+        "media": [],
+        "audit": [],
+        "results": false,
+        "files": [
+          "ablation_hooks.py",
+          "original_EVAL_RESULT.json",
+          "RELEASE.json"
+        ]
+      },
+      "broom_rear_control_510_20261129_r1_from_1118": {
+        "iteration": 1280,
+        "evaluation_keys": {
+          "evaluated_every_iterations": 10,
+          "periodic_eval_max_transitions": 32000,
+          "dev_evaluation_iterations": [
+            1974
+          ],
+          "eval_controls_cap": 32000,
+          "pending_evaluation_iteration": null,
+          "committed_eval369_root": "/data4/py/broom_sufficient_PPO_ORIGINAL_recovery_20261117_r1",
+          "committed_eval369_cpu_audit_path": "/data4/py/broom_sufficient_PPO_comparison_20261115_r1/independent_recovery_audits/broom_sufficient_PPO_ORIGINAL_recovery_20261117_r1_post369_CPU_AUDIT.json",
+          "committed_eval369_cpu_audit_sha256": "ea667413faaed9b9b3fcc5cc4ef7d4aed7f2074d9fec793565ac3cddf4f69109",
+          "remaining_eval_controls": 32000
+        },
+        "eval_batches": 0,
+        "media": [],
+        "audit": [],
+        "results": false,
+        "files": [
+          "ablation_hooks.py",
+          "original_EVAL_RESULT.json",
+          "RELEASE.json"
+        ]
+      },
+      "broom_rear_stage_510_20261129_r1": {
+        "iteration": 1291,
+        "evaluation_keys": {
+          "evaluated_every_iterations": 10,
+          "periodic_eval_max_transitions": 32000,
+          "dev_evaluation_iterations": [
+            1974
+          ],
+          "eval_controls_cap": 32000,
+          "pending_evaluation_iteration": null,
+          "committed_eval369_root": "/data4/py/broom_sufficient_PPO_ORIGINAL_recovery_20261117_r1",
+          "committed_eval369_cpu_audit_path": "/data4/py/broom_sufficient_PPO_comparison_20261115_r1/independent_recovery_audits/broom_sufficient_PPO_ORIGINAL_recovery_20261117_r1_post369_CPU_AUDIT.json",
+          "committed_eval369_cpu_audit_sha256": "ea667413faaed9b9b3fcc5cc4ef7d4aed7f2074d9fec793565ac3cddf4f69109",
+          "remaining_eval_controls": 32000
+        },
+        "eval_batches": 0,
+        "media": [],
+        "audit": [],
+        "results": false,
+        "files": [
+          "ablation_hooks.py",
+          "original_EVAL_RESULT.json",
+          "RELEASE.json"
+        ]
+      }
+    },
+    "other": [
+      "video_20261127_2321"
+    ],
+    "gpu": "0, NVIDIA GeForce RTX 3090, 24216 MiB, 24576 MiB, 0 %\n1, NVIDIA GeForce RTX 3090, 24251 MiB, 24576 MiB, 0 %\n2, NVIDIA GeForce RTX 3090, 24251 MiB, 24576 MiB, 0 %\n3, NVIDIA GeForce RTX 3090, 15735 MiB, 24576 MiB, 35 %\n4, NVIDIA GeForce RTX 3090, 14992 MiB, 24576 MiB, 15 %\n5, NVIDIA GeForce RTX 3090, 15883 MiB, 24576 MiB, 1 %\n6, NVIDIA GeForce RTX 3090, 13778 MiB, 24576 MiB, 64 %\n7, NVIDIA GeForce RTX 3090, 15062 MiB, 24576 MiB, 0 %\n"
+  }
+}

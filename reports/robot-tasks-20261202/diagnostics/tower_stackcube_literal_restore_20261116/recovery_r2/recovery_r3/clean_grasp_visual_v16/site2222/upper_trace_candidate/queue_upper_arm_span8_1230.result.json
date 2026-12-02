@@ -1,0 +1,22 @@
+{
+  "id": "eb2511d20e71463aa6da9e96429809c2",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "diag_tower_stage_upper_arm_span8_1230_2222_20261126",
+    "result": "queued",
+    "priority": 90,
+    "site": "2222",
+    "gpu": 5,
+    "eligible": [
+      5
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T00:21:32.529605+08:00",
+  "finished": "2026-11-26T00:21:33.748964+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

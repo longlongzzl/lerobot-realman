@@ -1,0 +1,47 @@
+{
+  "job": "hanger_v114_ours_s1_original_30m_to_50m_20261130_r1",
+  "status": "queued",
+  "tier": 3,
+  "contract": {
+    "seed": 1,
+    "historical_parent_host": "7001",
+    "historical_parent_path": "/myhome/lpy/claude_exp_7001/ops17/hanger_seed1/resume.pt",
+    "parent_model_sha": "c1aa0b5ab8303274fb68ae44e496f266cc6c127a0ff83e613e045b8c08052b55",
+    "parent_step": 30013440,
+    "final_step": 49996800,
+    "additional_training_steps": 19983360,
+    "parent_checkpoint": "/data4/py/hanger_v114_original_seed1_transfer_20261130/resume.pt",
+    "parent_sha256": "b4f25063f94c9f95105826d045a10734c692bf7fa3a8d4021d4bf3ffa87439f1",
+    "baseline_report_sha256": "b9e261fa1da12f73a351657597ad5fd4cb25541ab1f193dcead7d7560ee4ab4a",
+    "historical_final_retained": true,
+    "eval_cohort": "930001..930008 x 32, H200 deterministic",
+    "queue_priority_tier": 3
+  },
+  "cpu": {
+    "lr": 0.0001,
+    "step": 30013440,
+    "seed": 1,
+    "optimizer_states": 58,
+    "rng_present": true,
+    "parent_model_sha": "c1aa0b5ab8303274fb68ae44e496f266cc6c127a0ff83e613e045b8c08052b55"
+  },
+  "selection": {
+    "source": "claude_runs_20261023/deliver/hanger_ours3seed/evidence/seed1/ours__hanger_seed1__resume.json",
+    "episodes": 256,
+    "transport_5cm_once": 248,
+    "release_ready": 216,
+    "open_release_event": 0,
+    "support_once": 0,
+    "success_at_end": 0
+  },
+  "source_files": {
+    "env_and_algorithm": "checked against execution_manifest_ops17.json on 7001",
+    "adapted_paths": [
+      "background_images_dir",
+      "greenscreen_overlay_path",
+      "table_texture_dir"
+    ],
+    "evaluator": "differs only in two filesystem paths"
+  },
+  "comparison_artifact": "/data4/py/hanger_v114_ours_s1_original_30m_to_50m_20261130_r1/COMPARISON.json"
+}

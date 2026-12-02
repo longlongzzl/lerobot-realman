@@ -1,0 +1,178 @@
+{
+  "host": "7009",
+  "started": "2026-11-30T17:42:54.233461+08:00",
+  "finished": "2026-11-30T17:42:54.905067+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "gpu": 0,
+    "reason": null,
+    "exit_code": null,
+    "observed_peak_mib": null,
+    "peak_mib": 19623,
+    "model_training_cap": 125829120,
+    "id": "ours_pick_full_hold_episode_home_7009_20261129_r1",
+    "CPU_PREFLIGHT.json": {
+      "exit_code": 0,
+      "stdout": "{\"independent_lanes\": true, \"exact_base_until_stable\": true, \"moves_home_before_lift\": true, \"lift_priority\": true, \"no_reward_after_drop\": true, \"settles_at_actual_reset\": true, \"partial_reset\": true}\n",
+      "stderr": "\u001b[33;1m2026-11-29 23:29:44,183 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n"
+    },
+    "INITIALIZATION.json": {
+      "checkpoint": null,
+      "fresh_adam": true,
+      "model_sha256": "49a3b7e0fd73dada9fcf5e7922749a4a161b299474696b6c1386716d75ec1092",
+      "planned_training_steps": 125829120,
+      "optimizer_groups": 1
+    },
+    "RECIPE.json": {
+      "source": "ours_pick_reflong_full_hold_7009_20261125_r1",
+      "single_task": true,
+      "previous_weights": null,
+      "seed": 1,
+      "initial_tensor_hash_reference": "49a3b7e0fd73dada9fcf5e7922749a4a161b299474696b6c1386716d75ec1092",
+      "stable_grasp_controls": 3,
+      "home_target": "actual seven arm joints at reset",
+      "home_progress": "positive reduction of mean absolute joint error relative to first stable grasp",
+      "home_raw_cap_before_lift": 0.3,
+      "home_raw_cap_after_lift": 3.0,
+      "terminal_hold_controls": 10,
+      "initiation": "independent each episode, only during current stable grasp",
+      "action_override": false
+    },
+    "step": "Epoch: 1920, global_step=78602240",
+    "native_gate": "REFLONG_GRASP_NATIVE_PREFLIGHT_PASS 204800 640 0.0001",
+    "tail": [
+      "SPS: 1157",
+      "Epoch: 1918, global_step=78520320",
+      "SPS: 1156",
+      "Epoch: 1919, global_step=78561280",
+      "SPS: 1156",
+      "Epoch: 1920, global_step=78602240"
+    ],
+    "native_controller": [
+      "FLEET_CONTROLLER_VERIFIED absolute reflong_full_hold 32 PDJointPosMimicControllerConfig(joint_names=['gripper_Right_1_Joint', 'gripper_Left_1_Joint'], lower=0.0, upper=0.91, stiffness=1000.0, damping=100, force_limit=5, friction=1, use_delta=False, use_target=False, interpolate=False, normalize_action=True, drive_mode='force', mimic={'gripper_Left_1_Joint': {'joint': 'gripper_Right_1_Joint', 'multiplier': 1.0, 'offset': 0.0}})",
+      "FLEET_CONTROLLER_VERIFIED absolute reflong_full_hold 128 PDJointPosMimicControllerConfig(joint_names=['gripper_Right_1_Joint', 'gripper_Left_1_Joint'], lower=0.0, upper=0.91, stiffness=1000.0, damping=100, force_limit=5, friction=1, use_delta=False, use_target=False, interpolate=False, normalize_action=True, drive_mode='force', mimic={'gripper_Left_1_Joint': {'joint': 'gripper_Right_1_Joint', 'multiplier': 1.0, 'offset': 0.0}})"
+    ],
+    "updates": {
+      "last": {
+        "iteration": 1919,
+        "step": 78602240,
+        "actual": 128,
+        "planned": 128,
+        "approx_kl": 0.025435084477066994,
+        "kl_limit": 0.05,
+        "learning_rate": 3.88e-05
+      },
+      "actual": 74326,
+      "planned": 245632
+    },
+    "first_eval": {
+      "control": "absolute",
+      "reward": "reflong_full_hold",
+      "phase": "formal_scratch",
+      "evaluation": 1,
+      "n": 32,
+      "seed": 20261010,
+      "checkpoint_iteration": 1,
+      "ever": {
+        "retry_failed_close": 0,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 0,
+        "lift_ever": 0,
+        "current_lift_hold": 0,
+        "verified_failed": 0,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0,
+        "home_success_ever": 0,
+        "home_current": 0
+      },
+      "at_end": {
+        "retry_failed_close": 0,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 0,
+        "lift_ever": 0,
+        "current_lift_hold": 0,
+        "verified_failed": 0,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0,
+        "home_success_ever": 0,
+        "home_current": 0
+      },
+      "mean": {
+        "action": 0.002600888255983591,
+        "close_saturated": 0.0,
+        "open_command": 0.0,
+        "closed_fraction": 0.4988662898540497,
+        "pair": 0.0,
+        "home_active": 0.0,
+        "home_reward_raw": 0.0,
+        "touch_table": 0.0,
+        "tcp_distance": 0.1661328822374344
+      },
+      "reopen_given_failed": null,
+      "regrasp_given_reopened": null,
+      "time_unix": 1795966257.30992
+    },
+    "latest_eval": {
+      "control": "absolute",
+      "reward": "reflong_full_hold",
+      "phase": "formal_scratch",
+      "evaluation": 39,
+      "n": 32,
+      "seed": 20261010,
+      "checkpoint_iteration": 1901,
+      "ever": {
+        "retry_failed_close": 3,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 29,
+        "lift_ever": 0,
+        "current_lift_hold": 0,
+        "verified_failed": 6,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0,
+        "home_success_ever": 0,
+        "home_current": 0
+      },
+      "at_end": {
+        "retry_failed_close": 3,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 29,
+        "lift_ever": 0,
+        "current_lift_hold": 0,
+        "verified_failed": 6,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0,
+        "home_success_ever": 0,
+        "home_current": 0
+      },
+      "mean": {
+        "action": 0.4114355742931366,
+        "close_saturated": 0.0,
+        "open_command": 0.06728515774011612,
+        "closed_fraction": 0.6336385011672974,
+        "pair": 0.7715820670127869,
+        "home_active": 0.7518554925918579,
+        "home_reward_raw": 0.0,
+        "touch_table": 0.0002929687616415322,
+        "tcp_distance": 0.03272215649485588
+      },
+      "reopen_given_failed": 0.0,
+      "regrasp_given_reopened": null,
+      "time_unix": 1796033467.8273253
+    },
+    "lease": {
+      "peak_mib": 15497,
+      "guard_mib": 22528,
+      "status": "running"
+    }
+  }
+}

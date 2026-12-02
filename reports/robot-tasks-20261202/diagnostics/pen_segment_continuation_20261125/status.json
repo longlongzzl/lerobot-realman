@@ -1,0 +1,102 @@
+{
+  "status": "completed",
+  "preferred_gpu": 4,
+  "id": "pen_segment_continue_4m_20261125_r1",
+  "workdir": "/data4/py/pen_segment_continue_4m_20261125_r1",
+  "artifacts": {
+    "STARTED": {
+      "id": "pen_segment_continue_4m_20261125_r1",
+      "pid": 2236322,
+      "birth": "235481942",
+      "at": 1795599178.9885476,
+      "role": "B"
+    },
+    "RESUMED": {
+      "steps": 4065536,
+      "updates": 63524,
+      "model": "ebe9c68d381d5056a6689d47a9b5eee4fb42cbdac0ec6bdffdb01e3444ecc9e1",
+      "adam_states": 58,
+      "reset_state": {
+        "table-workspace": "c4bfa663ab943f74f08efa8e9c07b23390aaa26b0dc40390b97928c2a7cead56",
+        "pen": "aa417bf3d3fe9c9fdceed30b2f214150a970028cbe824e9ec694c6ae64cb3390",
+        "holder": "9c04577540981c5dd0e5b381bb240d112668d68f1e2ee07ac1f349a1a13fb0a0",
+        "goal_pen": "4d0d9891de01ba8cb8c7630c6e4da058dbc1aee8fbfaaa7455b89b4d9344ab84",
+        "camera_mount": "591841a608014d18304d04d4825c7fe8bf82877d1a01303b04dff6e650d2fd3a",
+        "RM75": "806e939535901db044783f314042e670662ebe69ab67b48484011cc6bec14133"
+      },
+      "role": "segment",
+      "mm": 2.5,
+      "counts": [
+        16,
+        32,
+        16
+      ]
+    },
+    "FIRST_KL": {
+      "kl": -5.820766091346741e-09
+    },
+    "PROGRESS": {
+      "steps": 8063232,
+      "iteration": 985,
+      "updates": 124588,
+      "at": 1795726625.8201635,
+      "transitions": 8192.0,
+      "ready": 1464.0,
+      "center_ready": 1172.0,
+      "added_ready": 292.0,
+      "ready_closed_sum": 275.5658056139946,
+      "held_ticks": 0.0,
+      "finger_table_ticks": 0.0,
+      "arm_table_ticks": 0.0,
+      "raw_reward_difference": 47.65457832813263,
+      "off_gate_mismatches": 0.0
+    },
+    "FAILURE": null,
+    "COMPLETED": {
+      "steps": 8063232,
+      "iteration": 985,
+      "updates": 124588,
+      "at": 1795726625.8201635,
+      "transitions": 8192.0,
+      "ready": 1464.0,
+      "center_ready": 1172.0,
+      "added_ready": 292.0,
+      "ready_closed_sum": 275.5658056139946,
+      "held_ticks": 0.0,
+      "finger_table_ticks": 0.0,
+      "arm_table_ticks": 0.0,
+      "raw_reward_difference": 47.65457832813263,
+      "off_gate_mismatches": 0.0,
+      "checkpoint_sha": "0d7ccadf115c9232b6f161cfe610c37220671839fa8804f56d83b0734612a3d1",
+      "nodes": [
+        4565248,
+        5064960,
+        6064384,
+        7063808,
+        8063232
+      ]
+    }
+  },
+  "evaluations": {
+    "4565248": {
+      "eval_4565248_223011.npz": "33474e41176820ded4033f75548b086dbdde83161ae90fb133da277c6ac9b4ec",
+      "eval_4565248_223022.npz": "514c088a1cbe6b44808cbcf6d09d62a3e4f58d258bd46fb46b481287641b607c"
+    },
+    "5064960": {
+      "eval_5064960_223011.npz": "a3bf9a4760316bf96eb934f74ba8a7925102a9217128103d18b6271c2d604686",
+      "eval_5064960_223022.npz": "09ff46460504141be02a7b4ed838cfd2a5f1d84107c26843f757074ba0c2a9e9"
+    },
+    "6064384": {
+      "eval_6064384_223011.npz": "877a7a24f4cd2e2945870cbbb8cdf7e1bd6ac085bc48038dcab221442a4a4898",
+      "eval_6064384_223022.npz": "77422736f86619e373c986d2568c5d45a6ebf1915cb04332564ac854c584310d"
+    },
+    "7063808": {
+      "eval_7063808_223011.npz": "766625a5b5b4d184b8b04ec26451c7ce5959ae923bff01be01fa141d8128daf7",
+      "eval_7063808_223022.npz": "def872b4a859fe1893c82ecf7656e9eed469c4ac5997487e56e50e10795ad1fd"
+    },
+    "8063232": {
+      "eval_8063232_223011.npz": "63f43ebee28de9f2202a7e491dd60632bd1adcf7d2f764797619ab5b408a91dc",
+      "eval_8063232_223022.npz": "bd6775cad697f715895899705bb1562ee5b380369e3991a0a74f86a3e54bc79d"
+    }
+  }
+}

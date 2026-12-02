@@ -1,0 +1,88 @@
+{
+  "parts": [
+    {
+      "part": "01_frame_back_down",
+      "mass_g": 183.73464965820312,
+      "s": 18742.837890625,
+      "bbox": {
+        "depth": 192.0,
+        "height": 150.0,
+        "width": 310.0,
+        "x": 10.000009536743164,
+        "y": 64.0,
+        "z": 0.0
+      }
+    },
+    {
+      "part": "02_lower_front",
+      "mass_g": 47.229454040527344,
+      "s": 3101.461669921875,
+      "bbox": {
+        "depth": 87.0,
+        "height": 2.0,
+        "width": 304.3999938964844,
+        "x": 12.800000190734863,
+        "y": 116.5,
+        "z": 0.0
+      }
+    },
+    {
+      "part": "03_working_drawer",
+      "mass_g": 72.3059310913086,
+      "s": 4970.623046875,
+      "bbox": {
+        "depth": 145.0,
+        "height": 80.0,
+        "width": 304.3999938964844,
+        "x": 12.800000190734863,
+        "y": 87.50000762939453,
+        "z": 0.0
+      }
+    },
+    {
+      "part": "04_bridge_handle",
+      "mass_g": 19.842439651489258,
+      "s": 1810.4498291015625,
+      "bbox": {
+        "depth": 48.0,
+        "height": 16.0,
+        "width": 128.0,
+        "x": 101.0,
+        "y": 136.0,
+        "z": 0.0
+      }
+    },
+    {
+      "part": "05_top_crossbar",
+      "mass_g": 7.905001163482666,
+      "s": 1140.236328125,
+      "bbox": {
+        "depth": 9.999994277954102,
+        "height": 3.0,
+        "width": 306.0,
+        "x": 12.0,
+        "y": 155.00001525878906,
+        "z": 0.0
+      }
+    }
+  ],
+  "profile": {
+    "machine": "Bambu Lab H3C 0.4 nozzle",
+    "process": "0.20mm Standard @BBL H3C",
+    "filament": "Bambu PLA Basic @BBL H3C",
+    "software": "BambuStudio 02.09.01.70",
+    "infill_pct": 15,
+    "wall_loops": 2
+  },
+  "max_static_intersection_mm3": 0.0,
+  "sweep_ext_mm": [
+    0,
+    80,
+    1
+  ],
+  "ballast_gauge_mm": [
+    160,
+    90,
+    43
+  ]
+}

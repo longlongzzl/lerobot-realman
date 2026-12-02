@@ -1,0 +1,300 @@
+{
+  "host": "zz",
+  "started": "2026-12-02T15:04:19.355471+08:00",
+  "finished": "2026-12-02T15:04:19.997102+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "result.json": [
+      "100     result=R/(j['id']+'.result.json')",
+      "377   atomic(R/(j['id']+'.result.json'),result);d.update(result,status='idle');atomic(lease,d);emit('worker_finished',id=j['id'],**result)",
+      "797  p=R/(j['id']+'.result.json')",
+      "840  p=R/(j['id']+'.result.json')"
+    ],
+    "serial_start.json": [
+      "145      atomic(R/'serial_start.json',dict(id=j['id'],started=j['start_time'],workdir=j['workdir']))",
+      "556  p=R/'serial_start.json'",
+      "726  p=R/'serial_start.json'"
+    ],
+    "launch.json": [
+      "87  launch=R/(j['id']+'.launch.json');atomic(launch,j)",
+      "113      result=subprocess.run([j['command'][0],'-B',str(R/'queue_qualify_teacher.py'),str(R/(j['id']+'.launch.json'))],env=dict(os.environ,CUDA_VISIBLE_DEVICES=''),stdout=log,stderr=subprocess.STDOUT)",
+      "820   launch=json.loads((R/(j['id']+'.launch.json')).read_text())",
+      "842   old_launch=R/(j['id']+'.launch.json');launch=json.loads(old_launch.read_text())",
+      "1006     expected_launch = R / (job['id'] + '.launch.json')"
+    ],
+    "stale admission samples": [
+      "509  if not hist or time.time()-hist[-1]['time']>65:return False,dict(reason='stale admission samples')"
+    ],
+    "memory admission changed": [
+      "242     assert ok,('memory admission changed',evidence)"
+    ],
+    "def live(": [
+      "30 def live(pid):"
+    ],
+    "d.save_queue": [],
+    "history": [
+      [
+        "broom_route_ten_straight_path_1476_r1",
+        "running",
+        1796138893.9848053,
+        [
+          {
+            "iteration": 1897,
+            "policy_controls": 9371648,
+            "main_updates": 128,
+            "at": 1796194865.5254307,
+            "healthy": true
+          },
+          {
+            "iteration": 1898,
+            "policy_controls": 9379840,
+            "main_updates": 128,
+            "at": 1796194947.8161519,
+            "healthy": true
+          },
+          {
+            "iteration": 1899,
+            "policy_controls": 9388032,
+            "main_updates": 128,
+            "at": 1796195029.307411,
+            "healthy": true
+          }
+        ]
+      ],
+      [
+        "ours_tower_red_center_distance_s1_zz_20261202_r1",
+        "running",
+        1796150050.9757724,
+        [
+          {
+            "Adam_returned": 262116,
+            "actual_updates_this_iteration": 256,
+            "counts": {
+              "Adam_attempts": 262116,
+              "Adam_returned": 262116,
+              "actual_attempts": {
+                "eval": {
+                  "lane_controls": 1075200,
+                  "reconfigurations": 114,
+                  "reset_once": 114,
+                  "scene_steps": 179400
+                },
+                "train": {
+                  "lane_controls": 14450688,
+                  "reconfigurations": 76,
+                  "reset_once": 388,
+                  "scene_steps": 603300
+                }
+              },
+              "actual_returned": {
+                "eval": {
+                  "lane_controls": 1075200,
+                  "reconfigurations": 114,
+                  "reset_once": 114,
+                  "scene_steps": 179400
+                },
+                "train": {
+                  "lane_controls": 14450688,
+                  "reconfigurations": 76,
+                  "reset_once": 388,
+                  "scene_steps": 603300
+                }
+              },
+              "charged_training_controls": 14450688,
+              "fresh_model_Adam": 262116,
+              "historical_charged_training_controls": 0,
+              "lifetime_completed_Adam": 262116,
+              "model_step": 14450688,
+              "new_scratch_charged_training_controls": 14450688,
+              "original_training_cap": 29995008,
+              "parent_checkpoint": null,
+              "physical_limits": {
+                "eval": {
+                  "lane_controls": 2304000,
+                  "reconfigurations": 242,
+                  "reset_once": 6050,
+                  "scene_steps": 505200
+                },
+                "train": {
+                  "lane_controls": 29995008,
+                  "reconfigurations": 490,
+                  "reset_once": 5870675,
+                  "scene_steps": 142067880
+                }
+              },
+              "total_lanephysics_cap": 18200855040,
+              "total_scene_cap": 142573080
+            },
+            "elapsed_seconds": 44914.66344245151,
+            "healthy": true,
+            "iteration": 1176,
+            "model_step": 14450688,
+            "planned_updates_this_iteration": 256,
+            "zero_update_external_stop": false
+          },
+          {
+            "Adam_returned": 262372,
+            "actual_updates_this_iteration": 256,
+            "counts": {
+              "Adam_attempts": 262372,
+              "Adam_returned": 262372,
+              "actual_attempts": {
+                "eval": {
+                  "lane_controls": 1075200,
+                  "reconfigurations": 114,
+                  "reset_once": 114,
+                  "scene_steps": 179400
+                },
+                "train": {
+                  "lane_controls": 14462976,
+                  "reconfigurations": 76,
+                  "reset_once": 388,
+                  "scene_steps": 603780
+                }
+              },
+              "actual_returned": {
+                "eval": {
+                  "lane_controls": 1075200,
+                  "reconfigurations": 114,
+                  "reset_once": 114,
+                  "scene_steps": 179400
+                },
+                "train": {
+                  "lane_controls": 14462976,
+                  "reconfigurations": 76,
+                  "reset_once": 388,
+                  "scene_steps": 603780
+                }
+              },
+              "charged_training_controls": 14462976,
+              "fresh_model_Adam": 262372,
+              "historical_charged_training_controls": 0,
+              "lifetime_completed_Adam": 262372,
+              "model_step": 14462976,
+              "new_scratch_charged_training_controls": 14462976,
+              "original_training_cap": 29995008,
+              "parent_checkpoint": null,
+              "physical_limits": {
+                "eval": {
+                  "lane_controls": 2304000,
+                  "reconfigurations": 242,
+                  "reset_once": 6050,
+                  "scene_steps": 505200
+                },
+                "train": {
+                  "lane_controls": 29995008,
+                  "reconfigurations": 490,
+                  "reset_once": 5870675,
+                  "scene_steps": 142067880
+                }
+              },
+              "total_lanephysics_cap": 18200855040,
+              "total_scene_cap": 142573080
+            },
+            "elapsed_seconds": 44943.2716916278,
+            "healthy": true,
+            "iteration": 1177,
+            "model_step": 14462976,
+            "planned_updates_this_iteration": 256,
+            "zero_update_external_stop": false
+          },
+          {
+            "Adam_returned": 262628,
+            "actual_updates_this_iteration": 256,
+            "counts": {
+              "Adam_attempts": 262628,
+              "Adam_returned": 262628,
+              "actual_attempts": {
+                "eval": {
+                  "lane_controls": 1075200,
+                  "reconfigurations": 114,
+                  "reset_once": 114,
+                  "scene_steps": 179400
+                },
+                "train": {
+                  "lane_controls": 14475264,
+                  "reconfigurations": 76,
+                  "reset_once": 388,
+                  "scene_steps": 604260
+                }
+              },
+              "actual_returned": {
+                "eval": {
+                  "lane_controls": 1075200,
+                  "reconfigurations": 114,
+                  "reset_once": 114,
+                  "scene_steps": 179400
+                },
+                "train": {
+                  "lane_controls": 14475264,
+                  "reconfigurations": 76,
+                  "reset_once": 388,
+                  "scene_steps": 604260
+                }
+              },
+              "charged_training_controls": 14475264,
+              "fresh_model_Adam": 262628,
+              "historical_charged_training_controls": 0,
+              "lifetime_completed_Adam": 262628,
+              "model_step": 14475264,
+              "new_scratch_charged_training_controls": 14475264,
+              "original_training_cap": 29995008,
+              "parent_checkpoint": null,
+              "physical_limits": {
+                "eval": {
+                  "lane_controls": 2304000,
+                  "reconfigurations": 242,
+                  "reset_once": 6050,
+                  "scene_steps": 505200
+                },
+                "train": {
+                  "lane_controls": 29995008,
+                  "reconfigurations": 490,
+                  "reset_once": 5870675,
+                  "scene_steps": 142067880
+                }
+              },
+              "total_lanephysics_cap": 18200855040,
+              "total_scene_cap": 142573080
+            },
+            "elapsed_seconds": 44971.87078458816,
+            "healthy": true,
+            "iteration": 1178,
+            "model_step": 14475264,
+            "planned_updates_this_iteration": 256,
+            "zero_update_external_stop": false
+          }
+        ]
+      ],
+      [
+        "eval_broom_route_ten_safe_path_1476_r1_1604",
+        "completed",
+        1796150852.958259,
+        [
+          {
+            "healthy": true,
+            "step": 1,
+            "time": 1796151122.3227937
+          },
+          {
+            "healthy": true,
+            "step": 10,
+            "time": 1796151151.6878135
+          },
+          {
+            "healthy": true,
+            "step": 20,
+            "time": 1796151185.210279
+          }
+        ]
+      ],
+      [
+        "eval_broom_route_ten_straight_path_1476_r1_1604",
+        "failed",
+        1796158364.1776686,
+        []
+      ]
+    ]
+  }
+}

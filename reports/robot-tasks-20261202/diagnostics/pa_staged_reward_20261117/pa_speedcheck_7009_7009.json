@@ -1,0 +1,57 @@
+{
+  "host": "7009",
+  "started": "2026-11-30T15:37:03.340313+08:00",
+  "finished": "2026-11-30T15:37:03.933070+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "controls": 2725616,
+    "age": 0,
+    "n": 16,
+    "horizon": 320,
+    "rounds": 532,
+    "all": {
+      "sps": 45.59,
+      "seconds": 110.43,
+      "elapsed_hours": 16.564
+    },
+    "last50": {
+      "sps": 44.11,
+      "seconds": 115.99,
+      "elapsed_hours": 1.612
+    },
+    "matched": {
+      "sps": 45.6,
+      "seconds": 110.4,
+      "elapsed_hours": 16.498
+    },
+    "first_hour": {
+      "sps": 42.26,
+      "seconds": 110.6,
+      "elapsed_hours": 1.043
+    },
+    "evaluation": 61440,
+    "eta_days": 12.001693841241986,
+    "gpu": "0, NVIDIA GeForce RTX 3090, 50 %, 15539 MiB\n1, NVIDIA GeForce RTX 3090, 9 %, 6993 MiB",
+    "latest_eval": {
+      "ever_grasp": 0.0,
+      "ever_lift": 0.0,
+      "hold_end": 0.0,
+      "first_attempt_lift": 0,
+      "verified_first_failure": 0,
+      "reopened_after_failure": 0,
+      "reclosed_after_failure": 0,
+      "regrasped_after_failure": 0,
+      "stable_lift_after_retry": 0,
+      "episodes": 64,
+      "no_monitored_attempt": 64,
+      "first_attempt_unresolved": 0,
+      "first_failure_by_reason": {
+        "empty_close": 0,
+        "lost_before_lift": 0,
+        "abandoned_before_lift": 0
+      },
+      "median_retry_success_tick": null
+    }
+  }
+}

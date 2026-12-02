@@ -1,0 +1,22 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T14:23:19.133987+08:00",
+  "finished": "2026-12-01T14:23:23.518327+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job": "pipeline_cup_nesting_paper_s1_2222_20261201_r1",
+    "workdir": "/data4/py/cup_nesting_paper_s1_2222_20261201_r1",
+    "files": 82,
+    "cpu_rc": 1,
+    "cpu_stdout": "",
+    "cpu_stderr": "Traceback (most recent call last):\n  File \"<string>\", line 8, in <module>\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r1/paper_entry.py\", line 18, in <module>\n    from paper_cup_env import ENV_ID, HORIZON, ROIS\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r1/paper_cup_env.py\", line 13, in <module>\n    from mani_skill.envs.sapien_env import BaseEnv\nModuleNotFoundError: No module named 'mani_skill'\n",
+    "mem": 0.4177357022100653,
+    "gpu": "0, 24576, 10442, 46\n1, 24576, 2, 0\n2, 24576, 3, 0\n3, 24576, 8519, 35\n4, 24576, 10610, 12\n5, 24576, 8503, 0\n6, 24576, 10524, 28\n7, 24576, 10411, 31\n",
+    "storage_ok": true,
+    "free_bytes": 13707981651968,
+    "lease_root": "/data4/py/claude_gpu_leases",
+    "verified_source": "def verified(j):\n for n,h in j.get('transfer_manifest',{}).items():\n  p=pathlib.Path(j['workdir'])/n\n  if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=h:return False\n return bool(j.get('transfer_manifest'))\n",
+    "admission_header": "def admission(j,g,u,total,free,others):\n if _short_eval(j):\n  errors=_eval_admission_errors(j,R)\n  if errors:return False,dict(reason='short evaluation preparation incomplete',missing=errors)\n if C['host']=='2222' and g==1 and not _short_eval(j):return False,dict(reason='GPU1 reserved for <=1h short jobs; ops14c entries are long training')\n if any(str(p) in j.get('avoid_shared_leases',[]) for p,d in others):return False,dict(reason='prior tier1 SPS regression; wait for another sharing slot')\n if not new_budget(j):return False,dict(reason='no measured/smoke peak evidence')\n apps=[]\n for row in command(['nvidia-smi','--query-compute-apps=gpu_uuid,pid,used_memory','--format=csv,noheader,nounits']).splitlines():\n  uu,pid,used=[x.strip() for x in row.split(',')]\n  if uu==u:apps.append((int(pid),int(used)))\n accounted=set();peaks=[]\n for p,d in others:\n  ids=set()\n  for key in ['worker_pid','supervisor_pid']:\n   if live(d.get(key)):ids.update(proc_tree(d[key]))\n  actual=sum(v for pid,v in apps if pid in ids and pid not in accounted);accounted.update(ids)\n  peak=measured(d)"
+  }
+}

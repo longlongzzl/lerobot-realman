@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-29T22:34:57.450381+08:00",
+  "finished": "2026-11-29T22:34:58.500663+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "main running 1 29222448 0 None\n24002560 {'episodes': 64, 'ever_grasp': 1.0, 'ever_lift': 0.0, 'stable_lift_after_retry': 0} empty/reopen 36 0\n25000960 {'episodes': 64, 'ever_grasp': 0.0, 'ever_lift': 0.0, 'stable_lift_after_retry': 0} empty/reopen 51 0\n26004480 {'episodes': 64, 'ever_grasp': 0.0, 'ever_lift': 0.0, 'stable_lift_after_retry': 0} empty/reopen 0 0\n27002880 {'episodes': 64, 'ever_grasp': 0.0, 'ever_lift': 0.0, 'stable_lift_after_retry': 0} empty/reopen 0 0\n28001280 {'episodes': 64, 'ever_grasp': 1.0, 'ever_lift': 0.0, 'stable_lift_after_retry': 0} empty/reopen 48 0\n29004800 {'episodes': 64, 'ever_grasp': 0.0, 'ever_lift': 0.0, 'stable_lift_after_retry': 0} empty/reopen 7 0\nserial_start.json {'id': 'pa_retry_paired_20261127_r1', 'started': 1795793502.3965375, 'workdir': '/data-training/zz/claude_robot_rl/out/pa_retry_paired_20261127_r1'}\nNEEDS_MAIN.json {'reason': 'RAM/storage admission protection', 'ram_available_fraction': 0.6936765447867307, 'disk_free': 3549207818240, 'storage_ok': True, 'timestamp': 1795962895.0850215}\n"
+}

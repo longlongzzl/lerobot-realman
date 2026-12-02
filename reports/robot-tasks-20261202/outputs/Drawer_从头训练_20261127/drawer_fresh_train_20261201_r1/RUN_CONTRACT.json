@@ -1,0 +1,27 @@
+{
+  "kind": "train",
+  "training_cap_per_arm": 3993600,
+  "random_initialization": false,
+  "checkpoint": "/data-training/zz/claude_robot_rl/out/drawer_fresh_train_20261201_r1/source_weights.pt",
+  "tcl_weight": 0,
+  "absolute_gripper": true,
+  "cabinet_mass_kg": 5,
+  "forbid_base_translation_m": 0.01,
+  "forbid_base_lift_m": 0.005,
+  "forbid_base_rotation_degrees": 3,
+  "objective": "stable_grasp",
+  "hold_controls": 20,
+  "initial_jaw_drive_rad": 0.69,
+  "natural_fraction": 0.5,
+  "ready_unheld_fraction": 0.25,
+  "held_fraction": 0.25,
+  "holdout_source_ids": [
+    54,
+    66
+  ],
+  "natural_eval_only": true,
+  "checkpoint_sha256": "3629919bc71f788d80c29a411c66d95d4f51c81f303753a10daf6da2f5a4295f",
+  "resume_iteration": 32,
+  "source_job": "drawer_fresh_train_20261130_r3",
+  "previous_sampled_steps": 1269760
+}

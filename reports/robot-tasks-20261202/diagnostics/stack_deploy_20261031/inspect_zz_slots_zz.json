@@ -1,0 +1,473 @@
+{
+  "host": "zz",
+  "started": "2026-12-02T02:26:14.406033+08:00",
+  "finished": "2026-12-02T02:26:16.499374+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "cards": [
+      {
+        "g": "0",
+        "free": "18995",
+        "own": [],
+        "external": [
+          [
+            "1478203",
+            "416",
+            [
+              1003,
+              1478203,
+              1478203,
+              [
+                "/data-training/lpy/comfyui-h3/env-fast/bin/python",
+                "main.py",
+                "--listen"
+              ]
+            ]
+          ],
+          [
+            "1573245",
+            "6896",
+            [
+              1006,
+              1573245,
+              1573245,
+              [
+                "/home/lyt/miniconda3/envs/lyt_isaac50/bin/python",
+                "-m",
+                "robolab.services.servers.sam3_server"
+              ]
+            ]
+          ],
+          [
+            "1573988",
+            "54714",
+            [
+              1006,
+              1573246,
+              1573246,
+              [
+                "VLLM::EngineCore",
+                "",
+                ""
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "g": "1",
+        "free": "68733",
+        "own": [
+          [
+            "pa_closed20_du_resume_20261201_r1",
+            true
+          ]
+        ],
+        "external": [
+          [
+            "1479230",
+            "416",
+            [
+              1003,
+              1479230,
+              1479230,
+              [
+                "/data-training/lpy/comfyui-h3/env-fast/bin/python",
+                "main.py",
+                "--listen"
+              ]
+            ]
+          ],
+          [
+            "4132856",
+            "3944",
+            [
+              0,
+              4132855,
+              4132847,
+              [
+                "/root/kissqy_training/engine/.venv/bin/python",
+                "-u",
+                "stride_posture_superrl.py"
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "g": "2",
+        "free": "52791",
+        "own": [
+          [
+            "stack_pick_grasp95_cp211_resume_zz_20261201_r1",
+            null
+          ]
+        ],
+        "external": [
+          [
+            "1477250",
+            "416",
+            [
+              1003,
+              1477250,
+              1477250,
+              [
+                "/data-training/lpy/comfyui-h3/env-fast/bin/python",
+                "/data-training/lpy/comfyui-h3/app/main.py",
+                "--listen"
+              ]
+            ]
+          ],
+          [
+            "1478102",
+            "416",
+            [
+              1003,
+              1478102,
+              1478102,
+              [
+                "/data-training/lpy/comfyui-h3/env-fast/bin/python",
+                "main.py",
+                "--listen"
+              ]
+            ]
+          ],
+          [
+            "58248",
+            "7456",
+            [
+              1006,
+              58248,
+              58248,
+              [
+                "/home/lyt/miniconda3/envs/lyt_isaac50/bin/python",
+                "-m",
+                "robolab.services.servers.contact_graspnet_server"
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "g": "3",
+        "free": "45996",
+        "own": [
+          [
+            "broom_route_ten_safe_path_1476_r1",
+            false
+          ]
+        ],
+        "external": [
+          [
+            "1479619",
+            "416",
+            [
+              1003,
+              1479619,
+              1479619,
+              [
+                "/data-training/lpy/comfyui-h3/env-fast/bin/python",
+                "main.py",
+                "--listen"
+              ]
+            ]
+          ],
+          [
+            "2745021",
+            "8964",
+            [
+              1003,
+              2745018,
+              2745018,
+              [
+                "./build-cuda/bin/llama-server",
+                "-m",
+                "./candidates/Qwen3.5-9B-Q8_0.gguf"
+              ]
+            ]
+          ],
+          [
+            "2422186",
+            "16692",
+            [
+              1003,
+              2422178,
+              2422178,
+              [
+                "build-cuda/bin/llama-server",
+                "-m",
+                "candidates/Qwen3.6-27B-Q4_K_M.gguf"
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "g": "4",
+        "free": "59743",
+        "own": [
+          [
+            "drawer_h3c_rounded_train_20261201_r2",
+            null
+          ],
+          [
+            "broom_route_ten_straight_path_1476_r1",
+            false
+          ]
+        ],
+        "external": [
+          [
+            "1471325",
+            "416",
+            [
+              1003,
+              1471325,
+              1471325,
+              [
+                "/data-training/lpy/comfyui-h3/env-fast/bin/python",
+                "main.py",
+                "--listen"
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "g": "5",
+        "free": "15380",
+        "own": [],
+        "external": [
+          [
+            "1479329",
+            "416",
+            [
+              1003,
+              1479329,
+              1479329,
+              [
+                "/data-training/lpy/comfyui-h3/env-fast/bin/python",
+                "main.py",
+                "--listen"
+              ]
+            ]
+          ],
+          [
+            "4109914",
+            "3782",
+            [
+              1003,
+              4109914,
+              4109914,
+              [
+                "/data-training/lpy/dba/.venv-tts/bin/python",
+                "-I",
+                "/data-training/lpy/dba/scripts/tts_server.py"
+              ]
+            ]
+          ],
+          [
+            "178603",
+            "2406",
+            [
+              1003,
+              178603,
+              178603,
+              [
+                "/data-training/lpy/dba/.venv-asr/bin/python",
+                "-I",
+                "/data-training/lpy/dba/scripts/detect_server.py"
+              ]
+            ]
+          ],
+          [
+            "2832934",
+            "5250",
+            [
+              1003,
+              2832520,
+              2832520,
+              [
+                "VLLM::EngineCore",
+                "",
+                ""
+              ]
+            ]
+          ],
+          [
+            "3183701",
+            "53860",
+            [
+              1003,
+              3171233,
+              3171233,
+              [
+                "VLLM::EngineCore",
+                "",
+                ""
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "g": "6",
+        "free": "65844",
+        "own": [],
+        "external": [
+          [
+            "1479441",
+            "416",
+            [
+              1003,
+              1479441,
+              1479441,
+              [
+                "/data-training/lpy/comfyui-h3/env-fast/bin/python",
+                "main.py",
+                "--listen"
+              ]
+            ]
+          ],
+          [
+            "2385466",
+            "10832",
+            [
+              1003,
+              2385460,
+              2385460,
+              [
+                "/data-training/lpy/world-crafter-qwen/build-cuda/bin/llama-server",
+                "-m",
+                "/data-training/lpy/world-crafter-qwen/candidates/Qwen3.5-9B-Q8_0.gguf"
+              ]
+            ]
+          ],
+          [
+            "4128984",
+            "4026",
+            [
+              0,
+              4128983,
+              4128975,
+              [
+                "/root/kissqy_training/engine/.venv/bin/python",
+                "-u",
+                "stride_posture_superrl.py"
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "g": "7",
+        "free": "58155",
+        "own": [
+          [
+            "broom_rear_3d_510_zz_1130_r1",
+            false
+          ]
+        ],
+        "external": [
+          [
+            "1479533",
+            "416",
+            [
+              1003,
+              1479533,
+              1479533,
+              [
+                "/data-training/lpy/comfyui-h3/env-fast/bin/python",
+                "main.py",
+                "--listen"
+              ]
+            ]
+          ],
+          [
+            "498084",
+            "2666",
+            [
+              1003,
+              498072,
+              498072,
+              [
+                "/data-training/lpy/world-crafter-qwen/build-cuda/bin/llama-server",
+                "-m",
+                "/data-training/lpy/world-crafter-qwen/model.gguf"
+              ]
+            ]
+          ],
+          [
+            "1378007",
+            "10832",
+            [
+              1003,
+              1377992,
+              1377992,
+              [
+                "/data-training/lpy/world-crafter-qwen/build-cuda/bin/llama-server",
+                "-m",
+                "/data-training/lpy/world-crafter-qwen/candidates/Qwen3.5-9B-Q8_0.gguf"
+              ]
+            ]
+          ]
+        ]
+      }
+    ],
+    "daemon": {
+      "pid": 367780,
+      "started": 1795614336.9139209,
+      "host": "zz"
+    },
+    "cmd": "/usr/bin/python3 -B -u /data-training/zz/claude_robot_rl/out/dispatcher_ops16/unified_dispatcher.py ",
+    "runtime_files": [
+      "close6400_reload_20261109.log",
+      "stack_live_feedback_r3_reload2390.log",
+      "stack_dynamic_pairing_reload_20261110.log",
+      "close_hold4800_reload_20261110.log",
+      "stack_bank_order706_reload_20261110.log",
+      "close_matched4800_reload_20261110.log",
+      "ball_phase128_r2_reload_20261110.log",
+      "stack_restore0_reload_20261110.log",
+      "stack_live_feedback_r2_reload2370.log",
+      "stack_live_feedback_r4_reload2574.log",
+      "stack_close400_reload_20261109.log",
+      "pick10240_reload_20261109.log",
+      "pa640_reload_20261109.log",
+      "close_repeat2034_reload_20261110.log",
+      "close6400r2_reload_20261109.log",
+      "close_governor2185_reload_20261110.log",
+      "drawer_observable1920_reload2224.log",
+      "ball_phase128_r1_failure_reload_v2_20261110.log",
+      "stack_extension_reload_0625.log",
+      "drawer3840r2_reload_20261109.log",
+      "stack_live_failed_reload2311.log",
+      "ball_phase128_reload_20261110.log",
+      "config.before_claude_pack_20261106_1943.json",
+      "stack_dynamic_pairing_r2_reload_20261110.log",
+      "config.json",
+      "stack_factorial_postsettling_reload_20261110.log",
+      "close_reset0_reload_20261110.log",
+      "close6400r3_reload_20261109.log",
+      "stack_live_failed_r2_reload_sol2385.log",
+      "stack_live_feedback_reload2265.log",
+      "daemon_close_migration.log",
+      "daemon.log",
+      "stack_closehold400_r2_reload_20261110.log",
+      "drawer3840_reload_20261109.log",
+      "config.before_claude_jobcap3_20261106.json",
+      "stack_restore0_r2_reload_20261110.log",
+      "pick_final1220_r2_reload_20261110.log",
+      "close_encoder25600_r1965_reload_20261110.log",
+      "drawer_contact960_reload_20261110.log",
+      "dispatcher_env_before_claude_restart.txt",
+      "stack_bank_order706_r2_reload_20261110.log",
+      "close_pose_failed_reload_sol2463.log",
+      "daemon_pa_reload.log",
+      "stack_live_failed_r3_reload_sol2416.log",
+      "close_governor_failed_reload2364.log",
+      "stack_closehold400_reload_20261110.log"
+    ],
+    "time": 1796149577.066418
+  }
+}

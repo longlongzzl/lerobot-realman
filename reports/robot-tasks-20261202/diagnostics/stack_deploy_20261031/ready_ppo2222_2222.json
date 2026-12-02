@@ -1,0 +1,39 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T20:57:33.586902+08:00",
+  "finished": "2026-11-30T20:57:35.651930+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_open_plateau_ppo_s1_2222_20261130_r2",
+    "ready": true,
+    "ppo_sha": "7137385e91f772a78fe9160f85aaa9232ab43234d59266c6575a1f1b46ea8158",
+    "cold": {
+      "path": "/data4/py/codex_tower_open_plateau_ppo_s1_2222_20261130_r2/artifacts/inputs/phase_handoff_step0.pt",
+      "sha256": "8e9567013e3fe5a62d181503165eba01c898d621b1c252e691c843115fff43fe",
+      "bytes": 7762017,
+      "model_digest": "fca69146984fdbdcaa68d9aa255b1a59076b25d0413b2dda950f5d6d7c4aafd3",
+      "model_step": 0,
+      "optimizer_steps": 0,
+      "optimizer_states": 0,
+      "parent_checkpoint": null
+    },
+    "gpus": [
+      [
+        0,
+        3818,
+        1,
+        true,
+        true
+      ],
+      [
+        2,
+        3,
+        0,
+        false,
+        true
+      ]
+    ],
+    "lease_root": "/data4/py/claude_gpu_leases"
+  }
+}

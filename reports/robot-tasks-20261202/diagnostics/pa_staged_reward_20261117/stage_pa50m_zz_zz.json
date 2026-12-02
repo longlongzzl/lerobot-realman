@@ -1,0 +1,12 @@
+{
+  "host": "zz",
+  "started": "2026-11-26T19:00:12.464255+08:00",
+  "finished": "2026-11-26T19:00:24.123718+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "workdir": "/data-training/zz/claude_robot_rl/out/pa_grasp_fresh50m_zz_20261126_r1",
+    "rc": 0,
+    "output": "\u001b[33;1m2026-11-26 19:00:22,845 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n\u001b[33;1m2026-11-26 19:00:22,864 - mani_skill  - WARNING - Env RM75GraspMoveVisdex-v1 is already registered. Skip registration.\u001b[0m\n/data-training/zz/claude_robot_rl/assets/reference7009/lerobot-sim2real/test2017\n"
+  }
+}

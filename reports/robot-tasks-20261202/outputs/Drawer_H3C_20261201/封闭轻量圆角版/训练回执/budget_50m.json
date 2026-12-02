@@ -1,0 +1,44 @@
+{
+  "job": "drawer_h3c_rounded_continue_50m_20261202_r1",
+  "parent": "drawer_h3c_rounded_train_20261201_r2",
+  "status": "queued",
+  "hold_reason": "waiting_for_drawer_round_640_final_weights",
+  "authorized_total": 50000000,
+  "planned_total": 49991680,
+  "additional_steps": 36884480,
+  "starts_at_iteration": 641,
+  "ends_at_iteration": 2441,
+  "cpu_waiter_pid": 4179631,
+  "created": 1796149315.401478,
+  "parent_status": "running",
+  "parent_latest": {
+    "iteration": 171,
+    "training_steps": 3502080,
+    "optimizer_steps": 56,
+    "kl": 0.010715807788074017,
+    "policy_loss": -0.011481822468340397,
+    "valid_workspace_samples": 8573,
+    "time": 1796149297.5017884,
+    "healthy": true
+  },
+  "parent_last_eval": {
+    "batch": 10,
+    "group": 0,
+    "n": 32,
+    "clean_contact": 0,
+    "clean_hold_1s": 0,
+    "opened": 0,
+    "withdrawn": 0,
+    "withdrawn_at_end": 0,
+    "video": "rounded_natural_0010_lane0.mp4"
+  },
+  "checkpoints": "model weights; Adam restarts at the boundary",
+  "preflight": {
+    "rc": 0,
+    "start_iteration": 641,
+    "end_iteration": 2441,
+    "total_steps": 49991680,
+    "additional_steps": 36884480
+  },
+  "verified_manifest": true
+}

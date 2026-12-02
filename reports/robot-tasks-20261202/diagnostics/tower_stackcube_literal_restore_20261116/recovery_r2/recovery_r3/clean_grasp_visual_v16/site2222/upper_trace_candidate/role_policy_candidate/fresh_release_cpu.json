@@ -1,0 +1,32 @@
+{
+  "model": "fca69146984fdbdcaa68d9aa255b1a59076b25d0413b2dda950f5d6d7c4aafd3",
+  "fresh_initializer": true,
+  "recorded_handoff": true,
+  "actor_params_unchanged": true,
+  "checks": [
+    {
+      "role_rows": 0,
+      "modified_pixels": 0,
+      "max_mean_error": 0.0,
+      "max_vs_raw": 0.0,
+      "shuffled_logratio_error": 0.0
+    },
+    {
+      "role_rows": 4,
+      "modified_pixels": 0,
+      "max_mean_error": 1.862645149230957e-09,
+      "max_vs_raw": 1.862645149230957e-09,
+      "shuffled_logratio_error": 0.0
+    },
+    {
+      "role_rows": 8,
+      "modified_pixels": 0,
+      "max_mean_error": 0.0,
+      "max_vs_raw": 0.0,
+      "shuffled_logratio_error": 0.0
+    }
+  ],
+  "raw_critic_aux_and_roi_match": true,
+  "optimizer_updates": 0,
+  "camera_sha": "ee867fabb8bc5c4bc2f9825677269d9df78e5a52e1afc2e5bd8afd7fa240e056"
+}

@@ -1,0 +1,17 @@
+{
+  "host": "zz",
+  "started": "2026-11-26T19:53:32.415883+08:00",
+  "finished": "2026-11-26T19:53:32.912441+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "rounds": 73,
+    "last_critic": 36,
+    "all": {
+      "episodes": 1168,
+      "ever_grasp": 4.0,
+      "ever_lift": 0.0,
+      "stable_lift_after_retry": 0
+    }
+  }
+}

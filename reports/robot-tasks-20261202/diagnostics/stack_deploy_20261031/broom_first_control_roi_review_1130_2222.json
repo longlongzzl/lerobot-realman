@@ -1,0 +1,91 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T20:26:51.910072+08:00",
+  "finished": "2026-11-30T20:26:56.886487+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "model": "resume_1974_model.pt",
+    "reference_detector": {
+      "n": 18,
+      "sha256": "64d954e25ac52b0a6e125c0644f07957e7ba3fa58fcab3a748944febb60f62d7"
+    },
+    "model_detector": {
+      "n": 18,
+      "sha256": "64d954e25ac52b0a6e125c0644f07957e7ba3fa58fcab3a748944febb60f62d7"
+    },
+    "first_control": {
+      "dustpan": {
+        "n": 64,
+        "visible_gt": 64,
+        "degenerate_pred": 0,
+        "zero_iou_on_visible": 0,
+        "median_iou": 0.8261350393295288,
+        "median_center_error_pixels": 2.3680338859558105
+      },
+      "paper": {
+        "n": 64,
+        "visible_gt": 64,
+        "degenerate_pred": 0,
+        "zero_iou_on_visible": 2,
+        "median_iou": 0.37871915102005005,
+        "median_center_error_pixels": 5.418876647949219
+      },
+      "gripper": {
+        "n": 64,
+        "visible_gt": 64,
+        "degenerate_pred": 0,
+        "zero_iou_on_visible": 0,
+        "median_iou": 0.6333372592926025,
+        "median_center_error_pixels": 5.556425094604492
+      }
+    },
+    "first_example": {
+      "gt": [
+        [
+          81.0,
+          40.0,
+          106.0,
+          86.0
+        ],
+        [
+          66.0,
+          85.0,
+          82.0,
+          103.0
+        ],
+        [
+          52.0,
+          63.0,
+          83.0,
+          85.0
+        ]
+      ],
+      "pred": [
+        [
+          80.0,
+          37.0,
+          107.0,
+          85.0
+        ],
+        [
+          67.0,
+          86.0,
+          79.0,
+          98.0
+        ],
+        [
+          41.0,
+          66.0,
+          75.0,
+          90.0
+        ]
+      ],
+      "image_shape": [
+        128,
+        128,
+        3
+      ]
+    }
+  }
+}

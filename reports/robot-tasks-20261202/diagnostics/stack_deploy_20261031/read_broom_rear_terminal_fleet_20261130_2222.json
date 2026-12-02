@@ -1,0 +1,31 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T15:31:13.078169+08:00",
+  "finished": "2026-11-30T15:31:14.028522+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "TRAINING_GUARD.json": {
+      "exit_code": 1,
+      "reason": null,
+      "step": null,
+      "steps": null,
+      "status": null
+    },
+    "train.log": [
+      "    row=dict(controls=count,samples=count*b.num_envs,episode_resets=episode_starts,",
+      "  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/rear_sweep_reward.py\", line 130, in reward",
+      "    base = previous_reward(env, obs, action, info)",
+      "  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/brush_height_reward.py\", line 39, in reward",
+      "    terminal = terminal_reward(self, obs, action, info)",
+      "  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/terminal_sweep_reward.py\", line 26, in reward",
+      "    native_reward(self, obs, action, info)",
+      "  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/runtime/stop_reward14.py\", line 34, in compute",
+      "    base=reward(self,obs,action,info)",
+      "  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/runtime/RM75_sweep_table_v60.py\", line 72, in compute_dense_reward",
+      "    assert torch.allclose(rebuilt[fresh], old[fresh], atol=1e-3), float((rebuilt - old)[fresh].abs().max())",
+      "AssertionError: 0.24235820770263672"
+    ],
+    "pids_alive": []
+  }
+}

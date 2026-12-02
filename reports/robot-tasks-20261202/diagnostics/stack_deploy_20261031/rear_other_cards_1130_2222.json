@@ -1,0 +1,12 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T21:56:29.602484+08:00",
+  "finished": "2026-11-30T21:56:30.562560+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "cards": "0, NVIDIA GeForce RTX 3090, 24576, 24209, 0\n1, NVIDIA GeForce RTX 3090, 24576, 24251, 0\n2, NVIDIA GeForce RTX 3090, 24576, 16855, 38\n3, NVIDIA GeForce RTX 3090, 24576, 15735, 0\n4, NVIDIA GeForce RTX 3090, 24576, 14928, 0\n5, NVIDIA GeForce RTX 3090, 24576, 15751, 0\n6, NVIDIA GeForce RTX 3090, 24576, 15578, 63\n7, NVIDIA GeForce RTX 3090, 24576, 15062, 36",
+    "staged": true,
+    "host": "server"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "f9c1fc6d3ac14e86885e9c9940496bb7",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "episodes": 8,
+    "rows": [
+      {
+        "seed": 215831,
+        "lane": 15,
+        "controls": 13,
+        "max_error": 1.1920928955078125e-07,
+        "closer_steps": 8,
+        "closer_reward_increased": 8,
+        "farther_steps": 3,
+        "farther_reward_decreased": 3,
+        "reward_min": 1.5760867595672607,
+        "reward_max": 1.5918036699295044,
+        "t": 134
+      },
+      {
+        "seed": 675793,
+        "lane": 21,
+        "controls": 22,
+        "max_error": 1.1920928955078125e-07,
+        "closer_steps": 6,
+        "closer_reward_increased": 6,
+        "farther_steps": 14,
+        "farther_reward_decreased": 14,
+        "reward_min": 1.5780483484268188,
+        "reward_max": 1.6101529598236084,
+        "t": 235
+      },
+      {
+        "seed": 675793,
+        "lane": 23,
+        "controls": 32,
+        "max_error": 1.1920928955078125e-07,
+        "closer_steps": 11,
+        "closer_reward_increased": 11,
+        "farther_steps": 19,
+        "farther_reward_decreased": 19,
+        "reward_min": 1.5558338165283203,
+        "reward_max": 1.5939838886260986,
+        "t": 127
+      },
+      {
+        "seed": 784331,
+        "lane": 3,
+        "controls": 9,
+        "max_error": 0.0,
+        "closer_steps": 5,
+        "closer_reward_increased": 5,
+        "farther_steps": 1,
+        "farther_reward_decreased": 1,
+        "reward_min": 1.5744839906692505,
+        "reward_max": 1.5914126634597778,
+        "t": 91
+      },
+      {
+        "seed": 359263,
+        "lane": 0,
+        "controls": 5,
+        "max_error": 1.1920928955078125e-07,
+        "closer_steps": 0,
+        "closer_reward_increased": 0,
+        "farther_steps": 3,
+        "farther_reward_decreased": 3,
+        "reward_min": 1.5888322591781616,
+        "reward_max": 1.5923322439193726,
+        "t": 106
+      },
+      {
+        "seed": 359263,
+        "lane": 17,
+        "controls": 16,
+        "max_error": 1.1920928955078125e-07,
+        "closer_steps": 0,
+        "closer_reward_increased": 0,
+        "farther_steps": 15,
+        "farther_reward_decreased": 15,
+        "reward_min": 1.5371794700622559,
+        "reward_max": 1.5609533786773682,
+        "t": 84
+      },
+      {
+        "seed": 359263,
+        "lane": 25,
+        "controls": 3,
+        "max_error": 0.0,
+        "closer_steps": 2,
+        "closer_reward_increased": 2,
+        "farther_steps": 0,
+        "farther_reward_decreased": 0,
+        "reward_min": 1.587870478630066,
+        "reward_max": 1.6002531051635742,
+        "t": 94
+      },
+      {
+        "seed": 359263,
+        "lane": 28,
+        "controls": 19,
+        "max_error": 1.1920928955078125e-07,
+        "closer_steps": 14,
+        "closer_reward_increased": 14,
+        "farther_steps": 0,
+        "farther_reward_decreased": 0,
+        "reward_min": 1.5672643184661865,
+        "reward_max": 1.5844939947128296,
+        "t": 103
+      }
+    ],
+    "worst_formula_error": 1.1920928955078125e-07,
+    "totals": {
+      "controls": 119,
+      "closer_steps": 46,
+      "closer_reward_increased": 46,
+      "farther_steps": 55,
+      "farther_reward_decreased": 55
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-26T06:02:29.087526+08:00",
+  "finished": "2026-11-26T06:02:29.318787+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

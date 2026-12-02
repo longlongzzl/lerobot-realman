@@ -1,0 +1,137 @@
+{
+  "info": {
+    "iteration": 1648,
+    "training_steps": 8437760,
+    "seed": 300104,
+    "closed_lanes": [
+      16,
+      11,
+      3
+    ],
+    "initial_measured_jaws": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.9100000262260437,
+        0.9100000262260437
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.9100000262260437,
+        0.9100000262260437
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.9100000262260437,
+        0.9100000262260437
+      ]
+    ],
+    "stats": {
+      "ever_grasp": 0.0,
+      "ever_lift": 0.0,
+      "hold_end": 0.0,
+      "first_attempt_lift": 0,
+      "verified_first_failure": 11,
+      "reopened_after_failure": 11,
+      "reclosed_after_failure": 0,
+      "regrasped_after_failure": 0,
+      "stable_lift_after_retry": 0,
+      "episodes": 16,
+      "no_monitored_attempt": 5,
+      "first_attempt_unresolved": 0,
+      "first_failure_by_reason": {
+        "empty_close": 0,
+        "lost_before_lift": 0,
+        "abandoned_before_lift": 11
+      },
+      "median_retry_success_tick": null
+    },
+    "frames": 321,
+    "fps": 20,
+    "source": "actor observation rgb_0",
+    "shape": [
+      16,
+      128,
+      128,
+      3
+    ],
+    "model_digest": "b25ad06b35e711ff4f6740af6eaca01e75ca118c78f17ad0c9131c8eb03a0c8d",
+    "sha256": "a546f6419bdb949123392b164b0b62c990d63cd2abda5e52e5f45aa4c78880e2",
+    "bytes": 87986738,
+    "budget": {
+      "training_attempted": 0,
+      "training_completed": 0,
+      "evaluation_attempted": 5120,
+      "evaluation_completed": 5120,
+      "physical_attempted": 5120,
+      "physical_completed": 5120,
+      "main_attempted": 0,
+      "main_completed": 0,
+      "critic_attempted": 0,
+      "critic_completed": 0,
+      "roi_attempted": 0,
+      "roi_completed": 0,
+      "optimizer_attempted": 0,
+      "optimizer_completed": 0,
+      "training_cap": 0,
+      "evaluation_cap": 5120,
+      "physical_cap": 5120,
+      "optimizer_cap": 0,
+      "phase": "evaluation",
+      "updated": 1796132422.7505121
+    }
+  },
+  "decoded_frames": 321,
+  "recording_host": "22",
+  "native_exit": 0,
+  "note": "Mixed initial states verified at reset. Full local video decode passed.",
+  "delivered_sha256": "5f99b0d99d413a67d9596afbebaff7f0f7d4211a5f33187b78a71680f57649d1"
+}

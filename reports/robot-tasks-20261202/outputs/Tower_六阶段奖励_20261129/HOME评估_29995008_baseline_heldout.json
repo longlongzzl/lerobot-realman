@@ -1,0 +1,39 @@
+{
+  "status": "completed",
+  "job": "eval_tower_sixstage_home_2441_baseline_heldout_22_20261130",
+  "iteration": 2441,
+  "group": "baseline_heldout",
+  "gpu": 1,
+  "episodes": 256,
+  "counters": {
+    "green_search": 37,
+    "finger_hit_before_grip": 10,
+    "arm_hit_before_grip": 0,
+    "topple_before_grip": 5,
+    "base_unseated_before_grip": 10,
+    "green_grasp": 19,
+    "green_release": 0,
+    "first_green_grip_controls": 19,
+    "full_ordered": 0,
+    "strict_before_grip": 37,
+    "strict_finger_hit": 10,
+    "strict_hit_red": 8,
+    "strict_hit_blue": 8,
+    "red_grasp": 250,
+    "red_lift10": 239,
+    "carried_lower10": 154,
+    "carried_green_grasp3": 16,
+    "carried_green_lift10": 12,
+    "carried_full20": 0,
+    "success": 0
+  },
+  "model": "90d9fe4b7552ae90589568c872735a38986755c5c435ec69f80f4ccc541947f2",
+  "video": {
+    "sha": "891a3cf300685dc3cf00b11b9d1feb180730cb9b1533cdab7f40417d4d598d30",
+    "seed": 253709,
+    "lane": 2,
+    "full": false,
+    "frames": 75,
+    "path": "D:\\codex_project\\机器人\\outputs\\Tower_六阶段奖励_20261129\\Tower_HOME_29995008_baseline_heldout_253709_lane02.mp4"
+  }
+}

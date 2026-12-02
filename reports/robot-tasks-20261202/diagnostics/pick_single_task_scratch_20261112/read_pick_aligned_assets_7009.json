@@ -1,0 +1,37 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T22:36:21.370153+08:00",
+  "finished": "2026-11-26T22:36:22.347396+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "runtime": {
+      "/myhome/lpy/claude_exp_queue_20261027/pick_carry_home_20261126_r1/runtime": {
+        "mani_skill/agents/robots/realman/realman_with_gripper.py": "e5f437ff70f949d4f92d7a8d70061c318cb04b1eb77a37fe6e381eddad20db37",
+        "mani_skill/agents/controllers/pd_joint_pos.py": "474d3ce4bac54cc3b006899070795956135a595b5573b5afb84aa3e732a103d5",
+        "mani_skill/envs/sapien_env.py": "996d1aaff9cfed36e4753ab271206aeeb8c42dc585835342d88a2457d2fb5334",
+        "lerobot_sim2real/scripts/train_ppo_rgb.py": "c8b4cd58ba669526daea951868d0f6a99644e187e79d43ee7029e4145aba2928",
+        "mani_skill/vector/wrappers/gymnasium.py": "bc609ec50868eea137f2518ce6cdf865531397e7765d770510e0d5cd451d66ce"
+      }
+    },
+    "backgrounds": {
+      "/home/lpy/lerobot-sim2real/wood_texture_650": {
+        "images": 647,
+        "bytes": 52482885,
+        "sha256": "073e0cc3d29215d7fbf5542e521f2e788cd210c27aa29f9d095dbeac15c32216"
+      },
+      "/myhome/lpy/claude_exp_queue_20261027/pick_repair_v3_20261113_s1/compat/assets/reference7009/lerobot-sim2real/wood_texture_650": {
+        "images": 647,
+        "bytes": 52482885,
+        "sha256": "073e0cc3d29215d7fbf5542e521f2e788cd210c27aa29f9d095dbeac15c32216"
+      }
+    },
+    "overlay": {
+      "/home/lpy/lerobot-sim2real/greenscreen.png": "1bf4215e86437927b77a79374648f317f3644d57bb61aa44df1175847963125c",
+      "/myhome/lpy/claude_exp_queue_20261027/pick_repair_v3_20261113_s1/compat/assets/greenscreen.png": "1bf4215e86437927b77a79374648f317f3644d57bb61aa44df1175847963125c"
+    },
+    "robot_urdf": {
+      "/home/lpy/.maniskill/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.urdf": "e2f7d65c81b9f292f5bb8bf0a0f93df861e9a331e61276424ce53b5bfb899fea"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-28T00:16:11.095340+08:00",
+  "finished": "2026-11-28T00:16:12.206057+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "zz_dynamic_policy.py 63         return (all(positive(x['planned']) and positive(x['actual']) and\nzz_dynamic_policy.py 64                     x['actual'] >= x['planned'] * .5 and math.isfinite(x['kl']) and\n"
+}

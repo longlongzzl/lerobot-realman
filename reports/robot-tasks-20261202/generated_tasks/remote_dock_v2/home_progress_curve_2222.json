@@ -1,0 +1,123 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T00:15:42.047828+08:00",
+  "finished": "2026-12-02T00:15:43.021884+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "latest_step": 655360,
+    "updates": 9515,
+    "periodic_evals": [
+      {
+        "step": 0,
+        "episodes": 16,
+        "grasp": 0,
+        "lift": 0,
+        "insert": 0,
+        "stable": 0,
+        "distance_mm": 114.72,
+        "mean_return": 15.59
+      },
+      {
+        "step": 65536,
+        "episodes": 16,
+        "grasp": 0,
+        "lift": 0,
+        "insert": 0,
+        "stable": 0,
+        "distance_mm": 48.38,
+        "mean_return": 18.7
+      },
+      {
+        "step": 131072,
+        "episodes": 16,
+        "grasp": 0,
+        "lift": 0,
+        "insert": 0,
+        "stable": 0,
+        "distance_mm": 43.96,
+        "mean_return": 34.73
+      },
+      {
+        "step": 196608,
+        "episodes": 16,
+        "grasp": 0,
+        "lift": 0,
+        "insert": 0,
+        "stable": 0,
+        "distance_mm": 36.56,
+        "mean_return": 37.44
+      },
+      {
+        "step": 262144,
+        "episodes": 16,
+        "grasp": 0,
+        "lift": 0,
+        "insert": 0,
+        "stable": 0,
+        "distance_mm": 42.37,
+        "mean_return": 36.36
+      },
+      {
+        "step": 327680,
+        "episodes": 16,
+        "grasp": 0,
+        "lift": 0,
+        "insert": 0,
+        "stable": 0,
+        "distance_mm": 31.3,
+        "mean_return": 39.23
+      },
+      {
+        "step": 393216,
+        "episodes": 16,
+        "grasp": 0,
+        "lift": 0,
+        "insert": 0,
+        "stable": 0,
+        "distance_mm": 56.98,
+        "mean_return": 30.93
+      },
+      {
+        "step": 458752,
+        "episodes": 16,
+        "grasp": 1,
+        "lift": 0,
+        "insert": 0,
+        "stable": 0,
+        "distance_mm": 27.43,
+        "mean_return": 40.53
+      },
+      {
+        "step": 524288,
+        "episodes": 16,
+        "grasp": 0,
+        "lift": 0,
+        "insert": 0,
+        "stable": 0,
+        "distance_mm": 45.03,
+        "mean_return": 34.9
+      },
+      {
+        "step": 589824,
+        "episodes": 16,
+        "grasp": 0,
+        "lift": 0,
+        "insert": 0,
+        "stable": 0,
+        "distance_mm": 29.76,
+        "mean_return": 36.57
+      },
+      {
+        "step": 655360,
+        "episodes": 16,
+        "grasp": 0,
+        "lift": 0,
+        "insert": 0,
+        "stable": 0,
+        "distance_mm": 35.69,
+        "mean_return": 33.35
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "host": "22",
+  "started": "2026-12-01T18:03:08.140730+08:00",
+  "finished": "2026-12-01T18:03:08.902319+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "workdir": "/home/lpy/claude_exp_queue_20261027/pick_home_drive_adapter_20261201",
+    "head_files": [
+      "FIT.json",
+      "PLAN.json",
+      "PROGRESS.json",
+      "RESULT.json",
+      "autonomous_942621.json",
+      "autonomous_942622.json",
+      "autonomous_942623.json",
+      "benchmark_trace.py",
+      "env_config.json",
+      "grasp_only.py",
+      "home_adapter.pt",
+      "home_study.py",
+      "parent_942621.json",
+      "parent_942622.json",
+      "parent_942623.json",
+      "parent_full_hold.pt",
+      "parent_v35.py",
+      "physical_gate_942621.json",
+      "physical_gate_942622.json",
+      "physical_gate_942623.json",
+      "pick_carry_home_reward.py",
+      "reflong_grasp_reward.py",
+      "reflong_retry_tracker.py",
+      "register.py",
+      "supervisor.log",
+      "task.py",
+      "train.log",
+      "train.py"
+    ],
+    "per_frame_candidate_files": [],
+    "adapter_sha": "5a7964d10f478a769dab43b246fd34481036f2984db746428af31d693f0a7fc7",
+    "parent_sha": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+    "results": {
+      "parent": {
+        "n": 96,
+        "picked": 80,
+        "qualified_at_switch": 0,
+        "held_end": 75,
+        "strict_end": 0,
+        "seeds": [
+          [
+            942621,
+            0,
+            32
+          ],
+          [
+            942622,
+            0,
+            32
+          ],
+          [
+            942623,
+            0,
+            32
+          ]
+        ]
+      },
+      "physical_gate": {
+        "n": 96,
+        "picked": 90,
+        "qualified_at_switch": 90,
+        "held_end": 44,
+        "strict_end": 38,
+        "seeds": [
+          [
+            942621,
+            11,
+            32
+          ],
+          [
+            942622,
+            13,
+            32
+          ],
+          [
+            942623,
+            14,
+            32
+          ]
+        ]
+      },
+      "autonomous": {
+        "n": 96,
+        "picked": 84,
+        "qualified_at_switch": 81,
+        "held_end": 31,
+        "strict_end": 25,
+        "seeds": [
+          [
+            942621,
+            7,
+            32
+          ],
+          [
+            942622,
+            13,
+            32
+          ],
+          [
+            942623,
+            5,
+            32
+          ]
+        ]
+      }
+    }
+  }
+}

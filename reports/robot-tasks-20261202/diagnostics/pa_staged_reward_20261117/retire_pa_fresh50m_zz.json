@@ -1,0 +1,13 @@
+{
+  "host": "zz",
+  "started": "2026-11-29T22:47:44.313724+08:00",
+  "finished": "2026-11-29T22:47:44.974375+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "supervisor": 2754350,
+    "latest": "/data-training/zz/claude_robot_rl/out/pa_grasp_fresh50m_zz_20261126_r1/artifacts/latest.pt",
+    "native": 2756061,
+    "supplement": "cancelled"
+  }
+}

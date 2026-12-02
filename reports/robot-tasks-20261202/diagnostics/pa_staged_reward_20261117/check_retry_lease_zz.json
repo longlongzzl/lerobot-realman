@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-27T23:32:13.289245+08:00",
+  "finished": "2026-11-27T23:32:13.991504+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "{'status': 'running', 'reason': None, 'lease': '/data-training/zz/claude_robot_rl/claude_gpu_leases/gpu4_queue_pa_retry_paired_20261127_r1/owner.json', 'worker_pid': None, 'supervisor_pid': 2519123, 'start_time': 1795793502.3965375}\nguard.log \ntrain.log START control 1795793528.8173792\n\nowner.json {\n  \"status\": \"running\",\n  \"task\": \"pa_retry_paired_20261127_r1\",\n  \"priority_tier\": 2,\n  \"peak_budget_mib\": 14824,\n  \"gpu_index\": 4,\n  \"gpu_uuid\": \"GPU-df044d70-bfa8-5b77-067e-16e8451fe9e8\",\n  \"expected_peak_mib\": 14824,\n  \"guard_mib\": 14824,\n  \"shared_with\": [],\n  \"dispatcher_pid\": 367780,\n  \"owner\": \"ops13\",\n  \"ops16\": true,\n  \"started\": 1795793502.3965468,\n  \"a6_card_class\": \"shared\",\n  \"supervisor_pid\": 2519123,\n  \"worker_pid\": 2523200,\n  \"worker_birth\": \"1334460124\",\n  \"log\": \"/data-training/zz/claude_robot_rl/out/pa_retry_paired_20261127_r1/train.log\",\n  \"peak_mib\": 0,\n  \"tracked_pids\": [\n    2523200\n  ],\n  \"tracked_births\": {\n    \"2523200\": \"1334460124\"\n  },\n  \"updated\": 1795793529.0645788,\n  \"host_rss_peak_bytes\": 12177408,\n  \"host_resource\": {\n    \"time\": 1795793529.8051474,\n    \"available_bytes\": 789509844992,\n    \"swap_free_bytes\": 0,\n    \"psi_full_avg60\": 0.11\n  }\n}\n"
+}

@@ -1,0 +1,48 @@
+{
+  "seated": 6,
+  "cases": [
+    {
+      "remote_scale": 0.9,
+      "dock_scale": 0.9,
+      "depth_mm": 50.4,
+      "total_thickness_clearance_mm": 5.22,
+      "total_width_clearance_mm": 9.0
+    },
+    {
+      "remote_scale": 0.9,
+      "dock_scale": 1.1,
+      "depth_mm": 61.6,
+      "total_thickness_clearance_mm": 12.22,
+      "total_width_clearance_mm": 19.4
+    },
+    {
+      "remote_scale": 1.0,
+      "dock_scale": 0.9485714285714286,
+      "depth_mm": 53.12,
+      "total_thickness_clearance_mm": 4.0,
+      "total_width_clearance_mm": 7.326
+    },
+    {
+      "remote_scale": 1.0,
+      "dock_scale": 1.1,
+      "depth_mm": 61.6,
+      "total_thickness_clearance_mm": 9.3,
+      "total_width_clearance_mm": 15.2
+    },
+    {
+      "remote_scale": 1.1,
+      "dock_scale": 1.032,
+      "depth_mm": 57.79,
+      "total_thickness_clearance_mm": 4.0,
+      "total_width_clearance_mm": 7.464
+    },
+    {
+      "remote_scale": 1.1,
+      "dock_scale": 1.1,
+      "depth_mm": 61.6,
+      "total_thickness_clearance_mm": 6.38,
+      "total_width_clearance_mm": 11.0
+    }
+  ],
+  "method": "CPU PhysX 400 Hz, released upright 2 mm above mouth, actual collision hulls, 1.5 seconds"
+}

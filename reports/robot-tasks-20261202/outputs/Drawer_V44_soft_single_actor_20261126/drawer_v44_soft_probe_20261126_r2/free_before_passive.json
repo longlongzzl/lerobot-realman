@@ -1,0 +1,41 @@
+[
+  {
+    "seed": 761101,
+    "n": 32,
+    "grasp": 0,
+    "opened": 0,
+    "released": 0,
+    "ever": 0,
+    "final": 0,
+    "moved": 0,
+    "bad": 0,
+    "physical_root_fixed": false,
+    "cabinet_mass": 5,
+    "switches": 0,
+    "policy_steps": 60,
+    "peak_after_release": {
+      "base": [
+        0.00100008025765419,
+        0.0010002098279073834,
+        0.0010008539538830519
+      ],
+      "angle": [
+        4.5184374357631896e-06,
+        4.4015341700287536e-05,
+        5.156501356395893e-05
+      ],
+      "lift": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rail": null,
+      "force": null,
+      "tcp": null,
+      "arm": null,
+      "rail_slide": null,
+      "open_force": null,
+      "open_rail": null
+    }
+  }
+]

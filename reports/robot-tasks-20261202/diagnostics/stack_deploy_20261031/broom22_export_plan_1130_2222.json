@@ -1,0 +1,356 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T15:59:25.466522+08:00",
+  "finished": "2026-11-30T15:59:27.229945+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "queued",
+    "capsule_bytes": 38051552,
+    "vendorfiles": [
+      "sapien",
+      "mani_skill-3.0.0b21.dist-info",
+      "sapien-3.0.0b1.dist-info",
+      "sapien.libs",
+      "mani_skill"
+    ],
+    "vsize": 1131026763,
+    "paths": {
+      "audit_rng_snapshot_CPU.py": [
+        "VENDOR = Path('/data4/py/broom_20261023/codex_stage19_20261025/vendor/mani_skill/envs/utils/randomization/batched_rng.py')",
+        "HOOKS = Path('/data4/py/broom_sufficient_PPO_ORIGINAL_20261115_r1/ablation_hooks.py')"
+      ],
+      "long_candidate_CPU_audit.py": [
+        "S=Path('/data4/py/broom_partial_target_ISOLATED_20261115_r1')",
+        "sys.path[:0]=[str(R),str(R/'runtime'),'/data4/py/broom_20261023/codex_stage19_20261025/vendor']",
+        "actual_cfg=json.loads(Path('/data4/py/broom_actual_training_config_CPU_20261115_r1/ACTUAL_CONFIG.json').read_text())",
+        "sample=torch.load('/data4/py/broom_training_state_collect_20261115_r2/STATES_975101.pt',map_location='cpu',weights_only=False)"
+      ],
+      "long_original_CPU_audit.py": [
+        "S=Path('/data4/py/broom_partial_target_ISOLATED_20261115_r1')",
+        "sys.path[:0]=[str(R),str(R/'runtime'),'/data4/py/broom_20261023/codex_stage19_20261025/vendor']",
+        "actual_cfg=json.loads(Path('/data4/py/broom_actual_training_config_CPU_20261115_r1/ACTUAL_CONFIG.json').read_text())",
+        "sample=torch.load('/data4/py/broom_training_state_collect_20261115_r2/STATES_975101.pt',map_location='cpu',weights_only=False)"
+      ],
+      "long_original_CPU_audit_v1_before_manifest_config.py": [
+        "S=Path('/data4/py/broom_partial_target_ISOLATED_20261115_r1')",
+        "sys.path[:0]=[str(R),str(R/'runtime'),'/data4/py/broom_20261023/codex_stage19_20261025/vendor']",
+        "actual_cfg=json.loads(Path('/data4/py/broom_actual_training_config_CPU_20261115_r1/ACTUAL_CONFIG.json').read_text())",
+        "sample=torch.load('/data4/py/broom_training_state_collect_20261115_r2/STATES_975101.pt',map_location='cpu',weights_only=False)"
+      ],
+      "runtime/RM75_sweep_table_v60std.py": [
+        "RES = Path(os.environ.get('BROOM_STD_RESOURCES', '/data4/py/baseline_resources'))"
+      ],
+      "runtime/archive17.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage17_20261025')"
+      ],
+      "runtime/audit14.py": [
+        "S=Path('/data4/py/broom_20261023/codex_stage13_20261025/eval_review')"
+      ],
+      "runtime/audit_sources17.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage17_20261025');P=R.with_name('codex_stage16_20261025')"
+      ],
+      "runtime/auto_gate10.py": [
+        "cmd=['/data4/py/baseline_validation_22/venv/bin/python','-u','-c',\"import torch,runpy;torch.backends.cuda.matmul.allow_tf32=False;torch.backends.cudnn.allow_tf32=False;runpy.run_path('eval_review/eval_bulk_v60.py',run_name='__main",
+        "p=Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json');l=json.loads(p.read_text())"
+      ],
+      "runtime/auto_gate11.py": [
+        "own=Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json')",
+        "cmd=['/data4/py/baseline_validation_22/venv/bin/python','-u','-c',\"import torch,runpy;torch.backends.cuda.matmul.allow_tf32=False;torch.backends.cudnn.allow_tf32=False;runpy.run_path('eval_review/eval_bulk_v60.py',run_name='__main",
+        "p=Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json');l=json.loads(p.read_text())"
+      ],
+      "runtime/background_cache13.py": [
+        "root=Path('/data4/py/baseline_resources/test2017')"
+      ],
+      "runtime/check_render_equivalence17.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage17_20261025')"
+      ],
+      "runtime/collect11.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage11_20261025')",
+        "out['leases']={str(i):read(Path(f'/data4/py/claude_gpu_leases/gpu{i}_broom/owner.json')) for i in [1,7]}"
+      ],
+      "runtime/collect_stage10.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage10_20261025')"
+      ],
+      "runtime/diag13.py": [
+        "os.environ['MS_ASSET_DIR']='/data4/py/baseline_resources/maniskill_data'",
+        "for q in Path('/data4/py/claude_gpu_leases').glob('**/*.json'):"
+      ],
+      "runtime/diag14.py": [
+        "os.environ['MS_ASSET_DIR']='/data4/py/baseline_resources/maniskill_data'",
+        "for q in Path('/data4/py/claude_gpu_leases').glob('**/*.json'):"
+      ],
+      "runtime/diag15.py": [
+        "os.environ['MS_ASSET_DIR']='/data4/py/baseline_resources/maniskill_data'",
+        "for q in Path('/data4/py/claude_gpu_leases').glob('**/*.json'):"
+      ],
+      "runtime/diag16.py": [
+        "os.environ['MS_ASSET_DIR']='/data4/py/baseline_resources/maniskill_data'",
+        "for q in Path('/data4/py/claude_gpu_leases').glob('**/*.json'):"
+      ],
+      "runtime/diag17.py": [
+        "os.environ['MS_ASSET_DIR']='/data4/py/baseline_resources/maniskill_data'",
+        "for q in Path('/data4/py/claude_gpu_leases').glob('**/*.json'):"
+      ],
+      "runtime/diag_eval17.py": [
+        "os.environ['MS_ASSET_DIR']='/data4/py/baseline_resources/maniskill_data'",
+        "for q in Path('/data4/py/claude_gpu_leases').glob('**/*.json'):"
+      ],
+      "runtime/enhance10.py": [
+        "p=Path('/data4/py/broom_20261023/codex_stage10_20261025/broom_kl_diag.py')"
+      ],
+      "runtime/enhance11.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage11_20261025')"
+      ],
+      "runtime/final_receipt11.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage11_20261025')"
+      ],
+      "runtime/finalize_scripts11.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage11_20261025')"
+      ],
+      "runtime/finish_pilot17.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage17_20261025')",
+        "own=Path('/data4/py/claude_gpu_leases/gpu7_broom17_gate/owner.json');d=json.loads(own.read_text());assert d['owner']=='codex_broom17_gate'"
+      ],
+      "runtime/job10.py": [
+        "lease=json.loads(Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json').read_text());assert lease['owner']=='codex_broom_stage10_20261025'",
+        "for q in Path('/data4/py/claude_gpu_leases').glob('**/*.json'):",
+        "if q==Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json'):continue",
+        "cmd=['/data4/py/baseline_validation_22/venv/bin/python','-u','stage_entry.py','--case',tag,'--run-label','long','--steps',steps,'--seed','1023','--exp-name',f'sweep_{tag}','--checkpoint',str(Path(ckpt).resolve())]"
+      ],
+      "runtime/job11.py": [
+        "lease=json.loads(Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json').read_text());assert lease['owner']=='codex_broom_stage11_20261025'",
+        "for q in Path('/data4/py/claude_gpu_leases').glob('**/*.json'):",
+        "if q==Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json'):continue",
+        "cmd=['/data4/py/baseline_validation_22/venv/bin/python','-u','stage_entry.py','--case',tag,'--run-label','long','--steps',steps,'--seed','1023','--exp-name',f'sweep_{tag}','--checkpoint',str(Path(ckpt).resolve())]"
+      ],
+      "runtime/launch_direction_gate13.py": [
+        "R=Path(__file__).resolve().parent;L=Path('/data4/py/claude_gpu_leases/gpu7_broom13_unit/owner.json')",
+        "env=os.environ.copy();env.update(UNIT_N='32',UNIT_KINDS='a,b,d,c',HOME=str(R/'tmp/home'),CUDA_CACHE_PATH=str(R/'tmp/cuda'),TRITON_CACHE_DIR=str(R/'tmp/triton'),MPLCONFIGDIR=str(R/'tmp/matplotlib'),HF_HOME=str(R/'tmp/huggingface'),"
+      ],
+      "runtime/launch_short10.py": [
+        "for q in Path('/data4/py/claude_gpu_leases').glob('**/*.json'):",
+        "if q==Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json'):continue",
+        "p=Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json');l=json.loads(p.read_text())"
+      ],
+      "runtime/launch_short11.py": [
+        "for q in Path('/data4/py/claude_gpu_leases').glob('**/*.json'):",
+        "if q==Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json'):continue",
+        "p=Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json');l=json.loads(p.read_text())"
+      ],
+      "runtime/launch_unit_full13.py": [
+        "l=json.loads(Path('/data4/py/claude_gpu_leases/gpu7_broom13_unit/owner.json').read_text());assert l['status']=='idle' and l['owner']=='codex_broom13_unit'",
+        "env=os.environ.copy();env.update(UNIT_N='32',UNIT_KINDS='a,b,d,c',HOME=str(R/'tmp/home'),CUDA_CACHE_PATH=str(R/'tmp/cuda'),TRITON_CACHE_DIR=str(R/'tmp/triton'),MPLCONFIGDIR=str(R/'tmp/matplotlib'),HF_HOME=str(R/'tmp/huggingface'),"
+      ],
+      "runtime/launch_v13_direct.py": [
+        "PYTHONPATH=f'{root}:/home/lpy/lerobot-sim2real')"
+      ],
+      "runtime/launch_v15_direct.py": [
+        "env.update(CUDA_VISIBLE_DEVICES='0',PYTHONPATH=f'{root}:/home/lpy/lerobot-sim2real',"
+      ],
+      "runtime/launch_v16_direct.py": [
+        "env.update(CUDA_VISIBLE_DEVICES='0',PYTHONPATH=f'{root}:/home/lpy/lerobot-sim2real',"
+      ],
+      "runtime/make_proposal10.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage10_20261025')"
+      ],
+      "runtime/orchestrate14.py": [
+        "R=Path(__file__).resolve().parent;O=R/'eval_review';py='/data4/py/baseline_validation_22/venv/bin/python'",
+        "q=Path('/data4/py/claude_gpu_leases/gpu7_broom14_unit/owner.json')"
+      ],
+      "runtime/prepare13.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage13_20261025'); S=R.parent/'codex_stage11_20261025'"
+      ],
+      "runtime/prepare14.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage14_20261025');S=R.parent/'codex_stage13_20261025'"
+      ],
+      "runtime/prepare15.py": [
+        "P=Path('/data4/py/broom_20261023/codex_stage14_20261025');R=P.with_name('codex_stage15_20261025')"
+      ],
+      "runtime/prepare16.py": [
+        "P=Path('/data4/py/broom_20261023/codex_stage15_20261025')"
+      ],
+      "runtime/prepare_train14.py": [
+        "q=Path('/data4/py/claude_gpu_leases/gpu7_broom14/owner.json')",
+        "x['shared_with']=['/data4/py/claude_gpu_leases/gpu7_broom14_train/owner.json']"
+      ],
+      "runtime/progress13.py": [
+        "p=Path('/data4/py/claude_gpu_leases')/name/'owner.json'"
+      ],
+      "runtime/provenance10.py": [
+        "p=Path('/data4/py/broom_20261023/codex_stage10_20261025/stage_entry.py')"
+      ],
+      "runtime/receipt13.py": [
+        "lease=read(Path('/data4/py/claude_gpu_leases/gpu7_broom13_train/owner.json'))"
+      ],
+      "runtime/receipt14.py": [
+        "leases={n:read(Path('/data4/py/claude_gpu_leases')/n/'owner.json') for n in ['gpu1_broom14','gpu7_broom14','gpu7_broom14_unit','gpu7_broom14_train']}"
+      ],
+      "runtime/receipt15.py": [
+        "lease=read(Path('/data4/py/claude_gpu_leases/gpu7_broom15_train/owner.json'))"
+      ],
+      "runtime/receipt17.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage17_20261025');L=Path('/data4/py/claude_gpu_leases/gpu7_broom17_train/owner.json')"
+      ],
+      "runtime/redistribute14.py": [
+        "R=Path(__file__).resolve().parent;L=Path('/data4/py/claude_gpu_leases')"
+      ],
+      "runtime/redistribute_last_d13.py": [
+        "R=Path(__file__).resolve().parent;L=Path('/data4/py/claude_gpu_leases/gpu7_broom13/owner.json')"
+      ],
+      "runtime/restart_b13.py": [
+        "R=Path(__file__).resolve().parent;L=Path('/data4/py/claude_gpu_leases/gpu1_broom13/owner.json')"
+      ],
+      "runtime/restart_gates11.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage11_20261025')",
+        "start=s.index(\"            lease=json.loads(Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json').read_text())\")",
+        "own=Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json')",
+        "lease=Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json');l=json.loads(lease.read_text());assert l['owner']=='codex_broom_stage11_20261025' and l['status']=='busy'"
+      ],
+      "runtime/restart_probe_fix13.py": [
+        "R=Path(__file__).resolve().parent;L=Path('/data4/py/claude_gpu_leases/gpu7_broom13_train/owner.json')"
+      ],
+      "runtime/restart_probe_scope13.py": [
+        "R=Path(__file__).resolve().parent;L=Path('/data4/py/claude_gpu_leases/gpu7_broom13_train/owner.json')"
+      ],
+      "runtime/restart_unit13.py": [
+        "lease=Path('/data4/py/claude_gpu_leases/gpu7_broom13_unit/owner.json');v=json.loads(lease.read_text());pid=v['child_pid']",
+        "env=os.environ.copy();env.update(UNIT_N='32',UNIT_KINDS='c,d,a,b',HOME=str(R/'tmp/home'),CUDA_CACHE_PATH=str(R/'tmp/cuda'),TRITON_CACHE_DIR=str(R/'tmp/triton'),MPLCONFIGDIR=str(R/'tmp/matplotlib'),HF_HOME=str(R/'tmp/huggingface'),"
+      ],
+      "runtime/restart_unit_v3.py": [
+        "R=Path(__file__).resolve().parent;L=Path('/data4/py/claude_gpu_leases/gpu7_broom13_unit/owner.json')",
+        "env=os.environ.copy();env.update(UNIT_N='32',UNIT_KINDS='c,d,a,b',HOME=str(R/'tmp/home'),CUDA_CACHE_PATH=str(R/'tmp/cuda'),TRITON_CACHE_DIR=str(R/'tmp/triton'),MPLCONFIGDIR=str(R/'tmp/matplotlib'),HF_HOME=str(R/'tmp/huggingface'),"
+      ],
+      "runtime/retry_unit_v3.py": [
+        "l=json.loads(Path('/data4/py/claude_gpu_leases/gpu7_broom13_unit/owner.json').read_text());assert l['status']=='idle' and l['owner']=='codex_broom13_unit'",
+        "env=os.environ.copy();env.update(UNIT_N='32',UNIT_KINDS='c,d,a,b',HOME=str(R/'tmp/home'),CUDA_CACHE_PATH=str(R/'tmp/cuda'),TRITON_CACHE_DIR=str(R/'tmp/triton'),MPLCONFIGDIR=str(R/'tmp/matplotlib'),HF_HOME=str(R/'tmp/huggingface'),"
+      ],
+      "runtime/run15.py": [
+        "R=Path(__file__).resolve().parent;L=Path('/data4/py/claude_gpu_leases');own=L/'gpu7_broom15_train/owner.json'",
+        "uuid='GPU-59740857-68b0-e9ff-82c0-197f564059a0';PY='/data4/py/baseline_validation_22/venv/bin/python'",
+        "env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=uuid,PYTHONPATH=f'{R}/vendor:{R}',TMPDIR=str(R/'tmp'),HOME=str(R/'tmp/home'),XDG_CACHE_HOME=str(R/'tmp/cache'),TORCH_HOME=str(R/'tmp/torch'),CUDA_CACHE_PATH=str(R/'tmp/cuda'),T"
+      ],
+      "runtime/run16.py": [
+        "L=Path('/data4/py/claude_gpu_leases');own=L/'gpu7_broom16_eval/owner.json'",
+        "UUID='GPU-59740857-68b0-e9ff-82c0-197f564059a0';PY='/data4/py/baseline_validation_22/venv/bin/python'",
+        "e=os.environ.copy();e.update(CUDA_VISIBLE_DEVICES=UUID,PYTHONPATH=f'{R}/vendor:{R}',TMPDIR=str(R/'tmp'),HOME=str(R/'tmp/home'),XDG_CACHE_HOME=str(R/'tmp/cache'),TORCH_HOME=str(R/'tmp/torch'),CUDA_CACHE_PATH=str(R/'tmp/cuda'),TRITO"
+      ],
+      "runtime/run_diag13.py": [
+        "L=Path('/data4/py/claude_gpu_leases'); own=L/f'gpu{gpu}_broom13'/'owner.json'",
+        "cmd=['/data4/py/baseline_validation_22/venv/bin/python','-u','diag13.py','--train-script','train_sweep_v60.py','--summary',str(out)+'.json','--eval-envs','8','--','--case',f'diag13_{tag}_{seed}','--evaluate','--no-reset-eval','--r"
+      ],
+      "runtime/run_diag14.py": [
+        "L=Path('/data4/py/claude_gpu_leases'); own=L/f'gpu{gpu}_broom14'/'owner.json'",
+        "cmd=['/data4/py/baseline_validation_22/venv/bin/python','-u','diag14.py','--train-script','train_sweep_v60.py','--summary',str(out)+'.json','--eval-envs','8','--','--case',f'diag14_{tag}_{seed}','--evaluate','--no-reset-eval','--r"
+      ],
+      "runtime/run_direction_gate13.py": [
+        "L=Path('/data4/py/claude_gpu_leases');own=L/'gpu7_broom13_unit/owner.json'",
+        "with (R/'logs/direction_gate13.log').open('w') as f:p=subprocess.Popen(['/data4/py/baseline_validation_22/venv/bin/python','-u','direction_gate13.py'],cwd=R,env=env,stdout=f,stderr=subprocess.STDOUT)"
+      ],
+      "runtime/run_drop13.py": [
+        "R=Path(__file__).resolve().parent;L=Path('/data4/py/claude_gpu_leases');own=L/'gpu1_broom13_drop/owner.json'",
+        "e=os.environ.copy();e.update(UNIT_N='32',UNIT_KINDS='d',CUDA_VISIBLE_DEVICES=uuid,PYTHONPATH=f'{R}/vendor:{R}',TMPDIR=str(R/'tmp'),HOME=str(R/'tmp/home'),XDG_CACHE_HOME=str(R/'tmp/cache'),TORCH_HOME=str(R/'tmp/torch'),CUDA_CACHE_P",
+        "with (R/'logs/drop13.log').open('w') as f:p=subprocess.Popen(['/data4/py/baseline_validation_22/venv/bin/python','-u','direction_drop13.py'],cwd=R,env=e,stdout=f,stderr=subprocess.STDOUT)"
+      ],
+      "runtime/run_gate17.py": [
+        "UUID='GPU-59740857-68b0-e9ff-82c0-197f564059a0';PY='/data4/py/baseline_validation_22/venv/bin/python'",
+        "L=Path('/data4/py/claude_gpu_leases');own=L/'gpu7_broom17_gate/owner.json';lock=threading.Lock();active={};lease={}"
+      ],
+      "runtime/run_train13.py": [
+        "L=Path('/data4/py/claude_gpu_leases');own=L/'gpu7_broom13_train/owner.json'",
+        "env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=uuid,PYTHONPATH=f'{R}/vendor:{R}',TMPDIR=str(R/'tmp'),HOME=str(R/'tmp/home'),XDG_CACHE_HOME=str(R/'tmp/cache'),TORCH_HOME=str(R/'tmp/torch'),CUDA_CACHE_PATH=str(R/'tmp/cuda'),T",
+        "cmd=['/data4/py/baseline_validation_22/venv/bin/python','-u','train_entry13.py','--case',name,'--run-label','long','--steps',str(steps),'--seed','1023','--exp-name',f'sweep_{name}','--checkpoint',str(ck),'--no-reset-eval']",
+        "cmd=['/data4/py/baseline_validation_22/venv/bin/python','-u','diag13.py','--train-script','train_sweep_v60.py','--summary',str(out)+'.json','--eval-envs','8','--','--case',name,'--evaluate','--no-reset-eval','--run-label','long','"
+      ],
+      "runtime/run_train14.py": [
+        "L=Path('/data4/py/claude_gpu_leases');own=L/'gpu7_broom14_train/owner.json'",
+        "env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=uuid,PYTHONPATH=f'{R}/vendor:{R}',TMPDIR=str(R/'tmp'),HOME=str(R/'tmp/home'),XDG_CACHE_HOME=str(R/'tmp/cache'),TORCH_HOME=str(R/'tmp/torch'),CUDA_CACHE_PATH=str(R/'tmp/cuda'),T",
+        "cmd=['/data4/py/baseline_validation_22/venv/bin/python','-u','train_entry14.py','--case',name,'--run-label','long','--steps',str(steps),'--seed','1023','--exp-name',f'sweep_{name}','--checkpoint',str(ck),'--no-reset-eval']",
+        "cmd=['/data4/py/baseline_validation_22/venv/bin/python','-u','diag14.py','--train-script','train_sweep_v60.py','--summary',str(out)+'.json','--eval-envs','8','--','--case',name,'--evaluate','--no-reset-eval','--run-label','long','"
+      ],
+      "runtime/run_train17.py": [
+        "R=Path(__file__).resolve().parent;L=Path('/data4/py/claude_gpu_leases');own=L/'gpu7_broom17_train/owner.json'",
+        "uuid='GPU-59740857-68b0-e9ff-82c0-197f564059a0';PY='/data4/py/baseline_validation_22/venv/bin/python';lease={}",
+        "base=os.environ.copy();base.update(CUDA_VISIBLE_DEVICES=uuid,PYTHONPATH=f'{R}/vendor:{R}',TMPDIR=str(R/'tmp'),HOME=str(R/'tmp/home'),XDG_CACHE_HOME=str(R/'tmp/cache'),TORCH_HOME=str(R/'tmp/torch'),CUDA_CACHE_PATH=str(R/'tmp/cuda')"
+      ],
+      "runtime/run_train19.py": [
+        "R=Path(__file__).resolve().parent;L=Path('/data4/py/claude_gpu_leases');own=L/'gpu7_broom19_train/owner.json'",
+        "uuid='GPU-59740857-68b0-e9ff-82c0-197f564059a0';PY='/data4/py/baseline_validation_22/venv/bin/python';lease={}",
+        "base=os.environ.copy();base.update(CUDA_VISIBLE_DEVICES=uuid,PYTHONPATH=f'{R}/vendor:{R}',TMPDIR=str(R/'tmp'),HOME=str(R/'tmp/home'),XDG_CACHE_HOME=str(R/'tmp/cache'),TORCH_HOME=str(R/'tmp/torch'),CUDA_CACHE_PATH=str(R/'tmp/cuda')"
+      ],
+      "runtime/run_unit13.py": [
+        "L=Path('/data4/py/claude_gpu_leases');own=L/'gpu7_broom13_unit/owner.json'",
+        "with (R/'logs/unit13.log').open('w') as f:p=subprocess.Popen(['/data4/py/baseline_validation_22/venv/bin/python','-u','unit13.py'],cwd=R,env=env,stdout=f,stderr=subprocess.STDOUT)"
+      ],
+      "runtime/run_unit13_full.py": [
+        "L=Path('/data4/py/claude_gpu_leases');own=L/'gpu7_broom13_unit/owner.json'",
+        "with (R/'logs/unit13_full.log').open('w') as f:p=subprocess.Popen(['/data4/py/baseline_validation_22/venv/bin/python','-u','unit13_full.py'],cwd=R,env=env,stdout=f,stderr=subprocess.STDOUT)"
+      ],
+      "runtime/run_unit13_v2.py": [
+        "L=Path('/data4/py/claude_gpu_leases');own=L/'gpu7_broom13_unit/owner.json'",
+        "with (R/'logs/unit13_v2.log').open('w') as f:p=subprocess.Popen(['/data4/py/baseline_validation_22/venv/bin/python','-u','unit13_v2.py'],cwd=R,env=env,stdout=f,stderr=subprocess.STDOUT)"
+      ],
+      "runtime/run_unit13_v3.py": [
+        "L=Path('/data4/py/claude_gpu_leases');own=L/'gpu7_broom13_unit/owner.json'",
+        "with (R/'logs/unit13_v3.log').open('w') as f:p=subprocess.Popen(['/data4/py/baseline_validation_22/venv/bin/python','-u','unit13_v3.py'],cwd=R,env=env,stdout=f,stderr=subprocess.STDOUT)"
+      ],
+      "runtime/start_after_diagnostics13.py": [
+        "assert json.loads((Path('/data4/py/claude_gpu_leases')/name/'owner.json').read_text())['status']=='idle'",
+        "subprocess.check_call(['/data4/py/baseline_validation_22/venv/bin/python',name],cwd=R,env=dict(os.environ,CUDA_VISIBLE_DEVICES='',MPLCONFIGDIR=str(R/'tmp/matplotlib'),PYTHONDONTWRITEBYTECODE='1'))"
+      ],
+      "runtime/start_short11.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage11_20261025')",
+        "p=Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json');l=json.loads(p.read_text());assert l['owner']=='codex_broom_stage11_20261025' and l['status']=='busy'"
+      ],
+      "runtime/start_unit14.py": [
+        "R=Path(__file__).resolve().parent;L=Path('/data4/py/claude_gpu_leases');gpu=7;uuid='GPU-59740857-68b0-e9ff-82c0-197f564059a0'",
+        "e=os.environ.copy();e.update(CUDA_VISIBLE_DEVICES=uuid,PYTHONPATH=f'{R}/vendor:{R}',TMPDIR=str(R/'tmp'),HOME=str(R/'tmp/home'),XDG_CACHE_HOME=str(R/'tmp/cache'),TORCH_HOME=str(R/'tmp/torch'),MS_ASSET_DIR='/data4/py/baseline_resour",
+        "with (R/'logs/unit14.log').open('w') as f:p=subprocess.Popen(['/data4/py/baseline_validation_22/venv/bin/python','-u','stop_unit14.py'],cwd=R,env=e,stdout=f,stderr=subprocess.STDOUT)"
+      ],
+      "runtime/status11.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage11_20261025')"
+      ],
+      "runtime/stop_stage10.py": [
+        "R=Path('/data4/py/broom_20261023/codex_stage10_20261025')",
+        "p=Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json');l=json.loads(p.read_text());assert l['owner']=='codex_broom_stage10_20261025'"
+      ],
+      "runtime/wait_then_train17.py": [
+        "R=Path(__file__).resolve().parent;lease=Path('/data4/py/claude_gpu_leases/gpu7_broom17_gate/owner.json')",
+        "subprocess.run(['/data4/py/baseline_validation_22/venv/bin/python','summarize17.py'],cwd=R,env=e,check=True)"
+      ],
+      "runtime/watch_smoke10.py": [
+        "p=Path(f'/data4/py/claude_gpu_leases/gpu{gpu}_broom/owner.json');l=json.loads(p.read_text())"
+      ]
+    },
+    "env": {
+      "BROOM_DR_CANONICAL_JOB": "broom_rear_stage_510_20261129_r1_from_1291",
+      "BROOM_REPAIR_REWARD": "1",
+      "BROOM_ACTION_REPAIR_ARM": "N",
+      "BROOM_STD_RESOURCES": "/data4/py/baseline_resources",
+      "MS_ASSET_DIR": "/data4/py/baseline_resources/maniskill_data",
+      "OPENBLAS_NUM_THREADS": "2",
+      "NO_ALBUMENTATIONS_UPDATE": "1",
+      "PYTHONPATH": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1_from_1291:/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1_from_1291/runtime:/data4/py/broom_20261023/codex_stage19_20261025/vendor",
+      "BROOM_DRY_CONFIG": "0",
+      "BROOM_DR_ALLOWED_GPU_UUIDS": "[\"GPU-08acb409-8727-6471-b25a-d8c2dc6b2b8c\", \"GPU-bcd52731-658d-c951-813d-6867131676ca\", \"GPU-cb9fb717-933e-4c22-b9bb-a4855eab89ea\", \"GPU-2d1fc295-5e80-d8ff-08a7-d3daeec3a2b3\", \"GPU-403257aa-d3d2-50fe-7449-6ec7211ff206\", \"GPU-c51dd04f-0a37-7711-5512-c5f0ae460d2f\", \"GPU-59740857-68b0-e9ff-82c0-197f564059a0\"]",
+      "BROOM_DR_CANONICAL_QUEUE_ROOT": "/data4/py/claude_queue",
+      "CUDA_CACHE_MAXSIZE": "33554432",
+      "PYTHONUTF8": "1",
+      "PYTHONIOENCODING": "utf-8",
+      "MATERIAL26_OUT": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1_from_1291/native_readbacks/material26_readbacks.jsonl.gz",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "BROOM_START_ITER": "754",
+      "BROOM_RESUME_STATE": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1_from_1291/reference/full.pt",
+      "OMP_NUM_THREADS": "2",
+      "TMPDIR": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1_from_1291/tmp"
+    },
+    "plan": {
+      "source_iteration": 1291,
+      "historical_input_sha256": {
+        "/data4/py/broom_sufficient_PPO_ORIGINAL_log_recovery_20261119_r3/evaluations/iteration_753/EVAL_RESULT.json": "ebc9c70d28d39cd1900ce0b5a529e0a4e7c6d611fe1863cb26ae35f3676e1f79"
+      },
+      "resume_predecessor": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1"
+    },
+    "disk": 13709520678912
+  }
+}

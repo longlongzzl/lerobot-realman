@@ -1,0 +1,83 @@
+{
+  "host": "22",
+  "started": "2026-12-01T20:43:40.810431+08:00",
+  "finished": "2026-12-01T20:43:41.446181+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "checkpoints": [
+      "watch_0003.pt",
+      "milestone_0082.pt",
+      "resume.pt",
+      "milestone_0410.pt"
+    ],
+    "stored": [
+      "TRAIN_START_HOME.json"
+    ],
+    "digest": "7097ed4b241bc8e0f63c265cbd9f218f32e0327f7e02ce63d5bdc756111d8449",
+    "assets": "/home/lpy/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf",
+    "files": {
+      "new_RM75-B.urdf": "4a62d80848b340d7f2dc0bbd80651b8ead32903e91914eb32f5772416f292f16",
+      "panda_stick.urdf": "b29dc3ced2df06792af4cce993ae6656512415c1264a6613c0ee6f56cee32e17",
+      "RM75-B.anywhere.planning.tiny.urdf": "4f4897a0e240f6710e9798f53872f55f016d0037592233202c4363cb6e30cca4",
+      "RM75-B.urdf": "e2f7d65c81b9f292f5bb8bf0a0f93df861e9a331e61276424ce53b5bfb899fea",
+      "RM75-B.partial_progress.planning.tiny.urdf": "4f4897a0e240f6710e9798f53872f55f016d0037592233202c4363cb6e30cca4",
+      "org_RM75-B.urdf": "f343a8663b8c1056b92a66404b8292b4b04cabd223a20d1cb6c13477d33c1641",
+      "RM75-B.grasped.planning.tiny.urdf": "4f4897a0e240f6710e9798f53872f55f016d0037592233202c4363cb6e30cca4",
+      "RM75-B.planning.tiny.urdf": "4f4897a0e240f6710e9798f53872f55f016d0037592233202c4363cb6e30cca4",
+      "wrong_RM75-B.urdf": "7a575d58428de3cc5416e45e81ef04daa6fe8cb106160bf2f38efaecc1e6cd7d",
+      "RM75-B_vhacd.urdf": "2816c6ee8bc522a1b4f88b2ed312d3d357c556981a23624642ae1fad8dfcafcf",
+      "RM75-B.near_grasp.planning.tiny.urdf": "4f4897a0e240f6710e9798f53872f55f016d0037592233202c4363cb6e30cca4",
+      "my_RM75-B.urdf": "f343a8663b8c1056b92a66404b8292b4b04cabd223a20d1cb6c13477d33c1641"
+    },
+    "gpu": [
+      "0, 59, 9513",
+      "1, 0, 7"
+    ],
+    "scene_keys": [
+      "episodes",
+      "no_auto_reset",
+      "original_episode_end_steps",
+      "physical_quality",
+      "seed",
+      "success",
+      "success_flags"
+    ],
+    "role": [
+      "CUDA_CACHE_MAXSIZE",
+      "CUDA_CACHE_PATH",
+      "HF_HOME",
+      "HF_HUB_CACHE",
+      "HOME",
+      "HUGGINGFACE_HUB_CACHE",
+      "MPLCONFIGDIR",
+      "MS_ASSET_DIR",
+      "NO_ALBUMENTATIONS_UPDATE",
+      "PYTHONDONTWRITEBYTECODE",
+      "PYTHONFAULTHANDLER",
+      "PYTHONPATH",
+      "STACK_ACTOR_LR",
+      "STACK_BOUND_C",
+      "STACK_CRITIC_WARM",
+      "STACK_LOG",
+      "STACK_LOGSTD_G",
+      "STACK_RESUME",
+      "STACK_SAVE_EVERY",
+      "STACK_SEG_ITERS",
+      "STACK_START_ITER",
+      "TEMP",
+      "TMP",
+      "TMPDIR",
+      "TORCH_HOME",
+      "XDG_CACHE_HOME",
+      "XDG_CONFIG_HOME",
+      "__GL_SHADER_DISK_CACHE_PATH",
+      "__GL_SHADER_DISK_CACHE_SIZE",
+      "STACK_GRIPPER",
+      "OPENBLAS_NUM_THREADS",
+      "OMP_NUM_THREADS",
+      "PYTHONNOUSERSITE",
+      "TOWER_LONG_NONCE"
+    ]
+  }
+}

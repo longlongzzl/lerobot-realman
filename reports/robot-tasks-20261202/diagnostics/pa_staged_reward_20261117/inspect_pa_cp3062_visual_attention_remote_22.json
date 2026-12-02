@@ -1,0 +1,147 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:27:11.289769+08:00",
+  "finished": "2026-11-26T18:27:11.854886+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "context": "\"\"\"Predicted-ROI context margin. Same weights; explicitly changed image forward.\n\nNo GT box, contact label or privileged state enters the mask. Detector geometry\nand its supervised loss remain unchanged. Margin0 is the old hard union mask.\n\"\"\"\nimport types,torch\nfrom conditional_grip_policy import ConditionalGripAgent\nfrom ppo_rgb_pick_anything_v1 import _bboxes_to_roi_mask\n\ndef context_boxes(core,margin):\n assert margin>=0\n if margin==0:return core\n valid=(core[...,2]>core[...,0])&(core[...,3]>core[...,1])\n offset=core.new_tensor([-margin,-margin,margin,margin])\n return torch.where(valid[...,None],core+offset,torch.zeros_like(core))\n\ndef _context_forward(self,x_nchw,gt_bboxes=None):\n _,_,H,W=x_nchw.shape\n core=self.roi_predictor(x_nchw)\n self.last_pred_bboxes=core;self.last_core_pred_bboxes=core\n self.last_gt_bboxes=gt_bboxes;self.last_vis=self.roi_predictor.last_vis\n boxes=context_boxes(core,self._context_margin_px);self.last_context_bboxes=boxes\n mask=_bboxes_to_roi_mask(boxes,H,W)\n self.last_roi_mask=mask;self.last_rgb_roi=x_nchw*mask\n out=self.attn_encoder(self.last_rgb_roi,roi_mask_hw=mask)\n self.last_attn=self.attn_encoder.last_attn\n self.last_attn_raw=getattr(self.attn_encoder,'last_attn_raw',None)\n self.last_roi_mask_small=getattr(self.attn_encoder,'last_roi_mask_small',None)\n self.last_attn_logits=getattr(self.attn_encoder,'last_attn_logits',None)\n return out\n\nclass ContextGripAgent(ConditionalGripAgent):\n def __init__(self,*args,context_margin_px=16,**kwargs):\n  super().__init__(*args,**kwargs)\n  enc=self.feature_net.extractors['rgb_0'];enc._context_margin_px=int(context_margin_px)\n  enc.forward=types.MethodType(_context_forward,enc)\n def set_context_margin(self,margin):\n  assert isinstance(margin,int) and margin>=0\n  self.feature_net.extractors['rgb_0']._context_margin_px=margin",
+    "feature": "\"\"\"One shared visual CNN, with a small learned context-feature residual.\n\nThe detector/supervised boxes and base attention/mask loss are unchanged. The\nsame CNN also encodes a 16px predicted context mask, and the single actor sees\nbase + alpha*(context-base). Alpha starts .01 and is bounded [0,1]. No GT ROI,\nphase label, private state, teacher or separate control policy enters this path.\n\"\"\"\nimport copy,weakref,types,torch\nfrom conditional_grip_policy import ConditionalGripAgent,check_optimizer_clocks\nfrom context_roi_policy import context_boxes\nfrom phase_critic import model_digest\nfrom ppo_rgb_pick_anything_v1 import _bboxes_to_roi_mask\n\nclass ContextFeatureGate(torch.nn.Module):\n def __init__(self,device,dtype):\n  super().__init__();self.weight=torch.nn.Parameter(torch.tensor([.01],device=device,dtype=dtype))\n\ndef _feature_context_forward(self,x_nchw,gt_bboxes=None):\n _,_,H,W=x_nchw.shape\n core=self.roi_predictor(x_nchw);self.last_pred_bboxes=core;self.last_gt_bboxes=gt_bboxes;self.last_vis=self.roi_predictor.last_vis\n mask=_bboxes_to_roi_mask(core,H,W);self.last_roi_mask=mask;self.last_rgb_roi=x_nchw*mask\n base=self.attn_encoder(self.last_rgb_roi,roi_mask_hw=mask)\n attrs=['last_attn','last_attn_raw','last_roi_mask_small','last_attn_logits'];saved={k:getattr(self.attn_encoder,k,None) for k in attrs}\n wide=context_boxes(core,16);context_mask=_bboxes_to_roi_mask(wide,H,W)\n context=self.attn_encoder(x_nchw*context_mask,roi_mask_hw=context_mask)\n # Keep the original auxiliary mask objective and its caches on the base view.\n for k,v in saved.items():setattr(self.attn_encoder,k,v)\n self.last_attn=saved['last_attn'];self.last_attn_raw=saved['last_attn_raw'];self.last_roi_mask_small=saved['last_roi_mask_small'];self.last_attn_logits=saved['last_attn_logits']\n gate=self._context_feature_gate_ref();assert gate is not None\n alpha=gate.weight.clamp(0,1);self.last_feature_context_blend=alpha.detach();self.last_context_roi_mask=context_mask\n return base+alpha*(context-base)\n\nclass FeatureContextGripAgent(ConditionalGripAgent):\n def __init__(self,*args,**kwargs):\n  super().__init__(*args,**kwargs)\n  self.feature_context_gate=ContextFeatureGate(self.actor_logstd.device,self.actor_logstd.dtype)\n  enc=self.feature_net.extractors['rgb_0'];enc._context_feature_gate_ref=weakref.ref(self.feature_context_gate);enc.forward=types.MethodType(_feature_context_forward,enc)\n def enforce_action_std_bounds(self):\n  super().enforce_action_std_bounds()\n  with torch.no_grad():self.feature_context_gate.weight.clamp_(0,1)\n\ndef extend_context_checkpoint(source,old_agent,new_agent,new_initial_digest,source_sha):\n d=copy.deepcopy(source);key='feature_context_gate.weight';assert 'context_feature_adapter' not in d and key not in d['model']\n old_roi={id(p) for p in old_agent.feature_net.extractors['rgb_0'].roi_predictor.parameters()};new_roi={id(p) for p in new_agent.feature_net.extractors['rgb_0'].roi_predictor.parameters()}\n old_names=[n for n,p in old_agent.named_parameters() if id(p) not in old_roi];new_names=[n for n,p in new_agent.named_parameters() if id(p) not in new_roi];assert new_names==old_names+[key]\n groups=d['main_optimizer']['param_groups'];assert len(groups)==1;ids=groups[0]['params'];assert len(ids)==len(old_names)\n new_id=max(ids)+1;assert new_id==44 and new_id not in d['main_optimizer']['state'];groups[0]['params']=ids+[new_id]\n d['model'][key]=new_agent.state_dict()[key].detach().clone();assert float(d['model'][key])==float(torch.tensor(.01))\n d['model_digest']=model_digest(d['model']);d['initial_model_digest']=new_initial_digest\n d['context_feature_adapter']=dict(source_checkpoint_sha256=source_sha,source_model_digest=source['model_digest'],source_initial_digest=source['initial_model_digest'],origin_main_updates=source['main_updates'],new_parameter_id=new_id,new_parameter_name=key,initial_blend=.01,blend_bounds=[0,1],context_margin_px=16,one_shared_CNN=True,old_optimizer_tensors_preserved=True,new_optimizer_state_absent=True,new_optimizer_updates=0,forward_function_changed=True,policy_forward_id='sharedCNN_context16_residual_v1')\n new_agent.load_state_dict(d['model'],strict=True)\n for k,v in source['model'].items():assert torch.equal(v,d['model'][k])\n for role in ['main_optimizer','roi_optimizer']:\n  for sid,state in source[role]['state'].items():\n   for k,v in state.items():assert torch.equal(v,d[role]['state'][sid][k]) if torch.is_tensor(v) else v==d[role]['state'][sid][k]\n return d\n\ndef check_context_optimizer_clocks(states,completed,grip_adapter,context_adapter):\n sid=context_adapter['new_parameter_id'];origin=context_adapter['origin_main_updates']\n check_optimizer_clocks({k:v for k,v in states.items() if k!=sid},completed,grip_adapter)\n if completed==origin:assert sid not in states\n else:assert sid in states and int(states[sid]['step'])==completed-origin,(sid,states.get(sid),completed-origin)",
+    "base": "148     print(f\"[ROI] no roi_bbox_0_* found; fallback to {fallback}\")\n149     return fallback\n150 \n151 \n152 def _stack_roi_bboxes_from_obs(\n153     observations: dict, roi_keys: tuple[str, ...], cam_idx: int = 0\n154 ) -> Optional[torch.Tensor]:\n155     if not roi_keys:\n156         return None\n157     bboxes = []\n158     for roi_key in roi_keys:\n159         bbox = observations.get(f\"roi_bbox_{cam_idx}_{roi_key}\")\n160         if bbox is None:\n161             return None\n162         bboxes.append(bbox)\n163     return torch.stack(bboxes, dim=1)\n448     mask = inside.any(dim=1, keepdim=True).float()\n449     return mask\n450 \n451 \n452 class ROIPredictor(nn.Module):\n453     \"\"\"\n454     从全图预测 ROI bbox。输入: x [B,C,H,W]  输出: bboxes [B, N_roi, 4] (y_min,x_min,y_max,x_max)\n455     \n456     改进点：\n457     1. 分离预测头：gripper 和 object 各自独立的 fc head，避免互相干扰\n458     2. 中心点+宽高参数化：预测 (cy, cx, h, w)，更稳定\n459     3. 宽高上限：限制框的最大尺寸，避免\"框很长\"\n460     \"\"\"\n461     def __init__(self, in_ch: int, n_roi: int = 2, max_hw_ratio: float = 0.5):\n462         super().__init__()\n463         self.n_roi = n_roi\n510             all_bboxes.append(bbox)\n511             all_vis.append(vis)\n512         \n513         pred_float = torch.stack(all_bboxes, dim=1)  # [B, N_roi, 4]\n514         self.last_vis = torch.stack(all_vis, dim=1)   # [B, N_roi]\n515         pred_int = pred_float.round().long().clamp(min=0)\n516         self.last_pred_bboxes_float = pred_float\n517         return pred_int\n518 \n519 \n520 class DualRoIAttnEncoderNCHW(nn.Module):\n521     \"\"\"ROI 置黑非 ROI 区域，全分辨率 AttnEncoder 预测 mask。不 crop/resize。\"\"\"\n522     def __init__(self, in_ch: int, feature_size: int = 256, n_roi: int = 2):\n523         super().__init__()\n524         self.n_roi = n_roi\n525         self.roi_predictor = ROIPredictor(in_ch, n_roi)\n526         self.attn_encoder = AttnConvEncoderNCHW(in_ch, feature_size)\n527 \n528     def forward(self, x_nchw: torch.Tensor, gt_bboxes: torch.Tensor = None) -> torch.Tensor:\n529         B, _, H, W = x_nchw.shape\n530         pred_bboxes = self.roi_predictor(x_nchw)\n531         self.last_pred_bboxes = pred_bboxes\n532         self.last_gt_bboxes = gt_bboxes\n533         self.last_vis = self.roi_predictor.last_vis  # [B, N_roi] 可见性概率\n534         roi_mask = _bboxes_to_roi_mask(pred_bboxes, H, W)\n535         self.last_roi_mask = roi_mask  # 保存用于可视化\n536         rgb_roi = x_nchw * roi_mask\n537         self.last_rgb_roi = rgb_roi\n538         # 传入 roi_mask，让 attention 约束在 ROI 区域内（取交集）\n539         z = self.attn_encoder(rgb_roi, roi_mask_hw=roi_mask)\n540         self.last_attn = self.attn_encoder.last_attn\n541         self.last_attn_raw = getattr(self.attn_encoder, \"last_attn_raw\", None)  # 未约束的原始 attention\n542         self.last_roi_mask_small = getattr(self.attn_encoder, \"last_roi_mask_small\", None)\n543         self.last_attn_logits = getattr(self.attn_encoder, \"last_attn_logits\", None)\n544         return z\n545 \n546 \n547 class AttnConvEncoderNCHW(nn.Module):\n548     \"\"\"\n549     Drop-in 给 NatureCNN 的 rgb_* 提取器：\n550     输入:  x  [B, C, H, W]，数值范围 0~1（你的 NatureCNN 已经在前面 /255）\n551     输出:  z  [B, 256]  (与原先 fc 输出一致)\n552     额外:  self.last_attn  [B, 1, H', W']  注意力热图（前向即可拿）\n553     \n554     roi_mask_hw: 可选，全分辨率 ROI mask [B,1,H,W]，用于约束 attention 只在 ROI 内\n579         h = self.conv(x_nchw)                          # [B,64,H',W']\n580         logits = self.attn_head(h)\n581         A = torch.sigmoid(logits)           # [B,1,H',W']\n582         self.last_attn_raw = A\n583         self.last_attn_logits = logits\n584         \n585         # 如果提供了 ROI mask，将 attention 约束在 ROI 区域内\n586         if roi_mask_hw is not None:\n587             # 下采样 ROI mask 到特征图尺寸\n588             _, _, Hp, Wp = h.shape\n589             roi_mask_small = F.interpolate(roi_mask_hw, size=(Hp, Wp), mode='bilinear', align_corners=False)\n590             self.last_roi_mask_small = roi_mask_small\n591             # attention 与 ROI mask 取交集\n592             A = A * roi_mask_small\n593         else:\n594             self.last_roi_mask_small = None\n712         attn_logits = {}\n713         gt_bboxes = None\n714         if getattr(self, \"_use_dual_roi\", False):\n715             roi_keys = getattr(self, \"_dual_roi_keys\", (\"gripper\", \"object\"))\n716             gt_bboxes = _stack_roi_bboxes_from_obs(observations, roi_keys, cam_idx=0)\n717         for key, extractor in self.extractors.items():\n718             obs = observations[key]\n719             if \"rgb\" in key:\n720                 x = obs.float().permute(0, 3, 1, 2) / 255.0  # NCHW, 0~1\n721                 if getattr(self, \"_use_dual_roi\", False) and hasattr(extractor, \"forward\"):\n722                     z = extractor(x, gt_bboxes=gt_bboxes)\n723                 else:\n724                     z = extractor(x)\n725                 encoded_tensor_list.append(z)\n726                 key_latent_feature[key] = z\n727                 if hasattr(extractor, \"last_attn\") and extractor.last_attn is not None:\n728                     attn_maps[key] = extractor.last_attn  # [B,1,H',W']\n729                 if hasattr(extractor, \"last_attn_logits\"):\n730                     attn_logits[key] = extractor.last_attn_logits\n731             elif key == \"state\":\n732                 z = self.extractors[\"state\"](obs)\n733                 encoded_tensor_list.append(z)\n734                 key_latent_feature[key] = z\n735 \n736         # <<< 新增：把注意力放到实例属性里，供 Agent 读取\n737         self.last_attn_maps = attn_maps\n738         self.last_attn_logits = attn_logits\n739         z_all = torch.cat(encoded_tensor_list, dim=1)\n740         #z_all = self.post_norm(z_all)\n741         return z_all, key_latent_feature\n742     #\n743     # def forward(self, observations) -> torch.Tensor:\n744     #     encoded_tensor_list = []\n745     #     # self.extractors contain nn.Modules that do all the processing.\n746     #     key_latent_feature = {}\n747     #     for key, extractor in self.extractors.items():\n748     #\n749     #         #print(\"????\", observations)\n887         \n888         \n889         self.tcl_choice = tcl_choice\n890         self.last_attn_maps = {}\n891         self.last_attn_logits = {}\n892         self.last_pred_bboxes = None\n893         self.last_gt_bboxes = None\n894         self.last_vis = None\n895         self.last_rgb_roi = None\n896         self.feature_net = NatureCNN(sample_obs=sample_obs, type=net_type, roi_keys=roi_keys)\n897         self.device =device\n898         self.criterion = nn.SmoothL1Loss(beta=1.0)\n899         self.choice = choice\n900 \n901         if choice in [1,  2]:\n902             self.z_dynamic_pre_1 = nn.Sequential(nn.Linear(256 + np.prod(envs.unwrapped.single_action_space.shape), 256), nn.ELU(), nn.Linear(256, 256),\n903                                                nn.ELU(), nn.Linear(256, 256))\n904 \n905             self.z_dynamic_pre_2 = nn.Sequential(nn.Linear(256 + np.prod(envs.unwrapped.single_action_space.shape), 256),\n1533         else:\n1534             x = self.feature_net(x)[0]\n1535             value = self.critic(x)\n1536         return value\n1537     def get_action(self, x, private_state, deterministic=False, alpha = 0.0):\n1538         x, feature_dict = self.feature_net(x)\n1539         #if self.choice == 8:\n1540             #private_state = self.private_state_fc(private_state)\n1541 \n1542 \n1543 \n1544         # 单目相机：只用rgb_0\n1545         image_representation = feature_dict[\"rgb_0\"]\n1546         \n1547         # image_representation = self.image_fc(image_representation)\n1548 \n1785         org_state = x[\"state\"].clone()\n1786         x, feature_dict = self.feature_net(x)\n1787 \n1788         self.last_attn_maps = {}\n1789         self.last_attn_logits = {}\n1790         if hasattr(self.feature_net, \"last_attn_maps\"):\n1791             m = self.feature_net.last_attn_maps\n1792             if \"rgb_0\" in m: self.last_attn_maps[\"rgb_0\"] = m[\"rgb_0\"]\n1793         if hasattr(self.feature_net, \"last_attn_logits\"):\n1794             ml = self.feature_net.last_attn_logits\n1795             if \"rgb_0\" in ml: self.last_attn_logits[\"rgb_0\"] = ml[\"rgb_0\"]\n1796         if hasattr(self.feature_net, \"extractors\"):\n1797             enc = self.feature_net.extractors[\"rgb_0\"] if \"rgb_0\" in self.feature_net.extractors else None\n1798             if enc is not None and hasattr(enc, \"last_pred_bboxes\"):\n1799                 self.last_pred_bboxes = enc.last_pred_bboxes\n1800             if enc is not None and hasattr(enc, \"last_gt_bboxes\"):\n1801                 self.last_gt_bboxes = enc.last_gt_bboxes\n1802             if enc is not None and hasattr(enc, \"last_vis\"):\n1803                 self.last_vis = enc.last_vis\n1804             if enc is not None and hasattr(enc, \"last_rgb_roi\"):\n1805                 self.last_rgb_roi = enc.last_rgb_roi\n1806 \n1807         # 单目相机：只用rgb_0\n1808         image_representation = feature_dict[\"rgb_0\"]\n1809         \n1810         # recon_rep = self.image_fc(image_representation)\n1811         z_img = self.img_proj(image_representation)\n1812         z_state = self.state_proj(private_obs)\n1813 \n1814 \n2416                         extractors = getattr(agent.feature_net, \"extractors\", None)\n2417                         enc = extractors[\"rgb_0\"] if extractors is not None and \"rgb_0\" in extractors else None\n2418                         pred_colors = _roi_debug_colors(len(roi_keys))\n2419                         gt_colors = _roi_debug_colors(len(roi_keys), lighten=True)\n2420                         if enc is not None and hasattr(enc, \"last_pred_bboxes\"):\n2421                             pred_bboxes = enc.last_pred_bboxes[0].detach().cpu().numpy()\n2422                             pred_roi_dict = {\n2423                                 roi_key: pred_bboxes[idx].tolist()\n2424                                 for idx, roi_key in enumerate(roi_keys[: len(pred_bboxes)])\n2425                             }\n2426                             print(f\"[ROI pred] {pred_roi_dict}\")\n2427                         gt_bboxes = None\n2428                         if roi_keys and all(f\"roi_bbox_0_{roi_key}\" in eval_infos for roi_key in roi_keys):\n2429                             def _to_np_4(v):\n2430                                 if isinstance(v, torch.Tensor):\n2431                                     v = v[0].cpu().numpy() if v.ndim > 1 else v.cpu().numpy()\n2432                                 else:\n2475                         if enc is not None:\n2476                             attn_raw_low = getattr(enc, \"last_attn_raw\", None)\n2477                             if attn_raw_low is not None:\n2478                                 pred_attn_raw_low_np = attn_raw_low[0, 0].detach().cpu().numpy()\n2479                             attn_logits_low = getattr(enc, \"last_attn_logits\", None)\n2480                             if attn_logits_low is not None:\n2481                                 pred_attn_logits_low_np = attn_logits_low[0, 0].detach().cpu().numpy()\n2482                             roi_small = getattr(enc, \"last_roi_mask_small\", None)\n2483                             if roi_small is not None:\n2484                                 pred_roi_mask_small_np = roi_small[0, 0].detach().cpu().numpy()\n2485                         n_cols = 2\n2486                         n_rows = 2\n2487                         if pred_attn_np is not None or gt_mask_np is not None:\n2488                             fig, axes = plt.subplots(n_rows, n_cols, figsize=(4 * n_cols, 4 * n_rows))\n2489                             axes = np.atleast_2d(axes)\n2490                             idx = 0\n2804                 L_mask = torch.tensor(0.0, device=device)\n2805                 L_roi = torch.tensor(0.0, device=device)\n2806                 L_vis = torch.tensor(0.0, device=device)\n2807                 if attn_sup0 is not None:\n2808                     last_attn_logits = getattr(agent, \"last_attn_logits\", {})\n2809                     logits0 = last_attn_logits.get(\"rgb_0\", None) if isinstance(last_attn_logits, dict) else last_attn_logits\n2810 \n2811                     def _bce_logits(logits, target):\n2812                         # target 是 0/1；logits 是未过sigmoid\n2813                         # 计算一个动态 pos_weight（负例/正例），抑制\"全0\"解\n2814                         with torch.no_grad():\n2815                             p = target.mean()  # 正例比例\n2816                             eps = 1e-6\n2817                             pos_w = (1 - p + eps) / (p + eps)  # ~ N_neg / N_pos\n2818                         return F.binary_cross_entropy_with_logits(\n2819                             logits, target, pos_weight=pos_w)\n2820 \n2825                     if str(getattr(args, \"net_type\", \"3\")) == \"4\":\n2826                         enc = getattr(agent.feature_net, \"extractors\", None)\n2827                         rgb_enc = enc[\"rgb_0\"] if enc is not None and \"rgb_0\" in enc else None\n2828                         roi_pred = getattr(rgb_enc, \"roi_predictor\", None)\n2829                         pred_float = getattr(roi_pred, \"last_pred_bboxes_float\", None) if roi_pred is not None else None\n2830                         gt_bboxes = getattr(agent, \"last_gt_bboxes\", None)\n2831                         vis_pred = getattr(roi_pred, \"last_vis\", None) if roi_pred is not None else None\n2832                         if pred_float is not None and gt_bboxes is not None:\n2833                             # ---------- visibility loss ----------\n2834                             # GT 面积 <= 9 视为不可见（pad=3 会把空 bbox 膨胀为 [0,0,3,3]，面积=9）\n2835                             gt_area = (gt_bboxes[..., 2] - gt_bboxes[..., 0]).clamp(min=0) * \\\n2836                                       (gt_bboxes[..., 3] - gt_bboxes[..., 1]).clamp(min=0)  # [B, N_roi]\n2837                             gt_visible = (gt_area > 9).float()  # [B, N_roi]\n2838 \n2839                             if vis_pred is not None:\n2840                                 L_vis = F.binary_cross_entropy(vis_pred, gt_visible, reduction=\"mean\")\n2841 \n2842                             # ---------- GIoU loss（仅对可见 GT 计算） ----------",
+    "actor": "\"\"\"Single actor with both measured gripper roots in proprioception.\nSTATE_KEY = 'feature_net.extractors.state.0.weight'\ndef append_bilateral_state(observation, env):\ndef insert_right_column(tensor, key):\ndef remove_right_column(tensor):\n    def __init__(self, old):\n    def forward(self, x):\n    def __init__(self, old):\n    def forward(self, x):\n    def __init__(self, *args, **kwargs):\n        self.feature_net.extractors['state'][0] = BilateralStateLinear(self.feature_net.extractors['state'][0])\ndef extend_bilateral_checkpoint(source, old_agent, new_agent, new_initial_digest, source_sha):\n    old_roi = {id(p) for p in old_agent.feature_net.extractors['rgb_0'].roi_predictor.parameters()}\n    new_roi = {id(p) for p in new_agent.feature_net.extractors['rgb_0'].roi_predictor.parameters()}",
+    "live_cases": [
+      {
+        "tile": 1,
+        "grasp": 1.0,
+        "lift": 1.0,
+        "num_attempts": 1,
+        "attempts": [
+          45
+        ]
+      },
+      {
+        "tile": 2,
+        "grasp": 1.0,
+        "lift": 1.0,
+        "num_attempts": 1,
+        "attempts": [
+          104
+        ]
+      },
+      {
+        "tile": 3,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "num_attempts": 0,
+        "attempts": []
+      },
+      {
+        "tile": 4,
+        "grasp": 1.0,
+        "lift": 1.0,
+        "num_attempts": 1,
+        "attempts": [
+          78
+        ]
+      },
+      {
+        "tile": 5,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "num_attempts": 0,
+        "attempts": []
+      },
+      {
+        "tile": 6,
+        "grasp": 1.0,
+        "lift": 1.0,
+        "num_attempts": 1,
+        "attempts": [
+          56
+        ]
+      },
+      {
+        "tile": 7,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "num_attempts": 0,
+        "attempts": []
+      },
+      {
+        "tile": 8,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "num_attempts": 0,
+        "attempts": []
+      },
+      {
+        "tile": 9,
+        "grasp": 1.0,
+        "lift": 0.0,
+        "num_attempts": 1,
+        "attempts": [
+          68
+        ]
+      },
+      {
+        "tile": 10,
+        "grasp": 1.0,
+        "lift": 1.0,
+        "num_attempts": 1,
+        "attempts": [
+          55
+        ]
+      },
+      {
+        "tile": 11,
+        "grasp": 1.0,
+        "lift": 1.0,
+        "num_attempts": 1,
+        "attempts": [
+          57
+        ]
+      },
+      {
+        "tile": 12,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "num_attempts": 0,
+        "attempts": []
+      },
+      {
+        "tile": 13,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "num_attempts": 0,
+        "attempts": []
+      },
+      {
+        "tile": 14,
+        "grasp": 1.0,
+        "lift": 1.0,
+        "num_attempts": 1,
+        "attempts": [
+          49
+        ]
+      },
+      {
+        "tile": 15,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "num_attempts": 1,
+        "attempts": [
+          245
+        ]
+      },
+      {
+        "tile": 16,
+        "grasp": 1.0,
+        "lift": 1.0,
+        "num_attempts": 1,
+        "attempts": [
+          62
+        ]
+      }
+    ]
+  }
+}

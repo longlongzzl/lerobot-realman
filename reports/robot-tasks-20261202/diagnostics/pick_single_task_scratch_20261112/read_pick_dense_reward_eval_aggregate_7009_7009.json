@@ -1,0 +1,297 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T15:44:51.423850+08:00",
+  "finished": "2026-12-01T15:44:52.057362+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "eval_steps": [
+      {
+        "step": 0,
+        "seed": 20261010,
+        "home": 0,
+        "stable": 0.7417969107627869,
+        "pair": 0.7508789300918579,
+        "strict_held_lift": 0.709179699420929,
+        "eval_measured_dense_home_raw_all": 0.03796311840415001,
+        "eval_measured_dense_home_normalized_all": 0.0063271864006916685,
+        "eval_measured_dense_home_normalized_stable": 0.008529539970967859,
+        "est_hold_raw_lower": 3.6292969584465027,
+        "est_hold_raw_upper": 3.7543946504592896,
+        "estimated_home_over_hold_all_pct": [
+          1.0111648331777223,
+          1.0460185220114884
+        ],
+        "estimated_home_over_hold_stable_pct": [
+          1.023544796516143,
+          1.051280006784545
+        ],
+        "maximum_home_over_hold_strict_lift_pct": 1.070620561619242
+      },
+      {
+        "step": 204800,
+        "seed": 20261010,
+        "home": 0,
+        "stable": 0.675976574420929,
+        "pair": 0.6830078363418579,
+        "strict_held_lift": 0.6456055045127869,
+        "eval_measured_dense_home_raw_all": 0.03652917966246605,
+        "eval_measured_dense_home_normalized_all": 0.006088196610411008,
+        "eval_measured_dense_home_normalized_stable": 0.009006520108520658,
+        "est_hold_raw_lower": 3.3028321862220764,
+        "est_hold_raw_upper": 3.4150391817092896,
+        "estimated_home_over_hold_all_pct": [
+          1.0696562387369895,
+          1.1059956305030962
+        ],
+        "estimated_home_over_hold_stable_pct": [
+          1.080782413022479,
+          1.1107247819851382
+        ],
+        "maximum_home_over_hold_strict_lift_pct": 1.1316254092360376
+      },
+      {
+        "step": 409600,
+        "seed": 20261010,
+        "home": 0,
+        "stable": 0.7076172232627869,
+        "pair": 0.715039074420929,
+        "strict_held_lift": 0.675000011920929,
+        "eval_measured_dense_home_raw_all": 0.04370732232928276,
+        "eval_measured_dense_home_normalized_all": 0.007284553721547127,
+        "eval_measured_dense_home_normalized_stable": 0.010294483347873334,
+        "est_hold_raw_lower": 3.4550781846046448,
+        "est_hold_raw_upper": 3.5751953721046448,
+        "estimated_home_over_hold_all_pct": [
+          1.222515632860454,
+          1.2650168822238699
+        ],
+        "estimated_home_over_hold_stable_pct": [
+          1.2353380017448001,
+          1.2704750956455069
+        ],
+        "maximum_home_over_hold_strict_lift_pct": 1.2950317498484056
+      },
+      {
+        "step": 614400,
+        "seed": 20261010,
+        "home": 0,
+        "stable": 0.7782226800918579,
+        "pair": 0.78564453125,
+        "strict_held_lift": 0.742480456829071,
+        "eval_measured_dense_home_raw_all": 0.04698822274804115,
+        "eval_measured_dense_home_normalized_all": 0.007831370458006859,
+        "eval_measured_dense_home_normalized_stable": 0.010063148579892942,
+        "est_hold_raw_lower": 3.798730432987213,
+        "est_hold_raw_upper": 3.92822265625,
+        "estimated_home_over_hold_all_pct": [
+          1.1961700458419924,
+          1.2369454368229797
+        ],
+        "estimated_home_over_hold_stable_pct": [
+          1.2075778295871529,
+          1.2417978151187832
+        ],
+        "maximum_home_over_hold_strict_lift_pct": 1.2657093480605504
+      },
+      {
+        "step": 819200,
+        "seed": 20261010,
+        "home": 0,
+        "stable": 0.760058581829071,
+        "pair": 0.7676758170127869,
+        "strict_held_lift": 0.72314453125,
+        "eval_measured_dense_home_raw_all": 0.0547044575214386,
+        "eval_measured_dense_home_normalized_all": 0.009117409586906433,
+        "eval_measured_dense_home_normalized_stable": 0.011995666919470216,
+        "est_hold_raw_lower": 3.7047852277755737,
+        "est_hold_raw_upper": 3.8383790850639343,
+        "estimated_home_over_hold_all_pct": [
+          1.4251968424459933,
+          1.4765891720607036
+        ],
+        "estimated_home_over_hold_stable_pct": [
+          1.439480030336426,
+          1.4826861349338833
+        ],
+        "maximum_home_over_hold_strict_lift_pct": 1.5129605537326976
+      },
+      {
+        "step": 1024000,
+        "seed": 20261010,
+        "home": 0,
+        "stable": 0.705371081829071,
+        "pair": 0.714550793170929,
+        "strict_held_lift": 0.66357421875,
+        "eval_measured_dense_home_raw_all": 0.04395565018057823,
+        "eval_measured_dense_home_normalized_all": 0.007325941696763039,
+        "eval_measured_dense_home_normalized_stable": 0.010385939947759718,
+        "est_hold_raw_lower": 3.419824242591858,
+        "est_hold_raw_upper": 3.5727539658546448,
+        "estimated_home_over_hold_all_pct": [
+          1.230301627278819,
+          1.2853189831552452
+        ],
+        "estimated_home_over_hold_stable_pct": [
+          1.2463127937311662,
+          1.292256498533043
+        ],
+        "maximum_home_over_hold_strict_lift_pct": 1.3248148869731304
+      },
+      {
+        "step": 1228800,
+        "seed": 20261010,
+        "home": 0,
+        "stable": 0.7440429925918579,
+        "pair": 0.751660168170929,
+        "strict_held_lift": 0.70361328125,
+        "eval_measured_dense_home_raw_all": 0.04831419885158539,
+        "eval_measured_dense_home_normalized_all": 0.00805236647526423,
+        "eval_measured_dense_home_normalized_stable": 0.01082244783626546,
+        "est_hold_raw_lower": 3.614160180091858,
+        "est_hold_raw_upper": 3.7583008408546448,
+        "estimated_home_over_hold_all_pct": [
+          1.2855330346731542,
+          1.3368029208477812
+        ],
+        "estimated_home_over_hold_stable_pct": [
+          1.2986937403518555,
+          1.3424616440594954
+        ],
+        "maximum_home_over_hold_strict_lift_pct": 1.3733168528528366
+      },
+      {
+        "step": 1433600,
+        "seed": 20261010,
+        "home": 0,
+        "stable": 0.8377929925918579,
+        "pair": 0.845898449420929,
+        "strict_held_lift": 0.8021484613418579,
+        "eval_measured_dense_home_raw_all": 0.047513529658317566,
+        "eval_measured_dense_home_normalized_all": 0.007918921609719595,
+        "eval_measured_dense_home_normalized_stable": 0.009452122039384739,
+        "est_hold_raw_lower": 4.098242282867432,
+        "est_hold_raw_upper": 4.229492247104645,
+        "estimated_home_over_hold_all_pct": [
+          1.1233861391008244,
+          1.1593636095392976
+        ],
+        "estimated_home_over_hold_stable_pct": [
+          1.1342546447261685,
+          1.163967773905696
+        ],
+        "maximum_home_over_hold_strict_lift_pct": 1.1846567549063303
+      },
+      {
+        "step": 1638400,
+        "seed": 20261010,
+        "home": 0,
+        "stable": 0.6670898795127869,
+        "pair": 0.675488293170929,
+        "strict_held_lift": 0.629589855670929,
+        "eval_measured_dense_home_raw_all": 0.04376917704939842,
+        "eval_measured_dense_home_normalized_all": 0.007294862841566403,
+        "eval_measured_dense_home_normalized_stable": 0.010935352290000637,
+        "est_hold_raw_lower": 3.2397461533546448,
+        "est_hold_raw_upper": 3.3774414658546448,
+        "estimated_home_over_hold_all_pct": [
+          1.2959270350618157,
+          1.3510063744987229
+        ],
+        "estimated_home_over_hold_stable_pct": [
+          1.3122422748000766,
+          1.3580473231702765
+        ],
+        "maximum_home_over_hold_strict_lift_pct": 1.3904028679990514
+      },
+      {
+        "step": 1843200,
+        "seed": 20261010,
+        "home": 0,
+        "stable": 0.766894519329071,
+        "pair": 0.7740234732627869,
+        "strict_held_lift": 0.7328125238418579,
+        "eval_measured_dense_home_raw_all": 0.046702850610017776,
+        "eval_measured_dense_home_normalized_all": 0.007783808435002963,
+        "eval_measured_dense_home_normalized_stable": 0.010149777105999848,
+        "est_hold_raw_lower": 3.7464845180511475,
+        "est_hold_raw_upper": 3.8701173663139343,
+        "estimated_home_over_hold_all_pct": [
+          1.2067554078986389,
+          1.2465779688931358
+        ],
+        "estimated_home_over_hold_stable_pct": [
+          1.2179732527199816,
+          1.251340164677698
+        ],
+        "maximum_home_over_hold_strict_lift_pct": 1.2746193355204263
+      },
+      {
+        "step": 2048000,
+        "seed": 20261010,
+        "home": 0,
+        "stable": 0.7318359613418579,
+        "pair": 0.7416015863418579,
+        "strict_held_lift": 0.692675769329071,
+        "eval_measured_dense_home_raw_all": 0.0447501465678215,
+        "eval_measured_dense_home_normalized_all": 0.007458357761303584,
+        "eval_measured_dense_home_normalized_stable": 0.010191297169420742,
+        "est_hold_raw_lower": 3.561230480670929,
+        "est_hold_raw_upper": 3.7080079317092896,
+        "estimated_home_over_hold_all_pct": [
+          1.20685142513147,
+          1.2565922596335484
+        ],
+        "estimated_home_over_hold_stable_pct": [
+          1.222955660330489,
+          1.2635219326442966
+        ],
+        "maximum_home_over_hold_strict_lift_pct": 1.2920950479086832
+      },
+      {
+        "step": null,
+        "seed": 941214,
+        "home": 0,
+        "stable": 0.798828125,
+        "pair": 0.807324230670929,
+        "strict_held_lift": 0.7621093988418579,
+        "eval_measured_dense_home_raw_all": 0.04594806954264641,
+        "eval_measured_dense_home_normalized_all": 0.007658011590441068,
+        "eval_measured_dense_home_normalized_stable": 0.009586557296591263,
+        "est_hold_raw_lower": 3.9009766578674316,
+        "est_hold_raw_upper": 4.036621153354645,
+        "estimated_home_over_hold_all_pct": [
+          1.138280452810419,
+          1.177860663431016
+        ],
+        "estimated_home_over_hold_stable_pct": [
+          1.1503868755909517,
+          1.1830137369306242
+        ],
+        "maximum_home_over_hold_strict_lift_pct": 1.2058129610387052
+      },
+      {
+        "step": null,
+        "seed": 941216,
+        "home": 0,
+        "stable": 0.7586914300918579,
+        "pair": 0.767285168170929,
+        "strict_held_lift": 0.7215820550918579,
+        "eval_measured_dense_home_raw_all": 0.04290982708334923,
+        "eval_measured_dense_home_normalized_all": 0.007151637847224872,
+        "eval_measured_dense_home_normalized_stable": 0.009426279991536208,
+        "est_hold_raw_lower": 3.6993165016174316,
+        "est_hold_raw_upper": 3.8364258408546448,
+        "estimated_home_over_hold_all_pct": [
+          1.118484466098533,
+          1.1599393310788089
+        ],
+        "estimated_home_over_hold_stable_pct": [
+          1.1311535989843449,
+          1.1653537066913857
+        ],
+        "maximum_home_over_hold_strict_lift_pct": 1.1893263359462778
+      }
+    ]
+  }
+}

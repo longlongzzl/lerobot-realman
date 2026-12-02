@@ -1,0 +1,22 @@
+{
+  "id": "53289608d1514b679a0d97ee31044f25",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_green_postlift_stack_s1_2222_20261126_r1",
+    "result": "queued",
+    "priority": 90,
+    "site": "2222",
+    "gpu": 3,
+    "eligible": [
+      3
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T18:37:39.078294+08:00",
+  "finished": "2026-11-26T18:37:40.078032+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

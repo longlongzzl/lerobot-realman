@@ -1,0 +1,73 @@
+{
+  "criterion": "uninterrupted carry from first physical lift; at lower limit if q<lower+0.01 rad, target beyond limit if target<lower-0.01",
+  "q4_lower": -2.356,
+  "eval": [
+    {
+      "step": 3072000,
+      "seed": 20261010,
+      "summary": {
+        "n": 26,
+        "q4_on_limit_at_lift": 26,
+        "q4_on_limit_at_end": 26,
+        "target_below_limit_at_lift": 26,
+        "target_below_limit_at_end": 26,
+        "q4_by_itself_exceeds_home_threshold": 26,
+        "other_six_by_themselves_exceed_threshold": 26,
+        "medians": {
+          "gap_lift": 0.8002,
+          "gap_end": 4.4435,
+          "target_lift": -3.1562,
+          "target_end": -6.7997,
+          "angle_lift": -2.3561,
+          "angle_end": -2.3562,
+          "fraction_beyond_lower_after_lift": 1.0,
+          "fraction_at_stop_after_lift": 1.0,
+          "fraction_outward_commands": 0.9172,
+          "first20_target_q4_change": -1.0,
+          "first20_actual_q4_change": -0.0,
+          "postlift_target_q4_change": -3.6306,
+          "postlift_actual_q4_change": -0.0001,
+          "q4_home": -1.5607,
+          "end_q4_abs_error": 0.7955,
+          "end_other_six_error": 1.5012,
+          "actual_error_lift": 1.7752,
+          "actual_error_end": 1.696
+        }
+      }
+    },
+    {
+      "step": 4096000,
+      "seed": 20261010,
+      "summary": {
+        "n": 28,
+        "q4_on_limit_at_lift": 28,
+        "q4_on_limit_at_end": 28,
+        "target_below_limit_at_lift": 28,
+        "target_below_limit_at_end": 28,
+        "q4_by_itself_exceeds_home_threshold": 28,
+        "other_six_by_themselves_exceed_threshold": 28,
+        "medians": {
+          "gap_lift": 0.8016,
+          "gap_end": 4.2842,
+          "target_lift": -3.1577,
+          "target_end": -6.6405,
+          "angle_lift": -2.3561,
+          "angle_end": -2.3561,
+          "fraction_beyond_lower_after_lift": 1.0,
+          "fraction_at_stop_after_lift": 1.0,
+          "fraction_outward_commands": 0.8953,
+          "first20_target_q4_change": -1.0,
+          "first20_actual_q4_change": -0.0,
+          "postlift_target_q4_change": -3.4557,
+          "postlift_actual_q4_change": -0.0001,
+          "q4_home": -1.5655,
+          "end_q4_abs_error": 0.7907,
+          "end_other_six_error": 1.4575,
+          "actual_error_lift": 1.7424,
+          "actual_error_end": 1.6582
+        }
+      }
+    }
+  ],
+  "heldout": null
+}

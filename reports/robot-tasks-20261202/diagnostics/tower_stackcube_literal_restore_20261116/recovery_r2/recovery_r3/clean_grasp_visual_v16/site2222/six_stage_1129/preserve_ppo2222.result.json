@@ -1,0 +1,16 @@
+{
+  "id": "dc53ac2de41b4522a95e6928ef6711c1",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "no_placement_event",
+    "iteration": 2441
+  },
+  "host": "2222",
+  "started": "2026-12-01T13:42:11.240358+08:00",
+  "finished": "2026-12-01T13:42:11.337946+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

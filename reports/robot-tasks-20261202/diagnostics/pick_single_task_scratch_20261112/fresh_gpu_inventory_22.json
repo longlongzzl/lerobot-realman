@@ -1,0 +1,19 @@
+{
+  "host": "22",
+  "started": "2026-11-27T00:42:31.032718+08:00",
+  "finished": "2026-11-27T00:42:31.694609+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1795711411.8176029,
+    "memory_available_fraction": 0.9631126342337542,
+    "memory_available_bytes": 1040935936000,
+    "swap_free": 767090688,
+    "gpu_rc": 0,
+    "gpus": [
+      "0, GPU-31cfeec2-d467-3b7a-1ad4-f29cd58de446, Tesla V100S-PCIE-32GB, 32768, 32485, 0",
+      "1, GPU-592c719b-f855-a49d-9a83-25d5d3e9163a, Tesla V100S-PCIE-32GB, 32768, 17974, 55"
+    ],
+    "stderr": ""
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T16:23:34.263281+08:00",
+  "finished": "2026-11-26T16:23:35.084579+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "runtime/mani_skill/agents/robots/realman/realman_with_gripper.py": {
+      "urdf_path": [
+        "urdf_path = f\"{ASSET_DIR}/robots/RM75_gripper/RM75-B/urdf/RM75-B.urdf\""
+      ],
+      "self.tcp": [
+        "self.tcp = get_link(\"gripper_tcp\")",
+        "return self.tcp.pose.p #(self.finger1_pad.pose.p + self.finger2_pad.pose.p) / 2",
+        "return Pose.create_from_pq(self.tcp_pos, self.tcp.pose.q)"
+      ],
+      "_tcp": [
+        "self.tcp = get_link(\"gripper_tcp\")"
+      ],
+      "gripper_links": [
+        "gripper_links = [",
+        "for link_name in gripper_links:"
+      ]
+    },
+    "runtime/mani_skill/utils/structs/articulation.py": {
+      "active_joints": [
+        "active_joints: list[ArticulationJoint]",
+        "active_joints_map: dict[str, ArticulationJoint]",
+        "active_joints=None,",
+        "active_joints_map=None,",
+        "x.name for x in physx_articulations[0].get_active_joints()",
+        "self.active_joints = [wrapped_joints[i] for i in active_joint_indices]",
+        "self.active_joints_map = {joint.name: joint for joint in self.active_joints}",
+        "self.get_joint_target_indices(self.active_joints)",
+        "return torch.cat([x.drive_target for x in self.active_joints], dim=-1)",
+        "self.get_joint_target_indices(self.active_joints)",
+        "[x.drive_velocity_target for x in self.active_joints], dim=-1",
+        "def get_active_joints(self):"
+      ],
+      "create_pinocchio_model": [
+        "def create_pinocchio_model(self):",
+        "return self._objs[0].create_pinocchio_model()"
+      ],
+      "get_links": [
+        "def get_links(self):"
+      ]
+    },
+    "parent_v35.py": {
+      "def _get_arm_target_qpos": [
+        "def _get_arm_target_qpos(self):"
+      ],
+      "def _get_obs_extra": [
+        "def _get_obs_extra(self, info: Dict):"
+      ]
+    }
+  }
+}

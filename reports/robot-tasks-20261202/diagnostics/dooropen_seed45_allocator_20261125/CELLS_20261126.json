@@ -1,0 +1,4642 @@
+[
+  {
+    "ref": "R046",
+    "work_item_id": "door_open_paper_ppo_s4_unified",
+    "entry": {
+      "id": "paper_v3_ppo_door_opening_lerobot_fixed_train_s4",
+      "task": "door_opening",
+      "route": "ppo",
+      "seed": 4,
+      "commands": [
+        [
+          "/data4/py/baseline_validation_22/venv/bin/python",
+          "-u",
+          "/data4/py/baseline_validation_22/entrypoint.py",
+          "run_ppo.py",
+          "--task",
+          "opendoor",
+          "--name",
+          "paper_v3_ppo_door_opening_lerobot_fixed_train_s4",
+          "--seed",
+          "4",
+          "--config",
+          "fixed_full",
+          "--steps",
+          "50012160",
+          "--num-envs",
+          "512",
+          "--rollout-steps",
+          "80",
+          "--epochs",
+          "8",
+          "--minibatches",
+          "32",
+          "--eval-envs",
+          "16",
+          "--eval-freq",
+          "5"
+        ]
+      ],
+      "ablation_variant": "ppo",
+      "manifest": {
+        "run_id": "paper_v3_ppo_door_opening_lerobot_fixed_train_s4",
+        "task": "door_opening",
+        "method": "ppo",
+        "variant": "canonical",
+        "seed": 4,
+        "method_display_name": "Original LeRobot-Sim2Real",
+        "components": null,
+        "supervision_attachment_points": [],
+        "background": "lerobot_fixed",
+        "mode": "train",
+        "report_budget": 40550400,
+        "common_report_budget": 40550400,
+        "commands": [
+          [
+            "/data4/py/baseline_validation_22/venv/bin/python",
+            "-u",
+            "/data4/py/baseline_validation_22/entrypoint.py",
+            "run_ppo.py",
+            "--task",
+            "opendoor",
+            "--name",
+            "paper_v3_ppo_door_opening_lerobot_fixed_train_s4",
+            "--seed",
+            "4",
+            "--config",
+            "fixed_full",
+            "--steps",
+            "50012160",
+            "--num-envs",
+            "512",
+            "--rollout-steps",
+            "80",
+            "--epochs",
+            "8",
+            "--minibatches",
+            "32",
+            "--eval-envs",
+            "16",
+            "--eval-freq",
+            "5"
+          ]
+        ],
+        "scope": "formal baseline; frozen first-six-task protocol; lerobot_fixed background",
+        "reproduced_or_adapted": "adapted_reproduction",
+        "teacher_student_revision": null,
+        "adaptation_limitations": null,
+        "zero_shot": true,
+        "real_world_policy_updates_allowed": false,
+        "success_predicate_status": "frozen",
+        "success_predicate": "door_angle >= 60 degrees AND valid angle-based unlock observed AND current valid gripper push contact AND no forbidden contact",
+        "episode_limit": 100,
+        "roi_entities": [
+          "gripper",
+          "handle",
+          "door_panel"
+        ],
+        "task_protocol_sha256": "fbbef3122a656347d415f051ce90646405dcd37ee9f82a4dd7c2f90877580a5b",
+        "task_source_path": "/data4/py/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door_v59.py",
+        "task_source_sha256": "082d9e7e4e0f9f434479c2cacc58ee1c9917115a7c230f9d60cd183fc951c3ff",
+        "training_config_path": "/data4/py/baseline_validation_22/configs/opendoor_fixed_full.json",
+        "training_config_sha256": "8c8819b2e7a8ef8597bb53705b2399e23123d99bded925af8d75cece21431a7c",
+        "training_config": {
+          "base_camera_settings": {
+            "pos": [
+              0.7035496563941342,
+              -0.3293347125034253,
+              0.483487136398154
+            ],
+            "target": [
+              -0.62,
+              0.415,
+              -0.205
+            ],
+            "fov": 0.7557
+          },
+          "background_images_dir": "/data4/py/baseline_resources/fixed_background_clean",
+          "greenscreen_overlay_path": "/data4/py/baseline_resources/greenscreen.png",
+          "table_texture_dir": "/data4/py/baseline_resources/wood_texture_650",
+          "spawn_box_pos": [
+            0.25,
+            0.05
+          ],
+          "spawn_box_half_size": 0.1,
+          "domain_randomization_config": {
+            "robot_color": null,
+            "use_background_randomlization": true
+          }
+        },
+        "privileged_interface_schema": "sim2real-privileged-interface-v2",
+        "privileged_interface_sha256": "adb9df052c44780527d03688edc127907fc97df552ea819b8897fab3a25df301",
+        "privileged_interface": {
+          "field_order": [
+            "tcp_position",
+            "handle_angle",
+            "door_angle_progress",
+            "handle_position"
+          ],
+          "field_dimensions": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "total_dimension": 8
+        },
+        "evaluation_condition_schema": "sim2real-evaluation-conditions-v1",
+        "evaluation_condition_classes": [
+          "nominal",
+          "visual_background_shift",
+          "visual_lighting_shift",
+          "camera_pose_shift",
+          "physical_shift"
+        ],
+        "evaluation_conditions_sha256": "e46a0cd5540b28394d8c70e6081bf03aea31ff6fc3cb1cb9dc6527c1815cac1f",
+        "training_budget_schema": "sim2real-training-budgets-v2",
+        "training_budget_sha256": "ed95cef9bd358e3a0de59a346498f74ad1040e3d1e4c4975beb9bd2a25872f33",
+        "training_budget": {
+          "schema_version": "sim2real-training-budgets-v2",
+          "status": "revised_after_delayed-learning_audit",
+          "active_tasks": [
+            "door_opening",
+            "door_closing",
+            "pickcube",
+            "stackcube",
+            "hanger_placement",
+            "drawer_opening"
+          ],
+          "visual_policy": {
+            "common_report_budget": 30013440,
+            "hard_cap_steps": 50012160,
+            "plateau_delta": 0.02,
+            "plateau_grace_steps": 5007360,
+            "minimum_best_success": 0.25,
+            "budget_alignment": "Both budgets are multiples of lcm(64*80, 64*96)=30720. No visual-policy run may stop before 30,013,440 environment steps. After that floor it may stop only after reaching success and showing no >=2 percentage-point improvement for 5,007,360 steps; otherwise it continues to the 50,012,160-step hard cap."
+          },
+          "teacher": {
+            "hard_cap_steps": 50000000,
+            "evaluation_every_steps": 500000,
+            "minimum_steps": 30000000,
+            "plateau_patience_steps": 5000000,
+            "plateau_delta": 0.02,
+            "stable_target_success": 0.8,
+            "target_confirmations": 3,
+            "rationale": "Privileged-state learning is evaluated every 0.5M steps and cannot stop before 30M steps. Ten evaluation intervals without a >=2 percentage-point improvement are required after the floor; stable >=0.80 success still requires three consecutive evaluations. The 50M hard cap prevents unbounded dead runs."
+          },
+          "student": {
+            "common_expert_label_budget": 1600000,
+            "dagger_num_envs": 16,
+            "dagger_iterations": 100000,
+            "evaluation_every_iterations": 5000,
+            "stopping_rule": "Fixed matched expert-label budget. Student early stopping before 1.6M labels is disabled so BC and DAgger remain comparable; the teacher retains its independent validation early stop."
+          },
+          "sequencing": {
+            "discovery_method": "sim2real_rl",
+            "baseline_release_condition": "per_task_reference_budget_locked_after_sim2real_rl_plateau",
+            "baseline_minimum_steps_rule": "For each task, every comparison method must run at least max(30013440, Sim2Real-RL actual stop step).",
+            "prior_short_runs_status": "preliminary_not_poolable"
+          },
+          "revision_rule": "This is protocol revision v2. Results produced under v1 are preliminary and must not be pooled with v2 formal results."
+        },
+        "observation_protocol": {
+          "rgb_channel_order": "RGB",
+          "source_resolution": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "preprocessing": "recorded by method command/source provenance",
+          "deployment_annotations": false
+        },
+        "measured_runtime_interface": {
+          "action_space": {
+            "class": "Box",
+            "dtype": "float32",
+            "shape": [
+              8
+            ]
+          },
+          "background": "lerobot_fixed",
+          "bounded_forward_backward": true,
+          "config": "fixed_smoke",
+          "dextrah_student_architecture": {
+            "auxiliary": "dense skip -> ELU MLP[512,256] -> object_position(3)",
+            "camera_count": 1,
+            "fixed_state_independent_sigma": true,
+            "input": "1 real RGB camera(s) at 320x240 + deployable proprioception",
+            "policy": "LSTM(512) -> dense skip -> ELU MLP[512,512,256]",
+            "pretraining": "none (smoke only)",
+            "vision": "ImageNet ResNet-18 + 128 tokens/view + two-layer attention transformer"
+          },
+          "dextrah_teacher_architecture": {
+            "actor": "LSTM(512) -> dense skip -> ELU MLP[512,512] -> readout",
+            "asymmetric_actor_critic": true,
+            "critic": "privileged LSTM(2048) -> dense skip -> ELU MLP[1024,512] -> value readout",
+            "fixed_state_independent_sigma": true
+          },
+          "keys": [
+            "critic",
+            "object_pos",
+            "rgb",
+            "state",
+            "teacher"
+          ],
+          "observations": {
+            "critic": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                86
+              ]
+            },
+            "object_pos": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                3
+              ]
+            },
+            "rgb": {
+              "dtype": "torch.uint8",
+              "shape": [
+                1,
+                128,
+                128,
+                3
+              ]
+            },
+            "state": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                22
+              ]
+            },
+            "teacher": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                73
+              ]
+            }
+          },
+          "ok": true,
+          "parallel_envs": 1,
+          "peak_gpu_memory_mib": 321.26611328125,
+          "privileged_feature_schema": {
+            "actor_total_dimension": 73,
+            "critic_extra_field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_generalized_force"
+              }
+            ],
+            "critic_total_dimension": 86,
+            "field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_qpos"
+              },
+              {
+                "dimension": 13,
+                "name": "robot_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "tcp_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "controller_state"
+              },
+              {
+                "dimension": 8,
+                "name": "previous_action"
+              },
+              {
+                "dimension": 7,
+                "name": "door_pose"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qpos"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "handle_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "door_link_pose"
+              }
+            ]
+          },
+          "student_camera_keys": [
+            "rgb"
+          ],
+          "task": "door_opening"
+        },
+        "runtime_preflight_path": "/data4/py/baseline_validation_22/reports/paper_preflight.json",
+        "runtime_preflight_sha256": "7146d112327c2153bfc424d158dc8527c9e99f8003dfee07ff43389add33108c",
+        "shared_teacher_run_id": null,
+        "shared_teacher_paper_run": null,
+        "shared_teacher_checkpoint": null,
+        "schema_version": "sim2real-paper-artifacts-v1",
+        "created_at": 1790950505.270585
+      },
+      "checkpoint": {
+        "sha256_measured": "99e099d603e18e3fe12299ab96ebd77f38d20463d103eee9d302c4fe31b4d265",
+        "save_step": 1638400
+      }
+    },
+    "checkpoint_path": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/checkpoints/R046.pt",
+    "checkpoint": {
+      "sha256": "99e099d603e18e3fe12299ab96ebd77f38d20463d103eee9d302c4fe31b4d265",
+      "save_step": 1638400
+    }
+  },
+  {
+    "ref": "R047",
+    "work_item_id": "door_open_paper_ppo_s5_unified",
+    "entry": {
+      "id": "paper_v3_ppo_door_opening_lerobot_fixed_train_s5",
+      "task": "door_opening",
+      "route": "ppo",
+      "seed": 5,
+      "commands": [
+        [
+          "/data4/py/baseline_validation_22/venv/bin/python",
+          "-u",
+          "/data4/py/baseline_validation_22/entrypoint.py",
+          "run_ppo.py",
+          "--task",
+          "opendoor",
+          "--name",
+          "paper_v3_ppo_door_opening_lerobot_fixed_train_s5",
+          "--seed",
+          "5",
+          "--config",
+          "fixed_full",
+          "--steps",
+          "50012160",
+          "--num-envs",
+          "512",
+          "--rollout-steps",
+          "80",
+          "--epochs",
+          "8",
+          "--minibatches",
+          "32",
+          "--eval-envs",
+          "16",
+          "--eval-freq",
+          "5"
+        ]
+      ],
+      "ablation_variant": "ppo",
+      "manifest": {
+        "run_id": "paper_v3_ppo_door_opening_lerobot_fixed_train_s5",
+        "task": "door_opening",
+        "method": "ppo",
+        "variant": "canonical",
+        "seed": 5,
+        "method_display_name": "Original LeRobot-Sim2Real",
+        "components": null,
+        "supervision_attachment_points": [],
+        "background": "lerobot_fixed",
+        "mode": "train",
+        "report_budget": 40550400,
+        "common_report_budget": 40550400,
+        "commands": [
+          [
+            "/data4/py/baseline_validation_22/venv/bin/python",
+            "-u",
+            "/data4/py/baseline_validation_22/entrypoint.py",
+            "run_ppo.py",
+            "--task",
+            "opendoor",
+            "--name",
+            "paper_v3_ppo_door_opening_lerobot_fixed_train_s5",
+            "--seed",
+            "5",
+            "--config",
+            "fixed_full",
+            "--steps",
+            "50012160",
+            "--num-envs",
+            "512",
+            "--rollout-steps",
+            "80",
+            "--epochs",
+            "8",
+            "--minibatches",
+            "32",
+            "--eval-envs",
+            "16",
+            "--eval-freq",
+            "5"
+          ]
+        ],
+        "scope": "formal baseline; frozen first-six-task protocol; lerobot_fixed background",
+        "reproduced_or_adapted": "adapted_reproduction",
+        "teacher_student_revision": null,
+        "adaptation_limitations": null,
+        "zero_shot": true,
+        "real_world_policy_updates_allowed": false,
+        "success_predicate_status": "frozen",
+        "success_predicate": "door_angle >= 60 degrees AND valid angle-based unlock observed AND current valid gripper push contact AND no forbidden contact",
+        "episode_limit": 100,
+        "roi_entities": [
+          "gripper",
+          "handle",
+          "door_panel"
+        ],
+        "task_protocol_sha256": "fbbef3122a656347d415f051ce90646405dcd37ee9f82a4dd7c2f90877580a5b",
+        "task_source_path": "/data4/py/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door_v59.py",
+        "task_source_sha256": "082d9e7e4e0f9f434479c2cacc58ee1c9917115a7c230f9d60cd183fc951c3ff",
+        "training_config_path": "/data4/py/baseline_validation_22/configs/opendoor_fixed_full.json",
+        "training_config_sha256": "8c8819b2e7a8ef8597bb53705b2399e23123d99bded925af8d75cece21431a7c",
+        "training_config": {
+          "base_camera_settings": {
+            "pos": [
+              0.7035496563941342,
+              -0.3293347125034253,
+              0.483487136398154
+            ],
+            "target": [
+              -0.62,
+              0.415,
+              -0.205
+            ],
+            "fov": 0.7557
+          },
+          "background_images_dir": "/data4/py/baseline_resources/fixed_background_clean",
+          "greenscreen_overlay_path": "/data4/py/baseline_resources/greenscreen.png",
+          "table_texture_dir": "/data4/py/baseline_resources/wood_texture_650",
+          "spawn_box_pos": [
+            0.25,
+            0.05
+          ],
+          "spawn_box_half_size": 0.1,
+          "domain_randomization_config": {
+            "robot_color": null,
+            "use_background_randomlization": true
+          }
+        },
+        "privileged_interface_schema": "sim2real-privileged-interface-v2",
+        "privileged_interface_sha256": "adb9df052c44780527d03688edc127907fc97df552ea819b8897fab3a25df301",
+        "privileged_interface": {
+          "field_order": [
+            "tcp_position",
+            "handle_angle",
+            "door_angle_progress",
+            "handle_position"
+          ],
+          "field_dimensions": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "total_dimension": 8
+        },
+        "evaluation_condition_schema": "sim2real-evaluation-conditions-v1",
+        "evaluation_condition_classes": [
+          "nominal",
+          "visual_background_shift",
+          "visual_lighting_shift",
+          "camera_pose_shift",
+          "physical_shift"
+        ],
+        "evaluation_conditions_sha256": "e46a0cd5540b28394d8c70e6081bf03aea31ff6fc3cb1cb9dc6527c1815cac1f",
+        "training_budget_schema": "sim2real-training-budgets-v2",
+        "training_budget_sha256": "ed95cef9bd358e3a0de59a346498f74ad1040e3d1e4c4975beb9bd2a25872f33",
+        "training_budget": {
+          "schema_version": "sim2real-training-budgets-v2",
+          "status": "revised_after_delayed-learning_audit",
+          "active_tasks": [
+            "door_opening",
+            "door_closing",
+            "pickcube",
+            "stackcube",
+            "hanger_placement",
+            "drawer_opening"
+          ],
+          "visual_policy": {
+            "common_report_budget": 30013440,
+            "hard_cap_steps": 50012160,
+            "plateau_delta": 0.02,
+            "plateau_grace_steps": 5007360,
+            "minimum_best_success": 0.25,
+            "budget_alignment": "Both budgets are multiples of lcm(64*80, 64*96)=30720. No visual-policy run may stop before 30,013,440 environment steps. After that floor it may stop only after reaching success and showing no >=2 percentage-point improvement for 5,007,360 steps; otherwise it continues to the 50,012,160-step hard cap."
+          },
+          "teacher": {
+            "hard_cap_steps": 50000000,
+            "evaluation_every_steps": 500000,
+            "minimum_steps": 30000000,
+            "plateau_patience_steps": 5000000,
+            "plateau_delta": 0.02,
+            "stable_target_success": 0.8,
+            "target_confirmations": 3,
+            "rationale": "Privileged-state learning is evaluated every 0.5M steps and cannot stop before 30M steps. Ten evaluation intervals without a >=2 percentage-point improvement are required after the floor; stable >=0.80 success still requires three consecutive evaluations. The 50M hard cap prevents unbounded dead runs."
+          },
+          "student": {
+            "common_expert_label_budget": 1600000,
+            "dagger_num_envs": 16,
+            "dagger_iterations": 100000,
+            "evaluation_every_iterations": 5000,
+            "stopping_rule": "Fixed matched expert-label budget. Student early stopping before 1.6M labels is disabled so BC and DAgger remain comparable; the teacher retains its independent validation early stop."
+          },
+          "sequencing": {
+            "discovery_method": "sim2real_rl",
+            "baseline_release_condition": "per_task_reference_budget_locked_after_sim2real_rl_plateau",
+            "baseline_minimum_steps_rule": "For each task, every comparison method must run at least max(30013440, Sim2Real-RL actual stop step).",
+            "prior_short_runs_status": "preliminary_not_poolable"
+          },
+          "revision_rule": "This is protocol revision v2. Results produced under v1 are preliminary and must not be pooled with v2 formal results."
+        },
+        "observation_protocol": {
+          "rgb_channel_order": "RGB",
+          "source_resolution": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "preprocessing": "recorded by method command/source provenance",
+          "deployment_annotations": false
+        },
+        "measured_runtime_interface": {
+          "action_space": {
+            "class": "Box",
+            "dtype": "float32",
+            "shape": [
+              8
+            ]
+          },
+          "background": "lerobot_fixed",
+          "bounded_forward_backward": true,
+          "config": "fixed_smoke",
+          "dextrah_student_architecture": {
+            "auxiliary": "dense skip -> ELU MLP[512,256] -> object_position(3)",
+            "camera_count": 1,
+            "fixed_state_independent_sigma": true,
+            "input": "1 real RGB camera(s) at 320x240 + deployable proprioception",
+            "policy": "LSTM(512) -> dense skip -> ELU MLP[512,512,256]",
+            "pretraining": "none (smoke only)",
+            "vision": "ImageNet ResNet-18 + 128 tokens/view + two-layer attention transformer"
+          },
+          "dextrah_teacher_architecture": {
+            "actor": "LSTM(512) -> dense skip -> ELU MLP[512,512] -> readout",
+            "asymmetric_actor_critic": true,
+            "critic": "privileged LSTM(2048) -> dense skip -> ELU MLP[1024,512] -> value readout",
+            "fixed_state_independent_sigma": true
+          },
+          "keys": [
+            "critic",
+            "object_pos",
+            "rgb",
+            "state",
+            "teacher"
+          ],
+          "observations": {
+            "critic": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                86
+              ]
+            },
+            "object_pos": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                3
+              ]
+            },
+            "rgb": {
+              "dtype": "torch.uint8",
+              "shape": [
+                1,
+                128,
+                128,
+                3
+              ]
+            },
+            "state": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                22
+              ]
+            },
+            "teacher": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                73
+              ]
+            }
+          },
+          "ok": true,
+          "parallel_envs": 1,
+          "peak_gpu_memory_mib": 321.265625,
+          "privileged_feature_schema": {
+            "actor_total_dimension": 73,
+            "critic_extra_field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_generalized_force"
+              }
+            ],
+            "critic_total_dimension": 86,
+            "field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_qpos"
+              },
+              {
+                "dimension": 13,
+                "name": "robot_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "tcp_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "controller_state"
+              },
+              {
+                "dimension": 8,
+                "name": "previous_action"
+              },
+              {
+                "dimension": 7,
+                "name": "door_pose"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qpos"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "handle_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "door_link_pose"
+              }
+            ]
+          },
+          "student_camera_keys": [
+            "rgb"
+          ],
+          "task": "door_opening"
+        },
+        "runtime_preflight_path": "/data4/py/baseline_validation_22/reports/paper_preflight.json",
+        "runtime_preflight_sha256": "583cddc4f3ab3cca01379807a5bac2353e38dc71dd836504adfd783a8605fa7d",
+        "shared_teacher_run_id": null,
+        "shared_teacher_paper_run": null,
+        "shared_teacher_checkpoint": null,
+        "schema_version": "sim2real-paper-artifacts-v1",
+        "created_at": 1791012599.7697628
+      },
+      "checkpoint": {
+        "sha256_measured": "1d419c324025e2c4f27e9e13b025fedfb3a5051c320583353e2931eacd917e96",
+        "save_step": 2252800
+      }
+    },
+    "checkpoint_path": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/checkpoints/R047.pt",
+    "checkpoint": {
+      "sha256": "1d419c324025e2c4f27e9e13b025fedfb3a5051c320583353e2931eacd917e96",
+      "save_step": 2252800
+    }
+  },
+  {
+    "ref": "R051",
+    "work_item_id": "door_open_paper_squint_s4_unified",
+    "entry": {
+      "id": "paper_v3_squint_door_opening_squint_simplified_train_s4",
+      "task": "door_opening",
+      "route": "squint",
+      "seed": 4,
+      "commands": [
+        [
+          "/data4/py/baseline_validation_22/venv/bin/python",
+          "-u",
+          "/data4/py/baseline_validation_22/entrypoint.py",
+          "squint_rm75.py",
+          "--env-id",
+          "RM75PressThenPushSoftForce-v1",
+          "--env-kwargs-json-path",
+          "/data4/py/baseline_validation_22/configs/opendoor_squint_full.json",
+          "--exp-name",
+          "paper_v3_squint_door_opening_squint_simplified_train_s4",
+          "--seed",
+          "4",
+          "--num-envs",
+          "512",
+          "--num-eval-envs",
+          "32",
+          "--total-timesteps",
+          "50012160",
+          "--learning-starts",
+          "4096",
+          "--num-updates",
+          "16",
+          "--batch-size",
+          "256",
+          "--buffer-size",
+          "100000",
+          "--eval-freq",
+          "100000",
+          "--reconfiguration-freq",
+          "0",
+          "--eval-reconfiguration-freq",
+          "0",
+          "--control-mode",
+          "pd_joint_target_delta_pos",
+          "--no-compile",
+          "--no-cudagraphs",
+          "--no-capture-video",
+          "--no-apply-jitter"
+        ]
+      ],
+      "ablation_variant": "squint",
+      "manifest": {
+        "run_id": "paper_v3_squint_door_opening_squint_simplified_train_s4",
+        "task": "door_opening",
+        "method": "squint",
+        "variant": "canonical",
+        "seed": 4,
+        "method_display_name": "Squint",
+        "components": null,
+        "supervision_attachment_points": [],
+        "background": "squint_simplified",
+        "mode": "train",
+        "report_budget": 40550400,
+        "common_report_budget": 40550400,
+        "commands": [
+          [
+            "/data4/py/baseline_validation_22/venv/bin/python",
+            "-u",
+            "/data4/py/baseline_validation_22/entrypoint.py",
+            "squint_rm75.py",
+            "--env-id",
+            "RM75PressThenPushSoftForce-v1",
+            "--env-kwargs-json-path",
+            "/data4/py/baseline_validation_22/configs/opendoor_squint_full.json",
+            "--exp-name",
+            "paper_v3_squint_door_opening_squint_simplified_train_s4",
+            "--seed",
+            "4",
+            "--num-envs",
+            "512",
+            "--num-eval-envs",
+            "32",
+            "--total-timesteps",
+            "50012160",
+            "--learning-starts",
+            "4096",
+            "--num-updates",
+            "16",
+            "--batch-size",
+            "256",
+            "--buffer-size",
+            "100000",
+            "--eval-freq",
+            "100000",
+            "--reconfiguration-freq",
+            "0",
+            "--eval-reconfiguration-freq",
+            "0",
+            "--control-mode",
+            "pd_joint_target_delta_pos",
+            "--no-compile",
+            "--no-cudagraphs",
+            "--no-capture-video",
+            "--no-apply-jitter"
+          ]
+        ],
+        "scope": "formal baseline; frozen first-six-task protocol; squint_simplified background",
+        "reproduced_or_adapted": "adapted_reproduction",
+        "teacher_student_revision": null,
+        "adaptation_limitations": null,
+        "zero_shot": true,
+        "real_world_policy_updates_allowed": false,
+        "success_predicate_status": "frozen",
+        "success_predicate": "door_angle >= 60 degrees AND valid angle-based unlock observed AND current valid gripper push contact AND no forbidden contact",
+        "episode_limit": 100,
+        "roi_entities": [
+          "gripper",
+          "handle",
+          "door_panel"
+        ],
+        "task_protocol_sha256": "fbbef3122a656347d415f051ce90646405dcd37ee9f82a4dd7c2f90877580a5b",
+        "task_source_path": "/data4/py/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door_v59.py",
+        "task_source_sha256": "082d9e7e4e0f9f434479c2cacc58ee1c9917115a7c230f9d60cd183fc951c3ff",
+        "training_config_path": "/data4/py/baseline_validation_22/configs/opendoor_squint_full.json",
+        "training_config_sha256": "baaba402796f49087974b23253df275feffeed9aeb65e170bf5835fa7023cf25",
+        "training_config": {
+          "base_camera_settings": {
+            "pos": [
+              0.7035496563941342,
+              -0.3293347125034253,
+              0.483487136398154
+            ],
+            "target": [
+              -0.62,
+              0.415,
+              -0.205
+            ],
+            "fov": 0.7557
+          },
+          "background_images_dir": null,
+          "greenscreen_overlay_path": null,
+          "table_texture_dir": "/data4/py/baseline_resources/wood_texture_650",
+          "spawn_box_pos": [
+            0.25,
+            0.05
+          ],
+          "spawn_box_half_size": 0.1,
+          "domain_randomization_config": {
+            "robot_color": null,
+            "use_background_randomlization": false
+          }
+        },
+        "privileged_interface_schema": "sim2real-privileged-interface-v2",
+        "privileged_interface_sha256": "adb9df052c44780527d03688edc127907fc97df552ea819b8897fab3a25df301",
+        "privileged_interface": {
+          "field_order": [
+            "tcp_position",
+            "handle_angle",
+            "door_angle_progress",
+            "handle_position"
+          ],
+          "field_dimensions": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "total_dimension": 8
+        },
+        "evaluation_condition_schema": "sim2real-evaluation-conditions-v1",
+        "evaluation_condition_classes": [
+          "nominal",
+          "visual_background_shift",
+          "visual_lighting_shift",
+          "camera_pose_shift",
+          "physical_shift"
+        ],
+        "evaluation_conditions_sha256": "e46a0cd5540b28394d8c70e6081bf03aea31ff6fc3cb1cb9dc6527c1815cac1f",
+        "training_budget_schema": "sim2real-training-budgets-v2",
+        "training_budget_sha256": "ed95cef9bd358e3a0de59a346498f74ad1040e3d1e4c4975beb9bd2a25872f33",
+        "training_budget": {
+          "schema_version": "sim2real-training-budgets-v2",
+          "status": "revised_after_delayed-learning_audit",
+          "active_tasks": [
+            "door_opening",
+            "door_closing",
+            "pickcube",
+            "stackcube",
+            "hanger_placement",
+            "drawer_opening"
+          ],
+          "visual_policy": {
+            "common_report_budget": 30013440,
+            "hard_cap_steps": 50012160,
+            "plateau_delta": 0.02,
+            "plateau_grace_steps": 5007360,
+            "minimum_best_success": 0.25,
+            "budget_alignment": "Both budgets are multiples of lcm(64*80, 64*96)=30720. No visual-policy run may stop before 30,013,440 environment steps. After that floor it may stop only after reaching success and showing no >=2 percentage-point improvement for 5,007,360 steps; otherwise it continues to the 50,012,160-step hard cap."
+          },
+          "teacher": {
+            "hard_cap_steps": 50000000,
+            "evaluation_every_steps": 500000,
+            "minimum_steps": 30000000,
+            "plateau_patience_steps": 5000000,
+            "plateau_delta": 0.02,
+            "stable_target_success": 0.8,
+            "target_confirmations": 3,
+            "rationale": "Privileged-state learning is evaluated every 0.5M steps and cannot stop before 30M steps. Ten evaluation intervals without a >=2 percentage-point improvement are required after the floor; stable >=0.80 success still requires three consecutive evaluations. The 50M hard cap prevents unbounded dead runs."
+          },
+          "student": {
+            "common_expert_label_budget": 1600000,
+            "dagger_num_envs": 16,
+            "dagger_iterations": 100000,
+            "evaluation_every_iterations": 5000,
+            "stopping_rule": "Fixed matched expert-label budget. Student early stopping before 1.6M labels is disabled so BC and DAgger remain comparable; the teacher retains its independent validation early stop."
+          },
+          "sequencing": {
+            "discovery_method": "sim2real_rl",
+            "baseline_release_condition": "per_task_reference_budget_locked_after_sim2real_rl_plateau",
+            "baseline_minimum_steps_rule": "For each task, every comparison method must run at least max(30013440, Sim2Real-RL actual stop step).",
+            "prior_short_runs_status": "preliminary_not_poolable"
+          },
+          "revision_rule": "This is protocol revision v2. Results produced under v1 are preliminary and must not be pooled with v2 formal results."
+        },
+        "observation_protocol": {
+          "rgb_channel_order": "RGB",
+          "source_resolution": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "preprocessing": "recorded by method command/source provenance",
+          "deployment_annotations": false
+        },
+        "measured_runtime_interface": {
+          "action_space": {
+            "class": "Box",
+            "dtype": "float32",
+            "shape": [
+              8
+            ]
+          },
+          "background": "squint_simplified",
+          "bounded_forward_backward": true,
+          "config": "squint_smoke",
+          "dextrah_student_architecture": {
+            "auxiliary": "dense skip -> ELU MLP[512,256] -> object_position(3)",
+            "camera_count": 1,
+            "fixed_state_independent_sigma": true,
+            "input": "1 real RGB camera(s) at 320x240 + deployable proprioception",
+            "policy": "LSTM(512) -> dense skip -> ELU MLP[512,512,256]",
+            "pretraining": "none (smoke only)",
+            "vision": "ImageNet ResNet-18 + 128 tokens/view + two-layer attention transformer"
+          },
+          "dextrah_teacher_architecture": {
+            "actor": "LSTM(512) -> dense skip -> ELU MLP[512,512] -> readout",
+            "asymmetric_actor_critic": true,
+            "critic": "privileged LSTM(2048) -> dense skip -> ELU MLP[1024,512] -> value readout",
+            "fixed_state_independent_sigma": true
+          },
+          "keys": [
+            "critic",
+            "object_pos",
+            "rgb",
+            "state",
+            "teacher"
+          ],
+          "observations": {
+            "critic": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                86
+              ]
+            },
+            "object_pos": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                3
+              ]
+            },
+            "rgb": {
+              "dtype": "torch.uint8",
+              "shape": [
+                1,
+                128,
+                128,
+                3
+              ]
+            },
+            "state": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                22
+              ]
+            },
+            "teacher": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                73
+              ]
+            }
+          },
+          "ok": true,
+          "parallel_envs": 1,
+          "peak_gpu_memory_mib": 321.08251953125,
+          "privileged_feature_schema": {
+            "actor_total_dimension": 73,
+            "critic_extra_field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_generalized_force"
+              }
+            ],
+            "critic_total_dimension": 86,
+            "field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_qpos"
+              },
+              {
+                "dimension": 13,
+                "name": "robot_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "tcp_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "controller_state"
+              },
+              {
+                "dimension": 8,
+                "name": "previous_action"
+              },
+              {
+                "dimension": 7,
+                "name": "door_pose"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qpos"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "handle_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "door_link_pose"
+              }
+            ]
+          },
+          "student_camera_keys": [
+            "rgb"
+          ],
+          "task": "door_opening"
+        },
+        "runtime_preflight_path": "/data4/py/baseline_validation_22/reports/paper_preflight.json",
+        "runtime_preflight_sha256": "7146d112327c2153bfc424d158dc8527c9e99f8003dfee07ff43389add33108c",
+        "shared_teacher_run_id": null,
+        "shared_teacher_paper_run": null,
+        "shared_teacher_checkpoint": null,
+        "schema_version": "sim2real-paper-artifacts-v1",
+        "created_at": 1790950396.9323227
+      },
+      "checkpoint": {
+        "sha256_measured": "fd5c5e7ba96b97bce3674383e131852124af469e9bad31a1b88f639cb297ba8c",
+        "save_step": 40600064
+      }
+    },
+    "checkpoint_path": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/checkpoints/R051.pt",
+    "checkpoint": {
+      "sha256": "fd5c5e7ba96b97bce3674383e131852124af469e9bad31a1b88f639cb297ba8c",
+      "save_step": 40600064
+    }
+  },
+  {
+    "ref": "R052",
+    "work_item_id": "door_open_paper_squint_s5_unified",
+    "entry": {
+      "id": "paper_v3_squint_door_opening_squint_simplified_train_s5",
+      "task": "door_opening",
+      "route": "squint",
+      "seed": 5,
+      "commands": [
+        [
+          "/data4/py/baseline_validation_22/venv/bin/python",
+          "-u",
+          "/data4/py/baseline_validation_22/entrypoint.py",
+          "squint_rm75.py",
+          "--env-id",
+          "RM75PressThenPushSoftForce-v1",
+          "--env-kwargs-json-path",
+          "/data4/py/baseline_validation_22/configs/opendoor_squint_full.json",
+          "--exp-name",
+          "paper_v3_squint_door_opening_squint_simplified_train_s5",
+          "--seed",
+          "5",
+          "--num-envs",
+          "512",
+          "--num-eval-envs",
+          "32",
+          "--total-timesteps",
+          "50012160",
+          "--learning-starts",
+          "4096",
+          "--num-updates",
+          "16",
+          "--batch-size",
+          "256",
+          "--buffer-size",
+          "100000",
+          "--eval-freq",
+          "100000",
+          "--reconfiguration-freq",
+          "0",
+          "--eval-reconfiguration-freq",
+          "0",
+          "--control-mode",
+          "pd_joint_target_delta_pos",
+          "--no-compile",
+          "--no-cudagraphs",
+          "--no-capture-video",
+          "--no-apply-jitter"
+        ]
+      ],
+      "ablation_variant": "squint",
+      "manifest": {
+        "run_id": "paper_v3_squint_door_opening_squint_simplified_train_s5",
+        "task": "door_opening",
+        "method": "squint",
+        "variant": "canonical",
+        "seed": 5,
+        "method_display_name": "Squint",
+        "components": null,
+        "supervision_attachment_points": [],
+        "background": "squint_simplified",
+        "mode": "train",
+        "report_budget": 40550400,
+        "common_report_budget": 40550400,
+        "commands": [
+          [
+            "/data4/py/baseline_validation_22/venv/bin/python",
+            "-u",
+            "/data4/py/baseline_validation_22/entrypoint.py",
+            "squint_rm75.py",
+            "--env-id",
+            "RM75PressThenPushSoftForce-v1",
+            "--env-kwargs-json-path",
+            "/data4/py/baseline_validation_22/configs/opendoor_squint_full.json",
+            "--exp-name",
+            "paper_v3_squint_door_opening_squint_simplified_train_s5",
+            "--seed",
+            "5",
+            "--num-envs",
+            "512",
+            "--num-eval-envs",
+            "32",
+            "--total-timesteps",
+            "50012160",
+            "--learning-starts",
+            "4096",
+            "--num-updates",
+            "16",
+            "--batch-size",
+            "256",
+            "--buffer-size",
+            "100000",
+            "--eval-freq",
+            "100000",
+            "--reconfiguration-freq",
+            "0",
+            "--eval-reconfiguration-freq",
+            "0",
+            "--control-mode",
+            "pd_joint_target_delta_pos",
+            "--no-compile",
+            "--no-cudagraphs",
+            "--no-capture-video",
+            "--no-apply-jitter"
+          ]
+        ],
+        "scope": "formal baseline; frozen first-six-task protocol; squint_simplified background",
+        "reproduced_or_adapted": "adapted_reproduction",
+        "teacher_student_revision": null,
+        "adaptation_limitations": null,
+        "zero_shot": true,
+        "real_world_policy_updates_allowed": false,
+        "success_predicate_status": "frozen",
+        "success_predicate": "door_angle >= 60 degrees AND valid angle-based unlock observed AND current valid gripper push contact AND no forbidden contact",
+        "episode_limit": 100,
+        "roi_entities": [
+          "gripper",
+          "handle",
+          "door_panel"
+        ],
+        "task_protocol_sha256": "fbbef3122a656347d415f051ce90646405dcd37ee9f82a4dd7c2f90877580a5b",
+        "task_source_path": "/data4/py/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door_v59.py",
+        "task_source_sha256": "082d9e7e4e0f9f434479c2cacc58ee1c9917115a7c230f9d60cd183fc951c3ff",
+        "training_config_path": "/data4/py/baseline_validation_22/configs/opendoor_squint_full.json",
+        "training_config_sha256": "baaba402796f49087974b23253df275feffeed9aeb65e170bf5835fa7023cf25",
+        "training_config": {
+          "base_camera_settings": {
+            "pos": [
+              0.7035496563941342,
+              -0.3293347125034253,
+              0.483487136398154
+            ],
+            "target": [
+              -0.62,
+              0.415,
+              -0.205
+            ],
+            "fov": 0.7557
+          },
+          "background_images_dir": null,
+          "greenscreen_overlay_path": null,
+          "table_texture_dir": "/data4/py/baseline_resources/wood_texture_650",
+          "spawn_box_pos": [
+            0.25,
+            0.05
+          ],
+          "spawn_box_half_size": 0.1,
+          "domain_randomization_config": {
+            "robot_color": null,
+            "use_background_randomlization": false
+          }
+        },
+        "privileged_interface_schema": "sim2real-privileged-interface-v2",
+        "privileged_interface_sha256": "adb9df052c44780527d03688edc127907fc97df552ea819b8897fab3a25df301",
+        "privileged_interface": {
+          "field_order": [
+            "tcp_position",
+            "handle_angle",
+            "door_angle_progress",
+            "handle_position"
+          ],
+          "field_dimensions": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "total_dimension": 8
+        },
+        "evaluation_condition_schema": "sim2real-evaluation-conditions-v1",
+        "evaluation_condition_classes": [
+          "nominal",
+          "visual_background_shift",
+          "visual_lighting_shift",
+          "camera_pose_shift",
+          "physical_shift"
+        ],
+        "evaluation_conditions_sha256": "e46a0cd5540b28394d8c70e6081bf03aea31ff6fc3cb1cb9dc6527c1815cac1f",
+        "training_budget_schema": "sim2real-training-budgets-v2",
+        "training_budget_sha256": "ed95cef9bd358e3a0de59a346498f74ad1040e3d1e4c4975beb9bd2a25872f33",
+        "training_budget": {
+          "schema_version": "sim2real-training-budgets-v2",
+          "status": "revised_after_delayed-learning_audit",
+          "active_tasks": [
+            "door_opening",
+            "door_closing",
+            "pickcube",
+            "stackcube",
+            "hanger_placement",
+            "drawer_opening"
+          ],
+          "visual_policy": {
+            "common_report_budget": 30013440,
+            "hard_cap_steps": 50012160,
+            "plateau_delta": 0.02,
+            "plateau_grace_steps": 5007360,
+            "minimum_best_success": 0.25,
+            "budget_alignment": "Both budgets are multiples of lcm(64*80, 64*96)=30720. No visual-policy run may stop before 30,013,440 environment steps. After that floor it may stop only after reaching success and showing no >=2 percentage-point improvement for 5,007,360 steps; otherwise it continues to the 50,012,160-step hard cap."
+          },
+          "teacher": {
+            "hard_cap_steps": 50000000,
+            "evaluation_every_steps": 500000,
+            "minimum_steps": 30000000,
+            "plateau_patience_steps": 5000000,
+            "plateau_delta": 0.02,
+            "stable_target_success": 0.8,
+            "target_confirmations": 3,
+            "rationale": "Privileged-state learning is evaluated every 0.5M steps and cannot stop before 30M steps. Ten evaluation intervals without a >=2 percentage-point improvement are required after the floor; stable >=0.80 success still requires three consecutive evaluations. The 50M hard cap prevents unbounded dead runs."
+          },
+          "student": {
+            "common_expert_label_budget": 1600000,
+            "dagger_num_envs": 16,
+            "dagger_iterations": 100000,
+            "evaluation_every_iterations": 5000,
+            "stopping_rule": "Fixed matched expert-label budget. Student early stopping before 1.6M labels is disabled so BC and DAgger remain comparable; the teacher retains its independent validation early stop."
+          },
+          "sequencing": {
+            "discovery_method": "sim2real_rl",
+            "baseline_release_condition": "per_task_reference_budget_locked_after_sim2real_rl_plateau",
+            "baseline_minimum_steps_rule": "For each task, every comparison method must run at least max(30013440, Sim2Real-RL actual stop step).",
+            "prior_short_runs_status": "preliminary_not_poolable"
+          },
+          "revision_rule": "This is protocol revision v2. Results produced under v1 are preliminary and must not be pooled with v2 formal results."
+        },
+        "observation_protocol": {
+          "rgb_channel_order": "RGB",
+          "source_resolution": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "preprocessing": "recorded by method command/source provenance",
+          "deployment_annotations": false
+        },
+        "measured_runtime_interface": {
+          "action_space": {
+            "class": "Box",
+            "dtype": "float32",
+            "shape": [
+              8
+            ]
+          },
+          "background": "squint_simplified",
+          "bounded_forward_backward": true,
+          "config": "squint_smoke",
+          "dextrah_student_architecture": {
+            "auxiliary": "dense skip -> ELU MLP[512,256] -> object_position(3)",
+            "camera_count": 1,
+            "fixed_state_independent_sigma": true,
+            "input": "1 real RGB camera(s) at 320x240 + deployable proprioception",
+            "policy": "LSTM(512) -> dense skip -> ELU MLP[512,512,256]",
+            "pretraining": "none (smoke only)",
+            "vision": "ImageNet ResNet-18 + 128 tokens/view + two-layer attention transformer"
+          },
+          "dextrah_teacher_architecture": {
+            "actor": "LSTM(512) -> dense skip -> ELU MLP[512,512] -> readout",
+            "asymmetric_actor_critic": true,
+            "critic": "privileged LSTM(2048) -> dense skip -> ELU MLP[1024,512] -> value readout",
+            "fixed_state_independent_sigma": true
+          },
+          "keys": [
+            "critic",
+            "object_pos",
+            "rgb",
+            "state",
+            "teacher"
+          ],
+          "observations": {
+            "critic": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                86
+              ]
+            },
+            "object_pos": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                3
+              ]
+            },
+            "rgb": {
+              "dtype": "torch.uint8",
+              "shape": [
+                1,
+                128,
+                128,
+                3
+              ]
+            },
+            "state": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                22
+              ]
+            },
+            "teacher": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                73
+              ]
+            }
+          },
+          "ok": true,
+          "parallel_envs": 1,
+          "peak_gpu_memory_mib": 321.08251953125,
+          "privileged_feature_schema": {
+            "actor_total_dimension": 73,
+            "critic_extra_field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_generalized_force"
+              }
+            ],
+            "critic_total_dimension": 86,
+            "field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_qpos"
+              },
+              {
+                "dimension": 13,
+                "name": "robot_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "tcp_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "controller_state"
+              },
+              {
+                "dimension": 8,
+                "name": "previous_action"
+              },
+              {
+                "dimension": 7,
+                "name": "door_pose"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qpos"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "handle_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "door_link_pose"
+              }
+            ]
+          },
+          "student_camera_keys": [
+            "rgb"
+          ],
+          "task": "door_opening"
+        },
+        "runtime_preflight_path": "/data4/py/baseline_validation_22/reports/paper_preflight.json",
+        "runtime_preflight_sha256": "583cddc4f3ab3cca01379807a5bac2353e38dc71dd836504adfd783a8605fa7d",
+        "shared_teacher_run_id": null,
+        "shared_teacher_paper_run": null,
+        "shared_teacher_checkpoint": null,
+        "schema_version": "sim2real-paper-artifacts-v1",
+        "created_at": 1791004585.4389288
+      },
+      "checkpoint": {
+        "sha256_measured": "a3ff30a652186e780f3ffadc6d51d50312b9439ca33b68d426b357c805f073f7",
+        "save_step": 40600064
+      }
+    },
+    "checkpoint_path": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/checkpoints/R052.pt",
+    "checkpoint": {
+      "sha256": "a3ff30a652186e780f3ffadc6d51d50312b9439ca33b68d426b357c805f073f7",
+      "save_step": 40600064
+    }
+  },
+  {
+    "ref": "R041",
+    "work_item_id": "door_open_paper_sim2real_rl_s4_unified",
+    "entry": {
+      "id": "paper_v3_ours_door_opening_random_train_s4",
+      "task": "door_opening",
+      "route": "ours",
+      "seed": 4,
+      "commands": [
+        [
+          "/home/lpy/baseline_validation_22/venv/bin/python",
+          "-u",
+          "-m",
+          "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+          "--env-id=RM75PressThenPushSoftForce-v1",
+          "--env-kwargs-json-path=/home/lpy/baseline_validation_22/configs/opendoor_full.json",
+          "--net-type=4",
+          "--choice=10",
+          "--z-detach=0",
+          "--use-attn=1",
+          "--critic-use-pi=1",
+          "--ppo.alpha=0.2",
+          "--ppo.end-alpha=0.4",
+          "--ppo.sigma=0.2",
+          "--ppo.tcl-weight=1.0",
+          "--ppo.tcl-choice=5",
+          "--ppo.search-entropy=1",
+          "--ppo.act-type=1",
+          "--ppo.gamma=0.95",
+          "--ppo.gae-lambda=0.95",
+          "--ppo.control-mode=pd_joint_target_delta_pos",
+          "--ppo.seed=4",
+          "--ppo.num-envs=512",
+          "--ppo.num-steps=80",
+          "--ppo.update-epochs=8",
+          "--ppo.num-minibatches=32",
+          "--ppo.total-timesteps=50012160",
+          "--ppo.num-eval-envs=16",
+          "--ppo.num-eval-steps=100",
+          "--ppo.eval-freq=100",
+          "--ppo.no-partial-reset",
+          "--ppo.no-eval-partial-reset",
+          "--ppo.reconfiguration-freq=0",
+          "--ppo.eval-reconfiguration-freq=0",
+          "--ppo.actor-anchor-tau=0",
+          "--ppo.exp-name=paper_v3_ours_door_opening_random_train_s4"
+        ]
+      ],
+      "ablation_variant": "sim2real_rl",
+      "manifest": {
+        "run_id": "paper_v3_ours_door_opening_random_train_s4",
+        "task": "door_opening",
+        "method": "sim2real_rl",
+        "variant": "cfa_apc",
+        "seed": 4,
+        "method_display_name": "Sim2Real-RL",
+        "components": {
+          "cfa": true,
+          "roi_prediction": true,
+          "spatial_attention": true,
+          "apc": true,
+          "apc_objective": "advantage_weighted_infonce",
+          "asymmetric_critic": true
+        },
+        "supervision_attachment_points": [
+          "CFA ROI/visibility heads on actor visual trunk; simulator labels are training-only",
+          "predicted ROI support constrains actor spatial attention before policy fusion",
+          "actor visual latent aligned to privileged embedding with advantage-weighted contrastive loss"
+        ],
+        "background": "random",
+        "mode": "train",
+        "report_budget": 30013440,
+        "common_report_budget": 30013440,
+        "commands": [
+          [
+            "/home/lpy/baseline_validation_22/venv/bin/python",
+            "-u",
+            "-m",
+            "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+            "--env-id=RM75PressThenPushSoftForce-v1",
+            "--env-kwargs-json-path=/home/lpy/baseline_validation_22/configs/opendoor_full.json",
+            "--net-type=4",
+            "--choice=10",
+            "--z-detach=0",
+            "--use-attn=1",
+            "--critic-use-pi=1",
+            "--ppo.alpha=0.2",
+            "--ppo.end-alpha=0.4",
+            "--ppo.sigma=0.2",
+            "--ppo.tcl-weight=1.0",
+            "--ppo.tcl-choice=5",
+            "--ppo.search-entropy=1",
+            "--ppo.act-type=1",
+            "--ppo.gamma=0.95",
+            "--ppo.gae-lambda=0.95",
+            "--ppo.control-mode=pd_joint_target_delta_pos",
+            "--ppo.seed=4",
+            "--ppo.num-envs=512",
+            "--ppo.num-steps=80",
+            "--ppo.update-epochs=8",
+            "--ppo.num-minibatches=32",
+            "--ppo.total-timesteps=50012160",
+            "--ppo.num-eval-envs=16",
+            "--ppo.num-eval-steps=100",
+            "--ppo.eval-freq=100",
+            "--ppo.no-partial-reset",
+            "--ppo.no-eval-partial-reset",
+            "--ppo.reconfiguration-freq=0",
+            "--ppo.eval-reconfiguration-freq=0",
+            "--ppo.actor-anchor-tau=0",
+            "--ppo.exp-name=paper_v3_ours_door_opening_random_train_s4"
+          ]
+        ],
+        "scope": "formal baseline; frozen first-six-task protocol; random background",
+        "reproduced_or_adapted": "proposed",
+        "zero_shot": true,
+        "real_world_policy_updates_allowed": false,
+        "success_predicate_status": "frozen",
+        "success_predicate": "door_angle >= 60 degrees AND valid angle-based unlock observed AND current valid gripper push contact AND no forbidden contact",
+        "episode_limit": 100,
+        "roi_entities": [
+          "gripper",
+          "handle",
+          "door_panel"
+        ],
+        "task_protocol_sha256": "fbbef3122a656347d415f051ce90646405dcd37ee9f82a4dd7c2f90877580a5b",
+        "task_source_path": "/home/lpy/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door_v59.py",
+        "task_source_sha256": "082d9e7e4e0f9f434479c2cacc58ee1c9917115a7c230f9d60cd183fc951c3ff",
+        "training_config_path": "/home/lpy/baseline_validation_22/configs/opendoor_full.json",
+        "training_config_sha256": "a62e72c83646926d38bf5a2c838d8431c33e589144615af0772d9774b234ce34",
+        "training_config": {
+          "base_camera_settings": {
+            "pos": [
+              0.7035496563941342,
+              -0.3293347125034253,
+              0.483487136398154
+            ],
+            "target": [
+              -0.62,
+              0.415,
+              -0.205
+            ],
+            "fov": 0.7557
+          },
+          "background_images_dir": "/home/lpy/baseline_resources/test2017",
+          "greenscreen_overlay_path": "/home/lpy/baseline_resources/greenscreen.png",
+          "table_texture_dir": "/home/lpy/baseline_resources/wood_texture_650",
+          "spawn_box_pos": [
+            0.25,
+            0.05
+          ],
+          "spawn_box_half_size": 0.1,
+          "domain_randomization_config": {
+            "robot_color": null,
+            "use_background_randomlization": true
+          },
+          "domain_randomization": true
+        },
+        "privileged_interface_schema": "sim2real-privileged-interface-v2",
+        "privileged_interface_sha256": "adb9df052c44780527d03688edc127907fc97df552ea819b8897fab3a25df301",
+        "privileged_interface": {
+          "field_order": [
+            "tcp_position",
+            "handle_angle",
+            "door_angle_progress",
+            "handle_position"
+          ],
+          "field_dimensions": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "total_dimension": 8
+        },
+        "evaluation_condition_schema": "sim2real-evaluation-conditions-v1",
+        "evaluation_condition_classes": [
+          "nominal",
+          "visual_background_shift",
+          "visual_lighting_shift",
+          "camera_pose_shift",
+          "physical_shift"
+        ],
+        "evaluation_conditions_sha256": "e46a0cd5540b28394d8c70e6081bf03aea31ff6fc3cb1cb9dc6527c1815cac1f",
+        "training_budget_schema": "sim2real-training-budgets-v2",
+        "training_budget_sha256": "ed95cef9bd358e3a0de59a346498f74ad1040e3d1e4c4975beb9bd2a25872f33",
+        "training_budget": {
+          "schema_version": "sim2real-training-budgets-v2",
+          "status": "revised_after_delayed-learning_audit",
+          "active_tasks": [
+            "door_opening",
+            "door_closing",
+            "pickcube",
+            "stackcube",
+            "hanger_placement",
+            "drawer_opening"
+          ],
+          "visual_policy": {
+            "common_report_budget": 30013440,
+            "hard_cap_steps": 50012160,
+            "plateau_delta": 0.02,
+            "plateau_grace_steps": 5007360,
+            "minimum_best_success": 0.25,
+            "budget_alignment": "Both budgets are multiples of lcm(64*80, 64*96)=30720. No visual-policy run may stop before 30,013,440 environment steps. After that floor it may stop only after reaching success and showing no >=2 percentage-point improvement for 5,007,360 steps; otherwise it continues to the 50,012,160-step hard cap."
+          },
+          "teacher": {
+            "hard_cap_steps": 50000000,
+            "evaluation_every_steps": 500000,
+            "minimum_steps": 30000000,
+            "plateau_patience_steps": 5000000,
+            "plateau_delta": 0.02,
+            "stable_target_success": 0.8,
+            "target_confirmations": 3,
+            "rationale": "Privileged-state learning is evaluated every 0.5M steps and cannot stop before 30M steps. Ten evaluation intervals without a >=2 percentage-point improvement are required after the floor; stable >=0.80 success still requires three consecutive evaluations. The 50M hard cap prevents unbounded dead runs."
+          },
+          "student": {
+            "common_expert_label_budget": 1600000,
+            "dagger_num_envs": 16,
+            "dagger_iterations": 100000,
+            "evaluation_every_iterations": 5000,
+            "stopping_rule": "Fixed matched expert-label budget. Student early stopping before 1.6M labels is disabled so BC and DAgger remain comparable; the teacher retains its independent validation early stop."
+          },
+          "sequencing": {
+            "discovery_method": "sim2real_rl",
+            "baseline_release_condition": "per_task_reference_budget_locked_after_sim2real_rl_plateau",
+            "baseline_minimum_steps_rule": "For each task, every comparison method must run at least max(30013440, Sim2Real-RL actual stop step).",
+            "prior_short_runs_status": "preliminary_not_poolable"
+          },
+          "revision_rule": "This is protocol revision v2. Results produced under v1 are preliminary and must not be pooled with v2 formal results."
+        },
+        "observation_protocol": {
+          "rgb_channel_order": "RGB",
+          "source_resolution": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "preprocessing": "recorded by method command/source provenance",
+          "deployment_annotations": false
+        },
+        "measured_runtime_interface": {
+          "action_space": {
+            "class": "Box",
+            "dtype": "float32",
+            "shape": [
+              8
+            ]
+          },
+          "background": "random",
+          "bounded_forward_backward": true,
+          "config": "smoke",
+          "dextrah_student_architecture": {
+            "auxiliary": "dense skip -> ELU MLP[512,256] -> object_position(3)",
+            "camera_count": 1,
+            "fixed_state_independent_sigma": true,
+            "input": "1 real RGB camera(s) at 320x240 + deployable proprioception",
+            "policy": "LSTM(512) -> dense skip -> ELU MLP[512,512,256]",
+            "pretraining": "none",
+            "vision": "paper CNN filters[16,32,64,128] + average pool + 32D/view; shared multi-view encoder"
+          },
+          "dextrah_teacher_architecture": {
+            "actor": "ELU MLP[512,512] -> LSTM(512) -> dense skip -> readout",
+            "asymmetric_actor_critic": true,
+            "critic": "privileged ELU MLP[512,512] -> LSTM(512) -> dense skip -> value readout",
+            "fixed_state_independent_sigma": true
+          },
+          "keys": [
+            "critic",
+            "object_pos",
+            "rgb",
+            "state",
+            "teacher"
+          ],
+          "observations": {
+            "critic": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                86
+              ]
+            },
+            "object_pos": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                3
+              ]
+            },
+            "rgb": {
+              "dtype": "torch.uint8",
+              "shape": [
+                1,
+                128,
+                128,
+                3
+              ]
+            },
+            "state": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                22
+              ]
+            },
+            "teacher": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                73
+              ]
+            }
+          },
+          "ok": true,
+          "parallel_envs": 1,
+          "peak_gpu_memory_mib": 93.63427734375,
+          "privileged_feature_schema": {
+            "actor_total_dimension": 73,
+            "critic_extra_field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_generalized_force"
+              }
+            ],
+            "critic_total_dimension": 86,
+            "field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_qpos"
+              },
+              {
+                "dimension": 13,
+                "name": "robot_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "tcp_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "controller_state"
+              },
+              {
+                "dimension": 8,
+                "name": "previous_action"
+              },
+              {
+                "dimension": 7,
+                "name": "door_pose"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qpos"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "handle_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "door_link_pose"
+              }
+            ]
+          },
+          "student_camera_keys": [
+            "rgb"
+          ],
+          "task": "door_opening"
+        },
+        "runtime_preflight_path": "/home/lpy/baseline_validation_22/reports/paper_preflight.json",
+        "runtime_preflight_sha256": "a325e325226a9e97001adbdee2814c81b6f374eb5bc582d6a0077927c6a63899",
+        "shared_teacher_run_id": null,
+        "shared_teacher_paper_run": null,
+        "shared_teacher_checkpoint": null,
+        "schema_version": "sim2real-paper-artifacts-v1",
+        "created_at": 1790089404.7416053
+      },
+      "checkpoint": {
+        "sha256_measured": "0695478c01d9a7dcb0bf61b805967f9c80c07151de00a511c999a5edbce6df78",
+        "save_step": 32768000
+      },
+      "model_source": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/model_f75b45e7bb6d99524e80cd19f2bdd1f4645bf9c73bca0d3d462b2ad5abbc939f.py"
+    },
+    "checkpoint_path": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/checkpoints/R041.pt",
+    "checkpoint": {
+      "sha256": "0695478c01d9a7dcb0bf61b805967f9c80c07151de00a511c999a5edbce6df78",
+      "save_step": 32768000
+    }
+  },
+  {
+    "ref": "R042",
+    "work_item_id": "door_open_paper_sim2real_rl_s5_unified",
+    "entry": {
+      "id": "paper_v3_ours_door_opening_random_train_s5",
+      "task": "door_opening",
+      "route": "ours",
+      "seed": 5,
+      "commands": [
+        [
+          "/data4/py/baseline_validation_22/venv/bin/python",
+          "-u",
+          "-m",
+          "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+          "--env-id=RM75PressThenPushSoftForce-v1",
+          "--env-kwargs-json-path=/data4/py/baseline_validation_22/configs/opendoor_full.json",
+          "--net-type=4",
+          "--choice=10",
+          "--z-detach=0",
+          "--use-attn=1",
+          "--critic-use-pi=1",
+          "--ppo.alpha=0.2",
+          "--ppo.end-alpha=0.4",
+          "--ppo.sigma=0.2",
+          "--ppo.tcl-weight=1.0",
+          "--ppo.tcl-choice=5",
+          "--ppo.search-entropy=1",
+          "--ppo.act-type=1",
+          "--ppo.gamma=0.95",
+          "--ppo.gae-lambda=0.95",
+          "--ppo.control-mode=pd_joint_target_delta_pos",
+          "--ppo.seed=5",
+          "--ppo.num-envs=512",
+          "--ppo.num-steps=80",
+          "--ppo.update-epochs=8",
+          "--ppo.num-minibatches=32",
+          "--ppo.total-timesteps=50012160",
+          "--ppo.num-eval-envs=16",
+          "--ppo.num-eval-steps=100",
+          "--ppo.eval-freq=100",
+          "--ppo.no-partial-reset",
+          "--ppo.no-eval-partial-reset",
+          "--ppo.reconfiguration-freq=0",
+          "--ppo.eval-reconfiguration-freq=0",
+          "--ppo.actor-anchor-tau=0",
+          "--ppo.exp-name=paper_v3_ours_door_opening_random_train_s5"
+        ]
+      ],
+      "ablation_variant": "sim2real_rl",
+      "manifest": {
+        "run_id": "paper_v3_ours_door_opening_random_train_s5",
+        "task": "door_opening",
+        "method": "sim2real_rl",
+        "variant": "cfa_apc",
+        "seed": 5,
+        "method_display_name": "Sim2Real-RL",
+        "components": {
+          "cfa": true,
+          "roi_prediction": true,
+          "spatial_attention": true,
+          "apc": true,
+          "apc_objective": "advantage_weighted_infonce",
+          "asymmetric_critic": true
+        },
+        "supervision_attachment_points": [
+          "CFA ROI/visibility heads on actor visual trunk; simulator labels are training-only",
+          "predicted ROI support constrains actor spatial attention before policy fusion",
+          "actor visual latent aligned to privileged embedding with advantage-weighted contrastive loss"
+        ],
+        "background": "random",
+        "mode": "train",
+        "report_budget": 30013440,
+        "common_report_budget": 30013440,
+        "commands": [
+          [
+            "/data4/py/baseline_validation_22/venv/bin/python",
+            "-u",
+            "-m",
+            "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+            "--env-id=RM75PressThenPushSoftForce-v1",
+            "--env-kwargs-json-path=/data4/py/baseline_validation_22/configs/opendoor_full.json",
+            "--net-type=4",
+            "--choice=10",
+            "--z-detach=0",
+            "--use-attn=1",
+            "--critic-use-pi=1",
+            "--ppo.alpha=0.2",
+            "--ppo.end-alpha=0.4",
+            "--ppo.sigma=0.2",
+            "--ppo.tcl-weight=1.0",
+            "--ppo.tcl-choice=5",
+            "--ppo.search-entropy=1",
+            "--ppo.act-type=1",
+            "--ppo.gamma=0.95",
+            "--ppo.gae-lambda=0.95",
+            "--ppo.control-mode=pd_joint_target_delta_pos",
+            "--ppo.seed=5",
+            "--ppo.num-envs=512",
+            "--ppo.num-steps=80",
+            "--ppo.update-epochs=8",
+            "--ppo.num-minibatches=32",
+            "--ppo.total-timesteps=50012160",
+            "--ppo.num-eval-envs=16",
+            "--ppo.num-eval-steps=100",
+            "--ppo.eval-freq=100",
+            "--ppo.no-partial-reset",
+            "--ppo.no-eval-partial-reset",
+            "--ppo.reconfiguration-freq=0",
+            "--ppo.eval-reconfiguration-freq=0",
+            "--ppo.actor-anchor-tau=0",
+            "--ppo.exp-name=paper_v3_ours_door_opening_random_train_s5"
+          ]
+        ],
+        "scope": "formal baseline; frozen first-six-task protocol; random background",
+        "reproduced_or_adapted": "proposed",
+        "teacher_student_revision": null,
+        "adaptation_limitations": null,
+        "zero_shot": true,
+        "real_world_policy_updates_allowed": false,
+        "success_predicate_status": "frozen",
+        "success_predicate": "door_angle >= 60 degrees AND valid angle-based unlock observed AND current valid gripper push contact AND no forbidden contact",
+        "episode_limit": 100,
+        "roi_entities": [
+          "gripper",
+          "handle",
+          "door_panel"
+        ],
+        "task_protocol_sha256": "fbbef3122a656347d415f051ce90646405dcd37ee9f82a4dd7c2f90877580a5b",
+        "task_source_path": "/data4/py/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door_v59.py",
+        "task_source_sha256": "082d9e7e4e0f9f434479c2cacc58ee1c9917115a7c230f9d60cd183fc951c3ff",
+        "training_config_path": "/data4/py/baseline_validation_22/configs/opendoor_full.json",
+        "training_config_sha256": "bfa78bec6cb844872b6b0a20ec82df55cad95413ca5f162f5d271c74a146a7ff",
+        "training_config": {
+          "base_camera_settings": {
+            "pos": [
+              0.7035496563941342,
+              -0.3293347125034253,
+              0.483487136398154
+            ],
+            "target": [
+              -0.62,
+              0.415,
+              -0.205
+            ],
+            "fov": 0.7557
+          },
+          "background_images_dir": "/data4/py/baseline_resources/test2017",
+          "greenscreen_overlay_path": "/data4/py/baseline_resources/greenscreen.png",
+          "table_texture_dir": "/data4/py/baseline_resources/wood_texture_650",
+          "spawn_box_pos": [
+            0.25,
+            0.05
+          ],
+          "spawn_box_half_size": 0.1,
+          "domain_randomization_config": {
+            "robot_color": null,
+            "use_background_randomlization": true
+          },
+          "domain_randomization": true
+        },
+        "privileged_interface_schema": "sim2real-privileged-interface-v2",
+        "privileged_interface_sha256": "adb9df052c44780527d03688edc127907fc97df552ea819b8897fab3a25df301",
+        "privileged_interface": {
+          "field_order": [
+            "tcp_position",
+            "handle_angle",
+            "door_angle_progress",
+            "handle_position"
+          ],
+          "field_dimensions": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "total_dimension": 8
+        },
+        "evaluation_condition_schema": "sim2real-evaluation-conditions-v1",
+        "evaluation_condition_classes": [
+          "nominal",
+          "visual_background_shift",
+          "visual_lighting_shift",
+          "camera_pose_shift",
+          "physical_shift"
+        ],
+        "evaluation_conditions_sha256": "e46a0cd5540b28394d8c70e6081bf03aea31ff6fc3cb1cb9dc6527c1815cac1f",
+        "training_budget_schema": "sim2real-training-budgets-v2",
+        "training_budget_sha256": "ed95cef9bd358e3a0de59a346498f74ad1040e3d1e4c4975beb9bd2a25872f33",
+        "training_budget": {
+          "schema_version": "sim2real-training-budgets-v2",
+          "status": "revised_after_delayed-learning_audit",
+          "active_tasks": [
+            "door_opening",
+            "door_closing",
+            "pickcube",
+            "stackcube",
+            "hanger_placement",
+            "drawer_opening"
+          ],
+          "visual_policy": {
+            "common_report_budget": 30013440,
+            "hard_cap_steps": 50012160,
+            "plateau_delta": 0.02,
+            "plateau_grace_steps": 5007360,
+            "minimum_best_success": 0.25,
+            "budget_alignment": "Both budgets are multiples of lcm(64*80, 64*96)=30720. No visual-policy run may stop before 30,013,440 environment steps. After that floor it may stop only after reaching success and showing no >=2 percentage-point improvement for 5,007,360 steps; otherwise it continues to the 50,012,160-step hard cap."
+          },
+          "teacher": {
+            "hard_cap_steps": 50000000,
+            "evaluation_every_steps": 500000,
+            "minimum_steps": 30000000,
+            "plateau_patience_steps": 5000000,
+            "plateau_delta": 0.02,
+            "stable_target_success": 0.8,
+            "target_confirmations": 3,
+            "rationale": "Privileged-state learning is evaluated every 0.5M steps and cannot stop before 30M steps. Ten evaluation intervals without a >=2 percentage-point improvement are required after the floor; stable >=0.80 success still requires three consecutive evaluations. The 50M hard cap prevents unbounded dead runs."
+          },
+          "student": {
+            "common_expert_label_budget": 1600000,
+            "dagger_num_envs": 16,
+            "dagger_iterations": 100000,
+            "evaluation_every_iterations": 5000,
+            "stopping_rule": "Fixed matched expert-label budget. Student early stopping before 1.6M labels is disabled so BC and DAgger remain comparable; the teacher retains its independent validation early stop."
+          },
+          "sequencing": {
+            "discovery_method": "sim2real_rl",
+            "baseline_release_condition": "per_task_reference_budget_locked_after_sim2real_rl_plateau",
+            "baseline_minimum_steps_rule": "For each task, every comparison method must run at least max(30013440, Sim2Real-RL actual stop step).",
+            "prior_short_runs_status": "preliminary_not_poolable"
+          },
+          "revision_rule": "This is protocol revision v2. Results produced under v1 are preliminary and must not be pooled with v2 formal results."
+        },
+        "observation_protocol": {
+          "rgb_channel_order": "RGB",
+          "source_resolution": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "preprocessing": "recorded by method command/source provenance",
+          "deployment_annotations": false
+        },
+        "measured_runtime_interface": {
+          "action_space": {
+            "class": "Box",
+            "dtype": "float32",
+            "shape": [
+              8
+            ]
+          },
+          "background": "random",
+          "bounded_forward_backward": true,
+          "config": "smoke",
+          "dextrah_student_architecture": {
+            "auxiliary": "dense skip -> ELU MLP[512,256] -> object_position(3)",
+            "camera_count": 1,
+            "fixed_state_independent_sigma": true,
+            "input": "1 real RGB camera(s) at 320x240 + deployable proprioception",
+            "policy": "LSTM(512) -> dense skip -> ELU MLP[512,512,256]",
+            "pretraining": "none (smoke only)",
+            "vision": "ImageNet ResNet-18 + 128 tokens/view + two-layer attention transformer"
+          },
+          "dextrah_teacher_architecture": {
+            "actor": "LSTM(512) -> dense skip -> ELU MLP[512,512] -> readout",
+            "asymmetric_actor_critic": true,
+            "critic": "privileged LSTM(2048) -> dense skip -> ELU MLP[1024,512] -> value readout",
+            "fixed_state_independent_sigma": true
+          },
+          "keys": [
+            "critic",
+            "object_pos",
+            "rgb",
+            "state",
+            "teacher"
+          ],
+          "observations": {
+            "critic": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                86
+              ]
+            },
+            "object_pos": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                3
+              ]
+            },
+            "rgb": {
+              "dtype": "torch.uint8",
+              "shape": [
+                1,
+                128,
+                128,
+                3
+              ]
+            },
+            "state": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                22
+              ]
+            },
+            "teacher": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                73
+              ]
+            }
+          },
+          "ok": true,
+          "parallel_envs": 1,
+          "peak_gpu_memory_mib": 321.7705078125,
+          "privileged_feature_schema": {
+            "actor_total_dimension": 73,
+            "critic_extra_field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_generalized_force"
+              }
+            ],
+            "critic_total_dimension": 86,
+            "field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_qpos"
+              },
+              {
+                "dimension": 13,
+                "name": "robot_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "tcp_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "controller_state"
+              },
+              {
+                "dimension": 8,
+                "name": "previous_action"
+              },
+              {
+                "dimension": 7,
+                "name": "door_pose"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qpos"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "handle_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "door_link_pose"
+              }
+            ]
+          },
+          "student_camera_keys": [
+            "rgb"
+          ],
+          "task": "door_opening"
+        },
+        "runtime_preflight_path": "/data4/py/baseline_validation_22/reports/paper_preflight.json",
+        "runtime_preflight_sha256": "583cddc4f3ab3cca01379807a5bac2353e38dc71dd836504adfd783a8605fa7d",
+        "shared_teacher_run_id": null,
+        "shared_teacher_paper_run": null,
+        "shared_teacher_checkpoint": null,
+        "schema_version": "sim2real-paper-artifacts-v1",
+        "created_at": 1790998005.8022268
+      },
+      "checkpoint": {
+        "sha256_measured": "68729fb878887e22bbd82f80c4f1456e634ed6ca0aaa70e147bc2f1d14ab71bd",
+        "save_step": 32768000
+      },
+      "model_source": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/model_f75b45e7bb6d99524e80cd19f2bdd1f4645bf9c73bca0d3d462b2ad5abbc939f.py"
+    },
+    "checkpoint_path": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/checkpoints/R042.pt",
+    "checkpoint": {
+      "sha256": "68729fb878887e22bbd82f80c4f1456e634ed6ca0aaa70e147bc2f1d14ab71bd",
+      "save_step": 32768000
+    }
+  },
+  {
+    "ref": "R083",
+    "work_item_id": "door_open_paper_cfa_no_apc_s4_unified",
+    "entry": {
+      "id": "paper_v3_ours_no_apc_door_opening_random_train_s4",
+      "task": "door_opening",
+      "route": "ours",
+      "seed": 4,
+      "commands": [
+        [
+          "/data4/py/baseline_validation_22/venv/bin/python",
+          "-u",
+          "-m",
+          "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+          "--env-id=RM75PressThenPushSoftForce-v1",
+          "--env-kwargs-json-path=/data4/py/baseline_validation_22/configs/opendoor_full.json",
+          "--net-type=4",
+          "--choice=10",
+          "--z-detach=0",
+          "--use-attn=1",
+          "--critic-use-pi=1",
+          "--ppo.alpha=0.2",
+          "--ppo.end-alpha=0.4",
+          "--ppo.sigma=0.2",
+          "--ppo.tcl-weight=0.0",
+          "--ppo.tcl-choice=5",
+          "--ppo.search-entropy=1",
+          "--ppo.act-type=1",
+          "--ppo.gamma=0.95",
+          "--ppo.gae-lambda=0.95",
+          "--ppo.control-mode=pd_joint_target_delta_pos",
+          "--ppo.seed=4",
+          "--ppo.num-envs=512",
+          "--ppo.num-steps=80",
+          "--ppo.update-epochs=8",
+          "--ppo.num-minibatches=32",
+          "--ppo.total-timesteps=50012160",
+          "--ppo.num-eval-envs=16",
+          "--ppo.num-eval-steps=100",
+          "--ppo.eval-freq=100",
+          "--ppo.no-partial-reset",
+          "--ppo.no-eval-partial-reset",
+          "--ppo.reconfiguration-freq=0",
+          "--ppo.eval-reconfiguration-freq=0",
+          "--ppo.actor-anchor-tau=0",
+          "--ppo.exp-name=paper_v3_ours_no_apc_door_opening_random_train_s4"
+        ]
+      ],
+      "ablation_variant": "cfa_no_apc",
+      "manifest": {
+        "run_id": "paper_v3_ours_no_apc_door_opening_random_train_s4",
+        "task": "door_opening",
+        "method": "sim2real_rl",
+        "variant": "cfa_no_apc",
+        "seed": 4,
+        "method_display_name": "Sim2Real-RL",
+        "components": {
+          "cfa": true,
+          "roi_prediction": true,
+          "spatial_attention": true,
+          "apc": false,
+          "apc_objective": "none",
+          "asymmetric_critic": true
+        },
+        "supervision_attachment_points": [
+          "CFA ROI/visibility heads on actor visual trunk; simulator labels are training-only",
+          "predicted ROI support constrains actor spatial attention before policy fusion"
+        ],
+        "background": "random",
+        "mode": "train",
+        "report_budget": 40550400,
+        "common_report_budget": 40550400,
+        "commands": [
+          [
+            "/data4/py/baseline_validation_22/venv/bin/python",
+            "-u",
+            "-m",
+            "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+            "--env-id=RM75PressThenPushSoftForce-v1",
+            "--env-kwargs-json-path=/data4/py/baseline_validation_22/configs/opendoor_full.json",
+            "--net-type=4",
+            "--choice=10",
+            "--z-detach=0",
+            "--use-attn=1",
+            "--critic-use-pi=1",
+            "--ppo.alpha=0.2",
+            "--ppo.end-alpha=0.4",
+            "--ppo.sigma=0.2",
+            "--ppo.tcl-weight=0.0",
+            "--ppo.tcl-choice=5",
+            "--ppo.search-entropy=1",
+            "--ppo.act-type=1",
+            "--ppo.gamma=0.95",
+            "--ppo.gae-lambda=0.95",
+            "--ppo.control-mode=pd_joint_target_delta_pos",
+            "--ppo.seed=4",
+            "--ppo.num-envs=512",
+            "--ppo.num-steps=80",
+            "--ppo.update-epochs=8",
+            "--ppo.num-minibatches=32",
+            "--ppo.total-timesteps=50012160",
+            "--ppo.num-eval-envs=16",
+            "--ppo.num-eval-steps=100",
+            "--ppo.eval-freq=100",
+            "--ppo.no-partial-reset",
+            "--ppo.no-eval-partial-reset",
+            "--ppo.reconfiguration-freq=0",
+            "--ppo.eval-reconfiguration-freq=0",
+            "--ppo.actor-anchor-tau=0",
+            "--ppo.exp-name=paper_v3_ours_no_apc_door_opening_random_train_s4"
+          ]
+        ],
+        "scope": "formal component ablation; cfa_no_apc; matched random background protocol",
+        "reproduced_or_adapted": "proposed",
+        "teacher_student_revision": null,
+        "adaptation_limitations": null,
+        "zero_shot": true,
+        "real_world_policy_updates_allowed": false,
+        "success_predicate_status": "frozen",
+        "success_predicate": "door_angle >= 60 degrees AND valid angle-based unlock observed AND current valid gripper push contact AND no forbidden contact",
+        "episode_limit": 100,
+        "roi_entities": [
+          "gripper",
+          "handle",
+          "door_panel"
+        ],
+        "task_protocol_sha256": "fbbef3122a656347d415f051ce90646405dcd37ee9f82a4dd7c2f90877580a5b",
+        "task_source_path": "/data4/py/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door_v59.py",
+        "task_source_sha256": "082d9e7e4e0f9f434479c2cacc58ee1c9917115a7c230f9d60cd183fc951c3ff",
+        "training_config_path": "/data4/py/baseline_validation_22/configs/opendoor_full.json",
+        "training_config_sha256": "bfa78bec6cb844872b6b0a20ec82df55cad95413ca5f162f5d271c74a146a7ff",
+        "training_config": {
+          "base_camera_settings": {
+            "pos": [
+              0.7035496563941342,
+              -0.3293347125034253,
+              0.483487136398154
+            ],
+            "target": [
+              -0.62,
+              0.415,
+              -0.205
+            ],
+            "fov": 0.7557
+          },
+          "background_images_dir": "/data4/py/baseline_resources/test2017",
+          "greenscreen_overlay_path": "/data4/py/baseline_resources/greenscreen.png",
+          "table_texture_dir": "/data4/py/baseline_resources/wood_texture_650",
+          "spawn_box_pos": [
+            0.25,
+            0.05
+          ],
+          "spawn_box_half_size": 0.1,
+          "domain_randomization_config": {
+            "robot_color": null,
+            "use_background_randomlization": true
+          },
+          "domain_randomization": true
+        },
+        "privileged_interface_schema": "sim2real-privileged-interface-v2",
+        "privileged_interface_sha256": "adb9df052c44780527d03688edc127907fc97df552ea819b8897fab3a25df301",
+        "privileged_interface": {
+          "field_order": [
+            "tcp_position",
+            "handle_angle",
+            "door_angle_progress",
+            "handle_position"
+          ],
+          "field_dimensions": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "total_dimension": 8
+        },
+        "evaluation_condition_schema": "sim2real-evaluation-conditions-v1",
+        "evaluation_condition_classes": [
+          "nominal",
+          "visual_background_shift",
+          "visual_lighting_shift",
+          "camera_pose_shift",
+          "physical_shift"
+        ],
+        "evaluation_conditions_sha256": "e46a0cd5540b28394d8c70e6081bf03aea31ff6fc3cb1cb9dc6527c1815cac1f",
+        "training_budget_schema": "sim2real-training-budgets-v2",
+        "training_budget_sha256": "ed95cef9bd358e3a0de59a346498f74ad1040e3d1e4c4975beb9bd2a25872f33",
+        "training_budget": {
+          "schema_version": "sim2real-training-budgets-v2",
+          "status": "revised_after_delayed-learning_audit",
+          "active_tasks": [
+            "door_opening",
+            "door_closing",
+            "pickcube",
+            "stackcube",
+            "hanger_placement",
+            "drawer_opening"
+          ],
+          "visual_policy": {
+            "common_report_budget": 30013440,
+            "hard_cap_steps": 50012160,
+            "plateau_delta": 0.02,
+            "plateau_grace_steps": 5007360,
+            "minimum_best_success": 0.25,
+            "budget_alignment": "Both budgets are multiples of lcm(64*80, 64*96)=30720. No visual-policy run may stop before 30,013,440 environment steps. After that floor it may stop only after reaching success and showing no >=2 percentage-point improvement for 5,007,360 steps; otherwise it continues to the 50,012,160-step hard cap."
+          },
+          "teacher": {
+            "hard_cap_steps": 50000000,
+            "evaluation_every_steps": 500000,
+            "minimum_steps": 30000000,
+            "plateau_patience_steps": 5000000,
+            "plateau_delta": 0.02,
+            "stable_target_success": 0.8,
+            "target_confirmations": 3,
+            "rationale": "Privileged-state learning is evaluated every 0.5M steps and cannot stop before 30M steps. Ten evaluation intervals without a >=2 percentage-point improvement are required after the floor; stable >=0.80 success still requires three consecutive evaluations. The 50M hard cap prevents unbounded dead runs."
+          },
+          "student": {
+            "common_expert_label_budget": 1600000,
+            "dagger_num_envs": 16,
+            "dagger_iterations": 100000,
+            "evaluation_every_iterations": 5000,
+            "stopping_rule": "Fixed matched expert-label budget. Student early stopping before 1.6M labels is disabled so BC and DAgger remain comparable; the teacher retains its independent validation early stop."
+          },
+          "sequencing": {
+            "discovery_method": "sim2real_rl",
+            "baseline_release_condition": "per_task_reference_budget_locked_after_sim2real_rl_plateau",
+            "baseline_minimum_steps_rule": "For each task, every comparison method must run at least max(30013440, Sim2Real-RL actual stop step).",
+            "prior_short_runs_status": "preliminary_not_poolable"
+          },
+          "revision_rule": "This is protocol revision v2. Results produced under v1 are preliminary and must not be pooled with v2 formal results."
+        },
+        "observation_protocol": {
+          "rgb_channel_order": "RGB",
+          "source_resolution": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "preprocessing": "recorded by method command/source provenance",
+          "deployment_annotations": false
+        },
+        "measured_runtime_interface": {
+          "action_space": {
+            "class": "Box",
+            "dtype": "float32",
+            "shape": [
+              8
+            ]
+          },
+          "background": "random",
+          "bounded_forward_backward": true,
+          "config": "smoke",
+          "dextrah_student_architecture": {
+            "auxiliary": "dense skip -> ELU MLP[512,256] -> object_position(3)",
+            "camera_count": 1,
+            "fixed_state_independent_sigma": true,
+            "input": "1 real RGB camera(s) at 320x240 + deployable proprioception",
+            "policy": "LSTM(512) -> dense skip -> ELU MLP[512,512,256]",
+            "pretraining": "none (smoke only)",
+            "vision": "ImageNet ResNet-18 + 128 tokens/view + two-layer attention transformer"
+          },
+          "dextrah_teacher_architecture": {
+            "actor": "LSTM(512) -> dense skip -> ELU MLP[512,512] -> readout",
+            "asymmetric_actor_critic": true,
+            "critic": "privileged LSTM(2048) -> dense skip -> ELU MLP[1024,512] -> value readout",
+            "fixed_state_independent_sigma": true
+          },
+          "keys": [
+            "critic",
+            "object_pos",
+            "rgb",
+            "state",
+            "teacher"
+          ],
+          "observations": {
+            "critic": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                86
+              ]
+            },
+            "object_pos": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                3
+              ]
+            },
+            "rgb": {
+              "dtype": "torch.uint8",
+              "shape": [
+                1,
+                128,
+                128,
+                3
+              ]
+            },
+            "state": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                22
+              ]
+            },
+            "teacher": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                73
+              ]
+            }
+          },
+          "ok": true,
+          "parallel_envs": 1,
+          "peak_gpu_memory_mib": 321.7705078125,
+          "privileged_feature_schema": {
+            "actor_total_dimension": 73,
+            "critic_extra_field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_generalized_force"
+              }
+            ],
+            "critic_total_dimension": 86,
+            "field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_qpos"
+              },
+              {
+                "dimension": 13,
+                "name": "robot_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "tcp_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "controller_state"
+              },
+              {
+                "dimension": 8,
+                "name": "previous_action"
+              },
+              {
+                "dimension": 7,
+                "name": "door_pose"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qpos"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "handle_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "door_link_pose"
+              }
+            ]
+          },
+          "student_camera_keys": [
+            "rgb"
+          ],
+          "task": "door_opening"
+        },
+        "runtime_preflight_path": "/data4/py/baseline_validation_22/reports/paper_preflight.json",
+        "runtime_preflight_sha256": "583cddc4f3ab3cca01379807a5bac2353e38dc71dd836504adfd783a8605fa7d",
+        "shared_teacher_run_id": null,
+        "shared_teacher_paper_run": null,
+        "shared_teacher_checkpoint": null,
+        "schema_version": "sim2real-paper-artifacts-v1",
+        "created_at": 1790976730.209126
+      },
+      "checkpoint": {
+        "sha256_measured": "d9ffad69c62fcff239bbecb7c8ac3438e5bb89422623c5f73654d613b80253e1",
+        "save_step": 40960000
+      },
+      "model_source": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/model_f75b45e7bb6d99524e80cd19f2bdd1f4645bf9c73bca0d3d462b2ad5abbc939f.py"
+    },
+    "checkpoint_path": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/checkpoints/R083.pt",
+    "checkpoint": {
+      "sha256": "d9ffad69c62fcff239bbecb7c8ac3438e5bb89422623c5f73654d613b80253e1",
+      "save_step": 40960000
+    }
+  },
+  {
+    "ref": "R084",
+    "work_item_id": "door_open_paper_cfa_no_apc_s5_unified",
+    "entry": {
+      "id": "paper_v3_ours_no_apc_door_opening_random_train_s5",
+      "task": "door_opening",
+      "route": "ours",
+      "seed": 5,
+      "commands": [
+        [
+          "/data4/py/baseline_validation_22/venv/bin/python",
+          "-u",
+          "-m",
+          "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+          "--env-id=RM75PressThenPushSoftForce-v1",
+          "--env-kwargs-json-path=/data4/py/baseline_validation_22/configs/opendoor_full.json",
+          "--net-type=4",
+          "--choice=10",
+          "--z-detach=0",
+          "--use-attn=1",
+          "--critic-use-pi=1",
+          "--ppo.alpha=0.2",
+          "--ppo.end-alpha=0.4",
+          "--ppo.sigma=0.2",
+          "--ppo.tcl-weight=0.0",
+          "--ppo.tcl-choice=5",
+          "--ppo.search-entropy=1",
+          "--ppo.act-type=1",
+          "--ppo.gamma=0.95",
+          "--ppo.gae-lambda=0.95",
+          "--ppo.control-mode=pd_joint_target_delta_pos",
+          "--ppo.seed=5",
+          "--ppo.num-envs=512",
+          "--ppo.num-steps=80",
+          "--ppo.update-epochs=8",
+          "--ppo.num-minibatches=32",
+          "--ppo.total-timesteps=50012160",
+          "--ppo.num-eval-envs=16",
+          "--ppo.num-eval-steps=100",
+          "--ppo.eval-freq=100",
+          "--ppo.no-partial-reset",
+          "--ppo.no-eval-partial-reset",
+          "--ppo.reconfiguration-freq=0",
+          "--ppo.eval-reconfiguration-freq=0",
+          "--ppo.actor-anchor-tau=0",
+          "--ppo.exp-name=paper_v3_ours_no_apc_door_opening_random_train_s5"
+        ]
+      ],
+      "ablation_variant": "cfa_no_apc",
+      "manifest": {
+        "run_id": "paper_v3_ours_no_apc_door_opening_random_train_s5",
+        "task": "door_opening",
+        "method": "sim2real_rl",
+        "variant": "cfa_no_apc",
+        "seed": 5,
+        "method_display_name": "Sim2Real-RL",
+        "components": {
+          "cfa": true,
+          "roi_prediction": true,
+          "spatial_attention": true,
+          "apc": false,
+          "apc_objective": "none",
+          "asymmetric_critic": true
+        },
+        "supervision_attachment_points": [
+          "CFA ROI/visibility heads on actor visual trunk; simulator labels are training-only",
+          "predicted ROI support constrains actor spatial attention before policy fusion"
+        ],
+        "background": "random",
+        "mode": "train",
+        "report_budget": 40550400,
+        "common_report_budget": 40550400,
+        "commands": [
+          [
+            "/data4/py/baseline_validation_22/venv/bin/python",
+            "-u",
+            "-m",
+            "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+            "--env-id=RM75PressThenPushSoftForce-v1",
+            "--env-kwargs-json-path=/data4/py/baseline_validation_22/configs/opendoor_full.json",
+            "--net-type=4",
+            "--choice=10",
+            "--z-detach=0",
+            "--use-attn=1",
+            "--critic-use-pi=1",
+            "--ppo.alpha=0.2",
+            "--ppo.end-alpha=0.4",
+            "--ppo.sigma=0.2",
+            "--ppo.tcl-weight=0.0",
+            "--ppo.tcl-choice=5",
+            "--ppo.search-entropy=1",
+            "--ppo.act-type=1",
+            "--ppo.gamma=0.95",
+            "--ppo.gae-lambda=0.95",
+            "--ppo.control-mode=pd_joint_target_delta_pos",
+            "--ppo.seed=5",
+            "--ppo.num-envs=512",
+            "--ppo.num-steps=80",
+            "--ppo.update-epochs=8",
+            "--ppo.num-minibatches=32",
+            "--ppo.total-timesteps=50012160",
+            "--ppo.num-eval-envs=16",
+            "--ppo.num-eval-steps=100",
+            "--ppo.eval-freq=100",
+            "--ppo.no-partial-reset",
+            "--ppo.no-eval-partial-reset",
+            "--ppo.reconfiguration-freq=0",
+            "--ppo.eval-reconfiguration-freq=0",
+            "--ppo.actor-anchor-tau=0",
+            "--ppo.exp-name=paper_v3_ours_no_apc_door_opening_random_train_s5"
+          ]
+        ],
+        "scope": "formal component ablation; cfa_no_apc; matched random background protocol",
+        "reproduced_or_adapted": "proposed",
+        "teacher_student_revision": null,
+        "adaptation_limitations": null,
+        "zero_shot": true,
+        "real_world_policy_updates_allowed": false,
+        "success_predicate_status": "frozen",
+        "success_predicate": "door_angle >= 60 degrees AND valid angle-based unlock observed AND current valid gripper push contact AND no forbidden contact",
+        "episode_limit": 100,
+        "roi_entities": [
+          "gripper",
+          "handle",
+          "door_panel"
+        ],
+        "task_protocol_sha256": "fbbef3122a656347d415f051ce90646405dcd37ee9f82a4dd7c2f90877580a5b",
+        "task_source_path": "/data4/py/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door_v59.py",
+        "task_source_sha256": "082d9e7e4e0f9f434479c2cacc58ee1c9917115a7c230f9d60cd183fc951c3ff",
+        "training_config_path": "/data4/py/baseline_validation_22/configs/opendoor_full.json",
+        "training_config_sha256": "bfa78bec6cb844872b6b0a20ec82df55cad95413ca5f162f5d271c74a146a7ff",
+        "training_config": {
+          "base_camera_settings": {
+            "pos": [
+              0.7035496563941342,
+              -0.3293347125034253,
+              0.483487136398154
+            ],
+            "target": [
+              -0.62,
+              0.415,
+              -0.205
+            ],
+            "fov": 0.7557
+          },
+          "background_images_dir": "/data4/py/baseline_resources/test2017",
+          "greenscreen_overlay_path": "/data4/py/baseline_resources/greenscreen.png",
+          "table_texture_dir": "/data4/py/baseline_resources/wood_texture_650",
+          "spawn_box_pos": [
+            0.25,
+            0.05
+          ],
+          "spawn_box_half_size": 0.1,
+          "domain_randomization_config": {
+            "robot_color": null,
+            "use_background_randomlization": true
+          },
+          "domain_randomization": true
+        },
+        "privileged_interface_schema": "sim2real-privileged-interface-v2",
+        "privileged_interface_sha256": "adb9df052c44780527d03688edc127907fc97df552ea819b8897fab3a25df301",
+        "privileged_interface": {
+          "field_order": [
+            "tcp_position",
+            "handle_angle",
+            "door_angle_progress",
+            "handle_position"
+          ],
+          "field_dimensions": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "total_dimension": 8
+        },
+        "evaluation_condition_schema": "sim2real-evaluation-conditions-v1",
+        "evaluation_condition_classes": [
+          "nominal",
+          "visual_background_shift",
+          "visual_lighting_shift",
+          "camera_pose_shift",
+          "physical_shift"
+        ],
+        "evaluation_conditions_sha256": "e46a0cd5540b28394d8c70e6081bf03aea31ff6fc3cb1cb9dc6527c1815cac1f",
+        "training_budget_schema": "sim2real-training-budgets-v2",
+        "training_budget_sha256": "ed95cef9bd358e3a0de59a346498f74ad1040e3d1e4c4975beb9bd2a25872f33",
+        "training_budget": {
+          "schema_version": "sim2real-training-budgets-v2",
+          "status": "revised_after_delayed-learning_audit",
+          "active_tasks": [
+            "door_opening",
+            "door_closing",
+            "pickcube",
+            "stackcube",
+            "hanger_placement",
+            "drawer_opening"
+          ],
+          "visual_policy": {
+            "common_report_budget": 30013440,
+            "hard_cap_steps": 50012160,
+            "plateau_delta": 0.02,
+            "plateau_grace_steps": 5007360,
+            "minimum_best_success": 0.25,
+            "budget_alignment": "Both budgets are multiples of lcm(64*80, 64*96)=30720. No visual-policy run may stop before 30,013,440 environment steps. After that floor it may stop only after reaching success and showing no >=2 percentage-point improvement for 5,007,360 steps; otherwise it continues to the 50,012,160-step hard cap."
+          },
+          "teacher": {
+            "hard_cap_steps": 50000000,
+            "evaluation_every_steps": 500000,
+            "minimum_steps": 30000000,
+            "plateau_patience_steps": 5000000,
+            "plateau_delta": 0.02,
+            "stable_target_success": 0.8,
+            "target_confirmations": 3,
+            "rationale": "Privileged-state learning is evaluated every 0.5M steps and cannot stop before 30M steps. Ten evaluation intervals without a >=2 percentage-point improvement are required after the floor; stable >=0.80 success still requires three consecutive evaluations. The 50M hard cap prevents unbounded dead runs."
+          },
+          "student": {
+            "common_expert_label_budget": 1600000,
+            "dagger_num_envs": 16,
+            "dagger_iterations": 100000,
+            "evaluation_every_iterations": 5000,
+            "stopping_rule": "Fixed matched expert-label budget. Student early stopping before 1.6M labels is disabled so BC and DAgger remain comparable; the teacher retains its independent validation early stop."
+          },
+          "sequencing": {
+            "discovery_method": "sim2real_rl",
+            "baseline_release_condition": "per_task_reference_budget_locked_after_sim2real_rl_plateau",
+            "baseline_minimum_steps_rule": "For each task, every comparison method must run at least max(30013440, Sim2Real-RL actual stop step).",
+            "prior_short_runs_status": "preliminary_not_poolable"
+          },
+          "revision_rule": "This is protocol revision v2. Results produced under v1 are preliminary and must not be pooled with v2 formal results."
+        },
+        "observation_protocol": {
+          "rgb_channel_order": "RGB",
+          "source_resolution": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "preprocessing": "recorded by method command/source provenance",
+          "deployment_annotations": false
+        },
+        "measured_runtime_interface": {
+          "action_space": {
+            "class": "Box",
+            "dtype": "float32",
+            "shape": [
+              8
+            ]
+          },
+          "background": "random",
+          "bounded_forward_backward": true,
+          "config": "smoke",
+          "dextrah_student_architecture": {
+            "auxiliary": "dense skip -> ELU MLP[512,256] -> object_position(3)",
+            "camera_count": 1,
+            "fixed_state_independent_sigma": true,
+            "input": "1 real RGB camera(s) at 320x240 + deployable proprioception",
+            "policy": "LSTM(512) -> dense skip -> ELU MLP[512,512,256]",
+            "pretraining": "none (smoke only)",
+            "vision": "ImageNet ResNet-18 + 128 tokens/view + two-layer attention transformer"
+          },
+          "dextrah_teacher_architecture": {
+            "actor": "LSTM(512) -> dense skip -> ELU MLP[512,512] -> readout",
+            "asymmetric_actor_critic": true,
+            "critic": "privileged LSTM(2048) -> dense skip -> ELU MLP[1024,512] -> value readout",
+            "fixed_state_independent_sigma": true
+          },
+          "keys": [
+            "critic",
+            "object_pos",
+            "rgb",
+            "state",
+            "teacher"
+          ],
+          "observations": {
+            "critic": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                86
+              ]
+            },
+            "object_pos": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                3
+              ]
+            },
+            "rgb": {
+              "dtype": "torch.uint8",
+              "shape": [
+                1,
+                128,
+                128,
+                3
+              ]
+            },
+            "state": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                22
+              ]
+            },
+            "teacher": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                73
+              ]
+            }
+          },
+          "ok": true,
+          "parallel_envs": 1,
+          "peak_gpu_memory_mib": 321.7705078125,
+          "privileged_feature_schema": {
+            "actor_total_dimension": 73,
+            "critic_extra_field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_generalized_force"
+              }
+            ],
+            "critic_total_dimension": 86,
+            "field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_qpos"
+              },
+              {
+                "dimension": 13,
+                "name": "robot_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "tcp_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "controller_state"
+              },
+              {
+                "dimension": 8,
+                "name": "previous_action"
+              },
+              {
+                "dimension": 7,
+                "name": "door_pose"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qpos"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "handle_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "door_link_pose"
+              }
+            ]
+          },
+          "student_camera_keys": [
+            "rgb"
+          ],
+          "task": "door_opening"
+        },
+        "runtime_preflight_path": "/data4/py/baseline_validation_22/reports/paper_preflight.json",
+        "runtime_preflight_sha256": "583cddc4f3ab3cca01379807a5bac2353e38dc71dd836504adfd783a8605fa7d",
+        "shared_teacher_run_id": null,
+        "shared_teacher_paper_run": null,
+        "shared_teacher_checkpoint": null,
+        "schema_version": "sim2real-paper-artifacts-v1",
+        "created_at": 1791041179.1716087
+      },
+      "checkpoint": {
+        "sha256_measured": "d263355419116afe43406a41a30f936616cd1067356b313f79dfc050c067c7a3",
+        "save_step": 40960000
+      },
+      "model_source": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/model_f75b45e7bb6d99524e80cd19f2bdd1f4645bf9c73bca0d3d462b2ad5abbc939f.py"
+    },
+    "checkpoint_path": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/checkpoints/R084.pt",
+    "checkpoint": {
+      "sha256": "d263355419116afe43406a41a30f936616cd1067356b313f79dfc050c067c7a3",
+      "save_step": 40960000
+    }
+  },
+  {
+    "ref": "R088",
+    "work_item_id": "door_open_paper_no_cfa_apc_s4_unified",
+    "entry": {
+      "id": "paper_v3_ours_no_cfa_door_opening_random_train_s4",
+      "task": "door_opening",
+      "route": "ours",
+      "seed": 4,
+      "commands": [
+        [
+          "/data4/py/baseline_validation_22/venv/bin/python",
+          "-u",
+          "-m",
+          "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+          "--env-id=RM75PressThenPushSoftForce-v1",
+          "--env-kwargs-json-path=/data4/py/baseline_validation_22/configs/opendoor_full.json",
+          "--net-type=7",
+          "--choice=10",
+          "--z-detach=0",
+          "--use-attn=0",
+          "--critic-use-pi=1",
+          "--ppo.alpha=0.2",
+          "--ppo.end-alpha=0.4",
+          "--ppo.sigma=0.2",
+          "--ppo.tcl-weight=1.0",
+          "--ppo.tcl-choice=5",
+          "--ppo.search-entropy=1",
+          "--ppo.act-type=1",
+          "--ppo.gamma=0.95",
+          "--ppo.gae-lambda=0.95",
+          "--ppo.control-mode=pd_joint_target_delta_pos",
+          "--ppo.seed=4",
+          "--ppo.num-envs=512",
+          "--ppo.num-steps=80",
+          "--ppo.update-epochs=8",
+          "--ppo.num-minibatches=32",
+          "--ppo.total-timesteps=50012160",
+          "--ppo.num-eval-envs=16",
+          "--ppo.num-eval-steps=100",
+          "--ppo.eval-freq=100",
+          "--ppo.no-partial-reset",
+          "--ppo.no-eval-partial-reset",
+          "--ppo.reconfiguration-freq=0",
+          "--ppo.eval-reconfiguration-freq=0",
+          "--ppo.actor-anchor-tau=0",
+          "--ppo.exp-name=paper_v3_ours_no_cfa_door_opening_random_train_s4"
+        ]
+      ],
+      "ablation_variant": "no_cfa_apc",
+      "manifest": {
+        "run_id": "paper_v3_ours_no_cfa_door_opening_random_train_s4",
+        "task": "door_opening",
+        "method": "sim2real_rl",
+        "variant": "no_cfa_apc",
+        "seed": 4,
+        "method_display_name": "Sim2Real-RL",
+        "components": {
+          "cfa": false,
+          "roi_prediction": false,
+          "spatial_attention": false,
+          "apc": true,
+          "apc_objective": "advantage_weighted_infonce",
+          "asymmetric_critic": true
+        },
+        "supervision_attachment_points": [
+          "actor visual latent aligned to privileged embedding with advantage-weighted contrastive loss"
+        ],
+        "background": "random",
+        "mode": "train",
+        "report_budget": 40550400,
+        "common_report_budget": 40550400,
+        "commands": [
+          [
+            "/data4/py/baseline_validation_22/venv/bin/python",
+            "-u",
+            "-m",
+            "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+            "--env-id=RM75PressThenPushSoftForce-v1",
+            "--env-kwargs-json-path=/data4/py/baseline_validation_22/configs/opendoor_full.json",
+            "--net-type=7",
+            "--choice=10",
+            "--z-detach=0",
+            "--use-attn=0",
+            "--critic-use-pi=1",
+            "--ppo.alpha=0.2",
+            "--ppo.end-alpha=0.4",
+            "--ppo.sigma=0.2",
+            "--ppo.tcl-weight=1.0",
+            "--ppo.tcl-choice=5",
+            "--ppo.search-entropy=1",
+            "--ppo.act-type=1",
+            "--ppo.gamma=0.95",
+            "--ppo.gae-lambda=0.95",
+            "--ppo.control-mode=pd_joint_target_delta_pos",
+            "--ppo.seed=4",
+            "--ppo.num-envs=512",
+            "--ppo.num-steps=80",
+            "--ppo.update-epochs=8",
+            "--ppo.num-minibatches=32",
+            "--ppo.total-timesteps=50012160",
+            "--ppo.num-eval-envs=16",
+            "--ppo.num-eval-steps=100",
+            "--ppo.eval-freq=100",
+            "--ppo.no-partial-reset",
+            "--ppo.no-eval-partial-reset",
+            "--ppo.reconfiguration-freq=0",
+            "--ppo.eval-reconfiguration-freq=0",
+            "--ppo.actor-anchor-tau=0",
+            "--ppo.exp-name=paper_v3_ours_no_cfa_door_opening_random_train_s4"
+          ]
+        ],
+        "scope": "formal component ablation; no_cfa_apc; matched random background protocol",
+        "reproduced_or_adapted": "proposed",
+        "teacher_student_revision": null,
+        "adaptation_limitations": null,
+        "zero_shot": true,
+        "real_world_policy_updates_allowed": false,
+        "success_predicate_status": "frozen",
+        "success_predicate": "door_angle >= 60 degrees AND valid angle-based unlock observed AND current valid gripper push contact AND no forbidden contact",
+        "episode_limit": 100,
+        "roi_entities": [
+          "gripper",
+          "handle",
+          "door_panel"
+        ],
+        "task_protocol_sha256": "fbbef3122a656347d415f051ce90646405dcd37ee9f82a4dd7c2f90877580a5b",
+        "task_source_path": "/data4/py/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door_v59.py",
+        "task_source_sha256": "082d9e7e4e0f9f434479c2cacc58ee1c9917115a7c230f9d60cd183fc951c3ff",
+        "training_config_path": "/data4/py/baseline_validation_22/configs/opendoor_full.json",
+        "training_config_sha256": "bfa78bec6cb844872b6b0a20ec82df55cad95413ca5f162f5d271c74a146a7ff",
+        "training_config": {
+          "base_camera_settings": {
+            "pos": [
+              0.7035496563941342,
+              -0.3293347125034253,
+              0.483487136398154
+            ],
+            "target": [
+              -0.62,
+              0.415,
+              -0.205
+            ],
+            "fov": 0.7557
+          },
+          "background_images_dir": "/data4/py/baseline_resources/test2017",
+          "greenscreen_overlay_path": "/data4/py/baseline_resources/greenscreen.png",
+          "table_texture_dir": "/data4/py/baseline_resources/wood_texture_650",
+          "spawn_box_pos": [
+            0.25,
+            0.05
+          ],
+          "spawn_box_half_size": 0.1,
+          "domain_randomization_config": {
+            "robot_color": null,
+            "use_background_randomlization": true
+          },
+          "domain_randomization": true
+        },
+        "privileged_interface_schema": "sim2real-privileged-interface-v2",
+        "privileged_interface_sha256": "adb9df052c44780527d03688edc127907fc97df552ea819b8897fab3a25df301",
+        "privileged_interface": {
+          "field_order": [
+            "tcp_position",
+            "handle_angle",
+            "door_angle_progress",
+            "handle_position"
+          ],
+          "field_dimensions": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "total_dimension": 8
+        },
+        "evaluation_condition_schema": "sim2real-evaluation-conditions-v1",
+        "evaluation_condition_classes": [
+          "nominal",
+          "visual_background_shift",
+          "visual_lighting_shift",
+          "camera_pose_shift",
+          "physical_shift"
+        ],
+        "evaluation_conditions_sha256": "e46a0cd5540b28394d8c70e6081bf03aea31ff6fc3cb1cb9dc6527c1815cac1f",
+        "training_budget_schema": "sim2real-training-budgets-v2",
+        "training_budget_sha256": "ed95cef9bd358e3a0de59a346498f74ad1040e3d1e4c4975beb9bd2a25872f33",
+        "training_budget": {
+          "schema_version": "sim2real-training-budgets-v2",
+          "status": "revised_after_delayed-learning_audit",
+          "active_tasks": [
+            "door_opening",
+            "door_closing",
+            "pickcube",
+            "stackcube",
+            "hanger_placement",
+            "drawer_opening"
+          ],
+          "visual_policy": {
+            "common_report_budget": 30013440,
+            "hard_cap_steps": 50012160,
+            "plateau_delta": 0.02,
+            "plateau_grace_steps": 5007360,
+            "minimum_best_success": 0.25,
+            "budget_alignment": "Both budgets are multiples of lcm(64*80, 64*96)=30720. No visual-policy run may stop before 30,013,440 environment steps. After that floor it may stop only after reaching success and showing no >=2 percentage-point improvement for 5,007,360 steps; otherwise it continues to the 50,012,160-step hard cap."
+          },
+          "teacher": {
+            "hard_cap_steps": 50000000,
+            "evaluation_every_steps": 500000,
+            "minimum_steps": 30000000,
+            "plateau_patience_steps": 5000000,
+            "plateau_delta": 0.02,
+            "stable_target_success": 0.8,
+            "target_confirmations": 3,
+            "rationale": "Privileged-state learning is evaluated every 0.5M steps and cannot stop before 30M steps. Ten evaluation intervals without a >=2 percentage-point improvement are required after the floor; stable >=0.80 success still requires three consecutive evaluations. The 50M hard cap prevents unbounded dead runs."
+          },
+          "student": {
+            "common_expert_label_budget": 1600000,
+            "dagger_num_envs": 16,
+            "dagger_iterations": 100000,
+            "evaluation_every_iterations": 5000,
+            "stopping_rule": "Fixed matched expert-label budget. Student early stopping before 1.6M labels is disabled so BC and DAgger remain comparable; the teacher retains its independent validation early stop."
+          },
+          "sequencing": {
+            "discovery_method": "sim2real_rl",
+            "baseline_release_condition": "per_task_reference_budget_locked_after_sim2real_rl_plateau",
+            "baseline_minimum_steps_rule": "For each task, every comparison method must run at least max(30013440, Sim2Real-RL actual stop step).",
+            "prior_short_runs_status": "preliminary_not_poolable"
+          },
+          "revision_rule": "This is protocol revision v2. Results produced under v1 are preliminary and must not be pooled with v2 formal results."
+        },
+        "observation_protocol": {
+          "rgb_channel_order": "RGB",
+          "source_resolution": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "preprocessing": "recorded by method command/source provenance",
+          "deployment_annotations": false
+        },
+        "measured_runtime_interface": {
+          "action_space": {
+            "class": "Box",
+            "dtype": "float32",
+            "shape": [
+              8
+            ]
+          },
+          "background": "random",
+          "bounded_forward_backward": true,
+          "config": "smoke",
+          "dextrah_student_architecture": {
+            "auxiliary": "dense skip -> ELU MLP[512,256] -> object_position(3)",
+            "camera_count": 1,
+            "fixed_state_independent_sigma": true,
+            "input": "1 real RGB camera(s) at 320x240 + deployable proprioception",
+            "policy": "LSTM(512) -> dense skip -> ELU MLP[512,512,256]",
+            "pretraining": "none (smoke only)",
+            "vision": "ImageNet ResNet-18 + 128 tokens/view + two-layer attention transformer"
+          },
+          "dextrah_teacher_architecture": {
+            "actor": "LSTM(512) -> dense skip -> ELU MLP[512,512] -> readout",
+            "asymmetric_actor_critic": true,
+            "critic": "privileged LSTM(2048) -> dense skip -> ELU MLP[1024,512] -> value readout",
+            "fixed_state_independent_sigma": true
+          },
+          "keys": [
+            "critic",
+            "object_pos",
+            "rgb",
+            "state",
+            "teacher"
+          ],
+          "observations": {
+            "critic": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                86
+              ]
+            },
+            "object_pos": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                3
+              ]
+            },
+            "rgb": {
+              "dtype": "torch.uint8",
+              "shape": [
+                1,
+                128,
+                128,
+                3
+              ]
+            },
+            "state": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                22
+              ]
+            },
+            "teacher": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                73
+              ]
+            }
+          },
+          "ok": true,
+          "parallel_envs": 1,
+          "peak_gpu_memory_mib": 321.7705078125,
+          "privileged_feature_schema": {
+            "actor_total_dimension": 73,
+            "critic_extra_field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_generalized_force"
+              }
+            ],
+            "critic_total_dimension": 86,
+            "field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_qpos"
+              },
+              {
+                "dimension": 13,
+                "name": "robot_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "tcp_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "controller_state"
+              },
+              {
+                "dimension": 8,
+                "name": "previous_action"
+              },
+              {
+                "dimension": 7,
+                "name": "door_pose"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qpos"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "handle_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "door_link_pose"
+              }
+            ]
+          },
+          "student_camera_keys": [
+            "rgb"
+          ],
+          "task": "door_opening"
+        },
+        "runtime_preflight_path": "/data4/py/baseline_validation_22/reports/paper_preflight.json",
+        "runtime_preflight_sha256": "583cddc4f3ab3cca01379807a5bac2353e38dc71dd836504adfd783a8605fa7d",
+        "shared_teacher_run_id": null,
+        "shared_teacher_paper_run": null,
+        "shared_teacher_checkpoint": null,
+        "schema_version": "sim2real-paper-artifacts-v1",
+        "created_at": 1790966983.0412278
+      },
+      "checkpoint": {
+        "sha256_measured": "6a8c30523c119b9bdeb3a0523912b7320b74defdcc3160c83adb743ddf76d9b9",
+        "save_step": 28672000
+      },
+      "model_source": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/model_f75b45e7bb6d99524e80cd19f2bdd1f4645bf9c73bca0d3d462b2ad5abbc939f.py"
+    },
+    "checkpoint_path": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/checkpoints/R088.pt",
+    "checkpoint": {
+      "sha256": "6a8c30523c119b9bdeb3a0523912b7320b74defdcc3160c83adb743ddf76d9b9",
+      "save_step": 28672000
+    }
+  },
+  {
+    "ref": "R089",
+    "work_item_id": "door_open_paper_no_cfa_apc_s5_unified",
+    "entry": {
+      "id": "paper_v3_ours_no_cfa_door_opening_random_train_s5",
+      "task": "door_opening",
+      "route": "ours",
+      "seed": 5,
+      "commands": [
+        [
+          "/data4/py/baseline_validation_22/venv/bin/python",
+          "-u",
+          "-m",
+          "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+          "--env-id=RM75PressThenPushSoftForce-v1",
+          "--env-kwargs-json-path=/data4/py/baseline_validation_22/configs/opendoor_full.json",
+          "--net-type=7",
+          "--choice=10",
+          "--z-detach=0",
+          "--use-attn=0",
+          "--critic-use-pi=1",
+          "--ppo.alpha=0.2",
+          "--ppo.end-alpha=0.4",
+          "--ppo.sigma=0.2",
+          "--ppo.tcl-weight=1.0",
+          "--ppo.tcl-choice=5",
+          "--ppo.search-entropy=1",
+          "--ppo.act-type=1",
+          "--ppo.gamma=0.95",
+          "--ppo.gae-lambda=0.95",
+          "--ppo.control-mode=pd_joint_target_delta_pos",
+          "--ppo.seed=5",
+          "--ppo.num-envs=512",
+          "--ppo.num-steps=80",
+          "--ppo.update-epochs=8",
+          "--ppo.num-minibatches=32",
+          "--ppo.total-timesteps=50012160",
+          "--ppo.num-eval-envs=16",
+          "--ppo.num-eval-steps=100",
+          "--ppo.eval-freq=100",
+          "--ppo.no-partial-reset",
+          "--ppo.no-eval-partial-reset",
+          "--ppo.reconfiguration-freq=0",
+          "--ppo.eval-reconfiguration-freq=0",
+          "--ppo.actor-anchor-tau=0",
+          "--ppo.exp-name=paper_v3_ours_no_cfa_door_opening_random_train_s5"
+        ]
+      ],
+      "ablation_variant": "no_cfa_apc",
+      "manifest": {
+        "run_id": "paper_v3_ours_no_cfa_door_opening_random_train_s5",
+        "task": "door_opening",
+        "method": "sim2real_rl",
+        "variant": "no_cfa_apc",
+        "seed": 5,
+        "method_display_name": "Sim2Real-RL",
+        "components": {
+          "cfa": false,
+          "roi_prediction": false,
+          "spatial_attention": false,
+          "apc": true,
+          "apc_objective": "advantage_weighted_infonce",
+          "asymmetric_critic": true
+        },
+        "supervision_attachment_points": [
+          "actor visual latent aligned to privileged embedding with advantage-weighted contrastive loss"
+        ],
+        "background": "random",
+        "mode": "train",
+        "report_budget": 40550400,
+        "common_report_budget": 40550400,
+        "commands": [
+          [
+            "/data4/py/baseline_validation_22/venv/bin/python",
+            "-u",
+            "-m",
+            "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+            "--env-id=RM75PressThenPushSoftForce-v1",
+            "--env-kwargs-json-path=/data4/py/baseline_validation_22/configs/opendoor_full.json",
+            "--net-type=7",
+            "--choice=10",
+            "--z-detach=0",
+            "--use-attn=0",
+            "--critic-use-pi=1",
+            "--ppo.alpha=0.2",
+            "--ppo.end-alpha=0.4",
+            "--ppo.sigma=0.2",
+            "--ppo.tcl-weight=1.0",
+            "--ppo.tcl-choice=5",
+            "--ppo.search-entropy=1",
+            "--ppo.act-type=1",
+            "--ppo.gamma=0.95",
+            "--ppo.gae-lambda=0.95",
+            "--ppo.control-mode=pd_joint_target_delta_pos",
+            "--ppo.seed=5",
+            "--ppo.num-envs=512",
+            "--ppo.num-steps=80",
+            "--ppo.update-epochs=8",
+            "--ppo.num-minibatches=32",
+            "--ppo.total-timesteps=50012160",
+            "--ppo.num-eval-envs=16",
+            "--ppo.num-eval-steps=100",
+            "--ppo.eval-freq=100",
+            "--ppo.no-partial-reset",
+            "--ppo.no-eval-partial-reset",
+            "--ppo.reconfiguration-freq=0",
+            "--ppo.eval-reconfiguration-freq=0",
+            "--ppo.actor-anchor-tau=0",
+            "--ppo.exp-name=paper_v3_ours_no_cfa_door_opening_random_train_s5"
+          ]
+        ],
+        "scope": "formal component ablation; no_cfa_apc; matched random background protocol",
+        "reproduced_or_adapted": "proposed",
+        "teacher_student_revision": null,
+        "adaptation_limitations": null,
+        "zero_shot": true,
+        "real_world_policy_updates_allowed": false,
+        "success_predicate_status": "frozen",
+        "success_predicate": "door_angle >= 60 degrees AND valid angle-based unlock observed AND current valid gripper push contact AND no forbidden contact",
+        "episode_limit": 100,
+        "roi_entities": [
+          "gripper",
+          "handle",
+          "door_panel"
+        ],
+        "task_protocol_sha256": "fbbef3122a656347d415f051ce90646405dcd37ee9f82a4dd7c2f90877580a5b",
+        "task_source_path": "/data4/py/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door_v59.py",
+        "task_source_sha256": "082d9e7e4e0f9f434479c2cacc58ee1c9917115a7c230f9d60cd183fc951c3ff",
+        "training_config_path": "/data4/py/baseline_validation_22/configs/opendoor_full.json",
+        "training_config_sha256": "bfa78bec6cb844872b6b0a20ec82df55cad95413ca5f162f5d271c74a146a7ff",
+        "training_config": {
+          "base_camera_settings": {
+            "pos": [
+              0.7035496563941342,
+              -0.3293347125034253,
+              0.483487136398154
+            ],
+            "target": [
+              -0.62,
+              0.415,
+              -0.205
+            ],
+            "fov": 0.7557
+          },
+          "background_images_dir": "/data4/py/baseline_resources/test2017",
+          "greenscreen_overlay_path": "/data4/py/baseline_resources/greenscreen.png",
+          "table_texture_dir": "/data4/py/baseline_resources/wood_texture_650",
+          "spawn_box_pos": [
+            0.25,
+            0.05
+          ],
+          "spawn_box_half_size": 0.1,
+          "domain_randomization_config": {
+            "robot_color": null,
+            "use_background_randomlization": true
+          },
+          "domain_randomization": true
+        },
+        "privileged_interface_schema": "sim2real-privileged-interface-v2",
+        "privileged_interface_sha256": "adb9df052c44780527d03688edc127907fc97df552ea819b8897fab3a25df301",
+        "privileged_interface": {
+          "field_order": [
+            "tcp_position",
+            "handle_angle",
+            "door_angle_progress",
+            "handle_position"
+          ],
+          "field_dimensions": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "total_dimension": 8
+        },
+        "evaluation_condition_schema": "sim2real-evaluation-conditions-v1",
+        "evaluation_condition_classes": [
+          "nominal",
+          "visual_background_shift",
+          "visual_lighting_shift",
+          "camera_pose_shift",
+          "physical_shift"
+        ],
+        "evaluation_conditions_sha256": "e46a0cd5540b28394d8c70e6081bf03aea31ff6fc3cb1cb9dc6527c1815cac1f",
+        "training_budget_schema": "sim2real-training-budgets-v2",
+        "training_budget_sha256": "ed95cef9bd358e3a0de59a346498f74ad1040e3d1e4c4975beb9bd2a25872f33",
+        "training_budget": {
+          "schema_version": "sim2real-training-budgets-v2",
+          "status": "revised_after_delayed-learning_audit",
+          "active_tasks": [
+            "door_opening",
+            "door_closing",
+            "pickcube",
+            "stackcube",
+            "hanger_placement",
+            "drawer_opening"
+          ],
+          "visual_policy": {
+            "common_report_budget": 30013440,
+            "hard_cap_steps": 50012160,
+            "plateau_delta": 0.02,
+            "plateau_grace_steps": 5007360,
+            "minimum_best_success": 0.25,
+            "budget_alignment": "Both budgets are multiples of lcm(64*80, 64*96)=30720. No visual-policy run may stop before 30,013,440 environment steps. After that floor it may stop only after reaching success and showing no >=2 percentage-point improvement for 5,007,360 steps; otherwise it continues to the 50,012,160-step hard cap."
+          },
+          "teacher": {
+            "hard_cap_steps": 50000000,
+            "evaluation_every_steps": 500000,
+            "minimum_steps": 30000000,
+            "plateau_patience_steps": 5000000,
+            "plateau_delta": 0.02,
+            "stable_target_success": 0.8,
+            "target_confirmations": 3,
+            "rationale": "Privileged-state learning is evaluated every 0.5M steps and cannot stop before 30M steps. Ten evaluation intervals without a >=2 percentage-point improvement are required after the floor; stable >=0.80 success still requires three consecutive evaluations. The 50M hard cap prevents unbounded dead runs."
+          },
+          "student": {
+            "common_expert_label_budget": 1600000,
+            "dagger_num_envs": 16,
+            "dagger_iterations": 100000,
+            "evaluation_every_iterations": 5000,
+            "stopping_rule": "Fixed matched expert-label budget. Student early stopping before 1.6M labels is disabled so BC and DAgger remain comparable; the teacher retains its independent validation early stop."
+          },
+          "sequencing": {
+            "discovery_method": "sim2real_rl",
+            "baseline_release_condition": "per_task_reference_budget_locked_after_sim2real_rl_plateau",
+            "baseline_minimum_steps_rule": "For each task, every comparison method must run at least max(30013440, Sim2Real-RL actual stop step).",
+            "prior_short_runs_status": "preliminary_not_poolable"
+          },
+          "revision_rule": "This is protocol revision v2. Results produced under v1 are preliminary and must not be pooled with v2 formal results."
+        },
+        "observation_protocol": {
+          "rgb_channel_order": "RGB",
+          "source_resolution": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "preprocessing": "recorded by method command/source provenance",
+          "deployment_annotations": false
+        },
+        "measured_runtime_interface": {
+          "action_space": {
+            "class": "Box",
+            "dtype": "float32",
+            "shape": [
+              8
+            ]
+          },
+          "background": "random",
+          "bounded_forward_backward": true,
+          "config": "smoke",
+          "dextrah_student_architecture": {
+            "auxiliary": "dense skip -> ELU MLP[512,256] -> object_position(3)",
+            "camera_count": 1,
+            "fixed_state_independent_sigma": true,
+            "input": "1 real RGB camera(s) at 320x240 + deployable proprioception",
+            "policy": "LSTM(512) -> dense skip -> ELU MLP[512,512,256]",
+            "pretraining": "none (smoke only)",
+            "vision": "ImageNet ResNet-18 + 128 tokens/view + two-layer attention transformer"
+          },
+          "dextrah_teacher_architecture": {
+            "actor": "LSTM(512) -> dense skip -> ELU MLP[512,512] -> readout",
+            "asymmetric_actor_critic": true,
+            "critic": "privileged LSTM(2048) -> dense skip -> ELU MLP[1024,512] -> value readout",
+            "fixed_state_independent_sigma": true
+          },
+          "keys": [
+            "critic",
+            "object_pos",
+            "rgb",
+            "state",
+            "teacher"
+          ],
+          "observations": {
+            "critic": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                86
+              ]
+            },
+            "object_pos": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                3
+              ]
+            },
+            "rgb": {
+              "dtype": "torch.uint8",
+              "shape": [
+                1,
+                128,
+                128,
+                3
+              ]
+            },
+            "state": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                22
+              ]
+            },
+            "teacher": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                73
+              ]
+            }
+          },
+          "ok": true,
+          "parallel_envs": 1,
+          "peak_gpu_memory_mib": 321.7705078125,
+          "privileged_feature_schema": {
+            "actor_total_dimension": 73,
+            "critic_extra_field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_generalized_force"
+              }
+            ],
+            "critic_total_dimension": 86,
+            "field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_qpos"
+              },
+              {
+                "dimension": 13,
+                "name": "robot_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "tcp_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "controller_state"
+              },
+              {
+                "dimension": 8,
+                "name": "previous_action"
+              },
+              {
+                "dimension": 7,
+                "name": "door_pose"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qpos"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "handle_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "door_link_pose"
+              }
+            ]
+          },
+          "student_camera_keys": [
+            "rgb"
+          ],
+          "task": "door_opening"
+        },
+        "runtime_preflight_path": "/data4/py/baseline_validation_22/reports/paper_preflight.json",
+        "runtime_preflight_sha256": "583cddc4f3ab3cca01379807a5bac2353e38dc71dd836504adfd783a8605fa7d",
+        "shared_teacher_run_id": null,
+        "shared_teacher_paper_run": null,
+        "shared_teacher_checkpoint": null,
+        "schema_version": "sim2real-paper-artifacts-v1",
+        "created_at": 1791030367.115456
+      },
+      "checkpoint": {
+        "sha256_measured": "be628f16d31fecbe2c208b998a20a074401f13748ad94ef884a67cfa7006028f",
+        "save_step": 40960000
+      },
+      "model_source": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/model_f75b45e7bb6d99524e80cd19f2bdd1f4645bf9c73bca0d3d462b2ad5abbc939f.py"
+    },
+    "checkpoint_path": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/checkpoints/R089.pt",
+    "checkpoint": {
+      "sha256": "be628f16d31fecbe2c208b998a20a074401f13748ad94ef884a67cfa7006028f",
+      "save_step": 40960000
+    }
+  },
+  {
+    "ref": "R093",
+    "work_item_id": "door_open_paper_no_cfa_no_apc_s4_unified",
+    "entry": {
+      "id": "paper_v3_ours_plain_door_opening_random_train_s4",
+      "task": "door_opening",
+      "route": "ours",
+      "seed": 4,
+      "commands": [
+        [
+          "/data4/py/baseline_validation_22/venv/bin/python",
+          "-u",
+          "-m",
+          "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+          "--env-id=RM75PressThenPushSoftForce-v1",
+          "--env-kwargs-json-path=/data4/py/baseline_validation_22/configs/opendoor_full.json",
+          "--net-type=7",
+          "--choice=10",
+          "--z-detach=0",
+          "--use-attn=0",
+          "--critic-use-pi=1",
+          "--ppo.alpha=0.2",
+          "--ppo.end-alpha=0.4",
+          "--ppo.sigma=0.2",
+          "--ppo.tcl-weight=0.0",
+          "--ppo.tcl-choice=5",
+          "--ppo.search-entropy=1",
+          "--ppo.act-type=1",
+          "--ppo.gamma=0.95",
+          "--ppo.gae-lambda=0.95",
+          "--ppo.control-mode=pd_joint_target_delta_pos",
+          "--ppo.seed=4",
+          "--ppo.num-envs=512",
+          "--ppo.num-steps=80",
+          "--ppo.update-epochs=8",
+          "--ppo.num-minibatches=32",
+          "--ppo.total-timesteps=50012160",
+          "--ppo.num-eval-envs=16",
+          "--ppo.num-eval-steps=100",
+          "--ppo.eval-freq=100",
+          "--ppo.no-partial-reset",
+          "--ppo.no-eval-partial-reset",
+          "--ppo.reconfiguration-freq=0",
+          "--ppo.eval-reconfiguration-freq=0",
+          "--ppo.actor-anchor-tau=0",
+          "--ppo.exp-name=paper_v3_ours_plain_door_opening_random_train_s4"
+        ]
+      ],
+      "ablation_variant": "no_cfa_no_apc",
+      "manifest": {
+        "run_id": "paper_v3_ours_plain_door_opening_random_train_s4",
+        "task": "door_opening",
+        "method": "sim2real_rl",
+        "variant": "no_cfa_no_apc",
+        "seed": 4,
+        "method_display_name": "Sim2Real-RL",
+        "components": {
+          "cfa": false,
+          "roi_prediction": false,
+          "spatial_attention": false,
+          "apc": false,
+          "apc_objective": "none",
+          "asymmetric_critic": true
+        },
+        "supervision_attachment_points": [],
+        "background": "random",
+        "mode": "train",
+        "report_budget": 40550400,
+        "common_report_budget": 40550400,
+        "commands": [
+          [
+            "/data4/py/baseline_validation_22/venv/bin/python",
+            "-u",
+            "-m",
+            "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+            "--env-id=RM75PressThenPushSoftForce-v1",
+            "--env-kwargs-json-path=/data4/py/baseline_validation_22/configs/opendoor_full.json",
+            "--net-type=7",
+            "--choice=10",
+            "--z-detach=0",
+            "--use-attn=0",
+            "--critic-use-pi=1",
+            "--ppo.alpha=0.2",
+            "--ppo.end-alpha=0.4",
+            "--ppo.sigma=0.2",
+            "--ppo.tcl-weight=0.0",
+            "--ppo.tcl-choice=5",
+            "--ppo.search-entropy=1",
+            "--ppo.act-type=1",
+            "--ppo.gamma=0.95",
+            "--ppo.gae-lambda=0.95",
+            "--ppo.control-mode=pd_joint_target_delta_pos",
+            "--ppo.seed=4",
+            "--ppo.num-envs=512",
+            "--ppo.num-steps=80",
+            "--ppo.update-epochs=8",
+            "--ppo.num-minibatches=32",
+            "--ppo.total-timesteps=50012160",
+            "--ppo.num-eval-envs=16",
+            "--ppo.num-eval-steps=100",
+            "--ppo.eval-freq=100",
+            "--ppo.no-partial-reset",
+            "--ppo.no-eval-partial-reset",
+            "--ppo.reconfiguration-freq=0",
+            "--ppo.eval-reconfiguration-freq=0",
+            "--ppo.actor-anchor-tau=0",
+            "--ppo.exp-name=paper_v3_ours_plain_door_opening_random_train_s4"
+          ]
+        ],
+        "scope": "formal component ablation; no_cfa_no_apc; matched random background protocol",
+        "reproduced_or_adapted": "proposed",
+        "teacher_student_revision": null,
+        "adaptation_limitations": null,
+        "zero_shot": true,
+        "real_world_policy_updates_allowed": false,
+        "success_predicate_status": "frozen",
+        "success_predicate": "door_angle >= 60 degrees AND valid angle-based unlock observed AND current valid gripper push contact AND no forbidden contact",
+        "episode_limit": 100,
+        "roi_entities": [
+          "gripper",
+          "handle",
+          "door_panel"
+        ],
+        "task_protocol_sha256": "fbbef3122a656347d415f051ce90646405dcd37ee9f82a4dd7c2f90877580a5b",
+        "task_source_path": "/data4/py/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door_v59.py",
+        "task_source_sha256": "082d9e7e4e0f9f434479c2cacc58ee1c9917115a7c230f9d60cd183fc951c3ff",
+        "training_config_path": "/data4/py/baseline_validation_22/configs/opendoor_full.json",
+        "training_config_sha256": "bfa78bec6cb844872b6b0a20ec82df55cad95413ca5f162f5d271c74a146a7ff",
+        "training_config": {
+          "base_camera_settings": {
+            "pos": [
+              0.7035496563941342,
+              -0.3293347125034253,
+              0.483487136398154
+            ],
+            "target": [
+              -0.62,
+              0.415,
+              -0.205
+            ],
+            "fov": 0.7557
+          },
+          "background_images_dir": "/data4/py/baseline_resources/test2017",
+          "greenscreen_overlay_path": "/data4/py/baseline_resources/greenscreen.png",
+          "table_texture_dir": "/data4/py/baseline_resources/wood_texture_650",
+          "spawn_box_pos": [
+            0.25,
+            0.05
+          ],
+          "spawn_box_half_size": 0.1,
+          "domain_randomization_config": {
+            "robot_color": null,
+            "use_background_randomlization": true
+          },
+          "domain_randomization": true
+        },
+        "privileged_interface_schema": "sim2real-privileged-interface-v2",
+        "privileged_interface_sha256": "adb9df052c44780527d03688edc127907fc97df552ea819b8897fab3a25df301",
+        "privileged_interface": {
+          "field_order": [
+            "tcp_position",
+            "handle_angle",
+            "door_angle_progress",
+            "handle_position"
+          ],
+          "field_dimensions": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "total_dimension": 8
+        },
+        "evaluation_condition_schema": "sim2real-evaluation-conditions-v1",
+        "evaluation_condition_classes": [
+          "nominal",
+          "visual_background_shift",
+          "visual_lighting_shift",
+          "camera_pose_shift",
+          "physical_shift"
+        ],
+        "evaluation_conditions_sha256": "e46a0cd5540b28394d8c70e6081bf03aea31ff6fc3cb1cb9dc6527c1815cac1f",
+        "training_budget_schema": "sim2real-training-budgets-v2",
+        "training_budget_sha256": "ed95cef9bd358e3a0de59a346498f74ad1040e3d1e4c4975beb9bd2a25872f33",
+        "training_budget": {
+          "schema_version": "sim2real-training-budgets-v2",
+          "status": "revised_after_delayed-learning_audit",
+          "active_tasks": [
+            "door_opening",
+            "door_closing",
+            "pickcube",
+            "stackcube",
+            "hanger_placement",
+            "drawer_opening"
+          ],
+          "visual_policy": {
+            "common_report_budget": 30013440,
+            "hard_cap_steps": 50012160,
+            "plateau_delta": 0.02,
+            "plateau_grace_steps": 5007360,
+            "minimum_best_success": 0.25,
+            "budget_alignment": "Both budgets are multiples of lcm(64*80, 64*96)=30720. No visual-policy run may stop before 30,013,440 environment steps. After that floor it may stop only after reaching success and showing no >=2 percentage-point improvement for 5,007,360 steps; otherwise it continues to the 50,012,160-step hard cap."
+          },
+          "teacher": {
+            "hard_cap_steps": 50000000,
+            "evaluation_every_steps": 500000,
+            "minimum_steps": 30000000,
+            "plateau_patience_steps": 5000000,
+            "plateau_delta": 0.02,
+            "stable_target_success": 0.8,
+            "target_confirmations": 3,
+            "rationale": "Privileged-state learning is evaluated every 0.5M steps and cannot stop before 30M steps. Ten evaluation intervals without a >=2 percentage-point improvement are required after the floor; stable >=0.80 success still requires three consecutive evaluations. The 50M hard cap prevents unbounded dead runs."
+          },
+          "student": {
+            "common_expert_label_budget": 1600000,
+            "dagger_num_envs": 16,
+            "dagger_iterations": 100000,
+            "evaluation_every_iterations": 5000,
+            "stopping_rule": "Fixed matched expert-label budget. Student early stopping before 1.6M labels is disabled so BC and DAgger remain comparable; the teacher retains its independent validation early stop."
+          },
+          "sequencing": {
+            "discovery_method": "sim2real_rl",
+            "baseline_release_condition": "per_task_reference_budget_locked_after_sim2real_rl_plateau",
+            "baseline_minimum_steps_rule": "For each task, every comparison method must run at least max(30013440, Sim2Real-RL actual stop step).",
+            "prior_short_runs_status": "preliminary_not_poolable"
+          },
+          "revision_rule": "This is protocol revision v2. Results produced under v1 are preliminary and must not be pooled with v2 formal results."
+        },
+        "observation_protocol": {
+          "rgb_channel_order": "RGB",
+          "source_resolution": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "preprocessing": "recorded by method command/source provenance",
+          "deployment_annotations": false
+        },
+        "measured_runtime_interface": {
+          "action_space": {
+            "class": "Box",
+            "dtype": "float32",
+            "shape": [
+              8
+            ]
+          },
+          "background": "random",
+          "bounded_forward_backward": true,
+          "config": "smoke",
+          "dextrah_student_architecture": {
+            "auxiliary": "dense skip -> ELU MLP[512,256] -> object_position(3)",
+            "camera_count": 1,
+            "fixed_state_independent_sigma": true,
+            "input": "1 real RGB camera(s) at 320x240 + deployable proprioception",
+            "policy": "LSTM(512) -> dense skip -> ELU MLP[512,512,256]",
+            "pretraining": "none (smoke only)",
+            "vision": "ImageNet ResNet-18 + 128 tokens/view + two-layer attention transformer"
+          },
+          "dextrah_teacher_architecture": {
+            "actor": "LSTM(512) -> dense skip -> ELU MLP[512,512] -> readout",
+            "asymmetric_actor_critic": true,
+            "critic": "privileged LSTM(2048) -> dense skip -> ELU MLP[1024,512] -> value readout",
+            "fixed_state_independent_sigma": true
+          },
+          "keys": [
+            "critic",
+            "object_pos",
+            "rgb",
+            "state",
+            "teacher"
+          ],
+          "observations": {
+            "critic": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                86
+              ]
+            },
+            "object_pos": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                3
+              ]
+            },
+            "rgb": {
+              "dtype": "torch.uint8",
+              "shape": [
+                1,
+                128,
+                128,
+                3
+              ]
+            },
+            "state": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                22
+              ]
+            },
+            "teacher": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                73
+              ]
+            }
+          },
+          "ok": true,
+          "parallel_envs": 1,
+          "peak_gpu_memory_mib": 321.7705078125,
+          "privileged_feature_schema": {
+            "actor_total_dimension": 73,
+            "critic_extra_field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_generalized_force"
+              }
+            ],
+            "critic_total_dimension": 86,
+            "field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_qpos"
+              },
+              {
+                "dimension": 13,
+                "name": "robot_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "tcp_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "controller_state"
+              },
+              {
+                "dimension": 8,
+                "name": "previous_action"
+              },
+              {
+                "dimension": 7,
+                "name": "door_pose"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qpos"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "handle_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "door_link_pose"
+              }
+            ]
+          },
+          "student_camera_keys": [
+            "rgb"
+          ],
+          "task": "door_opening"
+        },
+        "runtime_preflight_path": "/data4/py/baseline_validation_22/reports/paper_preflight.json",
+        "runtime_preflight_sha256": "583cddc4f3ab3cca01379807a5bac2353e38dc71dd836504adfd783a8605fa7d",
+        "shared_teacher_run_id": null,
+        "shared_teacher_paper_run": null,
+        "shared_teacher_checkpoint": null,
+        "schema_version": "sim2real-paper-artifacts-v1",
+        "created_at": 1790989871.3300216
+      },
+      "checkpoint": {
+        "sha256_measured": "dd6b2524928e7b9078d85dbc3f8850053d5452c87168a78c61bb5017161c9fa2",
+        "save_step": 4096000
+      },
+      "model_source": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/model_f75b45e7bb6d99524e80cd19f2bdd1f4645bf9c73bca0d3d462b2ad5abbc939f.py"
+    },
+    "checkpoint_path": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/checkpoints/R093.pt",
+    "checkpoint": {
+      "sha256": "dd6b2524928e7b9078d85dbc3f8850053d5452c87168a78c61bb5017161c9fa2",
+      "save_step": 4096000
+    }
+  },
+  {
+    "ref": "R094",
+    "work_item_id": "door_open_paper_no_cfa_no_apc_s5_unified",
+    "entry": {
+      "id": "paper_v3_ours_plain_door_opening_random_train_s5",
+      "task": "door_opening",
+      "route": "ours",
+      "seed": 5,
+      "commands": [
+        [
+          "/data4/py/baseline_validation_22/venv/bin/python",
+          "-u",
+          "-m",
+          "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+          "--env-id=RM75PressThenPushSoftForce-v1",
+          "--env-kwargs-json-path=/data4/py/baseline_validation_22/configs/opendoor_full.json",
+          "--net-type=7",
+          "--choice=10",
+          "--z-detach=0",
+          "--use-attn=0",
+          "--critic-use-pi=1",
+          "--ppo.alpha=0.2",
+          "--ppo.end-alpha=0.4",
+          "--ppo.sigma=0.2",
+          "--ppo.tcl-weight=0.0",
+          "--ppo.tcl-choice=5",
+          "--ppo.search-entropy=1",
+          "--ppo.act-type=1",
+          "--ppo.gamma=0.95",
+          "--ppo.gae-lambda=0.95",
+          "--ppo.control-mode=pd_joint_target_delta_pos",
+          "--ppo.seed=5",
+          "--ppo.num-envs=512",
+          "--ppo.num-steps=80",
+          "--ppo.update-epochs=8",
+          "--ppo.num-minibatches=32",
+          "--ppo.total-timesteps=50012160",
+          "--ppo.num-eval-envs=16",
+          "--ppo.num-eval-steps=100",
+          "--ppo.eval-freq=100",
+          "--ppo.no-partial-reset",
+          "--ppo.no-eval-partial-reset",
+          "--ppo.reconfiguration-freq=0",
+          "--ppo.eval-reconfiguration-freq=0",
+          "--ppo.actor-anchor-tau=0",
+          "--ppo.exp-name=paper_v3_ours_plain_door_opening_random_train_s5"
+        ]
+      ],
+      "ablation_variant": "no_cfa_no_apc",
+      "manifest": {
+        "run_id": "paper_v3_ours_plain_door_opening_random_train_s5",
+        "task": "door_opening",
+        "method": "sim2real_rl",
+        "variant": "no_cfa_no_apc",
+        "seed": 5,
+        "method_display_name": "Sim2Real-RL",
+        "components": {
+          "cfa": false,
+          "roi_prediction": false,
+          "spatial_attention": false,
+          "apc": false,
+          "apc_objective": "none",
+          "asymmetric_critic": true
+        },
+        "supervision_attachment_points": [],
+        "background": "random",
+        "mode": "train",
+        "report_budget": 40550400,
+        "common_report_budget": 40550400,
+        "commands": [
+          [
+            "/data4/py/baseline_validation_22/venv/bin/python",
+            "-u",
+            "-m",
+            "lerobot_sim2real.scripts.train_ppo_rgb_opendoor_v55",
+            "--env-id=RM75PressThenPushSoftForce-v1",
+            "--env-kwargs-json-path=/data4/py/baseline_validation_22/configs/opendoor_full.json",
+            "--net-type=7",
+            "--choice=10",
+            "--z-detach=0",
+            "--use-attn=0",
+            "--critic-use-pi=1",
+            "--ppo.alpha=0.2",
+            "--ppo.end-alpha=0.4",
+            "--ppo.sigma=0.2",
+            "--ppo.tcl-weight=0.0",
+            "--ppo.tcl-choice=5",
+            "--ppo.search-entropy=1",
+            "--ppo.act-type=1",
+            "--ppo.gamma=0.95",
+            "--ppo.gae-lambda=0.95",
+            "--ppo.control-mode=pd_joint_target_delta_pos",
+            "--ppo.seed=5",
+            "--ppo.num-envs=512",
+            "--ppo.num-steps=80",
+            "--ppo.update-epochs=8",
+            "--ppo.num-minibatches=32",
+            "--ppo.total-timesteps=50012160",
+            "--ppo.num-eval-envs=16",
+            "--ppo.num-eval-steps=100",
+            "--ppo.eval-freq=100",
+            "--ppo.no-partial-reset",
+            "--ppo.no-eval-partial-reset",
+            "--ppo.reconfiguration-freq=0",
+            "--ppo.eval-reconfiguration-freq=0",
+            "--ppo.actor-anchor-tau=0",
+            "--ppo.exp-name=paper_v3_ours_plain_door_opening_random_train_s5"
+          ]
+        ],
+        "scope": "formal component ablation; no_cfa_no_apc; matched random background protocol",
+        "reproduced_or_adapted": "proposed",
+        "teacher_student_revision": null,
+        "adaptation_limitations": null,
+        "zero_shot": true,
+        "real_world_policy_updates_allowed": false,
+        "success_predicate_status": "frozen",
+        "success_predicate": "door_angle >= 60 degrees AND valid angle-based unlock observed AND current valid gripper push contact AND no forbidden contact",
+        "episode_limit": 100,
+        "roi_entities": [
+          "gripper",
+          "handle",
+          "door_panel"
+        ],
+        "task_protocol_sha256": "fbbef3122a656347d415f051ce90646405dcd37ee9f82a4dd7c2f90877580a5b",
+        "task_source_path": "/data4/py/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door_v59.py",
+        "task_source_sha256": "082d9e7e4e0f9f434479c2cacc58ee1c9917115a7c230f9d60cd183fc951c3ff",
+        "training_config_path": "/data4/py/baseline_validation_22/configs/opendoor_full.json",
+        "training_config_sha256": "bfa78bec6cb844872b6b0a20ec82df55cad95413ca5f162f5d271c74a146a7ff",
+        "training_config": {
+          "base_camera_settings": {
+            "pos": [
+              0.7035496563941342,
+              -0.3293347125034253,
+              0.483487136398154
+            ],
+            "target": [
+              -0.62,
+              0.415,
+              -0.205
+            ],
+            "fov": 0.7557
+          },
+          "background_images_dir": "/data4/py/baseline_resources/test2017",
+          "greenscreen_overlay_path": "/data4/py/baseline_resources/greenscreen.png",
+          "table_texture_dir": "/data4/py/baseline_resources/wood_texture_650",
+          "spawn_box_pos": [
+            0.25,
+            0.05
+          ],
+          "spawn_box_half_size": 0.1,
+          "domain_randomization_config": {
+            "robot_color": null,
+            "use_background_randomlization": true
+          },
+          "domain_randomization": true
+        },
+        "privileged_interface_schema": "sim2real-privileged-interface-v2",
+        "privileged_interface_sha256": "adb9df052c44780527d03688edc127907fc97df552ea819b8897fab3a25df301",
+        "privileged_interface": {
+          "field_order": [
+            "tcp_position",
+            "handle_angle",
+            "door_angle_progress",
+            "handle_position"
+          ],
+          "field_dimensions": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "total_dimension": 8
+        },
+        "evaluation_condition_schema": "sim2real-evaluation-conditions-v1",
+        "evaluation_condition_classes": [
+          "nominal",
+          "visual_background_shift",
+          "visual_lighting_shift",
+          "camera_pose_shift",
+          "physical_shift"
+        ],
+        "evaluation_conditions_sha256": "e46a0cd5540b28394d8c70e6081bf03aea31ff6fc3cb1cb9dc6527c1815cac1f",
+        "training_budget_schema": "sim2real-training-budgets-v2",
+        "training_budget_sha256": "ed95cef9bd358e3a0de59a346498f74ad1040e3d1e4c4975beb9bd2a25872f33",
+        "training_budget": {
+          "schema_version": "sim2real-training-budgets-v2",
+          "status": "revised_after_delayed-learning_audit",
+          "active_tasks": [
+            "door_opening",
+            "door_closing",
+            "pickcube",
+            "stackcube",
+            "hanger_placement",
+            "drawer_opening"
+          ],
+          "visual_policy": {
+            "common_report_budget": 30013440,
+            "hard_cap_steps": 50012160,
+            "plateau_delta": 0.02,
+            "plateau_grace_steps": 5007360,
+            "minimum_best_success": 0.25,
+            "budget_alignment": "Both budgets are multiples of lcm(64*80, 64*96)=30720. No visual-policy run may stop before 30,013,440 environment steps. After that floor it may stop only after reaching success and showing no >=2 percentage-point improvement for 5,007,360 steps; otherwise it continues to the 50,012,160-step hard cap."
+          },
+          "teacher": {
+            "hard_cap_steps": 50000000,
+            "evaluation_every_steps": 500000,
+            "minimum_steps": 30000000,
+            "plateau_patience_steps": 5000000,
+            "plateau_delta": 0.02,
+            "stable_target_success": 0.8,
+            "target_confirmations": 3,
+            "rationale": "Privileged-state learning is evaluated every 0.5M steps and cannot stop before 30M steps. Ten evaluation intervals without a >=2 percentage-point improvement are required after the floor; stable >=0.80 success still requires three consecutive evaluations. The 50M hard cap prevents unbounded dead runs."
+          },
+          "student": {
+            "common_expert_label_budget": 1600000,
+            "dagger_num_envs": 16,
+            "dagger_iterations": 100000,
+            "evaluation_every_iterations": 5000,
+            "stopping_rule": "Fixed matched expert-label budget. Student early stopping before 1.6M labels is disabled so BC and DAgger remain comparable; the teacher retains its independent validation early stop."
+          },
+          "sequencing": {
+            "discovery_method": "sim2real_rl",
+            "baseline_release_condition": "per_task_reference_budget_locked_after_sim2real_rl_plateau",
+            "baseline_minimum_steps_rule": "For each task, every comparison method must run at least max(30013440, Sim2Real-RL actual stop step).",
+            "prior_short_runs_status": "preliminary_not_poolable"
+          },
+          "revision_rule": "This is protocol revision v2. Results produced under v1 are preliminary and must not be pooled with v2 formal results."
+        },
+        "observation_protocol": {
+          "rgb_channel_order": "RGB",
+          "source_resolution": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "preprocessing": "recorded by method command/source provenance",
+          "deployment_annotations": false
+        },
+        "measured_runtime_interface": {
+          "action_space": {
+            "class": "Box",
+            "dtype": "float32",
+            "shape": [
+              8
+            ]
+          },
+          "background": "random",
+          "bounded_forward_backward": true,
+          "config": "smoke",
+          "dextrah_student_architecture": {
+            "auxiliary": "dense skip -> ELU MLP[512,256] -> object_position(3)",
+            "camera_count": 1,
+            "fixed_state_independent_sigma": true,
+            "input": "1 real RGB camera(s) at 320x240 + deployable proprioception",
+            "policy": "LSTM(512) -> dense skip -> ELU MLP[512,512,256]",
+            "pretraining": "none (smoke only)",
+            "vision": "ImageNet ResNet-18 + 128 tokens/view + two-layer attention transformer"
+          },
+          "dextrah_teacher_architecture": {
+            "actor": "LSTM(512) -> dense skip -> ELU MLP[512,512] -> readout",
+            "asymmetric_actor_critic": true,
+            "critic": "privileged LSTM(2048) -> dense skip -> ELU MLP[1024,512] -> value readout",
+            "fixed_state_independent_sigma": true
+          },
+          "keys": [
+            "critic",
+            "object_pos",
+            "rgb",
+            "state",
+            "teacher"
+          ],
+          "observations": {
+            "critic": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                86
+              ]
+            },
+            "object_pos": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                3
+              ]
+            },
+            "rgb": {
+              "dtype": "torch.uint8",
+              "shape": [
+                1,
+                128,
+                128,
+                3
+              ]
+            },
+            "state": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                22
+              ]
+            },
+            "teacher": {
+              "dtype": "torch.float32",
+              "shape": [
+                1,
+                73
+              ]
+            }
+          },
+          "ok": true,
+          "parallel_envs": 1,
+          "peak_gpu_memory_mib": 321.7705078125,
+          "privileged_feature_schema": {
+            "actor_total_dimension": 73,
+            "critic_extra_field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_generalized_force"
+              }
+            ],
+            "critic_total_dimension": 86,
+            "field_order": [
+              {
+                "dimension": 13,
+                "name": "robot_qpos"
+              },
+              {
+                "dimension": 13,
+                "name": "robot_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "tcp_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "controller_state"
+              },
+              {
+                "dimension": 8,
+                "name": "previous_action"
+              },
+              {
+                "dimension": 7,
+                "name": "door_pose"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qpos"
+              },
+              {
+                "dimension": 2,
+                "name": "door_qvel"
+              },
+              {
+                "dimension": 7,
+                "name": "handle_pose"
+              },
+              {
+                "dimension": 7,
+                "name": "door_link_pose"
+              }
+            ]
+          },
+          "student_camera_keys": [
+            "rgb"
+          ],
+          "task": "door_opening"
+        },
+        "runtime_preflight_path": "/data4/py/baseline_validation_22/reports/paper_preflight.json",
+        "runtime_preflight_sha256": "583cddc4f3ab3cca01379807a5bac2353e38dc71dd836504adfd783a8605fa7d",
+        "shared_teacher_run_id": null,
+        "shared_teacher_paper_run": null,
+        "shared_teacher_checkpoint": null,
+        "schema_version": "sim2real-paper-artifacts-v1",
+        "created_at": 1791048591.3275158
+      },
+      "checkpoint": {
+        "sha256_measured": "c6ba1c57395a9d523d405b1ad19392043538a3f1782a3bc1791f4bedb51adaaf",
+        "save_step": 40960000
+      },
+      "model_source": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/model_f75b45e7bb6d99524e80cd19f2bdd1f4645bf9c73bca0d3d462b2ad5abbc939f.py"
+    },
+    "checkpoint_path": "/myhome/lpy/codex_dooropen_seed45_7009_20261126_r1/checkpoints/R094.pt",
+    "checkpoint": {
+      "sha256": "c6ba1c57395a9d523d405b1ad19392043538a3f1782a3bc1791f4bedb51adaaf",
+      "save_step": 40960000
+    }
+  }
+]

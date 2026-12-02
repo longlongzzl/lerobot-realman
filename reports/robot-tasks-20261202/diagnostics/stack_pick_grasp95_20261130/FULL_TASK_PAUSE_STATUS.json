@@ -1,0 +1,28 @@
+{
+  "id": "stack_capture_aligned_resume_30m_7009_20261130_r1",
+  "status": "running",
+  "pause_complete": true,
+  "paused": {
+    "step": 6893568,
+    "checkpoint_sha256": "7149add7356a5144fe3e314703c91752de497f8632dead582e27705ec18a2a58",
+    "stop_sha256": "d17be1dba41d94317793b89af3d12ec4eaedc32d6761396675fc2c3b97bda693",
+    "at": 1796048572.9240158,
+    "reason": "original resource stop honored at complete optimizer/checkpoint/ledger boundary"
+  },
+  "result": {
+    "status": "completed",
+    "worker_pid": 24149,
+    "exit_code": 0,
+    "reason": null,
+    "observed_peak_mib": 12430,
+    "finished": 1796048575.530872
+  },
+  "checkpoint": {
+    "sha256": "7149add7356a5144fe3e314703c91752de497f8632dead582e27705ec18a2a58",
+    "step": 6893568,
+    "iteration": 561
+  },
+  "charged": 6893568,
+  "previous_cap": 30000000,
+  "remaining": 23106432
+}

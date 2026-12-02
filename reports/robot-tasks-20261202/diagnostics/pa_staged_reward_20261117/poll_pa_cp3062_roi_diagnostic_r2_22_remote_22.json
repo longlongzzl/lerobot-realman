@@ -1,0 +1,4194 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:36:13.451928+08:00",
+  "finished": "2026-11-26T18:36:14.161918+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "pa_cp3062_roi_diagnostic_22_20261126_r2",
+    "status": "completed",
+    "exit_code": 0,
+    "gpu": 1,
+    "reason": null,
+    "lease_status": "idle",
+    "budget": {
+      "physical_attempted": 15360,
+      "physical_completed": 15360,
+      "evaluation_attempted": 15360,
+      "evaluation_completed": 15360,
+      "training_attempted": 0,
+      "training_completed": 0,
+      "optimizer_attempted": 0,
+      "optimizer_completed": 0,
+      "physical_cap": 15360,
+      "evaluation_cap": 15360,
+      "training_cap": 0,
+      "optimizer_cap": 0,
+      "phase": "evaluation",
+      "updated": 1795689412.2573738
+    },
+    "ROI_PROGRESS.json": {
+      "mode": "true_box",
+      "step": 320,
+      "horizon": 320,
+      "completed_modes": [
+        "original",
+        "fixed_center"
+      ],
+      "ledger": {
+        "physical_attempted": 15360,
+        "physical_completed": 15360,
+        "evaluation_attempted": 15360,
+        "evaluation_completed": 15360,
+        "training_attempted": 0,
+        "training_completed": 0,
+        "optimizer_attempted": 0,
+        "optimizer_completed": 0,
+        "physical_cap": 15360,
+        "evaluation_cap": 15360,
+        "training_cap": 0,
+        "optimizer_cap": 0,
+        "phase": "evaluation",
+        "updated": 1795689412.2573738
+      }
+    },
+    "results": {
+      "seed": 300104,
+      "modes": {
+        "original": {
+          "initial": {
+            "seed": 300104,
+            "rgb_sha256": "a8ab91a397ac4f3cd067bbe339af38ecc1e3e2ce720ceede9f4524ae308f1cfb",
+            "same_model_ids": true,
+            "max_scale_delta": 0.0,
+            "exact_rgb": true,
+            "initial_rgb_lanes_matching": 16,
+            "max_actor_state_delta": 0.0,
+            "max_object_pose_delta": 0.0
+          },
+          "stats": {
+            "ever_grasp": 9.0,
+            "ever_lift": 8.0,
+            "hold_end": 8.0,
+            "first_attempt_lift": 8,
+            "verified_first_failure": 2,
+            "reopened_after_failure": 0,
+            "reclosed_after_failure": 0,
+            "regrasped_after_failure": 0,
+            "stable_lift_after_retry": 0,
+            "episodes": 16,
+            "no_monitored_attempt": 6,
+            "first_attempt_unresolved": 0,
+            "first_failure_by_reason": {
+              "empty_close": 1,
+              "lost_before_lift": 1,
+              "abandoned_before_lift": 0
+            },
+            "median_retry_success_tick": null
+          },
+          "lanes": [
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 45,
+                  "reopened_tick": null,
+                  "grasp_tick": 51,
+                  "lift_tick": 87,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 87,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 1,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1397750973701477,
+                "min_distance_m": 0.004825307056307793,
+                "final_distance_m": 0.008505158126354218,
+                "object_cover": {
+                  "mean": 0.9886869788169861,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9847798943519592,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9989436268806458,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9864971041679382,
+                "base_attention_on_rest_of_roi_mean": 0.7539101839065552,
+                "visibility_median": 0.9952638745307922,
+                "shift_px_median": 0.6528869271278381
+              },
+              "before_attempt": {
+                "steps": 45,
+                "visible": 45,
+                "initial_distance_m": 0.1397750973701477,
+                "min_distance_m": 0.01822017692029476,
+                "final_distance_m": 0.01822017692029476,
+                "object_cover": {
+                  "mean": 0.997183084487915,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9987480044364929,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.997183084487915,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9815768003463745,
+                "base_attention_on_rest_of_roi_mean": 0.7724576592445374,
+                "visibility_median": 0.9953131675720215,
+                "shift_px_median": 0.6537468433380127
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 104,
+                  "reopened_tick": null,
+                  "grasp_tick": 119,
+                  "lift_tick": 155,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 155,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 2,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.21568530797958374,
+                "min_distance_m": 0.019313007593154907,
+                "final_distance_m": 0.026636123657226562,
+                "object_cover": {
+                  "mean": 0.6708154082298279,
+                  "below_10pct": 27,
+                  "completely_missing": 23
+                },
+                "center_only_cover": {
+                  "mean": 0.6980092525482178,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "base_cover": {
+                  "mean": 0.6708154082298279,
+                  "below_10pct": 27,
+                  "completely_missing": 23
+                },
+                "context_cover": {
+                  "mean": 0.9897404909133911,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.6626909971237183,
+                "base_attention_on_rest_of_roi_mean": 0.7396984696388245,
+                "visibility_median": 0.9926984310150146,
+                "shift_px_median": 1.1311633586883545
+              },
+              "before_attempt": {
+                "steps": 104,
+                "visible": 104,
+                "initial_distance_m": 0.21568530797958374,
+                "min_distance_m": 0.022382676601409912,
+                "final_distance_m": 0.023173214867711067,
+                "object_cover": {
+                  "mean": 0.6367124319076538,
+                  "below_10pct": 27,
+                  "completely_missing": 23
+                },
+                "center_only_cover": {
+                  "mean": 0.6615638732910156,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "base_cover": {
+                  "mean": 0.6367124319076538,
+                  "below_10pct": 27,
+                  "completely_missing": 23
+                },
+                "context_cover": {
+                  "mean": 0.988162100315094,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.6197719573974609,
+                "base_attention_on_rest_of_roi_mean": 0.75026935338974,
+                "visibility_median": 0.9930006265640259,
+                "shift_px_median": 1.0584478378295898
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 3,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1315668523311615,
+                "min_distance_m": 0.08355242758989334,
+                "final_distance_m": 0.08816169947385788,
+                "object_cover": {
+                  "mean": 0.9448731541633606,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8979029059410095,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9455534815788269,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.7664152979850769,
+                "base_attention_on_rest_of_roi_mean": 0.7850087881088257,
+                "visibility_median": 0.9912649393081665,
+                "shift_px_median": 1.1850254535675049
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.1315668523311615,
+                "min_distance_m": 0.08355242758989334,
+                "final_distance_m": 0.14898087084293365,
+                "object_cover": {
+                  "mean": 0.6227198839187622,
+                  "below_10pct": 79,
+                  "completely_missing": 55
+                },
+                "center_only_cover": {
+                  "mean": 0.5552693605422974,
+                  "below_10pct": 86,
+                  "completely_missing": 63
+                },
+                "base_cover": {
+                  "mean": 0.6229749917984009,
+                  "below_10pct": 79,
+                  "completely_missing": 55
+                },
+                "context_cover": {
+                  "mean": 0.9874526858329773,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.4744710326194763,
+                "base_attention_on_rest_of_roi_mean": 0.7667457461357117,
+                "visibility_median": 0.9888695478439331,
+                "shift_px_median": 1.5044028759002686
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 78,
+                  "reopened_tick": null,
+                  "grasp_tick": 91,
+                  "lift_tick": 154,
+                  "failure_tick": 104,
+                  "failure": "lost_before_lift"
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 154,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 4,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.13801173865795135,
+                "min_distance_m": 0.00858158990740776,
+                "final_distance_m": 0.00858158990740776,
+                "object_cover": {
+                  "mean": 0.8628126978874207,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8272840976715088,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9777606725692749,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9452028870582581,
+                "base_attention_on_rest_of_roi_mean": 0.7779995203018188,
+                "visibility_median": 0.9937366247177124,
+                "shift_px_median": 0.9054139852523804
+              },
+              "before_attempt": {
+                "steps": 78,
+                "visible": 78,
+                "initial_distance_m": 0.13801173865795135,
+                "min_distance_m": 0.01966601237654686,
+                "final_distance_m": 0.025650130584836006,
+                "object_cover": {
+                  "mean": 0.868162989616394,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8407309055328369,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9673823714256287,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9281546473503113,
+                "base_attention_on_rest_of_roi_mean": 0.7781381607055664,
+                "visibility_median": 0.9942631721496582,
+                "shift_px_median": 0.808617353439331
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 5,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.13140015304088593,
+                "min_distance_m": 0.02789304405450821,
+                "final_distance_m": 0.037084851413965225,
+                "object_cover": {
+                  "mean": 0.8186070919036865,
+                  "below_10pct": 2,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.7758682370185852,
+                  "below_10pct": 2,
+                  "completely_missing": 2
+                },
+                "base_cover": {
+                  "mean": 0.8889610171318054,
+                  "below_10pct": 1,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.8543351292610168,
+                "base_attention_on_rest_of_roi_mean": 0.7701507210731506,
+                "visibility_median": 0.9932792782783508,
+                "shift_px_median": 0.9504752159118652
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.13140015304088593,
+                "min_distance_m": 0.02789304405450821,
+                "final_distance_m": 0.10183928906917572,
+                "object_cover": {
+                  "mean": 0.6028434634208679,
+                  "below_10pct": 47,
+                  "completely_missing": 29
+                },
+                "center_only_cover": {
+                  "mean": 0.5422056913375854,
+                  "below_10pct": 69,
+                  "completely_missing": 42
+                },
+                "base_cover": {
+                  "mean": 0.6452505588531494,
+                  "below_10pct": 46,
+                  "completely_missing": 29
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.6336432695388794,
+                "base_attention_on_rest_of_roi_mean": 0.7744678258895874,
+                "visibility_median": 0.9917882680892944,
+                "shift_px_median": 1.165569543838501
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 56,
+                  "reopened_tick": null,
+                  "grasp_tick": 63,
+                  "lift_tick": 145,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 145,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 6,
+              "first120": {
+                "steps": 120,
+                "visible": 111,
+                "initial_distance_m": 0.17112557590007782,
+                "min_distance_m": 0.008182846009731293,
+                "final_distance_m": 0.008193210698664188,
+                "object_cover": {
+                  "mean": 0.6215726733207703,
+                  "below_10pct": 25,
+                  "completely_missing": 21
+                },
+                "center_only_cover": {
+                  "mean": 0.7582095265388489,
+                  "below_10pct": 20,
+                  "completely_missing": 17
+                },
+                "base_cover": {
+                  "mean": 0.7290515899658203,
+                  "below_10pct": 22,
+                  "completely_missing": 18
+                },
+                "context_cover": {
+                  "mean": 0.9981837868690491,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.7542694807052612,
+                "base_attention_on_rest_of_roi_mean": 0.7791270613670349,
+                "visibility_median": 0.994878888130188,
+                "shift_px_median": 0.7112256288528442
+              },
+              "before_attempt": {
+                "steps": 56,
+                "visible": 56,
+                "initial_distance_m": 0.17112557590007782,
+                "min_distance_m": 0.024553539231419563,
+                "final_distance_m": 0.024553539231419563,
+                "object_cover": {
+                  "mean": 0.5031314492225647,
+                  "below_10pct": 22,
+                  "completely_missing": 18
+                },
+                "center_only_cover": {
+                  "mean": 0.5213318467140198,
+                  "below_10pct": 20,
+                  "completely_missing": 17
+                },
+                "base_cover": {
+                  "mean": 0.5031314492225647,
+                  "below_10pct": 22,
+                  "completely_missing": 18
+                },
+                "context_cover": {
+                  "mean": 0.996399998664856,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.5160842537879944,
+                "base_attention_on_rest_of_roi_mean": 0.7881327867507935,
+                "visibility_median": 0.9956466555595398,
+                "shift_px_median": 0.6118906140327454
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 7,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.14332111179828644,
+                "min_distance_m": 0.07890988886356354,
+                "final_distance_m": 0.10051880776882172,
+                "object_cover": {
+                  "mean": 0.9412685632705688,
+                  "below_10pct": 2,
+                  "completely_missing": 2
+                },
+                "center_only_cover": {
+                  "mean": 0.8974431753158569,
+                  "below_10pct": 3,
+                  "completely_missing": 3
+                },
+                "base_cover": {
+                  "mean": 0.9416308999061584,
+                  "below_10pct": 2,
+                  "completely_missing": 2
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.8081458806991577,
+                "base_attention_on_rest_of_roi_mean": 0.7864434719085693,
+                "visibility_median": 0.9926835298538208,
+                "shift_px_median": 0.9867433905601501
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.14332111179828644,
+                "min_distance_m": 0.07890988886356354,
+                "final_distance_m": 0.11740899085998535,
+                "object_cover": {
+                  "mean": 0.3749794661998749,
+                  "below_10pct": 186,
+                  "completely_missing": 183
+                },
+                "center_only_cover": {
+                  "mean": 0.3485342562198639,
+                  "below_10pct": 192,
+                  "completely_missing": 192
+                },
+                "base_cover": {
+                  "mean": 0.37511536478996277,
+                  "below_10pct": 186,
+                  "completely_missing": 183
+                },
+                "context_cover": {
+                  "mean": 0.9858818054199219,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.322365939617157,
+                "base_attention_on_rest_of_roi_mean": 0.7591776847839355,
+                "visibility_median": 0.9888441562652588,
+                "shift_px_median": 1.6568691730499268
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 8,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.16207963228225708,
+                "min_distance_m": 0.05214109271764755,
+                "final_distance_m": 0.0532628633081913,
+                "object_cover": {
+                  "mean": 0.9534341096878052,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9471280574798584,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9908972382545471,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9586182236671448,
+                "base_attention_on_rest_of_roi_mean": 0.7572430968284607,
+                "visibility_median": 0.9957368969917297,
+                "shift_px_median": 0.5407954454421997
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.16207963228225708,
+                "min_distance_m": 0.05214109271764755,
+                "final_distance_m": 0.0558035634458065,
+                "object_cover": {
+                  "mean": 0.9019985198974609,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8871345520019531,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9938703775405884,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9722803235054016,
+                "base_attention_on_rest_of_roi_mean": 0.7560998797416687,
+                "visibility_median": 0.9958266019821167,
+                "shift_px_median": 0.516633152961731
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 68,
+                  "reopened_tick": null,
+                  "grasp_tick": 82,
+                  "lift_tick": null,
+                  "failure_tick": 112,
+                  "failure": "lost_before_lift"
+                }
+              ],
+              "first_attempt_lift": false,
+              "verified_first_failure": true,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 1.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 9,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.15996621549129486,
+                "min_distance_m": 0.008643216453492641,
+                "final_distance_m": 0.011700804345309734,
+                "object_cover": {
+                  "mean": 0.6805070042610168,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "center_only_cover": {
+                  "mean": 0.7405970692634583,
+                  "below_10pct": 22,
+                  "completely_missing": 19
+                },
+                "base_cover": {
+                  "mean": 0.7113877534866333,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "context_cover": {
+                  "mean": 0.9720518589019775,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.7122966051101685,
+                "base_attention_on_rest_of_roi_mean": 0.7707633972167969,
+                "visibility_median": 0.994763970375061,
+                "shift_px_median": 0.7497486472129822
+              },
+              "before_attempt": {
+                "steps": 68,
+                "visible": 68,
+                "initial_distance_m": 0.15996621549129486,
+                "min_distance_m": 0.02524576708674431,
+                "final_distance_m": 0.02524576708674431,
+                "object_cover": {
+                  "mean": 0.5148975253105164,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "center_only_cover": {
+                  "mean": 0.5425156950950623,
+                  "below_10pct": 22,
+                  "completely_missing": 19
+                },
+                "base_cover": {
+                  "mean": 0.5148975253105164,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "context_cover": {
+                  "mean": 0.9506796598434448,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.4996836185455322,
+                "base_attention_on_rest_of_roi_mean": 0.7745972275733948,
+                "visibility_median": 0.995415985584259,
+                "shift_px_median": 0.6184101104736328
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 55,
+                  "reopened_tick": null,
+                  "grasp_tick": 62,
+                  "lift_tick": 96,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 96,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 10,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.14897888898849487,
+                "min_distance_m": 0.004682584665715694,
+                "final_distance_m": 0.009510074742138386,
+                "object_cover": {
+                  "mean": 0.896517813205719,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "center_only_cover": {
+                  "mean": 0.8878899812698364,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "base_cover": {
+                  "mean": 0.9404734373092651,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9236278533935547,
+                "base_attention_on_rest_of_roi_mean": 0.7601320743560791,
+                "visibility_median": 0.9951528906822205,
+                "shift_px_median": 0.6605418920516968
+              },
+              "before_attempt": {
+                "steps": 55,
+                "visible": 55,
+                "initial_distance_m": 0.14897888898849487,
+                "min_distance_m": 0.0072571998462080956,
+                "final_distance_m": 0.0072571998462080956,
+                "object_cover": {
+                  "mean": 0.8701238036155701,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "center_only_cover": {
+                  "mean": 0.8723982572555542,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "base_cover": {
+                  "mean": 0.8701238036155701,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.8389575481414795,
+                "base_attention_on_rest_of_roi_mean": 0.7774019241333008,
+                "visibility_median": 0.9947187900543213,
+                "shift_px_median": 0.7401232123374939
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 57,
+                  "reopened_tick": null,
+                  "grasp_tick": 80,
+                  "lift_tick": 120,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 120,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 11,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1465035378932953,
+                "min_distance_m": 0.0020210458897054195,
+                "final_distance_m": 0.003107248106971383,
+                "object_cover": {
+                  "mean": 0.9334434270858765,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9282634258270264,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9765374064445496,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9518496990203857,
+                "base_attention_on_rest_of_roi_mean": 0.7698425054550171,
+                "visibility_median": 0.9944932460784912,
+                "shift_px_median": 0.7318551540374756
+              },
+              "before_attempt": {
+                "steps": 57,
+                "visible": 57,
+                "initial_distance_m": 0.1465035378932953,
+                "min_distance_m": 0.019621677696704865,
+                "final_distance_m": 0.019621677696704865,
+                "object_cover": {
+                  "mean": 0.9480602741241455,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9530487060546875,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9506049156188965,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9057399034500122,
+                "base_attention_on_rest_of_roi_mean": 0.7696009874343872,
+                "visibility_median": 0.9948025941848755,
+                "shift_px_median": 0.6857360005378723
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 12,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1388983428478241,
+                "min_distance_m": 0.039004240185022354,
+                "final_distance_m": 0.04941835254430771,
+                "object_cover": {
+                  "mean": 0.8577936887741089,
+                  "below_10pct": 1,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8509798645973206,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.8981335163116455,
+                  "below_10pct": 1,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.8471785187721252,
+                "base_attention_on_rest_of_roi_mean": 0.7436345219612122,
+                "visibility_median": 0.9955936670303345,
+                "shift_px_median": 0.5804888606071472
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.1388983428478241,
+                "min_distance_m": 0.039004240185022354,
+                "final_distance_m": 0.10805335640907288,
+                "object_cover": {
+                  "mean": 0.6576152443885803,
+                  "below_10pct": 13,
+                  "completely_missing": 2
+                },
+                "center_only_cover": {
+                  "mean": 0.6297242045402527,
+                  "below_10pct": 18,
+                  "completely_missing": 6
+                },
+                "base_cover": {
+                  "mean": 0.8466759920120239,
+                  "below_10pct": 3,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.7868650555610657,
+                "base_attention_on_rest_of_roi_mean": 0.7547152638435364,
+                "visibility_median": 0.9949087500572205,
+                "shift_px_median": 0.7104581594467163
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 13,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.16765660047531128,
+                "min_distance_m": 0.07919296622276306,
+                "final_distance_m": 0.08446310460567474,
+                "object_cover": {
+                  "mean": 0.6698154211044312,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.6254158020019531,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9825109839439392,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9439389109611511,
+                "base_attention_on_rest_of_roi_mean": 0.7471678256988525,
+                "visibility_median": 0.9945055842399597,
+                "shift_px_median": 0.713910698890686
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.16765660047531128,
+                "min_distance_m": 0.07919296622276306,
+                "final_distance_m": 0.10555058717727661,
+                "object_cover": {
+                  "mean": 0.4918748438358307,
+                  "below_10pct": 39,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.4441836476325989,
+                  "below_10pct": 62,
+                  "completely_missing": 2
+                },
+                "base_cover": {
+                  "mean": 0.7146456837654114,
+                  "below_10pct": 8,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.673445999622345,
+                "base_attention_on_rest_of_roi_mean": 0.7500941157341003,
+                "visibility_median": 0.9933619499206543,
+                "shift_px_median": 0.9015240669250488
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 49,
+                  "reopened_tick": null,
+                  "grasp_tick": 100,
+                  "lift_tick": 140,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 140,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 14,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1302291601896286,
+                "min_distance_m": 0.006616013590246439,
+                "final_distance_m": 0.01633869856595993,
+                "object_cover": {
+                  "mean": 0.9513038396835327,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9384634494781494,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9899617433547974,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9576477408409119,
+                "base_attention_on_rest_of_roi_mean": 0.7701781988143921,
+                "visibility_median": 0.994131326675415,
+                "shift_px_median": 0.7615357041358948
+              },
+              "before_attempt": {
+                "steps": 49,
+                "visible": 49,
+                "initial_distance_m": 0.1302291601896286,
+                "min_distance_m": 0.02028931863605976,
+                "final_distance_m": 0.02028931863605976,
+                "object_cover": {
+                  "mean": 0.9777976870536804,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9661594033241272,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9784836769104004,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9106144905090332,
+                "base_attention_on_rest_of_roi_mean": 0.7889549136161804,
+                "visibility_median": 0.9942401647567749,
+                "shift_px_median": 0.7601752877235413
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 245,
+                  "reopened_tick": null,
+                  "grasp_tick": null,
+                  "lift_tick": null,
+                  "failure_tick": 298,
+                  "failure": "empty_close"
+                }
+              ],
+              "first_attempt_lift": false,
+              "verified_first_failure": true,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 15,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.12580420076847076,
+                "min_distance_m": 0.019170165061950684,
+                "final_distance_m": 0.019170165061950684,
+                "object_cover": {
+                  "mean": 0.9872491359710693,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9772735238075256,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9933803081512451,
+                "base_attention_on_rest_of_roi_mean": 0.7633873224258423,
+                "visibility_median": 0.9957312941551208,
+                "shift_px_median": 0.5498323440551758
+              },
+              "before_attempt": {
+                "steps": 245,
+                "visible": 245,
+                "initial_distance_m": 0.12580420076847076,
+                "min_distance_m": 0.017603041604161263,
+                "final_distance_m": 0.021132417023181915,
+                "object_cover": {
+                  "mean": 0.9930682182312012,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9870365858078003,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9956896305084229,
+                "base_attention_on_rest_of_roi_mean": 0.7750789523124695,
+                "visibility_median": 0.9956294298171997,
+                "shift_px_median": 0.5514751076698303
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 62,
+                  "reopened_tick": null,
+                  "grasp_tick": 71,
+                  "lift_tick": 224,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 224,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 16,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.19749392569065094,
+                "min_distance_m": 0.002235737396404147,
+                "final_distance_m": 0.002715282142162323,
+                "object_cover": {
+                  "mean": 0.7278319001197815,
+                  "below_10pct": 19,
+                  "completely_missing": 11
+                },
+                "center_only_cover": {
+                  "mean": 0.7381798028945923,
+                  "below_10pct": 19,
+                  "completely_missing": 10
+                },
+                "base_cover": {
+                  "mean": 0.7333356142044067,
+                  "below_10pct": 19,
+                  "completely_missing": 11
+                },
+                "context_cover": {
+                  "mean": 0.9818578362464905,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.6997261047363281,
+                "base_attention_on_rest_of_roi_mean": 0.7726500630378723,
+                "visibility_median": 0.9920896291732788,
+                "shift_px_median": 1.2617290019989014
+              },
+              "before_attempt": {
+                "steps": 62,
+                "visible": 62,
+                "initial_distance_m": 0.19749392569065094,
+                "min_distance_m": 0.017511069774627686,
+                "final_distance_m": 0.017511069774627686,
+                "object_cover": {
+                  "mean": 0.5183131098747253,
+                  "below_10pct": 19,
+                  "completely_missing": 11
+                },
+                "center_only_cover": {
+                  "mean": 0.5393313765525818,
+                  "below_10pct": 19,
+                  "completely_missing": 10
+                },
+                "base_cover": {
+                  "mean": 0.5201614499092102,
+                  "below_10pct": 19,
+                  "completely_missing": 11
+                },
+                "context_cover": {
+                  "mean": 0.9648860692977905,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.47965025901794434,
+                "base_attention_on_rest_of_roi_mean": 0.7532715201377869,
+                "visibility_median": 0.9942306280136108,
+                "shift_px_median": 0.7722834348678589
+              }
+            }
+          ]
+        },
+        "fixed_center": {
+          "initial": {
+            "seed": 300104,
+            "rgb_sha256": "a8ab91a397ac4f3cd067bbe339af38ecc1e3e2ce720ceede9f4524ae308f1cfb",
+            "same_model_ids": true,
+            "max_scale_delta": 0.0,
+            "exact_rgb": true,
+            "initial_rgb_lanes_matching": 16,
+            "max_actor_state_delta": 0.0,
+            "max_object_pose_delta": 0.0
+          },
+          "stats": {
+            "ever_grasp": 9.0,
+            "ever_lift": 8.0,
+            "hold_end": 8.0,
+            "first_attempt_lift": 8,
+            "verified_first_failure": 2,
+            "reopened_after_failure": 1,
+            "reclosed_after_failure": 1,
+            "regrasped_after_failure": 0,
+            "stable_lift_after_retry": 0,
+            "episodes": 16,
+            "no_monitored_attempt": 6,
+            "first_attempt_unresolved": 0,
+            "first_failure_by_reason": {
+              "empty_close": 1,
+              "lost_before_lift": 1,
+              "abandoned_before_lift": 0
+            },
+            "median_retry_success_tick": null
+          },
+          "lanes": [
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 45,
+                  "reopened_tick": null,
+                  "grasp_tick": 50,
+                  "lift_tick": 86,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 86,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 1,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1397750973701477,
+                "min_distance_m": 0.004604674875736237,
+                "final_distance_m": 0.008640455082058907,
+                "object_cover": {
+                  "mean": 0.9922856688499451,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9857646822929382,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.999530553817749,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9885957837104797,
+                "base_attention_on_rest_of_roi_mean": 0.7503820061683655,
+                "visibility_median": 0.9952775835990906,
+                "shift_px_median": 0.640777587890625
+              },
+              "before_attempt": {
+                "steps": 45,
+                "visible": 45,
+                "initial_distance_m": 0.1397750973701477,
+                "min_distance_m": 0.017564119771122932,
+                "final_distance_m": 0.017564119771122932,
+                "object_cover": {
+                  "mean": 0.9987480044364929,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9987480044364929,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9987480044364929,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9889802932739258,
+                "base_attention_on_rest_of_roi_mean": 0.769362211227417,
+                "visibility_median": 0.995332658290863,
+                "shift_px_median": 0.6514028906822205
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 106,
+                  "reopened_tick": null,
+                  "grasp_tick": 119,
+                  "lift_tick": null,
+                  "failure_tick": 122,
+                  "failure": "lost_before_lift",
+                  "release_tick": 170
+                },
+                {
+                  "index": 2,
+                  "start_tick": 223,
+                  "reopened_tick": 170,
+                  "grasp_tick": null,
+                  "lift_tick": null,
+                  "failure_tick": 233,
+                  "failure": "empty_close",
+                  "release_tick": 268
+                }
+              ],
+              "first_attempt_lift": false,
+              "verified_first_failure": true,
+              "reopened_after_failure": true,
+              "reclosed_after_failure": true,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 1.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 2,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.21568530797958374,
+                "min_distance_m": 0.018252460286021233,
+                "final_distance_m": 0.023343225941061974,
+                "object_cover": {
+                  "mean": 0.6749651432037354,
+                  "below_10pct": 28,
+                  "completely_missing": 22
+                },
+                "center_only_cover": {
+                  "mean": 0.7006568908691406,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "base_cover": {
+                  "mean": 0.7006568908691406,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "context_cover": {
+                  "mean": 0.9897404909133911,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.677116334438324,
+                "base_attention_on_rest_of_roi_mean": 0.7401359677314758,
+                "visibility_median": 0.9926655292510986,
+                "shift_px_median": 1.1329764127731323
+              },
+              "before_attempt": {
+                "steps": 106,
+                "visible": 106,
+                "initial_distance_m": 0.21568530797958374,
+                "min_distance_m": 0.022378170862793922,
+                "final_distance_m": 0.0229669027030468,
+                "object_cover": {
+                  "mean": 0.6439375877380371,
+                  "below_10pct": 28,
+                  "completely_missing": 22
+                },
+                "center_only_cover": {
+                  "mean": 0.6702614426612854,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "base_cover": {
+                  "mean": 0.6702614426612854,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "context_cover": {
+                  "mean": 0.9883854985237122,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.6417215466499329,
+                "base_attention_on_rest_of_roi_mean": 0.7500278353691101,
+                "visibility_median": 0.9930304884910583,
+                "shift_px_median": 1.0507006645202637
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 3,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1315668523311615,
+                "min_distance_m": 0.08285212516784668,
+                "final_distance_m": 0.08642317354679108,
+                "object_cover": {
+                  "mean": 0.9554078578948975,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9042987823486328,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9051491022109985,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.711703896522522,
+                "base_attention_on_rest_of_roi_mean": 0.7760440111160278,
+                "visibility_median": 0.9913291931152344,
+                "shift_px_median": 1.1721765995025635
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.1315668523311615,
+                "min_distance_m": 0.08285212516784668,
+                "final_distance_m": 0.1490204632282257,
+                "object_cover": {
+                  "mean": 0.6400420069694519,
+                  "below_10pct": 76,
+                  "completely_missing": 54
+                },
+                "center_only_cover": {
+                  "mean": 0.5744041800498962,
+                  "below_10pct": 82,
+                  "completely_missing": 63
+                },
+                "base_cover": {
+                  "mean": 0.5747230648994446,
+                  "below_10pct": 82,
+                  "completely_missing": 63
+                },
+                "context_cover": {
+                  "mean": 0.9753091931343079,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.4268319010734558,
+                "base_attention_on_rest_of_roi_mean": 0.7601906657218933,
+                "visibility_median": 0.989219605922699,
+                "shift_px_median": 1.4711792469024658
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 80,
+                  "reopened_tick": null,
+                  "grasp_tick": 97,
+                  "lift_tick": 129,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 129,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 4,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.13801173865795135,
+                "min_distance_m": 0.006248237565159798,
+                "final_distance_m": 0.006607895251363516,
+                "object_cover": {
+                  "mean": 0.8506723642349243,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8185560703277588,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9730626344680786,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9442545771598816,
+                "base_attention_on_rest_of_roi_mean": 0.7806171178817749,
+                "visibility_median": 0.9936366081237793,
+                "shift_px_median": 0.9177435636520386
+              },
+              "before_attempt": {
+                "steps": 80,
+                "visible": 80,
+                "initial_distance_m": 0.13801173865795135,
+                "min_distance_m": 0.01961294561624527,
+                "final_distance_m": 0.025108639150857925,
+                "object_cover": {
+                  "mean": 0.868325412273407,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8391363024711609,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9620904922485352,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9288251996040344,
+                "base_attention_on_rest_of_roi_mean": 0.7740839719772339,
+                "visibility_median": 0.994215726852417,
+                "shift_px_median": 0.8060001134872437
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 5,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.13140015304088593,
+                "min_distance_m": 0.03166867047548294,
+                "final_distance_m": 0.04301568120718002,
+                "object_cover": {
+                  "mean": 0.8012142181396484,
+                  "below_10pct": 2,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.7545745968818665,
+                  "below_10pct": 3,
+                  "completely_missing": 2
+                },
+                "base_cover": {
+                  "mean": 0.8701428771018982,
+                  "below_10pct": 2,
+                  "completely_missing": 1
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.8370618224143982,
+                "base_attention_on_rest_of_roi_mean": 0.7634557485580444,
+                "visibility_median": 0.9932986497879028,
+                "shift_px_median": 0.943603515625
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.13140015304088593,
+                "min_distance_m": 0.03166867047548294,
+                "final_distance_m": 0.10507607460021973,
+                "object_cover": {
+                  "mean": 0.5457670092582703,
+                  "below_10pct": 65,
+                  "completely_missing": 39
+                },
+                "center_only_cover": {
+                  "mean": 0.4853630065917969,
+                  "below_10pct": 88,
+                  "completely_missing": 66
+                },
+                "base_cover": {
+                  "mean": 0.544593870639801,
+                  "below_10pct": 85,
+                  "completely_missing": 61
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.5544945597648621,
+                "base_attention_on_rest_of_roi_mean": 0.7680754661560059,
+                "visibility_median": 0.9914959669113159,
+                "shift_px_median": 1.218196988105774
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 56,
+                  "reopened_tick": null,
+                  "grasp_tick": 63,
+                  "lift_tick": 152,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 152,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 6,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.17112557590007782,
+                "min_distance_m": 0.007952972315251827,
+                "final_distance_m": 0.008360952138900757,
+                "object_cover": {
+                  "mean": 0.6437603235244751,
+                  "below_10pct": 24,
+                  "completely_missing": 20
+                },
+                "center_only_cover": {
+                  "mean": 0.7757315039634705,
+                  "below_10pct": 20,
+                  "completely_missing": 16
+                },
+                "base_cover": {
+                  "mean": 0.77750164270401,
+                  "below_10pct": 20,
+                  "completely_missing": 16
+                },
+                "context_cover": {
+                  "mean": 0.9990804195404053,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.7777730226516724,
+                "base_attention_on_rest_of_roi_mean": 0.7770864963531494,
+                "visibility_median": 0.994767427444458,
+                "shift_px_median": 0.7147514820098877
+              },
+              "before_attempt": {
+                "steps": 56,
+                "visible": 56,
+                "initial_distance_m": 0.17112557590007782,
+                "min_distance_m": 0.02435687743127346,
+                "final_distance_m": 0.02435687743127346,
+                "object_cover": {
+                  "mean": 0.5039505958557129,
+                  "below_10pct": 22,
+                  "completely_missing": 18
+                },
+                "center_only_cover": {
+                  "mean": 0.5236060619354248,
+                  "below_10pct": 20,
+                  "completely_missing": 16
+                },
+                "base_cover": {
+                  "mean": 0.5236060619354248,
+                  "below_10pct": 20,
+                  "completely_missing": 16
+                },
+                "context_cover": {
+                  "mean": 0.9980295300483704,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.5311532020568848,
+                "base_attention_on_rest_of_roi_mean": 0.7888802289962769,
+                "visibility_median": 0.9956750869750977,
+                "shift_px_median": 0.6093729138374329
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 7,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.14332111179828644,
+                "min_distance_m": 0.07852371782064438,
+                "final_distance_m": 0.1004023626446724,
+                "object_cover": {
+                  "mean": 0.946429967880249,
+                  "below_10pct": 2,
+                  "completely_missing": 2
+                },
+                "center_only_cover": {
+                  "mean": 0.9088428616523743,
+                  "below_10pct": 2,
+                  "completely_missing": 2
+                },
+                "base_cover": {
+                  "mean": 0.9127722382545471,
+                  "below_10pct": 2,
+                  "completely_missing": 2
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.7711915373802185,
+                "base_attention_on_rest_of_roi_mean": 0.7834367156028748,
+                "visibility_median": 0.9927073121070862,
+                "shift_px_median": 0.9846509695053101
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.14332111179828644,
+                "min_distance_m": 0.07852371782064438,
+                "final_distance_m": 0.1175551488995552,
+                "object_cover": {
+                  "mean": 0.3768519461154938,
+                  "below_10pct": 185,
+                  "completely_missing": 181
+                },
+                "center_only_cover": {
+                  "mean": 0.3528091311454773,
+                  "below_10pct": 191,
+                  "completely_missing": 191
+                },
+                "base_cover": {
+                  "mean": 0.3542826771736145,
+                  "below_10pct": 191,
+                  "completely_missing": 191
+                },
+                "context_cover": {
+                  "mean": 0.9669778943061829,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.3031322658061981,
+                "base_attention_on_rest_of_roi_mean": 0.7522462010383606,
+                "visibility_median": 0.9888004064559937,
+                "shift_px_median": 1.6527348756790161
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 8,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.16207963228225708,
+                "min_distance_m": 0.05223775655031204,
+                "final_distance_m": 0.053270094096660614,
+                "object_cover": {
+                  "mean": 0.9524369835853577,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9471172094345093,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9921404123306274,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9632708430290222,
+                "base_attention_on_rest_of_roi_mean": 0.7560297250747681,
+                "visibility_median": 0.9957435131072998,
+                "shift_px_median": 0.542068362236023
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.16207963228225708,
+                "min_distance_m": 0.05223775655031204,
+                "final_distance_m": 0.055828336626291275,
+                "object_cover": {
+                  "mean": 0.904342532157898,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8885040283203125,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.994428277015686,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9739766120910645,
+                "base_attention_on_rest_of_roi_mean": 0.7519049644470215,
+                "visibility_median": 0.9958600997924805,
+                "shift_px_median": 0.5147302746772766
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 64,
+                  "reopened_tick": null,
+                  "grasp_tick": 78,
+                  "lift_tick": 181,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 181,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 9,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.15996621549129486,
+                "min_distance_m": 0.00844829622656107,
+                "final_distance_m": 0.008522732183337212,
+                "object_cover": {
+                  "mean": 0.6797041296958923,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "center_only_cover": {
+                  "mean": 0.7414323091506958,
+                  "below_10pct": 23,
+                  "completely_missing": 19
+                },
+                "base_cover": {
+                  "mean": 0.7415768504142761,
+                  "below_10pct": 23,
+                  "completely_missing": 19
+                },
+                "context_cover": {
+                  "mean": 0.9760935306549072,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.7209740877151489,
+                "base_attention_on_rest_of_roi_mean": 0.7724970579147339,
+                "visibility_median": 0.9947065711021423,
+                "shift_px_median": 0.7498152852058411
+              },
+              "before_attempt": {
+                "steps": 64,
+                "visible": 64,
+                "initial_distance_m": 0.15996621549129486,
+                "min_distance_m": 0.027547286823391914,
+                "final_distance_m": 0.027547286823391914,
+                "object_cover": {
+                  "mean": 0.4948410987854004,
+                  "below_10pct": 23,
+                  "completely_missing": 20
+                },
+                "center_only_cover": {
+                  "mean": 0.5154565572738647,
+                  "below_10pct": 23,
+                  "completely_missing": 19
+                },
+                "base_cover": {
+                  "mean": 0.5154565572738647,
+                  "below_10pct": 23,
+                  "completely_missing": 19
+                },
+                "context_cover": {
+                  "mean": 0.9551752805709839,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.48628658056259155,
+                "base_attention_on_rest_of_roi_mean": 0.7705069780349731,
+                "visibility_median": 0.9954716563224792,
+                "shift_px_median": 0.603010356426239
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 55,
+                  "reopened_tick": null,
+                  "grasp_tick": 62,
+                  "lift_tick": 95,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 95,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 10,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.14897888898849487,
+                "min_distance_m": 0.0045676641166210175,
+                "final_distance_m": 0.009190496988594532,
+                "object_cover": {
+                  "mean": 0.891010582447052,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "center_only_cover": {
+                  "mean": 0.8841646909713745,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "base_cover": {
+                  "mean": 0.940490186214447,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9267151951789856,
+                "base_attention_on_rest_of_roi_mean": 0.7535727024078369,
+                "visibility_median": 0.9951950311660767,
+                "shift_px_median": 0.6606196761131287
+              },
+              "before_attempt": {
+                "steps": 55,
+                "visible": 55,
+                "initial_distance_m": 0.14897888898849487,
+                "min_distance_m": 0.007004676386713982,
+                "final_distance_m": 0.007004676386713982,
+                "object_cover": {
+                  "mean": 0.8653811812400818,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "center_only_cover": {
+                  "mean": 0.8701604604721069,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "base_cover": {
+                  "mean": 0.8701604604721069,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.8463737368583679,
+                "base_attention_on_rest_of_roi_mean": 0.7733186483383179,
+                "visibility_median": 0.9947025179862976,
+                "shift_px_median": 0.7429473400115967
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 57,
+                  "reopened_tick": null,
+                  "grasp_tick": 86,
+                  "lift_tick": 129,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 129,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 11,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1465035378932953,
+                "min_distance_m": 0.002282783854752779,
+                "final_distance_m": 0.0037552255671471357,
+                "object_cover": {
+                  "mean": 0.9633086323738098,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9619275331497192,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9794477224349976,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9617183804512024,
+                "base_attention_on_rest_of_roi_mean": 0.7708790898323059,
+                "visibility_median": 0.9940805435180664,
+                "shift_px_median": 0.7843537330627441
+              },
+              "before_attempt": {
+                "steps": 57,
+                "visible": 57,
+                "initial_distance_m": 0.1465035378932953,
+                "min_distance_m": 0.018124261870980263,
+                "final_distance_m": 0.018124261870980263,
+                "object_cover": {
+                  "mean": 0.9447810053825378,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9540265798568726,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9567320346832275,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9236682653427124,
+                "base_attention_on_rest_of_roi_mean": 0.7641666531562805,
+                "visibility_median": 0.9948434829711914,
+                "shift_px_median": 0.6788021922111511
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 12,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1388983428478241,
+                "min_distance_m": 0.03936167433857918,
+                "final_distance_m": 0.049719180911779404,
+                "object_cover": {
+                  "mean": 0.8543021082878113,
+                  "below_10pct": 1,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.848710298538208,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9011854529380798,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.8502479195594788,
+                "base_attention_on_rest_of_roi_mean": 0.7405522465705872,
+                "visibility_median": 0.9956396818161011,
+                "shift_px_median": 0.5854138135910034
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.1388983428478241,
+                "min_distance_m": 0.03936167433857918,
+                "final_distance_m": 0.10880082100629807,
+                "object_cover": {
+                  "mean": 0.646477997303009,
+                  "below_10pct": 13,
+                  "completely_missing": 2
+                },
+                "center_only_cover": {
+                  "mean": 0.6187857389450073,
+                  "below_10pct": 15,
+                  "completely_missing": 5
+                },
+                "base_cover": {
+                  "mean": 0.8495448231697083,
+                  "below_10pct": 1,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.7897766828536987,
+                "base_attention_on_rest_of_roi_mean": 0.7495806217193604,
+                "visibility_median": 0.994920551776886,
+                "shift_px_median": 0.7068707942962646
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 13,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.16765660047531128,
+                "min_distance_m": 0.07926423847675323,
+                "final_distance_m": 0.08454420417547226,
+                "object_cover": {
+                  "mean": 0.6730327606201172,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.6234692931175232,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9817050695419312,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9444154500961304,
+                "base_attention_on_rest_of_roi_mean": 0.7460930347442627,
+                "visibility_median": 0.9944865703582764,
+                "shift_px_median": 0.7113182544708252
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.16765660047531128,
+                "min_distance_m": 0.07926423847675323,
+                "final_distance_m": 0.10645481199026108,
+                "object_cover": {
+                  "mean": 0.4867306649684906,
+                  "below_10pct": 44,
+                  "completely_missing": 1
+                },
+                "center_only_cover": {
+                  "mean": 0.4344015121459961,
+                  "below_10pct": 67,
+                  "completely_missing": 2
+                },
+                "base_cover": {
+                  "mean": 0.7002987265586853,
+                  "below_10pct": 11,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.6596799492835999,
+                "base_attention_on_rest_of_roi_mean": 0.7460504770278931,
+                "visibility_median": 0.9933433532714844,
+                "shift_px_median": 0.9021999835968018
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 49,
+                  "reopened_tick": null,
+                  "grasp_tick": 98,
+                  "lift_tick": 142,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 142,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 14,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1302291601896286,
+                "min_distance_m": 0.005115433130413294,
+                "final_distance_m": 0.014675728976726532,
+                "object_cover": {
+                  "mean": 0.9597142934799194,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.946234405040741,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9855254292488098,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9532762169837952,
+                "base_attention_on_rest_of_roi_mean": 0.7668462991714478,
+                "visibility_median": 0.9941394329071045,
+                "shift_px_median": 0.760897696018219
+              },
+              "before_attempt": {
+                "steps": 49,
+                "visible": 49,
+                "initial_distance_m": 0.1302291601896286,
+                "min_distance_m": 0.020110180601477623,
+                "final_distance_m": 0.020110180601477623,
+                "object_cover": {
+                  "mean": 0.9783421158790588,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9680505990982056,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 0.9689022898674011,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9008626937866211,
+                "base_attention_on_rest_of_roi_mean": 0.7810805439949036,
+                "visibility_median": 0.994281530380249,
+                "shift_px_median": 0.7608827948570251
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 252,
+                  "reopened_tick": null,
+                  "grasp_tick": null,
+                  "lift_tick": null,
+                  "failure_tick": 298,
+                  "failure": "empty_close"
+                }
+              ],
+              "first_attempt_lift": false,
+              "verified_first_failure": true,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 15,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.12580420076847076,
+                "min_distance_m": 0.01907244697213173,
+                "final_distance_m": 0.01907244697213173,
+                "object_cover": {
+                  "mean": 0.9864715337753296,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9784513115882874,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9940920472145081,
+                "base_attention_on_rest_of_roi_mean": 0.76193767786026,
+                "visibility_median": 0.9957262277603149,
+                "shift_px_median": 0.5510257482528687
+              },
+              "before_attempt": {
+                "steps": 252,
+                "visible": 252,
+                "initial_distance_m": 0.12580420076847076,
+                "min_distance_m": 0.017618998885154724,
+                "final_distance_m": 0.02221999131143093,
+                "object_cover": {
+                  "mean": 0.9929022192955017,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9882618188858032,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9960584044456482,
+                "base_attention_on_rest_of_roi_mean": 0.7748724222183228,
+                "visibility_median": 0.9956068992614746,
+                "shift_px_median": 0.5508007407188416
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 62,
+                  "reopened_tick": null,
+                  "grasp_tick": 69,
+                  "lift_tick": 224,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 224,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 16,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.19749392569065094,
+                "min_distance_m": 0.0029702589381486177,
+                "final_distance_m": 0.003036131151020527,
+                "object_cover": {
+                  "mean": 0.7307559847831726,
+                  "below_10pct": 19,
+                  "completely_missing": 11
+                },
+                "center_only_cover": {
+                  "mean": 0.7400173544883728,
+                  "below_10pct": 19,
+                  "completely_missing": 10
+                },
+                "base_cover": {
+                  "mean": 0.7498674392700195,
+                  "below_10pct": 19,
+                  "completely_missing": 10
+                },
+                "context_cover": {
+                  "mean": 0.983108401298523,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.7074493765830994,
+                "base_attention_on_rest_of_roi_mean": 0.7672954797744751,
+                "visibility_median": 0.9921090602874756,
+                "shift_px_median": 1.259757399559021
+              },
+              "before_attempt": {
+                "steps": 62,
+                "visible": 62,
+                "initial_distance_m": 0.19749392569065094,
+                "min_distance_m": 0.01693774200975895,
+                "final_distance_m": 0.01693774200975895,
+                "object_cover": {
+                  "mean": 0.5215022563934326,
+                  "below_10pct": 19,
+                  "completely_missing": 11
+                },
+                "center_only_cover": {
+                  "mean": 0.5427451133728027,
+                  "below_10pct": 19,
+                  "completely_missing": 10
+                },
+                "base_cover": {
+                  "mean": 0.5456199049949646,
+                  "below_10pct": 19,
+                  "completely_missing": 10
+                },
+                "context_cover": {
+                  "mean": 0.9673065543174744,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.4934222996234894,
+                "base_attention_on_rest_of_roi_mean": 0.748300313949585,
+                "visibility_median": 0.9942460060119629,
+                "shift_px_median": 0.7739267349243164
+              }
+            }
+          ]
+        },
+        "true_box": {
+          "initial": {
+            "seed": 300104,
+            "rgb_sha256": "a8ab91a397ac4f3cd067bbe339af38ecc1e3e2ce720ceede9f4524ae308f1cfb",
+            "same_model_ids": true,
+            "max_scale_delta": 0.0,
+            "exact_rgb": true,
+            "initial_rgb_lanes_matching": 16,
+            "max_actor_state_delta": 0.0,
+            "max_object_pose_delta": 0.0
+          },
+          "stats": {
+            "ever_grasp": 9.0,
+            "ever_lift": 7.0,
+            "hold_end": 7.0,
+            "first_attempt_lift": 6,
+            "verified_first_failure": 5,
+            "reopened_after_failure": 3,
+            "reclosed_after_failure": 2,
+            "regrasped_after_failure": 1,
+            "stable_lift_after_retry": 1,
+            "episodes": 16,
+            "no_monitored_attempt": 3,
+            "first_attempt_unresolved": 2,
+            "first_failure_by_reason": {
+              "empty_close": 1,
+              "lost_before_lift": 2,
+              "abandoned_before_lift": 2
+            },
+            "median_retry_success_tick": 293
+          },
+          "lanes": [
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 45,
+                  "reopened_tick": null,
+                  "grasp_tick": 50,
+                  "lift_tick": 84,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 84,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 1,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1397750973701477,
+                "min_distance_m": 0.004130265209823847,
+                "final_distance_m": 0.0067527214996516705,
+                "object_cover": {
+                  "mean": 0.9907869696617126,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9885637760162354,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9852005839347839,
+                "base_attention_on_rest_of_roi_mean": 0.7851620316505432,
+                "visibility_median": 0.9952601790428162,
+                "shift_px_median": 0.6468440294265747
+              },
+              "before_attempt": {
+                "steps": 45,
+                "visible": 45,
+                "initial_distance_m": 0.1397750973701477,
+                "min_distance_m": 0.01715783402323723,
+                "final_distance_m": 0.01715783402323723,
+                "object_cover": {
+                  "mean": 0.997183084487915,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9987480044364929,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9806534647941589,
+                "base_attention_on_rest_of_roi_mean": 0.790325403213501,
+                "visibility_median": 0.9953563809394836,
+                "shift_px_median": 0.6497713327407837
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 109,
+                  "reopened_tick": null,
+                  "grasp_tick": null,
+                  "lift_tick": null,
+                  "failure_tick": 187,
+                  "failure": "abandoned_before_lift",
+                  "release_tick": 187
+                },
+                {
+                  "index": 2,
+                  "start_tick": 232,
+                  "reopened_tick": 187,
+                  "grasp_tick": null,
+                  "lift_tick": null,
+                  "failure_tick": 246,
+                  "failure": "empty_close",
+                  "release_tick": 275
+                }
+              ],
+              "first_attempt_lift": false,
+              "verified_first_failure": true,
+              "reopened_after_failure": true,
+              "reclosed_after_failure": true,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 2,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.21568530797958374,
+                "min_distance_m": 0.01839790679514408,
+                "final_distance_m": 0.023421237245202065,
+                "object_cover": {
+                  "mean": 0.6606370210647583,
+                  "below_10pct": 29,
+                  "completely_missing": 23
+                },
+                "center_only_cover": {
+                  "mean": 0.6857397556304932,
+                  "below_10pct": 25,
+                  "completely_missing": 20
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9632303714752197,
+                "base_attention_on_rest_of_roi_mean": 0.7464514970779419,
+                "visibility_median": 0.9927156567573547,
+                "shift_px_median": 1.1356921195983887
+              },
+              "before_attempt": {
+                "steps": 109,
+                "visible": 109,
+                "initial_distance_m": 0.21568530797958374,
+                "min_distance_m": 0.022038737311959267,
+                "final_distance_m": 0.02306036278605461,
+                "object_cover": {
+                  "mean": 0.638410210609436,
+                  "below_10pct": 29,
+                  "completely_missing": 23
+                },
+                "center_only_cover": {
+                  "mean": 0.6645171642303467,
+                  "below_10pct": 25,
+                  "completely_missing": 20
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9609736204147339,
+                "base_attention_on_rest_of_roi_mean": 0.7506074905395508,
+                "visibility_median": 0.9929643869400024,
+                "shift_px_median": 1.062523365020752
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 3,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1315668523311615,
+                "min_distance_m": 0.08532975614070892,
+                "final_distance_m": 0.08967400342226028,
+                "object_cover": {
+                  "mean": 0.935110867023468,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8780937194824219,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9216473698616028,
+                "base_attention_on_rest_of_roi_mean": 0.8049890995025635,
+                "visibility_median": 0.9914377331733704,
+                "shift_px_median": 1.1640169620513916
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.1315668523311615,
+                "min_distance_m": 0.08532975614070892,
+                "final_distance_m": 0.15229906141757965,
+                "object_cover": {
+                  "mean": 0.5956858396530151,
+                  "below_10pct": 83,
+                  "completely_missing": 56
+                },
+                "center_only_cover": {
+                  "mean": 0.5257936716079712,
+                  "below_10pct": 93,
+                  "completely_missing": 68
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.918522834777832,
+                "base_attention_on_rest_of_roi_mean": 0.7828342318534851,
+                "visibility_median": 0.9886958599090576,
+                "shift_px_median": 1.5325485467910767
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 78,
+                  "reopened_tick": null,
+                  "grasp_tick": null,
+                  "lift_tick": null,
+                  "failure_tick": 94,
+                  "failure": "abandoned_before_lift",
+                  "release_tick": 94
+                },
+                {
+                  "index": 2,
+                  "start_tick": 95,
+                  "reopened_tick": 94,
+                  "grasp_tick": 97,
+                  "lift_tick": 293,
+                  "failure_tick": 126,
+                  "failure": "lost_before_lift"
+                }
+              ],
+              "first_attempt_lift": false,
+              "verified_first_failure": true,
+              "reopened_after_failure": true,
+              "reclosed_after_failure": true,
+              "regrasped_after_failure": true,
+              "stable_lift_after_retry": true,
+              "successful_lift_tick": 293,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 4,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.13801173865795135,
+                "min_distance_m": 0.0026751100085675716,
+                "final_distance_m": 0.007634926587343216,
+                "object_cover": {
+                  "mean": 0.8629135489463806,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8306185007095337,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9784141182899475,
+                "base_attention_on_rest_of_roi_mean": 0.7762312293052673,
+                "visibility_median": 0.9936156868934631,
+                "shift_px_median": 0.9287001490592957
+              },
+              "before_attempt": {
+                "steps": 78,
+                "visible": 78,
+                "initial_distance_m": 0.13801173865795135,
+                "min_distance_m": 0.019054943695664406,
+                "final_distance_m": 0.029100671410560608,
+                "object_cover": {
+                  "mean": 0.8669115900993347,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8404531478881836,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9719350934028625,
+                "base_attention_on_rest_of_roi_mean": 0.7672451734542847,
+                "visibility_median": 0.99422287940979,
+                "shift_px_median": 0.8163131475448608
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 78,
+                  "reopened_tick": null,
+                  "grasp_tick": null,
+                  "lift_tick": null,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 5,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.13140015304088593,
+                "min_distance_m": 0.008614446967840195,
+                "final_distance_m": 0.026053432375192642,
+                "object_cover": {
+                  "mean": 0.873117983341217,
+                  "below_10pct": 2,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8515061140060425,
+                  "below_10pct": 2,
+                  "completely_missing": 2
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9882548451423645,
+                "base_attention_on_rest_of_roi_mean": 0.7844917178153992,
+                "visibility_median": 0.9931364059448242,
+                "shift_px_median": 0.9642897844314575
+              },
+              "before_attempt": {
+                "steps": 78,
+                "visible": 78,
+                "initial_distance_m": 0.13140015304088593,
+                "min_distance_m": 0.008614446967840195,
+                "final_distance_m": 0.014916053973138332,
+                "object_cover": {
+                  "mean": 0.8061321973800659,
+                  "below_10pct": 2,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.7749459743499756,
+                  "below_10pct": 2,
+                  "completely_missing": 2
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9851182699203491,
+                "base_attention_on_rest_of_roi_mean": 0.783974289894104,
+                "visibility_median": 0.9933649301528931,
+                "shift_px_median": 0.9394979476928711
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 56,
+                  "reopened_tick": null,
+                  "grasp_tick": 63,
+                  "lift_tick": 149,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 149,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 6,
+              "first120": {
+                "steps": 120,
+                "visible": 111,
+                "initial_distance_m": 0.17112557590007782,
+                "min_distance_m": 0.011657937429845333,
+                "final_distance_m": 0.01182149164378643,
+                "object_cover": {
+                  "mean": 0.6220372915267944,
+                  "below_10pct": 29,
+                  "completely_missing": 22
+                },
+                "center_only_cover": {
+                  "mean": 0.7433664202690125,
+                  "below_10pct": 23,
+                  "completely_missing": 18
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9886881709098816,
+                "base_attention_on_rest_of_roi_mean": 0.787071943283081,
+                "visibility_median": 0.9948891401290894,
+                "shift_px_median": 0.7075068950653076
+              },
+              "before_attempt": {
+                "steps": 56,
+                "visible": 56,
+                "initial_distance_m": 0.17112557590007782,
+                "min_distance_m": 0.026803944259881973,
+                "final_distance_m": 0.026803944259881973,
+                "object_cover": {
+                  "mean": 0.4816313087940216,
+                  "below_10pct": 26,
+                  "completely_missing": 19
+                },
+                "center_only_cover": {
+                  "mean": 0.49757593870162964,
+                  "below_10pct": 23,
+                  "completely_missing": 18
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9800680875778198,
+                "base_attention_on_rest_of_roi_mean": 0.8097624182701111,
+                "visibility_median": 0.9957362413406372,
+                "shift_px_median": 0.5923131108283997
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 7,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.14332111179828644,
+                "min_distance_m": 0.07234472036361694,
+                "final_distance_m": 0.09831207990646362,
+                "object_cover": {
+                  "mean": 0.9670000672340393,
+                  "below_10pct": 2,
+                  "completely_missing": 2
+                },
+                "center_only_cover": {
+                  "mean": 0.9390658140182495,
+                  "below_10pct": 2,
+                  "completely_missing": 2
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9512612819671631,
+                "base_attention_on_rest_of_roi_mean": 0.8117736577987671,
+                "visibility_median": 0.9928907155990601,
+                "shift_px_median": 0.9590007066726685
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.14332111179828644,
+                "min_distance_m": 0.07234472036361694,
+                "final_distance_m": 0.2081887573003769,
+                "object_cover": {
+                  "mean": 0.3866613805294037,
+                  "below_10pct": 186,
+                  "completely_missing": 185
+                },
+                "center_only_cover": {
+                  "mean": 0.3652098476886749,
+                  "below_10pct": 190,
+                  "completely_missing": 187
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9122670888900757,
+                "base_attention_on_rest_of_roi_mean": 0.7495598196983337,
+                "visibility_median": 0.9892343282699585,
+                "shift_px_median": 1.6024185419082642
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 293,
+                  "reopened_tick": null,
+                  "grasp_tick": null,
+                  "lift_tick": null,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 8,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.16207963228225708,
+                "min_distance_m": 0.050838932394981384,
+                "final_distance_m": 0.05187105014920235,
+                "object_cover": {
+                  "mean": 0.9518044590950012,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9466392397880554,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.985223650932312,
+                "base_attention_on_rest_of_roi_mean": 0.7753306031227112,
+                "visibility_median": 0.9957069158554077,
+                "shift_px_median": 0.5418722033500671
+              },
+              "before_attempt": {
+                "steps": 293,
+                "visible": 293,
+                "initial_distance_m": 0.16207963228225708,
+                "min_distance_m": 0.050838932394981384,
+                "final_distance_m": 0.05126280337572098,
+                "object_cover": {
+                  "mean": 0.9239987134933472,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9107874035835266,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9869659543037415,
+                "base_attention_on_rest_of_roi_mean": 0.7727237343788147,
+                "visibility_median": 0.9958177208900452,
+                "shift_px_median": 0.5191464424133301
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 69,
+                  "reopened_tick": null,
+                  "grasp_tick": 79,
+                  "lift_tick": 188,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 188,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 9,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.15996621549129486,
+                "min_distance_m": 0.008641180582344532,
+                "final_distance_m": 0.008655374869704247,
+                "object_cover": {
+                  "mean": 0.6792551875114441,
+                  "below_10pct": 24,
+                  "completely_missing": 20
+                },
+                "center_only_cover": {
+                  "mean": 0.7350090146064758,
+                  "below_10pct": 24,
+                  "completely_missing": 19
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9471613168716431,
+                "base_attention_on_rest_of_roi_mean": 0.7699026465415955,
+                "visibility_median": 0.9946920871734619,
+                "shift_px_median": 0.751855731010437
+              },
+              "before_attempt": {
+                "steps": 69,
+                "visible": 69,
+                "initial_distance_m": 0.15996621549129486,
+                "min_distance_m": 0.022624533623456955,
+                "final_distance_m": 0.022624533623456955,
+                "object_cover": {
+                  "mean": 0.5180423855781555,
+                  "below_10pct": 24,
+                  "completely_missing": 20
+                },
+                "center_only_cover": {
+                  "mean": 0.5392629504203796,
+                  "below_10pct": 24,
+                  "completely_missing": 19
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9158475399017334,
+                "base_attention_on_rest_of_roi_mean": 0.7705610990524292,
+                "visibility_median": 0.9953462481498718,
+                "shift_px_median": 0.6108947992324829
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 56,
+                  "reopened_tick": null,
+                  "grasp_tick": 63,
+                  "lift_tick": 97,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 97,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 10,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.14897888898849487,
+                "min_distance_m": 0.0055450270883738995,
+                "final_distance_m": 0.00920101348310709,
+                "object_cover": {
+                  "mean": 0.894717276096344,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "center_only_cover": {
+                  "mean": 0.8863621354103088,
+                  "below_10pct": 2,
+                  "completely_missing": 1
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.968845784664154,
+                "base_attention_on_rest_of_roi_mean": 0.7830886840820312,
+                "visibility_median": 0.9951454401016235,
+                "shift_px_median": 0.6618393659591675
+              },
+              "before_attempt": {
+                "steps": 56,
+                "visible": 56,
+                "initial_distance_m": 0.14897888898849487,
+                "min_distance_m": 0.007856065407395363,
+                "final_distance_m": 0.007856065407395363,
+                "object_cover": {
+                  "mean": 0.8701797127723694,
+                  "below_10pct": 3,
+                  "completely_missing": 1
+                },
+                "center_only_cover": {
+                  "mean": 0.8740717768669128,
+                  "below_10pct": 2,
+                  "completely_missing": 1
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9433088302612305,
+                "base_attention_on_rest_of_roi_mean": 0.8003752827644348,
+                "visibility_median": 0.9947237968444824,
+                "shift_px_median": 0.7350930571556091
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 58,
+                  "reopened_tick": null,
+                  "grasp_tick": 78,
+                  "lift_tick": 115,
+                  "failure_tick": null,
+                  "failure": null
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 115,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 11,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1465035378932953,
+                "min_distance_m": 0.0017394463066011667,
+                "final_distance_m": 0.0031782095320522785,
+                "object_cover": {
+                  "mean": 0.9165659546852112,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9124744534492493,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9720506072044373,
+                "base_attention_on_rest_of_roi_mean": 0.7973299026489258,
+                "visibility_median": 0.9945462942123413,
+                "shift_px_median": 0.7254799604415894
+              },
+              "before_attempt": {
+                "steps": 58,
+                "visible": 58,
+                "initial_distance_m": 0.1465035378932953,
+                "min_distance_m": 0.017515435814857483,
+                "final_distance_m": 0.017515435814857483,
+                "object_cover": {
+                  "mean": 0.9426587224006653,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9514225721359253,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9474040865898132,
+                "base_attention_on_rest_of_roi_mean": 0.7768906354904175,
+                "visibility_median": 0.9948201179504395,
+                "shift_px_median": 0.6806570291519165
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 129,
+                  "reopened_tick": null,
+                  "grasp_tick": 142,
+                  "lift_tick": null,
+                  "failure_tick": 150,
+                  "failure": "lost_before_lift",
+                  "release_tick": 185
+                }
+              ],
+              "first_attempt_lift": false,
+              "verified_first_failure": true,
+              "reopened_after_failure": true,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 1.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 12,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1388983428478241,
+                "min_distance_m": 0.028174657374620438,
+                "final_distance_m": 0.028174657374620438,
+                "object_cover": {
+                  "mean": 0.834883987903595,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8288306593894958,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.8854746222496033,
+                "base_attention_on_rest_of_roi_mean": 0.7342655658721924,
+                "visibility_median": 0.9956957101821899,
+                "shift_px_median": 0.5675830245018005
+              },
+              "before_attempt": {
+                "steps": 129,
+                "visible": 129,
+                "initial_distance_m": 0.1388983428478241,
+                "min_distance_m": 0.026645151898264885,
+                "final_distance_m": 0.026671763509511948,
+                "object_cover": {
+                  "mean": 0.8461822271347046,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.8407727479934692,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.8916798830032349,
+                "base_attention_on_rest_of_roi_mean": 0.7361530661582947,
+                "visibility_median": 0.9958224296569824,
+                "shift_px_median": 0.5590621829032898
+              }
+            },
+            {
+              "attempts": [],
+              "first_attempt_lift": false,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 13,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.16765660047531128,
+                "min_distance_m": 0.0779530480504036,
+                "final_distance_m": 0.09093698859214783,
+                "object_cover": {
+                  "mean": 0.679056704044342,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.6333547234535217,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9797225594520569,
+                "base_attention_on_rest_of_roi_mean": 0.7663066983222961,
+                "visibility_median": 0.9944258332252502,
+                "shift_px_median": 0.727565586566925
+              },
+              "before_attempt": {
+                "steps": 320,
+                "visible": 320,
+                "initial_distance_m": 0.16765660047531128,
+                "min_distance_m": 0.0779530480504036,
+                "final_distance_m": 0.1387912780046463,
+                "object_cover": {
+                  "mean": 0.38782578706741333,
+                  "below_10pct": 122,
+                  "completely_missing": 76
+                },
+                "center_only_cover": {
+                  "mean": 0.3568750023841858,
+                  "below_10pct": 135,
+                  "completely_missing": 92
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9632012248039246,
+                "base_attention_on_rest_of_roi_mean": 0.7394083142280579,
+                "visibility_median": 0.993027925491333,
+                "shift_px_median": 0.9660395383834839
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 53,
+                  "reopened_tick": null,
+                  "grasp_tick": 79,
+                  "lift_tick": 121,
+                  "failure_tick": 84,
+                  "failure": "lost_before_lift"
+                }
+              ],
+              "first_attempt_lift": true,
+              "verified_first_failure": false,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": 121,
+              "ever_grasp": 1.0,
+              "ever_lift": 1.0,
+              "hold_end": 1.0,
+              "tile": 14,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.1302291601896286,
+                "min_distance_m": 0.005065737757831812,
+                "final_distance_m": 0.0127792339771986,
+                "object_cover": {
+                  "mean": 0.9653120636940002,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9575280547142029,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9859300255775452,
+                "base_attention_on_rest_of_roi_mean": 0.7949281930923462,
+                "visibility_median": 0.9942755103111267,
+                "shift_px_median": 0.7467385530471802
+              },
+              "before_attempt": {
+                "steps": 53,
+                "visible": 53,
+                "initial_distance_m": 0.1302291601896286,
+                "min_distance_m": 0.01893753558397293,
+                "final_distance_m": 0.01893753558397293,
+                "object_cover": {
+                  "mean": 0.9682149887084961,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9599348902702332,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.976647138595581,
+                "base_attention_on_rest_of_roi_mean": 0.7962363362312317,
+                "visibility_median": 0.9941537976264954,
+                "shift_px_median": 0.7684874534606934
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 265,
+                  "reopened_tick": null,
+                  "grasp_tick": null,
+                  "lift_tick": null,
+                  "failure_tick": 294,
+                  "failure": "empty_close"
+                }
+              ],
+              "first_attempt_lift": false,
+              "verified_first_failure": true,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 0.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 15,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.12580420076847076,
+                "min_distance_m": 0.018924575299024582,
+                "final_distance_m": 0.01907241716980934,
+                "object_cover": {
+                  "mean": 0.9896669387817383,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9855700135231018,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9922534823417664,
+                "base_attention_on_rest_of_roi_mean": 0.7787454128265381,
+                "visibility_median": 0.9956482648849487,
+                "shift_px_median": 0.558143675327301
+              },
+              "before_attempt": {
+                "steps": 265,
+                "visible": 265,
+                "initial_distance_m": 0.12580420076847076,
+                "min_distance_m": 0.018277481198310852,
+                "final_distance_m": 0.02545187994837761,
+                "object_cover": {
+                  "mean": 0.9937008023262024,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "center_only_cover": {
+                  "mean": 0.9918456077575684,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9950363636016846,
+                "base_attention_on_rest_of_roi_mean": 0.7777257561683655,
+                "visibility_median": 0.9956167936325073,
+                "shift_px_median": 0.5571849346160889
+              }
+            },
+            {
+              "attempts": [
+                {
+                  "index": 1,
+                  "start_tick": 62,
+                  "reopened_tick": null,
+                  "grasp_tick": 72,
+                  "lift_tick": null,
+                  "failure_tick": 120,
+                  "failure": "lost_before_lift"
+                }
+              ],
+              "first_attempt_lift": false,
+              "verified_first_failure": true,
+              "reopened_after_failure": false,
+              "reclosed_after_failure": false,
+              "regrasped_after_failure": false,
+              "stable_lift_after_retry": false,
+              "successful_lift_tick": null,
+              "ever_grasp": 1.0,
+              "ever_lift": 0.0,
+              "hold_end": 0.0,
+              "tile": 16,
+              "first120": {
+                "steps": 120,
+                "visible": 120,
+                "initial_distance_m": 0.19749392569065094,
+                "min_distance_m": 0.0025716880336403847,
+                "final_distance_m": 0.002603264059871435,
+                "object_cover": {
+                  "mean": 0.7081976532936096,
+                  "below_10pct": 21,
+                  "completely_missing": 11
+                },
+                "center_only_cover": {
+                  "mean": 0.7349964380264282,
+                  "below_10pct": 19,
+                  "completely_missing": 10
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9479532837867737,
+                "base_attention_on_rest_of_roi_mean": 0.774076521396637,
+                "visibility_median": 0.9918873310089111,
+                "shift_px_median": 1.2922918796539307
+              },
+              "before_attempt": {
+                "steps": 62,
+                "visible": 62,
+                "initial_distance_m": 0.19749392569065094,
+                "min_distance_m": 0.017828335985541344,
+                "final_distance_m": 0.017828335985541344,
+                "object_cover": {
+                  "mean": 0.5065871477127075,
+                  "below_10pct": 21,
+                  "completely_missing": 11
+                },
+                "center_only_cover": {
+                  "mean": 0.5305377840995789,
+                  "below_10pct": 19,
+                  "completely_missing": 10
+                },
+                "base_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "context_cover": {
+                  "mean": 1.0,
+                  "below_10pct": 0,
+                  "completely_missing": 0
+                },
+                "base_attention_on_object_mean": 0.9209747910499573,
+                "base_attention_on_rest_of_roi_mean": 0.7578083872795105,
+                "visibility_median": 0.9944130182266235,
+                "shift_px_median": 0.7749039530754089
+              }
+            }
+          ]
+        }
+      },
+      "ledger": {
+        "physical_attempted": 15360,
+        "physical_completed": 15360,
+        "evaluation_attempted": 15360,
+        "evaluation_completed": 15360,
+        "training_attempted": 0,
+        "training_completed": 0,
+        "optimizer_attempted": 0,
+        "optimizer_completed": 0,
+        "physical_cap": 15360,
+        "evaluation_cap": 15360,
+        "training_cap": 0,
+        "optimizer_cap": 0,
+        "phase": "evaluation",
+        "updated": 1795689412.2573738
+      },
+      "model_digest": "70c2e5c5bfd0f47f37af0a6d3d01e1aefe64024c0a883aee770feedf0a4bf768",
+      "context_blend": 0.799700915813446
+    },
+    "trace_sha256": "3b5ea662f3c61f3620f9f1ae97626674eea8616269c3994742e0ec4ca7b63781",
+    "log_tail": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.\n  import pkg_resources\n\u001b[33;1m2026-11-26 18:35:13,745 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n{}\n✓ 已加载 647 个桌面纹理文件\nEXACT_BACKGROUND_CACHE_READY 448b511910d3afd916c654ab7be18d5626c7e7d15e5c9b4d579f632479535f5b 40670\n✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）\n/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nROI_RESET original {\"seed\": 300104, \"rgb_sha256\": \"a8ab91a397ac4f3cd067bbe339af38ecc1e3e2ce720ceede9f4524ae308f1cfb\", \"same_model_ids\": true, \"max_scale_delta\": 0.0, \"exact_rgb\": true, \"initial_rgb_lanes_matching\": 16, \"max_actor_state_delta\": 0.0, \"max_object_pose_delta\": 0.0}\nROI_PROGRESS original 40 320\nROI_PROGRESS original 80 320\nROI_PROGRESS original 120 320\nROI_PROGRESS original 160 320\nROI_PROGRESS original 200 320\nROI_PROGRESS original 240 320\nROI_PROGRESS original 280 320\nROI_PROGRESS original 320 320\nROI_RESET fixed_center {\"seed\": 300104, \"rgb_sha256\": \"a8ab91a397ac4f3cd067bbe339af38ecc1e3e2ce720ceede9f4524ae308f1cfb\", \"same_model_ids\": true, \"max_scale_delta\": 0.0, \"exact_rgb\": true, \"initial_rgb_lanes_matching\": 16, \"max_actor_state_delta\": 0.0, \"max_object_pose_delta\": 0.0}\nROI_PROGRESS fixed_center 40 320\nROI_PROGRESS fixed_center 80 320\nROI_PROGRESS fixed_center 120 320\nROI_PROGRESS fixed_center 160 320\nROI_PROGRESS fixed_center 200 320\nROI_PROGRESS fixed_center 240 320\nROI_PROGRESS fixed_center 280 320\nROI_PROGRESS fixed_center 320 320\nROI_RESET true_box {\"seed\": 300104, \"rgb_sha256\": \"a8ab91a397ac4f3cd067bbe339af38ecc1e3e2ce720ceede9f4524ae308f1cfb\", \"same_model_ids\": true, \"max_scale_delta\": 0.0, \"exact_rgb\": true, \"initial_rgb_lanes_matching\": 16, \"max_actor_state_delta\": 0.0, \"max_object_pose_delta\": 0.0}\nROI_PROGRESS true_box 40 320\nROI_PROGRESS true_box 80 320\nROI_PROGRESS true_box 120 320\nROI_PROGRESS true_box 160 320\nROI_PROGRESS true_box 200 320\nROI_PROGRESS true_box 240 320\nROI_PROGRESS true_box 280 320\nROI_PROGRESS true_box 320 320\n"
+  }
+}

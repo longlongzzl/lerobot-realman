@@ -1,0 +1,82 @@
+{
+  "id": "8d4a69816bed4fffba69fff7ad200e12",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_released_stack_roles_ref095_s1_2222_20261126_r1",
+    "passed": true,
+    "initial": {
+      "path": "/data4/py/codex_tower_released_stack_roles_ref095_s1_2222_20261126_r1/artifacts/inputs/phase_handoff_step0.pt",
+      "sha256": "8e9567013e3fe5a62d181503165eba01c898d621b1c252e691c843115fff43fe",
+      "bytes": 7762017,
+      "model_digest": "fca69146984fdbdcaa68d9aa255b1a59076b25d0413b2dda950f5d6d7c4aafd3",
+      "model_step": 0,
+      "optimizer_steps": 0,
+      "optimizer_states": 0,
+      "parent_checkpoint": null
+    },
+    "carry": {
+      "passed": true,
+      "CPU_only": true,
+      "max_nontransport_error": 0,
+      "source_proof": {
+        "AB_transport_offset_m": 0.03,
+        "AB_transport_xy_threshold_m": 0.02,
+        "transport_from_project_Stack": true,
+        "library_full_file_sha256": "ff76ae608f79ba3ea13334e61ccb72f291660f9461895c70e3c30f8390694440",
+        "library_source_path": "/data4/py/codex_paper_pick_s3_2222_sol2535/pick/experiments/pickcube_fleet8_20261010/runtime/mani_skill/envs/tasks/tabletop/stack_cube.py",
+        "original_method_ast_sha256": "b7c9a0d56359458810680b091cf5f82e17735d2fc81627ae1b85dee0207696e8",
+        "adapted_method_ast_sha256": "a20bab8423abcba2a97a18e7897b04989b1f8815d3063b70bc896e9562546f3a",
+        "declared_adaptations": {
+          "cubeA_alias": 4,
+          "cubeB_alias": 1,
+          "height_sum": 1,
+          "remove_Panda_width": 1,
+          "RM75_opening": 1
+        },
+        "original_AST_recovered_exactly": true,
+        "numerical_reward_coefficients_unchanged": true,
+        "normalization_divisor": 8,
+        "empty_close_reward_added": false,
+        "additional_lift_or_table_penalties_added": false,
+        "recovery_wrapper_used": false,
+        "physics_or_actor_changed": false
+      },
+      "held_low_lift_increment_change": [
+        0.003641068935394287,
+        0.006425082683563232
+      ],
+      "geometry_unchanged": true,
+      "CA_route_matches_v14": true,
+      "new_Native": 0,
+      "new_Adam": 0
+    },
+    "contact": {
+      "passed": true,
+      "CPU_only": true,
+      "steps": 900,
+      "false_grasp_steps": 167,
+      "old_range": [
+        0.5549395680427551,
+        0.5607879161834717
+      ],
+      "new_range": [
+        -0.02762654423713684,
+        -0.007798120379447937
+      ],
+      "clean_lift_beats_low_grasp": true,
+      "production_pair_routing": true
+    },
+    "visual_assets": {
+      "background_images_dir": 40670,
+      "table_texture_dir": 647
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-26T05:31:01.828503+08:00",
+  "finished": "2026-11-26T05:31:23.623062+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

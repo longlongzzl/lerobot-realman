@@ -1,0 +1,51 @@
+{
+  "host": "22",
+  "started": "2026-12-01T15:35:26.396340+08:00",
+  "finished": "2026-12-01T15:35:27.313471+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "rest": [
+      1.5707963705062866,
+      0.0,
+      0.0,
+      -1.5707963705062866,
+      0.0,
+      -1.5707963705062866,
+      1.0471975803375244
+    ],
+    "n_trace_controls": 320,
+    "points": [
+      {
+        "steps": 0,
+        "held": 31,
+        "n": 32,
+        "held_median_l2": 0.3715936592442792,
+        "held_median_dense_normalized": 0.4755956224441046,
+        "home_end": 0,
+        "max_vs_logged_l2": 3.4218148980968977e-08,
+        "first_saved_tick_post_observation": true
+      },
+      {
+        "steps": 7168000,
+        "held": 30,
+        "n": 32,
+        "held_median_l2": 0.17419524406404382,
+        "held_median_dense_normalized": 0.7058232612796564,
+        "home_end": 30,
+        "max_vs_logged_l2": 1.2394887310973601e-08,
+        "first_saved_tick_post_observation": true
+      },
+      {
+        "steps": 8192000,
+        "held": 32,
+        "n": 32,
+        "held_median_l2": 0.15542190958525068,
+        "held_median_dense_normalized": 0.7328284323432112,
+        "home_end": 32,
+        "max_vs_logged_l2": 1.4881756521534228e-08,
+        "first_saved_tick_post_observation": true
+      }
+    ]
+  }
+}

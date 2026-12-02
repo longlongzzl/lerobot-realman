@@ -1,0 +1,95 @@
+{
+  "host": "22",
+  "started": "2026-11-30T17:43:19.946476+08:00",
+  "finished": "2026-11-30T17:43:20.514389+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "t": 1796031862.891718,
+    "arm": "broom_rear_stage_510_20261129_r1_from_1291_22",
+    "end": 1339,
+    "range": [
+      1330,
+      1339
+    ],
+    "recent": {
+      "1330": {
+        "iteration_observed_episodes": 129,
+        "iteration_landed_episodes": 1,
+        "iteration_reward_receivers": 1
+      },
+      "1331": {
+        "iteration_observed_episodes": 130,
+        "iteration_landed_episodes": 1,
+        "iteration_reward_receivers": 1
+      },
+      "1332": {
+        "iteration_observed_episodes": 129,
+        "iteration_landed_episodes": 2,
+        "iteration_reward_receivers": 1
+      },
+      "1333": {
+        "iteration_observed_episodes": 129,
+        "iteration_landed_episodes": 2,
+        "iteration_reward_receivers": 1
+      },
+      "1334": {
+        "iteration_observed_episodes": 128,
+        "iteration_landed_episodes": 2,
+        "iteration_reward_receivers": 1
+      },
+      "1335": {
+        "iteration_observed_episodes": 250,
+        "iteration_landed_episodes": 2,
+        "iteration_reward_receivers": 2
+      },
+      "1336": {
+        "iteration_observed_episodes": 130,
+        "iteration_landed_episodes": 1,
+        "iteration_reward_receivers": 1
+      },
+      "1337": {
+        "iteration_observed_episodes": 132,
+        "iteration_landed_episodes": 1,
+        "iteration_reward_receivers": 1
+      },
+      "1338": {
+        "iteration_observed_episodes": 130,
+        "iteration_landed_episodes": 1,
+        "iteration_reward_receivers": 1
+      },
+      "1339": {
+        "iteration_observed_episodes": 129,
+        "iteration_landed_episodes": 0,
+        "iteration_reward_receivers": 0
+      }
+    },
+    "total_updates": 66333,
+    "last_updates": [
+      128,
+      19,
+      28,
+      106,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "train_s": 1291,
+    "tracking": {
+      "first_miss": 24,
+      "retreat": 20,
+      "later_brush": 4,
+      "distinct_resweep": 0,
+      "later_success": 0,
+      "successful_distinct_resweep": 0
+    },
+    "push": 0,
+    "approach": 22698,
+    "success_flags": 41,
+    "eval_batches": 0,
+    "eval_final": false
+  }
+}

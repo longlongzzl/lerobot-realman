@@ -1,0 +1,41 @@
+{
+  "task": "PickAnything",
+  "selection": "highest observed ever-grasp on current four-seed 64-scene protocol",
+  "selected": "CP2262",
+  "host": "7009",
+  "local_checkpoint": "D:\\codex_project\\机器人\\outputs\\PA_GRASP_BASELINE_CP2262\\CP2262_resume.pt",
+  "remote_checkpoint": "/myhome/lpy/pa_relocated_acquire_first_20261117_r1/mirror/pa_lift_credit_s1_long_7009_20261119_r1/artifacts/resume.pt",
+  "sha256": "215732b20061ff77c0aac4ce553308c02283b898b4834339ad77f87b1afb2860",
+  "runtime": "/myhome/lpy/pa_relocated_acquire_first_20261117_r1/mirror/pa_lift_credit_s1_long_7009_20261119_r1",
+  "seeds": [
+    300101,
+    300102,
+    300103,
+    300104
+  ],
+  "metrics": {
+    "iteration": 2262,
+    "updated_under_reward": 2641920,
+    "job_id": "pa_lift_credit_s1_long_7009_20261119_r1",
+    "label": "lift_credit_long_dev64",
+    "episodes": 64,
+    "grasp": 37,
+    "lift": 11,
+    "end_hold": 7,
+    "grasp_streak_at_least_10": 30,
+    "max_held_height_m": 0.06283606588840485,
+    "contact_grasped_count": 37,
+    "reached_held_height_cm": {
+      "1": 25,
+      "2": 20,
+      "3": 16,
+      "4": 13
+    },
+    "median_max_held_height_m": 0.022896260023117065,
+    "contact_frames": 4749,
+    "upward_contact_transitions": 224
+  },
+  "retry_success": null,
+  "source": "D:\\codex_project\\机器人\\diagnostics\\pa_staged_reward_20261117\\LIFT_10M_FINAL_REVIEW_20261123.json",
+  "training_active": false
+}

@@ -1,0 +1,71 @@
+{
+  "id": "e96c8f6dc48a4c2db0260f712a23d226",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "rc": 0,
+    "gpu": 1,
+    "scenes": [
+      [
+        7434,
+        134,
+        1198,
+        717,
+        65,
+        52,
+        2274,
+        325,
+        413,
+        1,
+        1,
+        40,
+        0,
+        1957,
+        1949
+      ],
+      [
+        7981,
+        117,
+        799,
+        561,
+        37,
+        105,
+        920,
+        110,
+        446,
+        37,
+        37,
+        31,
+        0,
+        830,
+        810
+      ]
+    ],
+    "receipt": true,
+    "counts": {
+      "red_reach": 15415,
+      "red_close": 251,
+      "red_place": 1997,
+      "green_reach": 1278,
+      "green_close": 102,
+      "green_place": 157,
+      "collision": 3194,
+      "wrong_gripper": 435,
+      "before_green_grasp": 859,
+      "wrong_before_green_grasp": 38,
+      "wrong_while_red_upright": 38,
+      "legal_release_controls": 71,
+      "arm_hit": 0,
+      "wrong_block": 2787,
+      "wrong_block_only": 2759
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:40:24.425181+08:00",
+  "finished": "2026-11-29T23:40:24.612523+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

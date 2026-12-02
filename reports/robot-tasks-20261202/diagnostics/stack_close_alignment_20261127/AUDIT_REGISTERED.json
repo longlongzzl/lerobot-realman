@@ -1,0 +1,17 @@
+{
+  "id": "eval_stack_close_alignment_22_20261127_r1",
+  "source_job": "stack_episode_home_train_22_20261126_r1",
+  "task_version": "RM75StackTowerGraspEpisodeHome-v1",
+  "seeds": [
+    41001,
+    41007
+  ],
+  "checkpoint_sha256": "fe8c23871874c482d0f4b8e51627051e3b377a5fa14215735ee8882ee33379fd",
+  "model_steps": 2998272,
+  "empty_bank_sha256": "8cda9d06af1c9d4e242b920a44b4f9f36f9c23bd57e1867b809a8c710b82bdea",
+  "episodes": 128,
+  "training_steps": 0,
+  "optimizer_steps": 0,
+  "status": "queued",
+  "workdir": "/home/lpy/claude_exp_queue_20261027/eval_stack_close_alignment_22_20261127_r1"
+}

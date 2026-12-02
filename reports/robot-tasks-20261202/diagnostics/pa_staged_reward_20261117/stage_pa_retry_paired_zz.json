@@ -1,0 +1,11 @@
+{
+  "host": "zz",
+  "started": "2026-11-27T23:31:10.097248+08:00",
+  "finished": "2026-11-27T23:31:10.869061+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "registered": "pa_retry_paired_20261127_r1",
+    "parent_sha": "af193879dfa353b087d6f864d9d1227775a58addde741e489281948b45671ffc"
+  }
+}

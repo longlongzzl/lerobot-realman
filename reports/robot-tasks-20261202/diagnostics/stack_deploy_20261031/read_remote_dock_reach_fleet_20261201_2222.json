@@ -1,0 +1,20 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T00:05:09.136780+08:00",
+  "finished": "2026-12-02T00:05:11.572792+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "episodes": 48,
+    "successes": 0,
+    "counts": {
+      "first_grasp": 1,
+      "first_held_lift": 0,
+      "first_insert": 0,
+      "first_stable_seat": 0,
+      "success_at_end": 0
+    },
+    "checkpoint_sha256": "8947da456ceb6142abfb63b139c0e58bb394cec086f28ecb923161004ebd695a",
+    "training_steps": 0
+  }
+}

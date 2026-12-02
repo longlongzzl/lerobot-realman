@@ -1,0 +1,64 @@
+{
+  "host": "22",
+  "started": "2026-12-01T12:03:02.957765+08:00",
+  "finished": "2026-12-01T12:03:03.510976+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "COMPLETED.json": {
+      "success": 0,
+      "episodes": 64,
+      "new_policy_controls": 10002432,
+      "optimizer_updates": 139381,
+      "keys": [
+        "success",
+        "episodes",
+        "new_policy_controls",
+        "optimizer_updates",
+        "checkpoint"
+      ]
+    },
+    "MISS_RECOVERY_RESULT.json": {
+      "episodes": 64,
+      "success": 0,
+      "first_miss": 7,
+      "distinct_resweep": 0,
+      "successful_distinct_resweep": 0,
+      "later_brush": 1,
+      "later_success": 0,
+      "keys": [
+        "episodes",
+        "success",
+        "first_miss",
+        "distinct_resweep",
+        "successful_distinct_resweep",
+        "later_brush",
+        "later_success",
+        "rows"
+      ]
+    },
+    "TRAINING_GUARD.json": {
+      "exit_code": 0,
+      "child_exit_code": 0,
+      "reason": null,
+      "guard_error": null,
+      "cleanup_error": null,
+      "started": 1796026576.2313066,
+      "finished": 1796096408.8741615,
+      "automatic_retry": false,
+      "resource_or_monitoring_errors_not_ignored": true,
+      "keys": [
+        "exit_code",
+        "child_exit_code",
+        "reason",
+        "guard_error",
+        "cleanup_error",
+        "cleanup",
+        "started",
+        "finished",
+        "automatic_retry",
+        "resource_or_monitoring_errors_not_ignored"
+      ]
+    }
+  }
+}

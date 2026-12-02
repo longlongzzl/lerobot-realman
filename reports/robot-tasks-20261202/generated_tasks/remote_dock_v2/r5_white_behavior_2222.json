@@ -1,0 +1,62 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T15:42:29.326335+08:00",
+  "finished": "2026-12-02T15:42:30.642043+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "r5": {
+      "one_or_two_contact": 0,
+      "simultaneous_contact": 0,
+      "span_at_closest_quartiles_mm": [
+        100.92,
+        100.92,
+        100.92
+      ],
+      "span_last_second_quartiles_mm": [
+        100.92,
+        100.92,
+        100.92
+      ],
+      "pad_mid_above_remote_center_at_closest_mm": [
+        41.57,
+        45.91,
+        47.01
+      ],
+      "near_without_contact_frames": 3970,
+      "near_without_contact_median_reward": 0.1205405443906784,
+      "main": {
+        "closest_step": 300,
+        "closest_mm": 36.70117259025574,
+        "span_at_closest_mm": 100.9151611328125,
+        "pad_mid_above_remote_center_mm": 43.257828801870346,
+        "span_at_end_mm": 100.9151611328125,
+        "command_at_closest": -1.0,
+        "peak_rise_mm": 0.00025704503059387207,
+        "either_finger_contact_steps": 0
+      }
+    },
+    "r5_counts": {
+      "first_grasp": 0,
+      "first_held_lift": 0,
+      "first_insert": 0,
+      "first_stable_seat": 0,
+      "success_at_end": 0
+    },
+    "r4_counts": {
+      "first_grasp": 15,
+      "first_held_lift": 3,
+      "first_insert": 0,
+      "first_stable_seat": 0,
+      "success_at_end": 0
+    },
+    "r5_side": {
+      "side_grip_step": 0,
+      "side_lift_step": 0
+    },
+    "r4_side": {
+      "side_grip_step": 3,
+      "side_lift_step": 3
+    }
+  }
+}

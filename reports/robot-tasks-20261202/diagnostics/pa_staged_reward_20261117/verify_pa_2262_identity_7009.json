@@ -1,0 +1,8 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T22:49:21.104172+08:00",
+  "finished": "2026-11-29T22:49:21.691651+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "iteration [('LONG_BINPUT', '1892'), ('BININT2', '2262'), ('BINUNICODE', 'training_completed')]\ntraining_completed [('LONG_BINPUT', '1904'), ('BININT', '11581456'), ('BINUNICODE', 'optimizer_attempted')]\nmodel_digest [('LONG_BINPUT', '1929'), ('BINUNICODE', '7bea2d42d0986b099748e8b037ad86b113dd74a4fd3b738c7750f3287449d794'), ('LONG_BINPUT', '1930')]\n['RESULT.json']\n"
+}

@@ -1,0 +1,20 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T22:48:43.704952+08:00",
+  "finished": "2026-11-29T22:48:44.328754+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "checkpoint": "/myhome/lpy/pa_relocated_acquire_first_20261117_r1/mirror/pa_lift_credit_s1_long_7009_20261119_r1/artifacts/resume.pt",
+    "sha256": "215732b20061ff77c0aac4ce553308c02283b898b4834339ad77f87b1afb2860",
+    "runtime": "/myhome/lpy/pa_relocated_acquire_first_20261117_r1/mirror/pa_lift_credit_s1_long_7009_20261119_r1",
+    "evaluation": [
+      "video_model_2262.pt",
+      "updates_2262.json",
+      "PHASE_UPDATE_2262.json",
+      "PHASE_ROI_2262.json",
+      "TRAINING_START_2262.json",
+      "phase_update_2262.npz"
+    ]
+  }
+}

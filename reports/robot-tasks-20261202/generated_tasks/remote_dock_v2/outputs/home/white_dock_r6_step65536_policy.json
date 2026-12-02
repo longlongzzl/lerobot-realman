@@ -1,0 +1,102 @@
+{
+  "status": "completed",
+  "exit_code": 0,
+  "gpu": 1,
+  "video": {
+    "file": "dock_policy_rollout.mp4",
+    "control_fps": 20,
+    "frames": 300,
+    "lane": 0,
+    "scene_seed": 160402,
+    "sha256": "e968ce668a9273760813d76a4b1537a725e79b2d310d8372875165abb85df32a",
+    "episode": {
+      "seed": 160402,
+      "lane": 0,
+      "side_grip_step": 14,
+      "side_lift_step": 89,
+      "first_grasp": 11,
+      "first_held_lift": 89,
+      "first_insert": null,
+      "first_stable_seat": null,
+      "success_at_end": false,
+      "min_reach_m": 0.0037104326765984297
+    },
+    "panels": [
+      {
+        "lane": 0,
+        "roughness": 0.6175993084907532,
+        "specular": 0.6864725351333618,
+        "episode": {
+          "seed": 160402,
+          "lane": 0,
+          "side_grip_step": 14,
+          "side_lift_step": 89,
+          "first_grasp": 11,
+          "first_held_lift": 89,
+          "first_insert": null,
+          "first_stable_seat": null,
+          "success_at_end": false,
+          "min_reach_m": 0.0037104326765984297
+        }
+      },
+      {
+        "lane": 14,
+        "roughness": 0.733333170413971,
+        "specular": 0.24386155605316162,
+        "episode": {
+          "seed": 160402,
+          "lane": 14,
+          "side_grip_step": 15,
+          "side_lift_step": 81,
+          "first_grasp": 11,
+          "first_held_lift": 81,
+          "first_insert": null,
+          "first_stable_seat": null,
+          "success_at_end": false,
+          "min_reach_m": 0.051464587450027466
+        }
+      },
+      {
+        "lane": 12,
+        "roughness": 0.346329927444458,
+        "specular": 0.5286337733268738,
+        "episode": {
+          "seed": 160402,
+          "lane": 12,
+          "side_grip_step": null,
+          "side_lift_step": null,
+          "first_grasp": 10,
+          "first_held_lift": null,
+          "first_insert": null,
+          "first_stable_seat": null,
+          "success_at_end": false,
+          "min_reach_m": 0.006102542392909527
+        }
+      }
+    ],
+    "material_check": {
+      "black": 0,
+      "white": 16,
+      "dock_parts_read": 16,
+      "remote_scale_range": [
+        0.9081425070762634,
+        1.0226945877075195
+      ],
+      "dock_scale_range": [
+        0.9334898591041565,
+        1.0830252170562744
+      ],
+      "min_total_clearance_mm": [
+        4.122455596923828,
+        7.5193023681640625
+      ],
+      "base_color_range": [
+        0.8600000143051147,
+        0.8600000143051147
+      ]
+    },
+    "camera": "raw calibrated RGB before pixel augmentation"
+  },
+  "checkpoint_sha256": "bc1e707a3ff1aef457df866c64d33b66d4b00d9e32c0e961e6ea2ed84c46b886",
+  "selection": "Left shows the most advanced episode of this white-only replay. Right shows the matte and glossy examples from the other lanes."
+}

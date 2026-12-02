@@ -1,0 +1,51 @@
+{
+  "previous": {
+    "any_grasp": 0,
+    "clean_grasp": 0,
+    "grasped_and_opened": 0,
+    "clean_open": 0,
+    "home": 0,
+    "forbidden": 0,
+    "cabinet_over_10mm": 0,
+    "max_initial_pose_diff": 0.0,
+    "initial_image_mean_abs_diff": 0.0,
+    "closest_pad_median_cm": 5.578569695353508,
+    "last40_pad_median_cm": 6.398671865463257,
+    "record_reward_median": 1.1264265775680542,
+    "signed_retreat_median": 0.0,
+    "corrected_approach_median": 1.0865576267242432
+  },
+  "record": {
+    "any_grasp": 0,
+    "clean_grasp": 0,
+    "grasped_and_opened": 0,
+    "clean_open": 0,
+    "home": 0,
+    "forbidden": 0,
+    "cabinet_over_10mm": 0,
+    "max_initial_pose_diff": 0.0,
+    "initial_image_mean_abs_diff": 1.2188796997070312,
+    "closest_pad_median_cm": 9.001141786575317,
+    "last40_pad_median_cm": 56.49601221084595,
+    "record_reward_median": 0.528240442276001,
+    "signed_retreat_median": -3.6909067630767822,
+    "corrected_approach_median": -3.1957740783691406
+  },
+  "v44": {
+    "any_grasp": 23,
+    "clean_grasp": 12,
+    "grasped_and_opened": 23,
+    "clean_open": 2,
+    "home": 0,
+    "forbidden": 32,
+    "cabinet_over_10mm": 32,
+    "max_initial_pose_diff": 0.0,
+    "initial_image_mean_abs_diff": 1.0859464406967163,
+    "closest_pad_median_cm": 0.7147954311221838,
+    "last40_pad_median_cm": 9099.301147460938
+  },
+  "successful_script": {
+    "pregrasp_record_reward": 3.3756692623719573,
+    "retreat_since_first_control": 0.0
+  }
+}

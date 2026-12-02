@@ -1,0 +1,19 @@
+{
+  "id": "cfd8e8aaef8a4bbdae8f23a02b75a443",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_tower_green_red_contact_0820_2222_20261127",
+    "status": "queued",
+    "priority": 90,
+    "gpu": 1,
+    "episodes": 256
+  },
+  "host": "2222",
+  "started": "2026-11-27T00:51:34.292511+08:00",
+  "finished": "2026-11-27T00:51:37.158048+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

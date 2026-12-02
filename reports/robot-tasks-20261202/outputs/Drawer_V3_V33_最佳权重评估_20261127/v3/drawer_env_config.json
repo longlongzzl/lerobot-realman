@@ -1,0 +1,18 @@
+{
+  "base_camera_settings": {
+    "pos": [0.7035496563941342, -0.3293347125034253, 0.483487136398154],
+    "target": [-0.62, 0.415, -0.205],
+    "fov": 0.7557
+  },
+  "background_images_dir": "/myhome/lpy/lerobot-sim2real/test2017",
+  "greenscreen_overlay_path": "/myhome/lpy/lerobot-sim2real/greenscreen.png",
+  "table_texture_dir": "/myhome/lpy/wood_texture_650",
+  "domain_randomization_config": {
+    "robot_color": null,
+    "use_background_randomlization": true,
+    "cabinet_spawn_center": [0.22, 0.22],
+    "cabinet_spawn_xy_half_size": [0.05, 0.05],
+    "cabinet_camera_yaw_offset": 0.6981317008,
+    "cabinet_facing_yaw_noise": [-0.7853981634, 0.7853981634]
+  }
+}

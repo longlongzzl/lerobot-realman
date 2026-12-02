@@ -1,0 +1,20 @@
+{
+  "frozen_ppo_sha256": "45368e05a7da0b9658019c677d26be1b48a6aff879a728f0d0e6082a399ec939",
+  "actor_output_shape": [
+    8,
+    8
+  ],
+  "critic_values_shape": [
+    8,
+    1
+  ],
+  "roi_prediction_shape": [
+    8,
+    3,
+    4
+  ],
+  "rgb_actor_ignores_privileged_and_gt_roi": true,
+  "cfa_and_advantage_aware_privileged_contrastive_forward": true,
+  "fixture_only": true,
+  "actual_optimizer_updates": 0
+}

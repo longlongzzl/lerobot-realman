@@ -1,0 +1,89 @@
+{
+  "id": "8965c83058d8494b861a9def098b7417",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "early": {
+      "episode": {
+        "within_4cm": true,
+        "aligned": false,
+        "aligned_open": false,
+        "red_finger_contact": false,
+        "physical_grasp": false,
+        "eligible_close": false,
+        "carrying": false,
+        "red_open_anywhere": true,
+        "closed_at_red": false
+      },
+      "nearest": {
+        "nearest_xy": 0.029315076768398285,
+        "nearest_z": 0.029329566285014153,
+        "opening_at_nearest": 0.997978925704956
+      },
+      "selected_lane": 0,
+      "sha": "94446fe47fb02f43310abdd2fd8e63fca26209c7fb6755da3f56079be8c45221",
+      "first": {
+        "red_grasp3": 0,
+        "red_lift10": 0
+      },
+      "model": "5880333143ace3b6ba76b76072db8c44afb9410f7cdebb7df45f83185346fdef"
+    },
+    "old": {
+      "episode": {
+        "within_4cm": true,
+        "aligned": false,
+        "aligned_open": false,
+        "red_finger_contact": true,
+        "physical_grasp": false,
+        "eligible_close": false,
+        "carrying": false,
+        "red_open_anywhere": false,
+        "closed_at_red": false
+      },
+      "nearest": {
+        "nearest_xy": 0.023671990260481834,
+        "nearest_z": 0.025280950590968132,
+        "opening_at_nearest": 0.3781471252441406
+      },
+      "selected_lane": 1,
+      "sha": "a4e2c192ce937774f7f78094f798c266fa1540fe9c7300a0352970bff34dabea",
+      "first": {
+        "red_grasp3": 0,
+        "red_lift10": 0
+      },
+      "model": "59a9fc5caee44362b13954b7f969cb7a3299a8df83f6ac8426d9f98fd8c215d8"
+    },
+    "final": {
+      "episode": {
+        "within_4cm": false,
+        "aligned": false,
+        "aligned_open": false,
+        "red_finger_contact": false,
+        "physical_grasp": false,
+        "eligible_close": false,
+        "carrying": false,
+        "red_open_anywhere": true,
+        "closed_at_red": false
+      },
+      "nearest": {
+        "nearest_xy": 0.08238343894481659,
+        "nearest_z": 0.08785858750343323,
+        "opening_at_nearest": 0.9441308379173279
+      },
+      "selected_lane": 0,
+      "sha": "c047d6d6016c4d48e0b06681d7f46a4f138f13c20d4d6396e57e0c631665b68d",
+      "first": {
+        "red_grasp3": 0,
+        "red_lift10": 0
+      },
+      "model": "48811d8c8ebf6c2e9c08246a5051ba97170248ed5b25607597ff6100918c21a1"
+    }
+  },
+  "host": "2222",
+  "started": "2026-12-01T14:43:20.822232+08:00",
+  "finished": "2026-12-01T14:43:20.881146+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

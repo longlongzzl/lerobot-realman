@@ -1,0 +1,24 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T21:57:08.707059+08:00",
+  "finished": "2026-12-01T21:57:09.265841+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "parent_v35.py:_get_obs_agent": "    def _get_obs_agent(self):\n        agent_qpos = self.agent.robot.get_qpos()\n        qpos_observation = torch.cat(\n            [\n                agent_qpos[:, : len(self.agent.arm_joint_names)],\n                agent_qpos[:, len(self.agent.arm_joint_names)].unsqueeze(-1),\n            ],\n            dim=-1,\n        )\n        if self._joint_observation_noise_enabled():\n            arm_dims = len(self.agent.arm_joint_names)\n            noise_std = torch.full_like(\n                qpos_observation,\n                float(\n                    self.domain_randomization_config.arm_qpos_observation_noise_std\n                ),\n            )\n            noise_std[:, arm_dims] = float(",
+    "parent_v35.py:_get_obs_extra": "    def _get_obs_extra(self, info: Dict):\n        arm_target_qpos = self._get_arm_target_qpos()\n        rest_arm = self.rest_qpos[: arm_target_qpos.shape[-1]]\n        dist_to_rest_qpos = arm_target_qpos - rest_arm\n        if self._joint_observation_noise_enabled():\n            dist_to_rest_qpos = dist_to_rest_qpos + torch.randn_like(\n                dist_to_rest_qpos\n            ) * float(\n                self.domain_randomization_config.rest_delta_observation_noise_std\n            )\n        obs = dict(dist_to_rest_qpos=dist_to_rest_qpos)\n        if self.obs_mode_struct.state:\n            obs.update(\n                is_grasped=info[\"is_cubeA_grasped\"],\n                is_cubeA_grasped=info[\"is_cubeA_grasped\"],\n                obj_pose=self.cube_a.pose.raw_pose,\n                cubeA_pose=self.cube_a.pose.raw_pose,\n                cubeB_pose=self.cube_b.pose.raw_pose,",
+    "noise_lines": [
+      "initial_qpos_noise_scale: float = 0.02",
+      "arm_qpos_observation_noise_std: float = 0.02",
+      "gripper_qpos_observation_noise_std: float = 0.03",
+      "robot_init_qpos_noise = float(kwargs.pop(\"robot_init_qpos_noise\", 0.02))",
+      "self.robot_init_qpos_noise = robot_init_qpos_noise",
+      "env=self, robot_init_qpos_noise=self.robot_init_qpos_noise",
+      "self.domain_randomization_config.arm_qpos_observation_noise_std",
+      "self.domain_randomization_config.gripper_qpos_observation_noise_std",
+      "self.domain_randomization_config.initial_qpos_noise_scale",
+      "else self.robot_init_qpos_noise",
+      "torch.randn_like(qpos_all[random_env_idx]) * float(noise_scale)"
+    ]
+  }
+}

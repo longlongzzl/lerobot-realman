@@ -1,0 +1,105 @@
+{
+  "id": "7c0fbcabfaf745dcb28fd6afae42dcac",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "episodes": 256,
+    "cases": [
+      {
+        "seed": 30005,
+        "lane": 4,
+        "rest": 180,
+        "ticks_over30": 101,
+        "phase_off_upper_zero": 101,
+        "green_lift": 0,
+        "events": [
+          {
+            "t": 198,
+            "red_degrees": 12.32678508758545,
+            "lower": 5.931573390960693,
+            "upper": 0.0,
+            "paid": 0.7414466738700867,
+            "phase": false,
+            "upper_role": true,
+            "green_red_N": 0.0,
+            "red_blue_N": 28.768373489379883,
+            "red_xmm": 258.4519386291504,
+            "red_ymm": -9.623527526855469
+          },
+          {
+            "t": 199,
+            "red_degrees": 13.642294883728027,
+            "lower": 5.897710800170898,
+            "upper": 0.0,
+            "paid": 0.7372138500213623,
+            "phase": false,
+            "upper_role": true,
+            "green_red_N": 0.0,
+            "red_blue_N": 40.29995346069336,
+            "red_xmm": 267.93909072875977,
+            "red_ymm": -11.443138122558594
+          },
+          {
+            "t": 200,
+            "red_degrees": 32.86833953857422,
+            "lower": 1.0325487852096558,
+            "upper": 0.0,
+            "paid": 0.12906859815120697,
+            "phase": false,
+            "upper_role": true,
+            "green_red_N": 0.0,
+            "red_blue_N": 0.11054109781980515,
+            "red_xmm": 274.261474609375,
+            "red_ymm": -13.879776000976562
+          },
+          {
+            "t": 201,
+            "red_degrees": 55.397247314453125,
+            "lower": 1.0376373529434204,
+            "upper": 0.0,
+            "paid": 0.12970466911792755,
+            "phase": false,
+            "upper_role": true,
+            "green_red_N": 0.0,
+            "red_blue_N": 0.16967737674713135,
+            "red_xmm": 281.96191787719727,
+            "red_ymm": -17.526626586914062
+          },
+          {
+            "t": 204,
+            "red_degrees": 90.00021362304688,
+            "lower": 1.074317455291748,
+            "upper": 0.0,
+            "paid": 0.1342896819114685,
+            "phase": false,
+            "upper_role": true,
+            "green_red_N": 0.0,
+            "red_blue_N": 0.0,
+            "red_xmm": 304.1844367980957,
+            "red_ymm": -33.42151641845703
+          },
+          {
+            "t": 300,
+            "red_degrees": 89.99944305419922,
+            "lower": 1.3656532764434814,
+            "upper": 0.0,
+            "paid": 0.17070665955543518,
+            "phase": false,
+            "upper_role": true,
+            "green_red_N": 0.0,
+            "red_blue_N": 0.0,
+            "red_xmm": 301.877498626709,
+            "red_ymm": -47.181129455566406
+          }
+        ]
+      }
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-27T04:15:30.469298+08:00",
+  "finished": "2026-11-27T04:15:30.716138+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

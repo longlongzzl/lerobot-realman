@@ -1,0 +1,357 @@
+{
+  "scope": "Scripted approach to 8 cm above the grasp point. CPU PhysX, nominal materials, no policy, no particles or grasp.",
+  "criterion": "hand within 15 mm of hover; no robot contact >0.2 N with cup, bottle, or desk; both objects drift <5 mm",
+  "summary": {
+    "direct": {
+      "n": 8,
+      "reached": 8,
+      "clean": 0,
+      "touched_cup": 3,
+      "touched_bottle": 0
+    },
+    "overhead": {
+      "n": 8,
+      "reached": 8,
+      "clean": 8,
+      "touched_cup": 0,
+      "touched_bottle": 0
+    }
+  },
+  "rows": [
+    {
+      "seed": 251101,
+      "lane": 0,
+      "route": "direct",
+      "start_distance_m": 0.27516333160670053,
+      "endpoint_error_m": 0.0017933727841421237,
+      "grasp_distance_m": 0.07822915117795895,
+      "ik_errors_m": [
+        7.933336738499361e-05
+      ],
+      "contact_pairs": [
+        [
+          "gripper_Left_Support_Link",
+          "holder"
+        ]
+      ],
+      "object_drifts_m": [
+        0.0006772270044977909,
+        0.06404328700192104
+      ],
+      "reached": true,
+      "clean": false,
+      "control_steps": 21
+    },
+    {
+      "seed": 251101,
+      "lane": 0,
+      "route": "overhead",
+      "start_distance_m": 0.27516333160670053,
+      "endpoint_error_m": 0.0018933194032960598,
+      "grasp_distance_m": 0.07880800003362853,
+      "ik_errors_m": [
+        9.19860134500695e-05,
+        4.8705397775095355e-05,
+        4.07597798397151e-05
+      ],
+      "contact_pairs": [],
+      "object_drifts_m": [
+        0.0006829715622013038,
+        0.0005646356646969393
+      ],
+      "reached": true,
+      "clean": true,
+      "control_steps": 36
+    },
+    {
+      "seed": 251102,
+      "lane": 0,
+      "route": "direct",
+      "start_distance_m": 0.2762357717586546,
+      "endpoint_error_m": 0.004815983996006661,
+      "grasp_distance_m": 0.07685369085900526,
+      "ik_errors_m": [
+        9.045022308108844e-05
+      ],
+      "contact_pairs": [],
+      "object_drifts_m": [
+        0.0006968106034670844,
+        0.060736501867298155
+      ],
+      "reached": true,
+      "clean": false,
+      "control_steps": 21
+    },
+    {
+      "seed": 251102,
+      "lane": 0,
+      "route": "overhead",
+      "start_distance_m": 0.2762357717586546,
+      "endpoint_error_m": 0.0015791983287793251,
+      "grasp_distance_m": 0.0788277602246472,
+      "ik_errors_m": [
+        9.19860134500695e-05,
+        4.933753175213661e-05,
+        4.3964236966122764e-05
+      ],
+      "contact_pairs": [],
+      "object_drifts_m": [
+        0.0006934921930799602,
+        0.000532623881009554
+      ],
+      "reached": true,
+      "clean": true,
+      "control_steps": 36
+    },
+    {
+      "seed": 251103,
+      "lane": 0,
+      "route": "direct",
+      "start_distance_m": 0.25822342972875967,
+      "endpoint_error_m": 0.00697432902394594,
+      "grasp_distance_m": 0.07961103264391282,
+      "ik_errors_m": [
+        9.35243526955397e-05
+      ],
+      "contact_pairs": [
+        [
+          "gripper_Left_Support_Link",
+          "holder"
+        ]
+      ],
+      "object_drifts_m": [
+        0.0006789109205937837,
+        0.06655512767618413
+      ],
+      "reached": true,
+      "clean": false,
+      "control_steps": 21
+    },
+    {
+      "seed": 251103,
+      "lane": 0,
+      "route": "overhead",
+      "start_distance_m": 0.25822342972875967,
+      "endpoint_error_m": 0.0035276302649052452,
+      "grasp_distance_m": 0.07865822516418251,
+      "ik_errors_m": [
+        9.19860134500695e-05,
+        4.700524894127439e-05,
+        4.285311608371824e-05
+      ],
+      "contact_pairs": [],
+      "object_drifts_m": [
+        0.0006787098541058904,
+        0.0005957436997485677
+      ],
+      "reached": true,
+      "clean": true,
+      "control_steps": 37
+    },
+    {
+      "seed": 251104,
+      "lane": 0,
+      "route": "direct",
+      "start_distance_m": 0.28447219796651246,
+      "endpoint_error_m": 0.0019001274870767261,
+      "grasp_distance_m": 0.0782184436004808,
+      "ik_errors_m": [
+        7.952123320074723e-05
+      ],
+      "contact_pairs": [],
+      "object_drifts_m": [
+        0.0006715722005622332,
+        0.008899005504926574
+      ],
+      "reached": true,
+      "clean": false,
+      "control_steps": 22
+    },
+    {
+      "seed": 251104,
+      "lane": 0,
+      "route": "overhead",
+      "start_distance_m": 0.28447219796651246,
+      "endpoint_error_m": 0.0025617537436204633,
+      "grasp_distance_m": 0.07874966608756578,
+      "ik_errors_m": [
+        9.19860134500695e-05,
+        5.063219544489125e-05,
+        4.1914261808548045e-05
+      ],
+      "contact_pairs": [],
+      "object_drifts_m": [
+        0.0006715722005622332,
+        0.0005789949386334255
+      ],
+      "reached": true,
+      "clean": true,
+      "control_steps": 36
+    },
+    {
+      "seed": 251105,
+      "lane": 0,
+      "route": "direct",
+      "start_distance_m": 0.2636629460120245,
+      "endpoint_error_m": 0.005585774056393283,
+      "grasp_distance_m": 0.07710985717844109,
+      "ik_errors_m": [
+        9.746779482356683e-05
+      ],
+      "contact_pairs": [],
+      "object_drifts_m": [
+        0.0007079311866558803,
+        0.06136590119665354
+      ],
+      "reached": true,
+      "clean": false,
+      "control_steps": 22
+    },
+    {
+      "seed": 251105,
+      "lane": 0,
+      "route": "overhead",
+      "start_distance_m": 0.2636629460120245,
+      "endpoint_error_m": 0.008852962360714948,
+      "grasp_distance_m": 0.0795181579712324,
+      "ik_errors_m": [
+        9.19860134500695e-05,
+        4.9195707025173514e-05,
+        4.4374726868800994e-05
+      ],
+      "contact_pairs": [],
+      "object_drifts_m": [
+        0.0007079311866558803,
+        0.0005762631498952599
+      ],
+      "reached": true,
+      "clean": true,
+      "control_steps": 39
+    },
+    {
+      "seed": 251106,
+      "lane": 0,
+      "route": "direct",
+      "start_distance_m": 0.25733437249970914,
+      "endpoint_error_m": 0.0029922337298550813,
+      "grasp_distance_m": 0.07761344650520771,
+      "ik_errors_m": [
+        0.0001000397790318667
+      ],
+      "contact_pairs": [
+        [
+          "gripper_Left_Support_Link",
+          "holder"
+        ]
+      ],
+      "object_drifts_m": [
+        0.0007166086190880137,
+        0.06206086274060411
+      ],
+      "reached": true,
+      "clean": false,
+      "control_steps": 21
+    },
+    {
+      "seed": 251106,
+      "lane": 0,
+      "route": "overhead",
+      "start_distance_m": 0.25733437249970914,
+      "endpoint_error_m": 0.0030445795194258335,
+      "grasp_distance_m": 0.07873179165253558,
+      "ik_errors_m": [
+        9.19860134500695e-05,
+        4.904060887825876e-05,
+        4.445244771821079e-05
+      ],
+      "contact_pairs": [],
+      "object_drifts_m": [
+        0.0007046751338364443,
+        0.0005732866398476269
+      ],
+      "reached": true,
+      "clean": true,
+      "control_steps": 36
+    },
+    {
+      "seed": 251107,
+      "lane": 0,
+      "route": "direct",
+      "start_distance_m": 0.2797176339632822,
+      "endpoint_error_m": 0.0022100171812751506,
+      "grasp_distance_m": 0.07784596481248748,
+      "ik_errors_m": [
+        8.46834602412572e-05
+      ],
+      "contact_pairs": [],
+      "object_drifts_m": [
+        0.0006789746200426637,
+        0.06805789473375627
+      ],
+      "reached": true,
+      "clean": false,
+      "control_steps": 21
+    },
+    {
+      "seed": 251107,
+      "lane": 0,
+      "route": "overhead",
+      "start_distance_m": 0.2797176339632822,
+      "endpoint_error_m": 0.0014683492277021602,
+      "grasp_distance_m": 0.07869881355884735,
+      "ik_errors_m": [
+        9.19860134500695e-05,
+        4.954181164805875e-05,
+        4.2667898188368784e-05
+      ],
+      "contact_pairs": [],
+      "object_drifts_m": [
+        0.0006778605178958371,
+        0.00057545556660127
+      ],
+      "reached": true,
+      "clean": true,
+      "control_steps": 36
+    },
+    {
+      "seed": 251108,
+      "lane": 0,
+      "route": "direct",
+      "start_distance_m": 0.263657274012007,
+      "endpoint_error_m": 0.0021898560802913183,
+      "grasp_distance_m": 0.0778998311677936,
+      "ik_errors_m": [
+        9.541911784080983e-05
+      ],
+      "contact_pairs": [],
+      "object_drifts_m": [
+        0.0007028648582771579,
+        0.0628736211259613
+      ],
+      "reached": true,
+      "clean": false,
+      "control_steps": 21
+    },
+    {
+      "seed": 251108,
+      "lane": 0,
+      "route": "overhead",
+      "start_distance_m": 0.263657274012007,
+      "endpoint_error_m": 0.008599225028039085,
+      "grasp_distance_m": 0.07953033981898042,
+      "ik_errors_m": [
+        9.19860134500695e-05,
+        4.845912587057532e-05,
+        4.3931086662075814e-05
+      ],
+      "contact_pairs": [],
+      "object_drifts_m": [
+        0.0007028648582771579,
+        0.0005803079372384939
+      ],
+      "reached": true,
+      "clean": true,
+      "control_steps": 37
+    }
+  ]
+}

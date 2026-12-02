@@ -1,0 +1,59 @@
+{
+  "host": "zz",
+  "started": "2026-12-02T12:04:02.076488+08:00",
+  "finished": "2026-12-02T12:04:02.589346+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    ".": [
+      "drawer_v42_snapshot.py",
+      "h3c_train.py",
+      "rounded_natural_0004_lane0.mp4",
+      "env_config.json",
+      "rounded_reward.py",
+      "COMPLETED.json",
+      "natural_0010_lane0.mp4",
+      "natural_0024_lane0.mp4",
+      "STARTED.json",
+      "drawer_v20_env.py",
+      "REGISTERED.json",
+      "rounded_natural_0008_lane0.mp4",
+      "rounded_natural_0022_lane0.mp4",
+      "RUNTIME_ENV.json",
+      "tmp",
+      "natural_0016_lane0.mp4",
+      "natural_0018_lane0.mp4",
+      "train.log",
+      "rounded_natural_0012_lane0.mp4",
+      "printed_mass.py",
+      "health.jsonl",
+      "drawer_v39_snapshot.py",
+      "fresh.py",
+      "wrist_posture.py",
+      "natural_0002_lane0.mp4",
+      "grasp_only.py",
+      "task_eval.jsonl",
+      "natural_0004_lane0.mp4",
+      "dimensions.json",
+      "curriculum.py",
+      "canonical_guard.log",
+      "drawer_ppo_impl_v22.py",
+      "drawer_v41_snapshot.py",
+      "drawer_v21_env.py",
+      "drawer_gray_appearance.py"
+    ],
+    "COMPLETED.json": {
+      "time": 1796182777.3297844
+    },
+    "task_eval.jsonl": [
+      "{\"batch\": 10, \"group\": 0, \"n\": 32, \"clean_contact\": 0, \"clean_hold_1s\": 0, \"opened\": 0, \"withdrawn\": 0, \"withdrawn_at_end\": 0, \"video\": \"rounded_natural_0010_lane0.mp4\"}",
+      "{\"batch\": 12, \"group\": 0, \"n\": 32, \"clean_contact\": 0, \"clean_hold_1s\": 0, \"opened\": 0, \"withdrawn\": 0, \"withdrawn_at_end\": 0, \"video\": \"rounded_natural_0012_lane0.mp4\"}",
+      "{\"batch\": 14, \"group\": 0, \"n\": 32, \"clean_contact\": 0, \"clean_hold_1s\": 0, \"opened\": 0, \"withdrawn\": 0, \"withdrawn_at_end\": 0, \"video\": \"rounded_natural_0014_lane0.mp4\"}",
+      "{\"batch\": 16, \"group\": 0, \"n\": 32, \"clean_contact\": 0, \"clean_hold_1s\": 0, \"opened\": 0, \"withdrawn\": 0, \"withdrawn_at_end\": 0, \"video\": \"rounded_natural_0016_lane0.mp4\"}",
+      "{\"batch\": 18, \"group\": 0, \"n\": 32, \"clean_contact\": 0, \"clean_hold_1s\": 0, \"opened\": 0, \"withdrawn\": 0, \"withdrawn_at_end\": 0, \"video\": \"rounded_natural_0018_lane0.mp4\"}",
+      "{\"batch\": 20, \"group\": 0, \"n\": 32, \"clean_contact\": 0, \"clean_hold_1s\": 0, \"opened\": 0, \"withdrawn\": 0, \"withdrawn_at_end\": 0, \"video\": \"rounded_natural_0020_lane0.mp4\"}",
+      "{\"batch\": 22, \"group\": 0, \"n\": 32, \"clean_contact\": 0, \"clean_hold_1s\": 0, \"opened\": 0, \"withdrawn\": 0, \"withdrawn_at_end\": 0, \"video\": \"rounded_natural_0022_lane0.mp4\"}",
+      "{\"batch\": 24, \"group\": 0, \"n\": 32, \"clean_contact\": 0, \"clean_hold_1s\": 0, \"opened\": 0, \"withdrawn\": 0, \"withdrawn_at_end\": 0, \"video\": \"rounded_natural_0024_lane0.mp4\"}"
+    ]
+  }
+}

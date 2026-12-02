@@ -1,0 +1,139 @@
+{
+  "id": "a5ea4edf125d4d4db513901d1223c50d",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "1230": {
+      "model": "7b5a376559732c0b3d3ed529240f4045f81319c8348ddc8370b86b8639de6ae2",
+      "seeds": [
+        30001,
+        30002,
+        30003,
+        30004,
+        30005,
+        30006,
+        30007,
+        30008
+      ],
+      "counts": {
+        "episodes": 256,
+        "recorded_lowers": 12,
+        "toppled_recorded": 1,
+        "ordered_lowers": 12,
+        "toppled_ordered": 1,
+        "toppled_ticks": 101,
+        "upright_after_release": 1411,
+        "tilt_before_release": 8044,
+        "ordered_green_lifts": 5,
+        "full": 0
+      }
+    },
+    "1394": {
+      "model": "66d546ace7d8ee41419212ee41d69d42a999ee1597e434c5857382bd1cad9613",
+      "seeds": [
+        30001,
+        30002,
+        30003,
+        30004,
+        30005,
+        30006,
+        30007,
+        30008
+      ],
+      "counts": {
+        "episodes": 256,
+        "recorded_lowers": 166,
+        "toppled_recorded": 10,
+        "ordered_lowers": 162,
+        "toppled_ordered": 10,
+        "toppled_ticks": 922,
+        "upright_after_release": 36994,
+        "tilt_before_release": 10232,
+        "ordered_green_lifts": 19,
+        "full": 0
+      }
+    },
+    "1640": {
+      "model": "4ffde109f26d339a681330129eae9349b8ac282dfa697ea3b6ef427429da125a",
+      "seeds": [
+        30001,
+        30002,
+        30003,
+        30004,
+        30005,
+        30006,
+        30007,
+        30008
+      ],
+      "counts": {
+        "episodes": 256,
+        "recorded_lowers": 131,
+        "toppled_recorded": 10,
+        "ordered_lowers": 128,
+        "toppled_ordered": 10,
+        "toppled_ticks": 1355,
+        "upright_after_release": 25735,
+        "tilt_before_release": 11940,
+        "ordered_green_lifts": 21,
+        "full": 0
+      }
+    },
+    "2050": {
+      "model": "f2abd6e16881246e5834a2b186b994a1050bc0b17ef0469f509d4bfb7455f94f",
+      "seeds": [
+        30001,
+        30002,
+        30003,
+        30004,
+        30005,
+        30006,
+        30007,
+        30008
+      ],
+      "counts": {
+        "episodes": 256,
+        "recorded_lowers": 161,
+        "toppled_recorded": 5,
+        "ordered_lowers": 159,
+        "toppled_ordered": 5,
+        "toppled_ticks": 363,
+        "upright_after_release": 36051,
+        "tilt_before_release": 13021,
+        "ordered_green_lifts": 12,
+        "full": 0
+      }
+    },
+    "2441": {
+      "model": "2356666f7204a81d22040b463cad6e2867b02fcb08d0ca7c8f6a358200278afc",
+      "seeds": [
+        30001,
+        30002,
+        30003,
+        30004,
+        30005,
+        30006,
+        30007,
+        30008
+      ],
+      "counts": {
+        "episodes": 256,
+        "recorded_lowers": 185,
+        "toppled_recorded": 20,
+        "ordered_lowers": 181,
+        "toppled_ordered": 19,
+        "toppled_ticks": 2326,
+        "upright_after_release": 38563,
+        "tilt_before_release": 9562,
+        "ordered_green_lifts": 42,
+        "full": 0
+      }
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-27T18:40:58.732888+08:00",
+  "finished": "2026-11-27T18:40:59.793940+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

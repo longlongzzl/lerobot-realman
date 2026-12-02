@@ -1,0 +1,10 @@
+[
+  {
+    "id": "hanger_v114_ours_s1_repeat_20261126_r1",
+    "status": "queued",
+    "workdir": "/data4/py/hanger_v114_ours_s1_repeat_20261126_r1",
+    "priority": 90,
+    "priority_tier_requested": 3,
+    "dependencies": []
+  }
+]

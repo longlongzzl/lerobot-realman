@@ -1,0 +1,148 @@
+{
+  "search_entropy": 1,
+  "act_type": 1,
+  "exp_name": "pen_redo_grasp_20261201_r3",
+  "seed": 26112501,
+  "torch_deterministic": true,
+  "cuda": true,
+  "track": false,
+  "wandb_project_name": "ManiSkill",
+  "wandb_entity": null,
+  "wandb_group": "PPO",
+  "capture_video": false,
+  "save_model": true,
+  "evaluate": false,
+  "checkpoint": null,
+  "render_mode": "all",
+  "alpha": 0.0,
+  "tcl_weight": 1.0,
+  "sigma": 0.2,
+  "method": "softmax",
+  "end_alpha": 1.0,
+  "tcl_choice": 5,
+  "env_id": "RM75_PenInHolderV152Std-v1",
+  "env_kwargs": {
+    "base_camera_settings": {
+      "pos": [
+        0.7035496563941342,
+        -0.3293347125034253,
+        0.483487136398154
+      ],
+      "target": [
+        -0.62,
+        0.415,
+        -0.205
+      ],
+      "fov": 0.7557
+    },
+    "background_images_dir": "/data4/py/baseline_resources/test2017",
+    "greenscreen_overlay_path": "/data4/py/baseline_resources/greenscreen.png",
+    "table_texture_dir": "/data4/py/baseline_resources/wood_texture_650",
+    "spawn_box_pos": [
+      0.25,
+      0.05
+    ],
+    "spawn_box_half_size": 0.1,
+    "domain_randomization_config": {
+      "robot_color": null,
+      "use_background_randomlization": true,
+      "max_camera_offset": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "camera_view_rot_noise": 0.0,
+      "camera_target_noise": 0.0,
+      "camera_fov_noise": 0.0349066,
+      "randomize_lighting": true,
+      "pen_specular_range": [
+        0.0,
+        1.0
+      ],
+      "holder_specular_range": [
+        0.0,
+        1.0
+      ],
+      "robot_specular_range": [
+        0.0,
+        1.0
+      ],
+      "pen_roughness_range": [
+        0.3,
+        0.9
+      ],
+      "holder_roughness_range": [
+        0.3,
+        0.9
+      ],
+      "robot_roughness_range": [
+        0.3,
+        0.9
+      ]
+    },
+    "max_episode_steps": 300,
+    "early_hinge": 0.0,
+    "render_backend": "sapien_cuda",
+    "reward_mode": "normalized_dense"
+  },
+  "include_state": true,
+  "total_timesteps": 65536,
+  "learning_rate": 1e-06,
+  "num_envs": 64,
+  "num_eval_envs": 16,
+  "partial_reset": false,
+  "eval_partial_reset": false,
+  "num_steps": 128,
+  "num_eval_steps": 300,
+  "reconfiguration_freq": 1,
+  "eval_reconfiguration_freq": 1,
+  "control_mode": "pen_v56_joint_delta_abs_gripper",
+  "anneal_lr": false,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "num_minibatches": 32,
+  "update_epochs": 4,
+  "norm_adv": true,
+  "clip_coef": 0.2,
+  "clip_vloss": false,
+  "ent_coef": 0.005,
+  "vf_coef": 0.5,
+  "max_grad_norm": 0.5,
+  "target_kl": 0.05,
+  "reward_scale": 1.0,
+  "roi_loss_weight_object": 1.0,
+  "roi_area_penalty_coef": 0.0,
+  "eval_freq": 1,
+  "save_train_video_freq": null,
+  "finite_horizon_gae": false,
+  "batch_size": 0,
+  "minibatch_size": 0,
+  "num_iterations": 0,
+  "global_batch_size": 0,
+  "world_size": 1,
+  "rank": 0,
+  "local_rank": 0,
+  "dist_backend": "nccl",
+  "total_envs": 0,
+  "total_eval_envs": 0,
+  "render_backend": null,
+  "reset_state_path_anywhere": "",
+  "reset_state_path_near_grasp": "",
+  "reset_state_path_grasped": "",
+  "reset_state_path_near_goal": "",
+  "reset_state_ratio": 0.0,
+  "reset_state_seed": 0,
+  "net_type": "4",
+  "use_attn": 1,
+  "choice": 10,
+  "z_detach": 0,
+  "critic_use_pi": 1,
+  "role": "B",
+  "reset_counts": [
+    16,
+    16,
+    16,
+    16
+  ],
+  "evaluation_seed": 19111901
+}

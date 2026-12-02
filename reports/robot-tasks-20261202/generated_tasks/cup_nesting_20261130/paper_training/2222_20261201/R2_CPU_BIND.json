@@ -1,0 +1,37 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T14:30:39.023298+08:00",
+  "finished": "2026-12-01T14:30:47.461430+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "cpu_rc": 0,
+    "manifest_env": {
+      "CUDA_CACHE_MAXSIZE": "8388608",
+      "CUDA_CACHE_PATH": "/data4/py/cup_nesting_paper_s1_2222_20261201_r2/cache/cuda",
+      "CUP_PAPER_HOST": "2222",
+      "MKL_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/data4/py/cup_nesting_paper_s1_2222_20261201_r2/cache/mpl",
+      "MS_ASSET_DIR": "/data4/py/baseline_resources/maniskill_data",
+      "NO_ALBUMENTATIONS_UPDATE": "1",
+      "NVIDIA_TF32_OVERRIDE": "0",
+      "OMP_NUM_THREADS": "2",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPATH": "/data4/py/cup_nesting_paper_s1_2222_20261201_r2:/data4/py/pen_native_runtime_20261114_r1/runtime:/data4/py/pen_native_runtime_20261114_r1/original",
+      "TMPDIR": "/data4/py/cup_nesting_paper_s1_2222_20261201_r2/cache/tmp",
+      "XDG_CACHE_HOME": "/data4/py/cup_nesting_paper_s1_2222_20261201_r2/cache"
+    },
+    "stdout": "STACK_GRIPPER_INSTALLED mode=abs agent=RM75Robot q=0.455(a+1)\n{\"entity_and_collider_readback\": true, \"cuda_initialized\": false}\n",
+    "stderr": "\u001b[33;1m2026-12-01 06:30:46,257 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n",
+    "updated": [
+      "paper_entry.py"
+    ],
+    "parent_failed": "pipeline_cup_nesting_paper_s1_2222_20261201_r1",
+    "parent_processes": {
+      "worker_pid": "gone",
+      "supervisor_pid": "Z"
+    },
+    "files": 82,
+    "workdir": "/data4/py/cup_nesting_paper_s1_2222_20261201_r2"
+  }
+}

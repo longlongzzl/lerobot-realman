@@ -1,0 +1,18 @@
+{
+  "proof": {
+    "parent_checkpoint": null,
+    "seed": 20261125,
+    "model_steps": 0,
+    "adam_states": 0,
+    "tensors": 61,
+    "sha256": "1872a1719a985a7b8d8df7d5326187c4253c9acef35c29cca614c95a82187ba2"
+  },
+  "checkpoint": {
+    "sha256": "3188f6341b9ca9fb1201e015ee397bcb9423be7b887d949e5c7999459a5edcdf",
+    "step": 12288,
+    "iteration": 1
+  },
+  "updates": 256,
+  "actor_delta_max": 0.019879791885614395,
+  "gripper_output_weight_delta_max": 0.01783897541463375
+}

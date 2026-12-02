@@ -1,0 +1,64 @@
+{
+  "host": "22",
+  "started": "2026-11-27T00:35:37.851235+08:00",
+  "finished": "2026-11-27T00:35:38.724932+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "checkpoint": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261126_r1/runs/ours_pick_aligned_home_22_20261126_r1_1/ckpt_101_success0.000.pt",
+    "sha": "d1d43ee97aa083b38c81c9e033554e6bb8a679882eed55dac6b28660e3931280",
+    "checkpoint_tokens": {
+      "optimizer_state_dict": false,
+      "optimizer": false,
+      "rng_state": false,
+      "exp_avg": false,
+      "param_groups": false
+    },
+    "gpu": [
+      {
+        "index": "0",
+        "used": "8",
+        "util": "0",
+        "accepted": true,
+        "evidence": {
+          "total": 32768,
+          "free": 32492,
+          "current_used": 276,
+          "new_budget": 26540,
+          "peak_sum": 0,
+          "existing": [],
+          "untracked": 0
+        }
+      },
+      {
+        "index": "1",
+        "used": "7",
+        "util": "0",
+        "accepted": true,
+        "evidence": {
+          "total": 32768,
+          "free": 32493,
+          "current_used": 275,
+          "new_budget": 26540,
+          "peak_sum": 0,
+          "existing": [],
+          "untracked": 0
+        }
+      }
+    ],
+    "last_update": {
+      "iteration": 116,
+      "step": 4751360,
+      "actual": 6,
+      "planned": 128,
+      "approx_kl": 0.055129170417785645,
+      "kl_limit": 0.05,
+      "learning_rate": 0.0001
+    },
+    "budget_fields": {
+      "peak_mib": 26540,
+      "guard_mib": null,
+      "budget_basis": "30b measured peak; validated rebuilds=0"
+    }
+  }
+}

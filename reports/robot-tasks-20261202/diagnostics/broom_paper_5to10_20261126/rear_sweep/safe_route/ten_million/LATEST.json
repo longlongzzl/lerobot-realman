@@ -1,0 +1,85 @@
+{
+  "utc": "2026-12-02T10:38:47Z",
+  "arms": {
+    "safe_path": {
+      "job": "broom_route_ten_safe_path_1476_r1",
+      "status": "running",
+      "gpu": 3,
+      "rounds": 651,
+      "latest_round": 2127,
+      "new_steps": 5332992,
+      "total_steps": 6381568,
+      "new_updates": 77158,
+      "last_updates": 128,
+      "parent": 1476,
+      "end": 2568,
+      "limit": 10000000,
+      "additional": 8945664,
+      "planned_total": 9994240,
+      "restore": true,
+      "detector_frozen": true,
+      "reward_check": true,
+      "zero_update_kl": -2.3283064365386963e-09,
+      "saved": 2127,
+      "model_sha": "e376a6fcd4255c3afe3bc148800326624d96f8a75415f4d794382e19b0eaa305",
+      "stage_ready": true,
+      "train_contact_charges": 74,
+      "train_push_paid_steps": 0,
+      "milestones": {
+        "1604": {
+          "status": "completed",
+          "batches": 4,
+          "evaluated": 32
+        },
+        "1860": {
+          "status": "completed",
+          "batches": 4,
+          "evaluated": 32
+        }
+      },
+      "final_eval": 0,
+      "guard": null,
+      "log": ""
+    },
+    "straight_path": {
+      "job": "broom_route_ten_straight_path_1476_r1",
+      "status": "running",
+      "gpu": 4,
+      "rounds": 499,
+      "latest_round": 1975,
+      "new_steps": 4087808,
+      "total_steps": 5136384,
+      "new_updates": 63513,
+      "last_updates": 128,
+      "parent": 1476,
+      "end": 2568,
+      "limit": 10000000,
+      "additional": 8945664,
+      "planned_total": 9994240,
+      "restore": true,
+      "detector_frozen": true,
+      "reward_check": true,
+      "zero_update_kl": -2.561137080192566e-09,
+      "saved": 1975,
+      "model_sha": "f676caa7a313235bd7a148bcdd4d5faec94c51e0da4c2f7d9fba57b7f96dab27",
+      "stage_ready": true,
+      "train_contact_charges": 58,
+      "train_push_paid_steps": 0,
+      "milestones": {
+        "1604": {
+          "status": "completed",
+          "batches": 4,
+          "evaluated": 32
+        },
+        "1860": {
+          "status": "completed",
+          "batches": 4,
+          "evaluated": 32
+        }
+      },
+      "final_eval": 0,
+      "guard": null,
+      "log": ""
+    }
+  }
+}

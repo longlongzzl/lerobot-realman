@@ -1,0 +1,14 @@
+[
+  {
+    "checkpoint": "best.pt",
+    "success_at_end": 251,
+    "episodes": 256,
+    "sha256": "79e8eb5d0f01fe0e339e53e923af7d09f110eb91b3711f6e9f68ed854d243dea"
+  },
+  {
+    "checkpoint": "resume.pt",
+    "success_at_end": 164,
+    "episodes": 256,
+    "sha256": "71920d5ed49f2d32c523e5830be0c510096328c471b26abb473fd189a44d0241"
+  }
+]

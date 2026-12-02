@@ -1,0 +1,12 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T20:58:12.919689+08:00",
+  "finished": "2026-11-30T20:58:14.101084+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "verified": true,
+    "site": "2222",
+    "lease_root": "/data4/py/claude_gpu_leases"
+  }
+}

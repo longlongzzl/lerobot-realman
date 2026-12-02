@@ -1,0 +1,28 @@
+{
+  "id": "350e854889324aa18ab94b2d6d9920c4",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "fixed": {
+      "both_completed_lower": 113,
+      "old_only_topple": 13,
+      "new_only_topple": 14,
+      "both_topple": 0,
+      "neither_toppled": 86
+    },
+    "heldout": {
+      "both_completed_lower": 109,
+      "old_only_topple": 2,
+      "new_only_topple": 12,
+      "both_topple": 2,
+      "neither_toppled": 93
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-28T05:46:29.480542+08:00",
+  "finished": "2026-11-28T05:46:29.860858+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

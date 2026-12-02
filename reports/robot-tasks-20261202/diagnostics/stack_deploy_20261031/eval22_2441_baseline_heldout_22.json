@@ -1,0 +1,12 @@
+{
+  "host": "22",
+  "started": "2026-12-01T11:39:58.909703+08:00",
+  "finished": "2026-12-01T11:40:01.432155+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "result": "queued",
+    "id": "eval_tower_sixstage_home_2441_baseline_heldout_22_20261130",
+    "priority": 90
+  }
+}

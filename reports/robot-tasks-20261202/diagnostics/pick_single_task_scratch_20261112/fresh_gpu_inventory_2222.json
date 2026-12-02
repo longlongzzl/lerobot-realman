@@ -1,0 +1,25 @@
+{
+  "host": "2222",
+  "started": "2026-11-26T22:34:01.554660+08:00",
+  "finished": "2026-11-26T22:34:02.555646+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1795703642.3348582,
+    "memory_available_fraction": 0.654833111483404,
+    "memory_available_bytes": 354043592704,
+    "swap_free": 0,
+    "gpu_rc": 0,
+    "gpus": [
+      "0, GPU-08acb409-8727-6471-b25a-d8c2dc6b2b8c, NVIDIA GeForce RTX 3090, 24576, 13817, 38",
+      "1, GPU-19c4c7c4-baa1-a33b-d177-6674ea3dc570, NVIDIA GeForce RTX 3090, 24576, 24251, 0",
+      "2, GPU-bcd52731-658d-c951-813d-6867131676ca, NVIDIA GeForce RTX 3090, 24576, 17651, 41",
+      "3, GPU-cb9fb717-933e-4c22-b9bb-a4855eab89ea, NVIDIA GeForce RTX 3090, 24576, 16849, 45",
+      "4, GPU-2d1fc295-5e80-d8ff-08a7-d3daeec3a2b3, NVIDIA GeForce RTX 3090, 24576, 18879, 93",
+      "5, GPU-403257aa-d3d2-50fe-7449-6ec7211ff206, NVIDIA GeForce RTX 3090, 24576, 13855, 39",
+      "6, GPU-c51dd04f-0a37-7711-5512-c5f0ae460d2f, NVIDIA GeForce RTX 3090, 24576, 15528, 62",
+      "7, GPU-59740857-68b0-e9ff-82c0-197f564059a0, NVIDIA GeForce RTX 3090, 24576, 15590, 10"
+    ],
+    "stderr": ""
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "initialization": "random_model_empty_adam",
+  "parent_checkpoint": null,
+  "training_seed": 1,
+  "authorized_model_step_cap": 23106432,
+  "batch": {
+    "num_envs": 128,
+    "rollout": 320,
+    "rounds": 564,
+    "planned_model_steps": 23101440,
+    "minibatch_size": 2560,
+    "num_minibatches": 16,
+    "update_epochs": 8,
+    "max_optimizer_updates": 72192
+  },
+  "curriculum": {
+    "normal": 1.0,
+    "empty_closed": 0.0,
+    "placed_away_from_home": 0.0
+  },
+  "episode_horizon": 320,
+  "control": "absolute gripper q=.455*(clip(a)+1); original delta arm unchanged",
+  "control_freq": 20,
+  "task_version": "RM75StackPickGraspOnly-v1",
+  "reward_sha256": "fc0e36d440e46b5755f02d24a261321537e57d09df6521d9a854027b4fc0d90f",
+  "authorization": {
+    "authorized": true,
+    "user_instruction": "参考一下pick 先把抓取成功率学到95%",
+    "reason": "Use unspent controls of the existing 30M Stack budget for grasp-only"
+  },
+  "experiment_design": "Stack scene and camera, original Pick grip and lift rewards, absolute gripper; no placement or HOME reward in this phase",
+  "capture_credit_sha256": "6d508e5aa316e19d13faa9eae15b8121fe293e19bcad6a6678bbbd94fbd6de1c",
+  "actor_box_routes_sha256": "9d884560cc5475889590730308d25e6a36d5466576690e347cf27d4fc67edee2",
+  "training_scope": "natural Stack starts; Pick grasp/lift reward until phase target",
+  "phase_target": {
+    "episodes": 256,
+    "min_passed": 244,
+    "height_m": 0.04,
+    "consecutive_controls": 10,
+    "validation_scene_seeds": [
+      45101,
+      45102,
+      45103,
+      45104,
+      45105,
+      45106,
+      45107,
+      45108
+    ]
+  },
+  "reward_reference_sha256": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f",
+  "reference_use": "reward and PPO recipe; no policy weights"
+}

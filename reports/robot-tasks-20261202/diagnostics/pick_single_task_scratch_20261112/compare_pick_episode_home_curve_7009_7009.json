@@ -1,0 +1,134 @@
+{
+  "host": "7009",
+  "started": "2026-11-30T21:18:16.018349+08:00",
+  "finished": "2026-11-30T21:18:16.612228+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "n": 32,
+    "recent": [
+      {
+        "step": 81920000,
+        "grasp": 28,
+        "lift": 0,
+        "held": 0,
+        "home": 0,
+        "home_ever": 0,
+        "home_eligible_fraction": 0.736523449420929,
+        "home_reward_raw": 0.0,
+        "regrasp": 0,
+        "recovered": 0
+      },
+      {
+        "step": 83968000,
+        "grasp": 31,
+        "lift": 0,
+        "held": 0,
+        "home": 0,
+        "home_ever": 0,
+        "home_eligible_fraction": 0.859667956829071,
+        "home_reward_raw": 8.116414278447337e-07,
+        "regrasp": 0,
+        "recovered": 0
+      },
+      {
+        "step": 86016000,
+        "grasp": 30,
+        "lift": 0,
+        "held": 0,
+        "home": 0,
+        "home_ever": 0,
+        "home_eligible_fraction": 0.830371081829071,
+        "home_reward_raw": 7.146049085804407e-08,
+        "regrasp": 0,
+        "recovered": 0
+      },
+      {
+        "step": 88064000,
+        "grasp": 30,
+        "lift": 0,
+        "held": 0,
+        "home": 0,
+        "home_ever": 0,
+        "home_eligible_fraction": 0.82568359375,
+        "home_reward_raw": 1.2839984719903441e-06,
+        "regrasp": 0,
+        "recovered": 0
+      },
+      {
+        "step": 90112000,
+        "grasp": 28,
+        "lift": 0,
+        "held": 0,
+        "home": 0,
+        "home_ever": 0,
+        "home_eligible_fraction": 0.7621093988418579,
+        "home_reward_raw": 3.69198496628087e-05,
+        "regrasp": 0,
+        "recovered": 0
+      }
+    ],
+    "first_grasp": {
+      "step": 10240000,
+      "grasp": 7,
+      "lift": 0,
+      "held": 0,
+      "home": 0,
+      "home_ever": 0,
+      "home_eligible_fraction": 0.15283203125,
+      "home_reward_raw": 0.00105158647056669,
+      "regrasp": 0,
+      "recovered": 0
+    },
+    "best_grasp": {
+      "step": 45056000,
+      "grasp": 31,
+      "lift": 0,
+      "held": 0,
+      "home": 0,
+      "home_ever": 0,
+      "home_eligible_fraction": 0.8282226920127869,
+      "home_reward_raw": 0.0008895626524463296,
+      "regrasp": 0,
+      "recovered": 0
+    },
+    "any_lift": false,
+    "any_home": false,
+    "max_reward": {
+      "step": 16384000,
+      "grasp": 28,
+      "lift": 0,
+      "held": 0,
+      "home": 0,
+      "home_ever": 0,
+      "home_eligible_fraction": 0.715624988079071,
+      "home_reward_raw": 0.006340918596833944,
+      "regrasp": 0,
+      "recovered": 0
+    },
+    "original_matched": {
+      "step": 90112000,
+      "grasp": 27,
+      "lift": 23,
+      "held": 22,
+      "home": null,
+      "home_ever": null,
+      "home_eligible_fraction": null,
+      "home_reward_raw": null,
+      "regrasp": 2,
+      "recovered": 1
+    },
+    "original_first_lift": {
+      "step": 83968000,
+      "grasp": 30,
+      "lift": 16,
+      "held": 16,
+      "home": null,
+      "home_ever": null,
+      "home_eligible_fraction": null,
+      "home_reward_raw": null,
+      "regrasp": 1,
+      "recovered": 1
+    }
+  }
+}

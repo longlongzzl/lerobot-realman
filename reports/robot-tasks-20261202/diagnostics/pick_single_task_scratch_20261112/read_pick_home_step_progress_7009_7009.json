@@ -1,0 +1,63 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T14:21:22.977665+08:00",
+  "finished": "2026-12-01T14:21:23.657249+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_episode_home_step_progress_7009_20261130_r1",
+    "status": "running",
+    "gpu": 0,
+    "reason": null,
+    "exit_code": null,
+    "model_training_cap": 125829120,
+    "peak_mib": 19621,
+    "start_time": 1796047399.0525153,
+    "INITIALIZATION.json": {
+      "checkpoint": null,
+      "fresh_adam": true,
+      "model_sha256": "49a3b7e0fd73dada9fcf5e7922749a4a161b299474696b6c1386716d75ec1092",
+      "planned_training_steps": 125829120,
+      "optimizer_groups": 1
+    },
+    "CPU_PREFLIGHT.json": {
+      "exit_code": 0,
+      "output": "{\"native_task_and_reward_passed\": true, \"independent_episodes\": true, \"no_old_weights\": true}\n",
+      "error": "\u001b[33;1m2026-11-30 22:02:56,011 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n"
+    },
+    "step": "Epoch: 1519, global_step=62177280",
+    "sps": [
+      1018,
+      1018,
+      1018,
+      1018,
+      1018,
+      1018,
+      1018,
+      1018,
+      1018,
+      1018
+    ],
+    "tail": [
+      "SPS: 1018",
+      "Epoch: 1518, global_step=62136320",
+      "SPS: 1018",
+      "Epoch: 1519, global_step=62177280"
+    ],
+    "latest_update": {
+      "iteration": 1518,
+      "step": 62177280,
+      "actual": 128,
+      "planned": 128,
+      "approx_kl": 0.02972588501870632,
+      "kl_limit": 0.05,
+      "learning_rate": 6.553333333333333e-05
+    },
+    "lease": {
+      "status": "running",
+      "peak_mib": 15497,
+      "guard_mib": 22528,
+      "shared_with": []
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T14:46:46.995370+08:00",
+  "finished": "2026-12-01T14:47:52.939504+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "gpu": 2,
+    "ready": true,
+    "log": "m a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).\n  self._camera_targets=torch.tensor(self.base_camera_settings['target'],device=self.device).float().repeat(self.num_envs,1)\n[sweep] lighting\nV60STD_MANIFEST {\"mismatches\": [], \"fov\": 0.7786656795874484, \"textures\": 647, \"backgrounds\": 40670}\nVIDEO_RESULT [(59, False), (120, True), (100, False), (121, True), (60, False), (87, False), (500, False), (91, False)]\nFROZEN_REFERENCE_COMPLETE\n",
+    "health": "{\"healthy\": true, \"phase\": \"frozen model and initial camera verified\", \"time\": 1796107190.5887158}\n{\"healthy\": true, \"phase\": \"deterministic policy rollout 1\", \"time\": 1796107191.7103207}\n{\"healthy\": true, \"phase\": \"deterministic policy rollout 20\", \"time\": 1796107209.4478855}\n"
+  }
+}

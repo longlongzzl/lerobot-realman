@@ -1,0 +1,35 @@
+{
+  "checkpoint_sha256": "fe8c23871874c482d0f4b8e51627051e3b377a5fa14215735ee8882ee33379fd",
+  "optimizer_steps": 0,
+  "compared_episode_pairs": 64,
+  "rows": [
+    {
+      "seed": 41001,
+      "matched_start": true,
+      "episodes": 32,
+      "overridden_episodes": 4,
+      "eligible_in_baseline": 4,
+      "trigger_tcp_distance_median_mm": 21.23447036743164,
+      "baseline_finger_contacts": 9,
+      "forced_finger_contacts": 13,
+      "baseline_stable_grasps": 0,
+      "forced_stable_grasps": 4,
+      "baseline_stable_lift": 0,
+      "forced_stable_lift": 0
+    },
+    {
+      "seed": 41007,
+      "matched_start": true,
+      "episodes": 32,
+      "overridden_episodes": 4,
+      "eligible_in_baseline": 4,
+      "trigger_tcp_distance_median_mm": 22.587265014648438,
+      "baseline_finger_contacts": 10,
+      "forced_finger_contacts": 13,
+      "baseline_stable_grasps": 0,
+      "forced_stable_grasps": 4,
+      "baseline_stable_lift": 0,
+      "forced_stable_lift": 0
+    }
+  ]
+}

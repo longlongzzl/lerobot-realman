@@ -1,0 +1,1297 @@
+{
+  "ours_pick_episode_home_step_progress_7009_20261130_r1": {
+    "status": "running",
+    "gpu": 0,
+    "root": "/myhome/lpy/claude_exp_queue_20261027/pick_episode_home_step_progress_7009_20261130_r1",
+    "cap": 125829120,
+    "laststep": "Epoch: 2096, global_step=85811200",
+    "init": {
+      "INITIALIZATION.json": {
+        "checkpoint": null
+      }
+    },
+    "latest": [
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 1901,
+        "phase": "formal_scratch",
+        "evaluation": 39,
+        "ever": {
+          "grasp_ever": 24,
+          "lift_ever": 24,
+          "current_lift_hold": 24,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 8,
+          "verified_opened": 0,
+          "verified_regrasped": 0,
+          "verified_recovered": 0,
+          "retry_failed_close": 2,
+          "retry_opened": 0,
+          "retry_regrasped": 0
+        },
+        "end": {
+          "grasp_ever": 24,
+          "lift_ever": 24,
+          "current_lift_hold": 21,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 8,
+          "verified_opened": 0,
+          "verified_regrasped": 0,
+          "verified_recovered": 0,
+          "retry_failed_close": 2,
+          "retry_opened": 0,
+          "retry_regrasped": 0
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 1951,
+        "phase": "formal_scratch",
+        "evaluation": 40,
+        "ever": {
+          "grasp_ever": 29,
+          "lift_ever": 29,
+          "current_lift_hold": 29,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 2,
+          "verified_opened": 0,
+          "verified_regrasped": 0,
+          "verified_recovered": 0,
+          "retry_failed_close": 1,
+          "retry_opened": 0,
+          "retry_regrasped": 0
+        },
+        "end": {
+          "grasp_ever": 29,
+          "lift_ever": 29,
+          "current_lift_hold": 23,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 2,
+          "verified_opened": 0,
+          "verified_regrasped": 0,
+          "verified_recovered": 0,
+          "retry_failed_close": 1,
+          "retry_opened": 0,
+          "retry_regrasped": 0
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 2001,
+        "phase": "formal_scratch",
+        "evaluation": 41,
+        "ever": {
+          "grasp_ever": 31,
+          "lift_ever": 31,
+          "current_lift_hold": 31,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 2,
+          "verified_opened": 1,
+          "verified_regrasped": 1,
+          "verified_recovered": 1,
+          "retry_failed_close": 1,
+          "retry_opened": 1,
+          "retry_regrasped": 1
+        },
+        "end": {
+          "grasp_ever": 31,
+          "lift_ever": 31,
+          "current_lift_hold": 25,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 2,
+          "verified_opened": 1,
+          "verified_regrasped": 1,
+          "verified_recovered": 1,
+          "retry_failed_close": 1,
+          "retry_opened": 1,
+          "retry_regrasped": 1
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 2051,
+        "phase": "formal_scratch",
+        "evaluation": 42,
+        "ever": {
+          "grasp_ever": 31,
+          "lift_ever": 31,
+          "current_lift_hold": 31,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 1,
+          "verified_opened": 0,
+          "verified_regrasped": 0,
+          "verified_recovered": 0,
+          "retry_failed_close": 1,
+          "retry_opened": 0,
+          "retry_regrasped": 0
+        },
+        "end": {
+          "grasp_ever": 31,
+          "lift_ever": 31,
+          "current_lift_hold": 24,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 1,
+          "verified_opened": 0,
+          "verified_regrasped": 0,
+          "verified_recovered": 0,
+          "retry_failed_close": 1,
+          "retry_opened": 0,
+          "retry_regrasped": 0
+        }
+      }
+    ],
+    "best_home": {
+      "seed": 20261010,
+      "n": 32,
+      "iteration": 2051,
+      "phase": "formal_scratch",
+      "evaluation": 42,
+      "ever": {
+        "grasp_ever": 31,
+        "lift_ever": 31,
+        "current_lift_hold": 31,
+        "home_success_ever": 0,
+        "home_current": 0,
+        "verified_failed": 1,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0,
+        "retry_failed_close": 1,
+        "retry_opened": 0,
+        "retry_regrasped": 0
+      },
+      "end": {
+        "grasp_ever": 31,
+        "lift_ever": 31,
+        "current_lift_hold": 24,
+        "home_success_ever": 0,
+        "home_current": 0,
+        "verified_failed": 1,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0,
+        "retry_failed_close": 1,
+        "retry_opened": 0,
+        "retry_regrasped": 0
+      }
+    },
+    "heldout": [],
+    "artifacts": [
+      "fleet_metrics.jsonl",
+      "PPO_UPDATES.jsonl"
+    ]
+  },
+  "ours_pick_dense_home_finetune_7009_20261201_r1": {
+    "status": "completed",
+    "gpu": 1,
+    "root": "/myhome/lpy/claude_exp_queue_20261027/pick_dense_home_finetune_7009_20261201_r1",
+    "cap": 2048000,
+    "laststep": "Epoch: 50, global_step=2007040",
+    "init": {
+      "FINETUNE_INITIALIZATION.json": {
+        "checkpoint": "/myhome/lpy/claude_exp_queue_20261027/pick_dense_home_finetune_7009_20261201_r1/parent_model.pt",
+        "checkpoint_sha256": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+        "new_training_steps": 2048000,
+        "learning_rate": 2E-05
+      },
+      "FINETUNE_PLAN.json": {
+        "parent_job": "ours_pick_reflong_full_hold_7009_20261125_r1",
+        "parent_checkpoint": "/myhome/lpy/claude_exp_queue_20261027/pick_reflong_full_hold_20261125_r1/runs/ours_pick_reflong_full_hold_7009_20261125_r1_1/final_ckpt.pt",
+        "parent_sha256": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+        "parent_training_steps": 125829120,
+        "preserved_base_reward_sha256": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f"
+      }
+    },
+    "latest": [
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 36,
+        "phase": "finetune_dense_home",
+        "evaluation": 8,
+        "ever": {
+          "grasp_ever": 31,
+          "lift_ever": 31,
+          "current_lift_hold": 31,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 4,
+          "verified_opened": 2,
+          "verified_regrasped": 2,
+          "verified_recovered": 2,
+          "retry_failed_close": 2,
+          "retry_opened": 0,
+          "retry_regrasped": 0
+        },
+        "end": {
+          "grasp_ever": 31,
+          "lift_ever": 31,
+          "current_lift_hold": 30,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 4,
+          "verified_opened": 2,
+          "verified_regrasped": 2,
+          "verified_recovered": 2,
+          "retry_failed_close": 2,
+          "retry_opened": 0,
+          "retry_regrasped": 0
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 41,
+        "phase": "finetune_dense_home",
+        "evaluation": 9,
+        "ever": {
+          "grasp_ever": 29,
+          "lift_ever": 24,
+          "current_lift_hold": 26,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 6,
+          "verified_opened": 5,
+          "verified_regrasped": 1,
+          "verified_recovered": 0,
+          "retry_failed_close": 5,
+          "retry_opened": 2,
+          "retry_regrasped": 1
+        },
+        "end": {
+          "grasp_ever": 29,
+          "lift_ever": 24,
+          "current_lift_hold": 24,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 6,
+          "verified_opened": 5,
+          "verified_regrasped": 1,
+          "verified_recovered": 0,
+          "retry_failed_close": 5,
+          "retry_opened": 2,
+          "retry_regrasped": 1
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 46,
+        "phase": "finetune_dense_home",
+        "evaluation": 10,
+        "ever": {
+          "grasp_ever": 30,
+          "lift_ever": 28,
+          "current_lift_hold": 30,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 5,
+          "verified_opened": 4,
+          "verified_regrasped": 2,
+          "verified_recovered": 2,
+          "retry_failed_close": 2,
+          "retry_opened": 2,
+          "retry_regrasped": 1
+        },
+        "end": {
+          "grasp_ever": 30,
+          "lift_ever": 28,
+          "current_lift_hold": 28,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 5,
+          "verified_opened": 4,
+          "verified_regrasped": 2,
+          "verified_recovered": 2,
+          "retry_failed_close": 2,
+          "retry_opened": 2,
+          "retry_regrasped": 1
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 51,
+        "phase": "finetune_dense_home",
+        "evaluation": 11,
+        "ever": {
+          "grasp_ever": 30,
+          "lift_ever": 29,
+          "current_lift_hold": 29,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 7,
+          "verified_opened": 7,
+          "verified_regrasped": 5,
+          "verified_recovered": 5,
+          "retry_failed_close": 5,
+          "retry_opened": 5,
+          "retry_regrasped": 5
+        },
+        "end": {
+          "grasp_ever": 30,
+          "lift_ever": 29,
+          "current_lift_hold": 27,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 7,
+          "verified_opened": 7,
+          "verified_regrasped": 5,
+          "verified_recovered": 5,
+          "retry_failed_close": 5,
+          "retry_opened": 5,
+          "retry_regrasped": 5
+        }
+      }
+    ],
+    "best_home": {
+      "seed": 20261010,
+      "n": 32,
+      "iteration": 51,
+      "phase": "finetune_dense_home",
+      "evaluation": 11,
+      "ever": {
+        "grasp_ever": 30,
+        "lift_ever": 29,
+        "current_lift_hold": 29,
+        "home_success_ever": 0,
+        "home_current": 0,
+        "verified_failed": 7,
+        "verified_opened": 7,
+        "verified_regrasped": 5,
+        "verified_recovered": 5,
+        "retry_failed_close": 5,
+        "retry_opened": 5,
+        "retry_regrasped": 5
+      },
+      "end": {
+        "grasp_ever": 30,
+        "lift_ever": 29,
+        "current_lift_hold": 27,
+        "home_success_ever": 0,
+        "home_current": 0,
+        "verified_failed": 7,
+        "verified_opened": 7,
+        "verified_regrasped": 5,
+        "verified_recovered": 5,
+        "retry_failed_close": 5,
+        "retry_opened": 5,
+        "retry_regrasped": 5
+      }
+    },
+    "heldout": [
+      {
+        "seed": 941214,
+        "n": 32,
+        "iteration": null,
+        "phase": "finetune_dense_home",
+        "evaluation": 12,
+        "ever": {
+          "grasp_ever": 31,
+          "lift_ever": 30,
+          "current_lift_hold": 31,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 6,
+          "verified_opened": 6,
+          "verified_regrasped": 5,
+          "verified_recovered": 5,
+          "retry_failed_close": 2,
+          "retry_opened": 1,
+          "retry_regrasped": 1
+        },
+        "end": {
+          "grasp_ever": 31,
+          "lift_ever": 30,
+          "current_lift_hold": 30,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 6,
+          "verified_opened": 6,
+          "verified_regrasped": 5,
+          "verified_recovered": 5,
+          "retry_failed_close": 2,
+          "retry_opened": 1,
+          "retry_regrasped": 1
+        }
+      },
+      {
+        "seed": 941216,
+        "n": 32,
+        "iteration": null,
+        "phase": "finetune_dense_home",
+        "evaluation": 13,
+        "ever": {
+          "grasp_ever": 32,
+          "lift_ever": 29,
+          "current_lift_hold": 30,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 6,
+          "verified_opened": 6,
+          "verified_regrasped": 5,
+          "verified_recovered": 5,
+          "retry_failed_close": 3,
+          "retry_opened": 3,
+          "retry_regrasped": 3
+        },
+        "end": {
+          "grasp_ever": 32,
+          "lift_ever": 29,
+          "current_lift_hold": 29,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 6,
+          "verified_opened": 6,
+          "verified_regrasped": 5,
+          "verified_recovered": 5,
+          "retry_failed_close": 3,
+          "retry_opened": 3,
+          "retry_regrasped": 3
+        }
+      }
+    ],
+    "artifacts": [
+      "GRASP_BENCHMARK.jsonl",
+      "fleet_metrics.jsonl",
+      "PPO_UPDATES.jsonl",
+      "HOME_EVAL_LANES.jsonl"
+    ]
+  },
+  "ours_pick_dense_home_decay1_finetune_7009_20261201_r1": {
+    "status": "completed",
+    "gpu": 1,
+    "root": "/myhome/lpy/claude_exp_queue_20261027/pick_dense_home_decay1_finetune_7009_20261201_r1",
+    "cap": 2048000,
+    "laststep": "Epoch: 50, global_step=2007040",
+    "init": {
+      "FINETUNE_INITIALIZATION.json": {
+        "checkpoint": "/myhome/lpy/claude_exp_queue_20261027/pick_dense_home_decay1_finetune_7009_20261201_r1/parent_model.pt",
+        "checkpoint_sha256": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+        "new_training_steps": 2048000,
+        "learning_rate": 2E-05
+      },
+      "FINETUNE_PLAN.json": {
+        "parent_job": "ours_pick_reflong_full_hold_7009_20261125_r1",
+        "parent_checkpoint": "/myhome/lpy/claude_exp_queue_20261027/pick_reflong_full_hold_20261125_r1/runs/ours_pick_reflong_full_hold_7009_20261125_r1_1/final_ckpt.pt",
+        "parent_sha256": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+        "parent_training_steps": 125829120,
+        "preserved_base_reward_sha256": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f"
+      }
+    },
+    "latest": [
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 36,
+        "phase": "finetune_dense_home",
+        "evaluation": 8,
+        "ever": {
+          "grasp_ever": 30,
+          "lift_ever": 28,
+          "current_lift_hold": 29,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 4,
+          "verified_opened": 2,
+          "verified_regrasped": 2,
+          "verified_recovered": 2,
+          "retry_failed_close": 4,
+          "retry_opened": 2,
+          "retry_regrasped": 2
+        },
+        "end": {
+          "grasp_ever": 30,
+          "lift_ever": 28,
+          "current_lift_hold": 27,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 4,
+          "verified_opened": 2,
+          "verified_regrasped": 2,
+          "verified_recovered": 2,
+          "retry_failed_close": 4,
+          "retry_opened": 2,
+          "retry_regrasped": 2
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 41,
+        "phase": "finetune_dense_home",
+        "evaluation": 9,
+        "ever": {
+          "grasp_ever": 28,
+          "lift_ever": 25,
+          "current_lift_hold": 27,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 7,
+          "verified_opened": 1,
+          "verified_regrasped": 1,
+          "verified_recovered": 1,
+          "retry_failed_close": 2,
+          "retry_opened": 1,
+          "retry_regrasped": 1
+        },
+        "end": {
+          "grasp_ever": 28,
+          "lift_ever": 25,
+          "current_lift_hold": 25,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 7,
+          "verified_opened": 1,
+          "verified_regrasped": 1,
+          "verified_recovered": 1,
+          "retry_failed_close": 2,
+          "retry_opened": 1,
+          "retry_regrasped": 1
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 46,
+        "phase": "finetune_dense_home",
+        "evaluation": 10,
+        "ever": {
+          "grasp_ever": 29,
+          "lift_ever": 28,
+          "current_lift_hold": 28,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 3,
+          "verified_opened": 2,
+          "verified_regrasped": 1,
+          "verified_recovered": 0,
+          "retry_failed_close": 2,
+          "retry_opened": 1,
+          "retry_regrasped": 1
+        },
+        "end": {
+          "grasp_ever": 29,
+          "lift_ever": 28,
+          "current_lift_hold": 27,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 3,
+          "verified_opened": 2,
+          "verified_regrasped": 1,
+          "verified_recovered": 0,
+          "retry_failed_close": 2,
+          "retry_opened": 1,
+          "retry_regrasped": 1
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 51,
+        "phase": "finetune_dense_home",
+        "evaluation": 11,
+        "ever": {
+          "grasp_ever": 30,
+          "lift_ever": 27,
+          "current_lift_hold": 29,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 5,
+          "verified_opened": 3,
+          "verified_regrasped": 2,
+          "verified_recovered": 2,
+          "retry_failed_close": 0,
+          "retry_opened": 0,
+          "retry_regrasped": 0
+        },
+        "end": {
+          "grasp_ever": 30,
+          "lift_ever": 27,
+          "current_lift_hold": 26,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 5,
+          "verified_opened": 3,
+          "verified_regrasped": 2,
+          "verified_recovered": 2,
+          "retry_failed_close": 0,
+          "retry_opened": 0,
+          "retry_regrasped": 0
+        }
+      }
+    ],
+    "best_home": {
+      "seed": 20261010,
+      "n": 32,
+      "iteration": 51,
+      "phase": "finetune_dense_home",
+      "evaluation": 11,
+      "ever": {
+        "grasp_ever": 30,
+        "lift_ever": 27,
+        "current_lift_hold": 29,
+        "home_success_ever": 0,
+        "home_current": 0,
+        "verified_failed": 5,
+        "verified_opened": 3,
+        "verified_regrasped": 2,
+        "verified_recovered": 2,
+        "retry_failed_close": 0,
+        "retry_opened": 0,
+        "retry_regrasped": 0
+      },
+      "end": {
+        "grasp_ever": 30,
+        "lift_ever": 27,
+        "current_lift_hold": 26,
+        "home_success_ever": 0,
+        "home_current": 0,
+        "verified_failed": 5,
+        "verified_opened": 3,
+        "verified_regrasped": 2,
+        "verified_recovered": 2,
+        "retry_failed_close": 0,
+        "retry_opened": 0,
+        "retry_regrasped": 0
+      }
+    },
+    "heldout": [
+      {
+        "seed": 941214,
+        "n": 32,
+        "iteration": null,
+        "phase": "finetune_dense_home",
+        "evaluation": 12,
+        "ever": {
+          "grasp_ever": 32,
+          "lift_ever": 26,
+          "current_lift_hold": 29,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 10,
+          "verified_opened": 7,
+          "verified_regrasped": 7,
+          "verified_recovered": 6,
+          "retry_failed_close": 6,
+          "retry_opened": 4,
+          "retry_regrasped": 4
+        },
+        "end": {
+          "grasp_ever": 32,
+          "lift_ever": 26,
+          "current_lift_hold": 26,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 10,
+          "verified_opened": 7,
+          "verified_regrasped": 7,
+          "verified_recovered": 6,
+          "retry_failed_close": 6,
+          "retry_opened": 4,
+          "retry_regrasped": 4
+        }
+      },
+      {
+        "seed": 941216,
+        "n": 32,
+        "iteration": null,
+        "phase": "finetune_dense_home",
+        "evaluation": 13,
+        "ever": {
+          "grasp_ever": 30,
+          "lift_ever": 25,
+          "current_lift_hold": 28,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 5,
+          "verified_opened": 3,
+          "verified_regrasped": 2,
+          "verified_recovered": 2,
+          "retry_failed_close": 2,
+          "retry_opened": 2,
+          "retry_regrasped": 1
+        },
+        "end": {
+          "grasp_ever": 30,
+          "lift_ever": 25,
+          "current_lift_hold": 25,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 5,
+          "verified_opened": 3,
+          "verified_regrasped": 2,
+          "verified_recovered": 2,
+          "retry_failed_close": 2,
+          "retry_opened": 2,
+          "retry_regrasped": 1
+        }
+      }
+    ],
+    "artifacts": [
+      "GRASP_BENCHMARK.jsonl",
+      "fleet_metrics.jsonl",
+      "PPO_UPDATES.jsonl",
+      "HOME_EVAL_LANES.jsonl"
+    ]
+  },
+  "ours_pick_home_after_grasp_finetune_7009_20261201_r1": {
+    "status": "completed",
+    "gpu": 1,
+    "root": "/myhome/lpy/claude_exp_queue_20261027/pick_home_after_grasp_finetune_7009_20261201_r1",
+    "cap": 2048000,
+    "laststep": "Epoch: 50, global_step=2007040",
+    "init": {
+      "FINETUNE_INITIALIZATION.json": {
+        "checkpoint": "/myhome/lpy/claude_exp_queue_20261027/pick_home_after_grasp_finetune_7009_20261201_r1/parent_model.pt",
+        "checkpoint_sha256": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+        "new_training_steps": 2048000,
+        "learning_rate": 2E-05
+      },
+      "FINETUNE_PLAN.json": {
+        "parent_job": "ours_pick_reflong_full_hold_7009_20261125_r1",
+        "parent_checkpoint": "/myhome/lpy/claude_exp_queue_20261027/pick_reflong_full_hold_20261125_r1/runs/ours_pick_reflong_full_hold_7009_20261125_r1_1/final_ckpt.pt",
+        "parent_sha256": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+        "parent_training_steps": 125829120,
+        "preserved_base_reward_sha256": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f",
+        "maintained_reward_terms": [
+          "approach",
+          "bilateral hold",
+          "first grasp event",
+          "gripper table-contact cost"
+        ]
+      }
+    },
+    "latest": [
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 36,
+        "phase": "finetune_dense_home",
+        "evaluation": 8,
+        "ever": {
+          "grasp_ever": 28,
+          "lift_ever": 28,
+          "current_lift_hold": 28,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 3,
+          "verified_opened": 2,
+          "verified_regrasped": 0,
+          "verified_recovered": 0,
+          "retry_failed_close": 3,
+          "retry_opened": 1,
+          "retry_regrasped": 0
+        },
+        "end": {
+          "grasp_ever": 28,
+          "lift_ever": 28,
+          "current_lift_hold": 27,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 3,
+          "verified_opened": 2,
+          "verified_regrasped": 0,
+          "verified_recovered": 0,
+          "retry_failed_close": 3,
+          "retry_opened": 1,
+          "retry_regrasped": 0
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 41,
+        "phase": "finetune_dense_home",
+        "evaluation": 9,
+        "ever": {
+          "grasp_ever": 29,
+          "lift_ever": 28,
+          "current_lift_hold": 29,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 4,
+          "verified_opened": 3,
+          "verified_regrasped": 1,
+          "verified_recovered": 1,
+          "retry_failed_close": 1,
+          "retry_opened": 1,
+          "retry_regrasped": 1
+        },
+        "end": {
+          "grasp_ever": 29,
+          "lift_ever": 28,
+          "current_lift_hold": 28,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 4,
+          "verified_opened": 3,
+          "verified_regrasped": 1,
+          "verified_recovered": 1,
+          "retry_failed_close": 1,
+          "retry_opened": 1,
+          "retry_regrasped": 1
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 46,
+        "phase": "finetune_dense_home",
+        "evaluation": 10,
+        "ever": {
+          "grasp_ever": 28,
+          "lift_ever": 28,
+          "current_lift_hold": 28,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 5,
+          "verified_opened": 2,
+          "verified_regrasped": 1,
+          "verified_recovered": 1,
+          "retry_failed_close": 0,
+          "retry_opened": 0,
+          "retry_regrasped": 0
+        },
+        "end": {
+          "grasp_ever": 28,
+          "lift_ever": 28,
+          "current_lift_hold": 28,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 5,
+          "verified_opened": 2,
+          "verified_regrasped": 1,
+          "verified_recovered": 1,
+          "retry_failed_close": 0,
+          "retry_opened": 0,
+          "retry_regrasped": 0
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 51,
+        "phase": "finetune_dense_home",
+        "evaluation": 11,
+        "ever": {
+          "grasp_ever": 29,
+          "lift_ever": 26,
+          "current_lift_hold": 26,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 6,
+          "verified_opened": 5,
+          "verified_regrasped": 2,
+          "verified_recovered": 2,
+          "retry_failed_close": 3,
+          "retry_opened": 2,
+          "retry_regrasped": 1
+        },
+        "end": {
+          "grasp_ever": 29,
+          "lift_ever": 26,
+          "current_lift_hold": 24,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 6,
+          "verified_opened": 5,
+          "verified_regrasped": 2,
+          "verified_recovered": 2,
+          "retry_failed_close": 3,
+          "retry_opened": 2,
+          "retry_regrasped": 1
+        }
+      }
+    ],
+    "best_home": {
+      "seed": 20261010,
+      "n": 32,
+      "iteration": 51,
+      "phase": "finetune_dense_home",
+      "evaluation": 11,
+      "ever": {
+        "grasp_ever": 29,
+        "lift_ever": 26,
+        "current_lift_hold": 26,
+        "home_success_ever": 0,
+        "home_current": 0,
+        "verified_failed": 6,
+        "verified_opened": 5,
+        "verified_regrasped": 2,
+        "verified_recovered": 2,
+        "retry_failed_close": 3,
+        "retry_opened": 2,
+        "retry_regrasped": 1
+      },
+      "end": {
+        "grasp_ever": 29,
+        "lift_ever": 26,
+        "current_lift_hold": 24,
+        "home_success_ever": 0,
+        "home_current": 0,
+        "verified_failed": 6,
+        "verified_opened": 5,
+        "verified_regrasped": 2,
+        "verified_recovered": 2,
+        "retry_failed_close": 3,
+        "retry_opened": 2,
+        "retry_regrasped": 1
+      }
+    },
+    "heldout": [
+      {
+        "seed": 941214,
+        "n": 32,
+        "iteration": null,
+        "phase": "finetune_dense_home",
+        "evaluation": 12,
+        "ever": {
+          "grasp_ever": 28,
+          "lift_ever": 19,
+          "current_lift_hold": 24,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 17,
+          "verified_opened": 13,
+          "verified_regrasped": 9,
+          "verified_recovered": 7,
+          "retry_failed_close": 9,
+          "retry_opened": 7,
+          "retry_regrasped": 6
+        },
+        "end": {
+          "grasp_ever": 28,
+          "lift_ever": 19,
+          "current_lift_hold": 19,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 17,
+          "verified_opened": 13,
+          "verified_regrasped": 9,
+          "verified_recovered": 7,
+          "retry_failed_close": 9,
+          "retry_opened": 7,
+          "retry_regrasped": 6
+        }
+      },
+      {
+        "seed": 941216,
+        "n": 32,
+        "iteration": null,
+        "phase": "finetune_dense_home",
+        "evaluation": 13,
+        "ever": {
+          "grasp_ever": 31,
+          "lift_ever": 23,
+          "current_lift_hold": 27,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 7,
+          "verified_opened": 6,
+          "verified_regrasped": 4,
+          "verified_recovered": 4,
+          "retry_failed_close": 5,
+          "retry_opened": 4,
+          "retry_regrasped": 3
+        },
+        "end": {
+          "grasp_ever": 31,
+          "lift_ever": 23,
+          "current_lift_hold": 20,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 7,
+          "verified_opened": 6,
+          "verified_regrasped": 4,
+          "verified_recovered": 4,
+          "retry_failed_close": 5,
+          "retry_opened": 4,
+          "retry_regrasped": 3
+        }
+      }
+    ],
+    "artifacts": [
+      "GRASP_BENCHMARK.jsonl",
+      "fleet_metrics.jsonl",
+      "PPO_UPDATES.jsonl",
+      "HOME_EVAL_LANES.jsonl"
+    ]
+  },
+  "ours_pick_home_liftshare_7009_20261201_r1": {
+    "status": "running",
+    "gpu": 1,
+    "root": "/myhome/lpy/claude_exp_queue_20261027/pick_home_liftshare_7009_20261201_r1",
+    "cap": 2048000,
+    "laststep": "Epoch: 21, global_step=819200",
+    "init": {
+      "FINETUNE_INITIALIZATION.json": {
+        "checkpoint": "/myhome/lpy/claude_exp_queue_20261027/pick_home_liftshare_7009_20261201_r1/parent_model.pt",
+        "checkpoint_sha256": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+        "new_training_steps": 2048000,
+        "learning_rate": 2E-05
+      },
+      "FINETUNE_PLAN.json": {
+        "parent_job": "ours_pick_reflong_full_hold_7009_20261125_r1",
+        "parent_checkpoint": "/myhome/lpy/claude_exp_queue_20261027/pick_reflong_full_hold_20261125_r1/runs/ours_pick_reflong_full_hold_7009_20261125_r1_1/final_ckpt.pt",
+        "parent_sha256": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+        "parent_training_steps": 125829120,
+        "preserved_base_reward_sha256": "a35a695b60e2de1b48c7c77531bc0d9705f0d5e6e238f83b5e9401017c07742f"
+      }
+    },
+    "latest": [
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 1,
+        "phase": "finetune_dense_home",
+        "evaluation": 1,
+        "ever": {
+          "grasp_ever": 29,
+          "lift_ever": 27,
+          "current_lift_hold": 27,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 7,
+          "verified_opened": 3,
+          "verified_regrasped": 3,
+          "verified_recovered": 3,
+          "retry_failed_close": 4,
+          "retry_opened": 3,
+          "retry_regrasped": 3
+        },
+        "end": {
+          "grasp_ever": 29,
+          "lift_ever": 27,
+          "current_lift_hold": 26,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 7,
+          "verified_opened": 3,
+          "verified_regrasped": 3,
+          "verified_recovered": 3,
+          "retry_failed_close": 4,
+          "retry_opened": 3,
+          "retry_regrasped": 3
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 6,
+        "phase": "finetune_dense_home",
+        "evaluation": 2,
+        "ever": {
+          "grasp_ever": 28,
+          "lift_ever": 25,
+          "current_lift_hold": 28,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 7,
+          "verified_opened": 2,
+          "verified_regrasped": 2,
+          "verified_recovered": 1,
+          "retry_failed_close": 4,
+          "retry_opened": 3,
+          "retry_regrasped": 3
+        },
+        "end": {
+          "grasp_ever": 28,
+          "lift_ever": 25,
+          "current_lift_hold": 24,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 7,
+          "verified_opened": 2,
+          "verified_regrasped": 2,
+          "verified_recovered": 1,
+          "retry_failed_close": 4,
+          "retry_opened": 3,
+          "retry_regrasped": 3
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 11,
+        "phase": "finetune_dense_home",
+        "evaluation": 3,
+        "ever": {
+          "grasp_ever": 31,
+          "lift_ever": 31,
+          "current_lift_hold": 31,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 3,
+          "verified_opened": 2,
+          "verified_regrasped": 2,
+          "verified_recovered": 2,
+          "retry_failed_close": 6,
+          "retry_opened": 2,
+          "retry_regrasped": 2
+        },
+        "end": {
+          "grasp_ever": 31,
+          "lift_ever": 31,
+          "current_lift_hold": 29,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 3,
+          "verified_opened": 2,
+          "verified_regrasped": 2,
+          "verified_recovered": 2,
+          "retry_failed_close": 6,
+          "retry_opened": 2,
+          "retry_regrasped": 2
+        }
+      },
+      {
+        "seed": 20261010,
+        "n": 32,
+        "iteration": 16,
+        "phase": "finetune_dense_home",
+        "evaluation": 4,
+        "ever": {
+          "grasp_ever": 30,
+          "lift_ever": 26,
+          "current_lift_hold": 28,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 4,
+          "verified_opened": 3,
+          "verified_regrasped": 1,
+          "verified_recovered": 1,
+          "retry_failed_close": 5,
+          "retry_opened": 1,
+          "retry_regrasped": 0
+        },
+        "end": {
+          "grasp_ever": 30,
+          "lift_ever": 26,
+          "current_lift_hold": 26,
+          "home_success_ever": 0,
+          "home_current": 0,
+          "verified_failed": 4,
+          "verified_opened": 3,
+          "verified_regrasped": 1,
+          "verified_recovered": 1,
+          "retry_failed_close": 5,
+          "retry_opened": 1,
+          "retry_regrasped": 0
+        }
+      }
+    ],
+    "best_home": {
+      "seed": 20261010,
+      "n": 32,
+      "iteration": 16,
+      "phase": "finetune_dense_home",
+      "evaluation": 4,
+      "ever": {
+        "grasp_ever": 30,
+        "lift_ever": 26,
+        "current_lift_hold": 28,
+        "home_success_ever": 0,
+        "home_current": 0,
+        "verified_failed": 4,
+        "verified_opened": 3,
+        "verified_regrasped": 1,
+        "verified_recovered": 1,
+        "retry_failed_close": 5,
+        "retry_opened": 1,
+        "retry_regrasped": 0
+      },
+      "end": {
+        "grasp_ever": 30,
+        "lift_ever": 26,
+        "current_lift_hold": 26,
+        "home_success_ever": 0,
+        "home_current": 0,
+        "verified_failed": 4,
+        "verified_opened": 3,
+        "verified_regrasped": 1,
+        "verified_recovered": 1,
+        "retry_failed_close": 5,
+        "retry_opened": 1,
+        "retry_regrasped": 0
+      }
+    },
+    "heldout": [],
+    "artifacts": [
+      "HOME_RETURN_EVAL.jsonl",
+      "fleet_metrics.jsonl",
+      "PPO_UPDATES.jsonl",
+      "HOME_EVAL_LANES.jsonl"
+    ]
+  },
+  "liftshare_latest_verified": {
+    "status": "running",
+    "eval_steps": 819200,
+    "latest": {
+      "control": "absolute",
+      "reward": "reflong_full_hold",
+      "phase": "finetune_dense_home",
+      "evaluation": 5,
+      "n": 32,
+      "seed": 20261010,
+      "checkpoint_iteration": 21,
+      "ever": {
+        "retry_failed_close": 5,
+        "retry_opened": 3,
+        "retry_regrasped": 3,
+        "grasp_ever": 29,
+        "lift_ever": 27,
+        "current_lift_hold": 28,
+        "verified_failed": 5,
+        "verified_opened": 4,
+        "verified_regrasped": 3,
+        "verified_recovered": 2,
+        "home_success_ever": 0,
+        "home_current": 0
+      },
+      "at_end": {
+        "retry_failed_close": 5,
+        "retry_opened": 3,
+        "retry_regrasped": 3,
+        "grasp_ever": 29,
+        "lift_ever": 27,
+        "current_lift_hold": 26,
+        "verified_failed": 5,
+        "verified_opened": 4,
+        "verified_regrasped": 3,
+        "verified_recovered": 2,
+        "home_success_ever": 0,
+        "home_current": 0
+      },
+      "mean": {
+        "action": 1.1227186918258667,
+        "close_saturated": 0.7710937857627869,
+        "open_command": 0.1298828125,
+        "closed_fraction": 0.6949164271354675,
+        "pair": 0.742480456829071,
+        "home_active": 0.7342773675918579,
+        "home_reward_raw": 0.5230740308761597,
+        "home_dense_raw": 0.5230740308761597,
+        "home_error_l2": 1.9184668064117432,
+        "held_lift_fraction": 0.702929675579071,
+        "touch_table": 0.01220703125,
+        "tcp_distance": 4.07433557510376
+      },
+      "reopen_given_failed": 0.6,
+      "regrasp_given_reopened": 1.0,
+      "time_unix": 1796133464.5532396
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "host": "22",
+  "started": "2026-11-30T20:51:44.244886+08:00",
+  "finished": "2026-11-30T20:51:44.838716+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "\"\"\"One shared visual PPO actor; normal and recorded-own-grasp training starts, ordinary evaluation always empty.\"\"\"\nimport os,sys,time,json,gc,random,hashlib,traceback,subprocess,shutil\nfrom pathlib import Path\nROOT=Path(__file__).resolve().parent\nSOURCE=Path('/home/lpy/claude_exp/pa_home_splitclip_20261101')\nfrom support import atomic_json,sha,capture_rng,restore_rng\nW=ROOT/'artifacts'\ndef save(name,data):atomic_json(W/name,data)\ndef model_digest(model):\n h=hashlib.sha256()\nSOURCE=Path('/home/lpy/claude_exp/pa_home_splitclip_20261101')\n sys.path.insert(0,str(SOURCE));os.environ['STD_JSON_SHA256']='03e5d07d0ff61c835d843f5be514103df03ad83443fdb09cc9974f326cfa5c95'\n import asset_cache,std_patch,importlib.util,runtime_audit\n sys.path.insert(0,str(ROOT))\n hm.E.compute_dense_reward=environment_dense_reward\n  **std_patch.config_from_v22()),rgb=True,depth=False,state=True)\n{'PYTHONNOUSERSITE': '1', 'WANDB_MODE': 'disabled', 'MS_ASSET_DIR': '/home/lpy/.maniskill', 'OPENBLAS_NUM_THREADS': '1', 'NO_ALBUMENTATIONS_UPDATE': '1', 'TMPDIR': '/home/lpy/claude_exp/pa_cp3062_policy_rgb_22_20261126_r1/tmp', 'PA_CANONICAL_JOB_ID': 'pa_cp3062_policy_rgb_22_20261126_r1'}\n"
+}

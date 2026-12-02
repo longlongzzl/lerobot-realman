@@ -1,0 +1,43 @@
+{
+  "host": "22",
+  "started": "2026-11-27T00:40:07.959703+08:00",
+  "finished": "2026-11-27T00:40:08.656654+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_aligned_home_22_20261127_r2",
+    "status": "failed",
+    "gpu": 1,
+    "reason": null,
+    "exit_code": 1,
+    "worker_pid": 26933,
+    "guard_mib": 26540,
+    "log": [
+      "    import mani_skill",
+      "  File \"/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r2/runtime/mani_skill/__init__.py\", line 70, in <module>",
+      "    from .envs import *",
+      "  File \"/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r2/runtime/mani_skill/envs/__init__.py\", line 1, in <module>",
+      "    from .scenes import *",
+      "  File \"/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r2/runtime/mani_skill/envs/scenes/__init__.py\", line 1, in <module>",
+      "    from mani_skill.utils.registration import register_env",
+      "  File \"/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r2/runtime/mani_skill/utils/registration.py\", line 15, in <module>",
+      "    from mani_skill.utils import assets, download_asset",
+      "  File \"/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r2/runtime/mani_skill/utils/assets/__init__.py\", line 1, in <module>",
+      "    from .data import (",
+      "  File \"/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r2/runtime/mani_skill/utils/assets/data.py\", line 210, in <module>",
+      "    initialize_data_sources()",
+      "  File \"/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r2/runtime/mani_skill/utils/assets/data.py\", line 82, in initialize_data_sources",
+      "    model_ids = set(io_utils.load_json(model_json).keys())",
+      "  File \"/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r2/runtime/mani_skill/utils/io_utils.py\", line 31, in load_json",
+      "    f = open(filename, \"rt\")",
+      "FileNotFoundError: [Errno 2] No such file or directory: '/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r2/runtime/mani_skill/assets/partnet_mobility/meta/info_cabinet_drawer_train.json'"
+    ],
+    "preflight": null,
+    "lease": {
+      "status": "idle",
+      "peak_mib": 0,
+      "worker_pid": 26933
+    },
+    "gpu_apps": []
+  }
+}

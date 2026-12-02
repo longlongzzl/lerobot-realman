@@ -1,0 +1,103 @@
+{
+  "host": "zz",
+  "started": "2026-11-30T22:18:13.383025+08:00",
+  "finished": "2026-11-30T22:18:34.508568+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job": "broom_rear_3d_510_zz_1130_r1",
+    "time": 1796048314.6039703,
+    "status": "running",
+    "gpu": 7,
+    "start": {
+      "at": 1796047864.1212807,
+      "gpu": "GPU-b8329079-b7eb-db97-10f9-10579c408705",
+      "start": 754,
+      "end": 1974
+    },
+    "restore": {
+      "model": true,
+      "main_adam": true,
+      "roi_pending": true,
+      "parent_iteration": 753,
+      "new_phase_model_step": 6168576,
+      "optimizer_updates": 0,
+      "parent_sha256": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3"
+    },
+    "progress": {
+      "at": 1796048311.0157237,
+      "iteration": 755,
+      "new_model_steps": 4227072,
+      "checkpoint_model_steps": 6184960,
+      "phase_cap": 10002432,
+      "recovery_segment_model_steps": 16384,
+      "recovery_segment_cap": 10002432,
+      "origin_completed_policy_controls": 4194304,
+      "last_main_updates": 128,
+      "last_planned_updates": 128,
+      "score_stop_enabled": false
+    },
+    "rounds": 2,
+    "steps": 16384,
+    "updates": 256,
+    "last": [
+      [
+        754,
+        128
+      ],
+      [
+        755,
+        128
+      ]
+    ],
+    "lease": "/data-training/zz/claude_robot_rl/claude_gpu_leases/gpu7_queue_broom_rear_3d_510_zz_1130_r1/owner.json",
+    "scene": {
+      "issued": 1160,
+      "completed": 1160,
+      "reset_poisoned": false
+    },
+    "native_gate": {
+      "passed": true,
+      "full_rebuilds": 8,
+      "partial_reset_nonreset_poses_within_float32_roundtrip_bound": true,
+      "partial_reset_precision": {
+        "passed": true,
+        "position_error_m": 2.9802322387695312e-08,
+        "position_bound_m": 1.430511474609375e-05,
+        "quaternion_component_error": 4.76837158203125e-07,
+        "quaternion_bound": 4.76837158203125e-07,
+        "joint_error_rad": 0.0,
+        "joint_bound_rad": 7.94288382621744e-07,
+        "float32_epsilon": 1.1920928955078125e-07,
+        "world_coordinate_scale_m": 30.0,
+        "criterion": "four float32 rounding units at actual world coordinate scale; original task thresholds unchanged"
+      },
+      "partial_reset_meshes_and_scales_bitwise_unchanged": true,
+      "materials_and_cooked_mass_readback": true,
+      "paper_shape": [
+        128,
+        162,
+        3
+      ],
+      "optimizer_updates": 0,
+      "scope": "native reset/geometry/material/platform gate, not a policy success score"
+    },
+    "pipeline": {
+      "passed": true,
+      "controls": 8192,
+      "candidate": false,
+      "affected_lane_controls": 0,
+      "before_first_ppo": true
+    },
+    "health": "{\"iteration\": 754, \"policy_controls\": 8192, \"main_updates\": 128, \"at\": 1796048217.7253327, \"healthy\": true}\n{\"iteration\": 755, \"policy_controls\": 16384, \"main_updates\": 128, \"at\": 1796048310.4459574, \"healthy\": true}\n",
+    "log": ".401616096496582], \"time\": 1796048310.4620779, \"process_mib\": 7290, \"allocated_mib\": 251.5380859375, \"reserved_mib\": 1064.0, \"iteration_observed_episodes\": 192, \"iteration_landed_episodes\": 16, \"iteration_reward_receivers\": 11, \"iteration_reward_episode_rate\": 0.057291666666666664, \"iteration_landed_reward_episode_rate\": 0.6875}\nRESUME15_SAVED {\"path\": \"/data-training/zz/claude_robot_rl/out/broom_rear_3d_510_zz_1130_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_755.pt\", \"model\": \"/data-training/zz/claude_robot_rl/out/broom_rear_3d_510_zz_1130_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_755_model.pt\", \"completed_iteration\": 755, \"sha256\": \"1d032086ec296a0e90c5005819a74f4797210aeda17a473f6d9721e99c0ed5f0\", \"model_sha256\": \"3b18330b2755149abd44cbc5199740ecaedabb04d58197fa990ea7f6208c6229\", \"adam_states\": 40, \"roi_adam_states\": 18, \"rng\": [\"torch\", \"cuda\", \"numpy\", \"python\"]}\nEpoch: 756, global_step=6184960\n/data-training/zz/claude_robot_rl/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n",
+    "sup": "",
+    "result": null,
+    "serial": {
+      "id": "broom_rear_3d_510_zz_1130_r1",
+      "started": 1796047838.0447073,
+      "workdir": "/data-training/zz/claude_robot_rl/out/broom_rear_3d_510_zz_1130_r1"
+    },
+    "events": " \"event\": \"admission_paused\", \"ram\": 0.8339411230594297, \"storage_ok\": true}\n{\"time\": 1796048173.3626328, \"event\": \"admission_paused\", \"ram\": 0.8338645070278912, \"storage_ok\": true}\n{\"time\": 1796048203.6568809, \"event\": \"admission_paused\", \"ram\": 0.8338253775041249, \"storage_ok\": true}\n{\"time\": 1796048233.8908875, \"event\": \"admission_paused\", \"ram\": 0.8335814842727859, \"storage_ok\": true}\n{\"time\": 1796048264.112433, \"event\": \"admission_paused\", \"ram\": 0.833584440944425, \"storage_ok\": true}\n{\"time\": 1796048294.3681417, \"event\": \"admission_paused\", \"ram\": 0.8335712476017078, \"storage_ok\": true}\n"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "state": "completed",
+  "reason": null,
+  "roles": {
+    "parent": {
+      "n": 96,
+      "grasp": 87,
+      "failed": 6,
+      "recovered": 3,
+      "lift": 84,
+      "held": 81,
+      "clean": 80,
+      "net_closer": 67,
+      "closer_by_020": 0,
+      "median_net": -0.0791,
+      "median_end": 1.747,
+      "capped_mean_end": 1.9451,
+      "strict_home": 0,
+      "strict_ever": 0
+    },
+    "A": {
+      "n": 96,
+      "grasp": 89,
+      "failed": 11,
+      "recovered": 4,
+      "lift": 83,
+      "held": 83,
+      "clean": 79,
+      "net_closer": 73,
+      "closer_by_020": 0,
+      "median_net": -0.0832,
+      "median_end": 1.7251,
+      "capped_mean_end": 1.8953,
+      "strict_home": 0,
+      "strict_ever": 0
+    },
+    "B": {
+      "n": 96,
+      "grasp": 84,
+      "failed": 10,
+      "recovered": 7,
+      "lift": 80,
+      "held": 79,
+      "clean": 75,
+      "net_closer": 67,
+      "closer_by_020": 0,
+      "median_net": -0.0764,
+      "median_end": 1.6936,
+      "capped_mean_end": 1.9207,
+      "strict_home": 0,
+      "strict_ever": 0
+    }
+  },
+  "comparison": {
+    "A_to_B": {
+      "n": 96,
+      "both_clean": 69,
+      "better_motion": 17,
+      "median_diff_motion": 0.014,
+      "median_diff_end": -0.0317,
+      "held_gain": 2,
+      "held_loss": 6
+    },
+    "parent_to_B": {
+      "n": 96,
+      "both_clean": 70,
+      "better_motion": 42,
+      "median_diff_motion": -0.0061,
+      "median_diff_end": -0.0586,
+      "held_gain": 5,
+      "held_loss": 7
+    }
+  },
+  "complete": true,
+  "weights": {
+    "parent": {
+      "path": "/myhome/lpy/claude_exp_queue_20261027/pick_signed2_from_liftshare10m_3m_7009_20261202_r1/parent_model.pt",
+      "sha256": "370cc37312505ac17425e6621ea3207a4a0fdef96863f74d297a72932028650e",
+      "trained_steps": 0
+    },
+    "A": {
+      "path": "/myhome/lpy/claude_exp_queue_20261027/pick_exact320_from_liftshare10m_7009_20261202_r1/runs/ours_pick_exact320_from_liftshare10m_7009_20261202_r1_1/ckpt_76_success0.000.pt",
+      "sha256": "8552107fce390c9191f3099d2447c77fc58d5c2652dbadcdfa71bd3c3f47b9ba",
+      "trained_steps": 3072000
+    },
+    "B": {
+      "path": "/myhome/lpy/claude_exp_queue_20261027/pick_signed2_from_liftshare10m_3m_7009_20261202_r1/runs/ours_pick_signed2_from_liftshare10m_3m_7009_20261202_r1_1/final_ckpt.pt",
+      "sha256": "2387e4cb0f8f03a906385b91536a85ba4bb1b9a04799b5915a9d151b3ece94d2",
+      "trained_steps": 3072000
+    }
+  },
+  "initial_max_physical_error": 0.0,
+  "obs_exact": true
+}

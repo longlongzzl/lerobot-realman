@@ -1,0 +1,61 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T18:46:22.044834+08:00",
+  "finished": "2026-12-01T18:46:29.218295+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "pipeline_cup_nesting_revision_2222_20261201_r2",
+    "status": "completed",
+    "gpu": 3,
+    "peak_mib": 9677,
+    "train_steps": 131072,
+    "adam": 2048,
+    "scored_episodes": 48,
+    "scene_seeds": [
+      160401,
+      160402,
+      160403
+    ],
+    "baseline": {
+      "counts": {
+        "first_within_25mm": 0,
+        "first_bilateral_contact": 0,
+        "first_sustained_grasp": 0,
+        "first_held_lift": 0,
+        "first_insert_geometry": 0,
+        "first_insert_after_lift": 0,
+        "first_released_seat": 0,
+        "first_stable_success": 0,
+        "success_at_end": 0
+      },
+      "closest_grasp_target_m": [
+        0.034860312938690186,
+        0.04031291976571083,
+        0.04841361194849014
+      ],
+      "checkpoint_sha256": "83849cbefb6db5f6101f79af1c42aafa4a6047fc1d3a982a769415f95356d3fb"
+    },
+    "revision": {
+      "counts": {
+        "first_within_25mm": 0,
+        "first_bilateral_contact": 0,
+        "first_sustained_grasp": 0,
+        "first_held_lift": 0,
+        "first_insert_geometry": 0,
+        "first_insert_after_lift": 0,
+        "first_released_seat": 0,
+        "first_stable_success": 0,
+        "success_at_end": 0
+      },
+      "closest_grasp_target_m": [
+        0.027831923216581345,
+        0.033025797456502914,
+        0.03850486874580383
+      ],
+      "checkpoint_sha256": "4bc22d2986abc9c08d2b0a21d3f2f970aeab379369d6f7dd1069c19899b97d7c"
+    },
+    "final_ckpt": "/data4/py/cup_nesting_revision_2222_20261201_r2/runs/cup_nesting_paper_revision_113002/final_ckpt.pt",
+    "trace": "/data4/py/cup_nesting_revision_2222_20261201_r2/final_eval/trace.npz"
+  }
+}

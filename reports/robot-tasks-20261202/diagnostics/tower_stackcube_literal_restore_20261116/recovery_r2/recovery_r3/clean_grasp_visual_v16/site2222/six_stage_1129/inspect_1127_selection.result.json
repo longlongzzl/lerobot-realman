@@ -1,0 +1,58 @@
+{
+  "id": "cf99c36ddfce45ecb593843b7b95d28a",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "entries": [],
+    "id": "ours_tower_green_postlift_red_topple_s1_2222_20261127_r1",
+    "reward": "tower_green_postlift_red_topple_v1",
+    "python": "/data4/py/baseline_validation_22/venv/bin/python",
+    "command": [
+      "/data4/py/baseline_validation_22/venv/bin/python",
+      "-B",
+      "-u",
+      "/data4/py/codex_tower_green_postlift_red_topple_s1_2222_20261127_r1/site_entry.py"
+    ],
+    "ppo": "original_R3",
+    "pinned": 75,
+    "files": {
+      "literal_two_placements.py": [
+        "68befbe184dc44876b842a3f63d16d84963aa390a44dcafe49c9499f56d75797",
+        "68befbe184dc44876b842a3f63d16d84963aa390a44dcafe49c9499f56d75797"
+      ],
+      "green_carry_training.py": [
+        "88c632012113f2c6d062f7e96ce43d24cf6455796aa3bed83eeba6b0f8b94340",
+        "88c632012113f2c6d062f7e96ce43d24cf6455796aa3bed83eeba6b0f8b94340"
+      ],
+      "reference/working_stack_training.py": [
+        "8b1b1197ebe92ed7c5492b1b18bd87ec248b917606d56367b356d05cb8b1af96",
+        "8b1b1197ebe92ed7c5492b1b18bd87ec248b917606d56367b356d05cb8b1af96"
+      ],
+      "TRAIN_ENV.json": [
+        "eca9c89f9377dc9079d0b7be7f3d966e6c811726a876c531bb53c47472d147aa",
+        "eca9c89f9377dc9079d0b7be7f3d966e6c811726a876c531bb53c47472d147aa"
+      ],
+      "TRAIN_CONFIG.json": [
+        "cb5d1b91ea7a7b2eb3b7d5a0846af38eec014dee727b40508456542ecb35d7ef",
+        "cb5d1b91ea7a7b2eb3b7d5a0846af38eec014dee727b40508456542ecb35d7ef"
+      ],
+      "full_training_bridge.py": [
+        "4fb6cf765e68a1c3c670cbc08d8bfe5ea432b1fa88fbed13aa6793fee534bdee",
+        "4fb6cf765e68a1c3c670cbc08d8bfe5ea432b1fa88fbed13aa6793fee534bdee"
+      ]
+    },
+    "eval": [
+      "evaluation_2441.json"
+    ],
+    "loader": [
+      "from green_carry_training import Context,load_training_module"
+    ]
+  },
+  "host": "2222",
+  "started": "2026-12-01T14:26:20.088486+08:00",
+  "finished": "2026-12-01T14:26:20.203437+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

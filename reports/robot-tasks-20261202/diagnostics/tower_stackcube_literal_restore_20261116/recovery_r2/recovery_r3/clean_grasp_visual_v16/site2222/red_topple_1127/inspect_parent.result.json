@@ -1,0 +1,31 @@
+{
+  "id": "3be8b0a03ef242e887e71b4c2f8f24e0",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "active": [],
+    "eval_sources": {
+      "full_training_bridge.py": [
+        [
+          199,
+          "                scenes.append(dict(seed=int(seed), episodes=32, success=int(success.sum()), success_flags=success.cpu().tolist(), original_episode_end_steps=terminal_steps.cpu().tolist(), no"
+        ],
+        [
+          209,
+          "        result['physical_quality_counts'] = {k: [sum((x['physical_quality'][k][j] for x in scenes)) for j in range(2)] for k in ['grasp3_counts', 'stable_lift4cm10_counts', 'end_held4cm_coun"
+        ],
+        [
+          210,
+          "        result['placement_counts'] = {k: sum((x['physical_quality']['placement_counts'][k] for x in scenes)) for k in scenes[0]['physical_quality']['placement_counts']}"
+        ]
+      ]
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-27T12:46:59.601761+08:00",
+  "finished": "2026-11-27T12:46:59.795217+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

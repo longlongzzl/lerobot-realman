@@ -1,0 +1,49 @@
+{
+  "step": 2015232,
+  "adam": 41129,
+  "current": {
+    "status": "completed",
+    "rc": 0,
+    "completed": 64,
+    "episodes": {
+      "within_4cm": 48,
+      "aligned": 3,
+      "aligned_open": 3,
+      "red_finger_contact": 8,
+      "physical_grasp": 0,
+      "eligible_close": 3,
+      "carrying": 0,
+      "red_open_anywhere": 64,
+      "closed_at_red": 0
+    },
+    "ticks": {
+      "within_4cm": 9647,
+      "aligned": 43,
+      "aligned_open": 43,
+      "red_finger_contact": 602,
+      "physical_grasp": 0,
+      "eligible_close": 43,
+      "carrying": 0,
+      "red_open_anywhere": 19200,
+      "closed_at_red": 0
+    },
+    "median": {
+      "nearest": 0.03397476300597191,
+      "nearest_xy": 0.0173161793500185,
+      "nearest_z": 0.04020664095878601,
+      "opening_at_nearest": 0.9964760839939117
+    },
+    "tcp_api_difference_m": 0.0,
+    "passed": true
+  },
+  "video": {
+    "file": "D:\\codex_project\\机器人\\outputs\\Tower_六阶段奖励_20261129\\Tower_HOME_2015232_fixed_30001_lane00.mp4",
+    "frames": 75,
+    "seed": 30001,
+    "lane": 0,
+    "full": false,
+    "ordered": false,
+    "step": 2015232,
+    "sha": "94446fe47fb02f43310abdd2fd8e63fca26209c7fb6755da3f56079be8c45221"
+  }
+}

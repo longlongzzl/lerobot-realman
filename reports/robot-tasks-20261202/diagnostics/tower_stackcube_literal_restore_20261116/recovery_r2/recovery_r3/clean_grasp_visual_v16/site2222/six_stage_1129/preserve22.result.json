@@ -1,0 +1,11 @@
+{
+  "host": "22",
+  "started": "2026-12-01T14:22:01.345636+08:00",
+  "finished": "2026-12-01T14:22:02.019258+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "no_placement_event",
+    "iteration": 2441
+  }
+}

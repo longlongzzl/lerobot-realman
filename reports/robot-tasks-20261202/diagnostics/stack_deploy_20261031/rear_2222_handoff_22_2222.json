@@ -1,0 +1,15 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T16:07:40.484598+08:00",
+  "finished": "2026-11-30T16:07:44.319650+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "held": true,
+    "job": "broom_rear_stage_510_20261129_r1_from_1291",
+    "to_host": "22",
+    "remote_job": "broom_rear_stage_510_20261129_r1_from_1291_22",
+    "checkpoint": "4672d5221aa5dba83ca8e21bfa04a58a632d8862905114154c6fd50f4e13f73b",
+    "time": 1796026064.3370616
+  }
+}

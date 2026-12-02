@@ -1,0 +1,20 @@
+{
+  "id": "e293b4d7a1ff4ae6bda70077f3136785",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_open_plateau_ppo_s1_2222_20261130_r2",
+    "result": "running",
+    "priority": 90,
+    "site": "2222",
+    "gpu": 2,
+    "eligible": []
+  },
+  "host": "2222",
+  "started": "2026-11-30T21:11:32.031242+08:00",
+  "finished": "2026-11-30T21:11:32.369225+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

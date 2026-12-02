@@ -1,0 +1,66 @@
+{
+  "host": "7009",
+  "started": "2026-11-30T21:18:30.700454+08:00",
+  "finished": "2026-11-30T21:18:31.417976+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_full_hold_episode_home_7009_20261129_r1",
+    "status": "running",
+    "supervisor_pid": 30966,
+    "worker_pid": null,
+    "gpu": 0,
+    "lease": "/myhome/lpy/claude_gpu_leases/gpu0_queue_ours_pick_full_hold_episode_home_7009_20261129_r1/owner.json",
+    "log": "/myhome/lpy/claude_exp_queue_20261027/pick_full_hold_episode_home_20261129_r1/train.log",
+    "reason": null,
+    "workdir": "/myhome/lpy/claude_exp_queue_20261027/pick_full_hold_episode_home_20261129_r1",
+    "supervisor_log": "/myhome/lpy/claude_exp_queue_20261027/pick_full_hold_episode_home_20261129_r1/supervisor.log",
+    "start_time": 1795966196.6514997,
+    "queue_tools": [
+      "unified_dispatcher.py",
+      "queue_qualify_teacher.py",
+      "unified_dispatcher.before_ops14b_canonical.py",
+      "unified_dispatcher.before_ops13.py",
+      "unified_dispatcher.before_ops10.py"
+    ],
+    "kill_sources": [
+      [
+        94,
+        "j['qualification_checked']=True;j['qualification_exit_code']=result.returncode"
+      ],
+      [
+        144,
+        "for sig,wait in [(signal.SIGTERM,5),(signal.SIGKILL,1)]:"
+      ],
+      [
+        195,
+        "def worker(path):"
+      ],
+      [
+        199,
+        "def stop(sig,frame):stopping[0]=True"
+      ],
+      [
+        200,
+        "signal.signal(signal.SIGTERM,stop);signal.signal(signal.SIGINT,stop)"
+      ],
+      [
+        201,
+        "signal.signal(signal.SIGUSR1,lambda sig,frame:detaching.__setitem__(0,True))"
+      ],
+      [
+        255,
+        "if check.returncode==0 and digest==hashlib.sha256(checkpoint.read_bytes()).hexdigest():reason='safe_yield';break"
+      ]
+    ],
+    "lease_record": {
+      "status": "running",
+      "pid": null,
+      "worker_pid": 31052,
+      "supervisor_pid": 30966,
+      "owner": "ops13",
+      "id": null,
+      "guard_mib": 22528
+    }
+  }
+}

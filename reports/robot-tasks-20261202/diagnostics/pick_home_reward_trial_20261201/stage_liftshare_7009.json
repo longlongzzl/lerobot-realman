@@ -1,0 +1,20 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T20:58:29.010355+08:00",
+  "finished": "2026-12-01T20:58:35.996295+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_home_liftshare_7009_20261201_r1",
+    "status": "queued",
+    "parent": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+    "control": "ours_pick_dense_home_decay1_finetune_7009_20261201_r1",
+    "steps": 2048000,
+    "runtime_files": 593,
+    "cpu": {
+      "baseline_decay": 1,
+      "task": "reflong_full_hold",
+      "cpu": true
+    }
+  }
+}

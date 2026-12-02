@@ -1,0 +1,149 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T21:11:00.206041+08:00",
+  "finished": "2026-12-01T21:11:00.661099+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "steps": 8002560,
+    "stats": {
+      "ever_grasp": 0.0,
+      "ever_lift": 0.0,
+      "hold_end": 0.0,
+      "first_attempt_lift": 0,
+      "verified_first_failure": 28,
+      "reopened_after_failure": 28,
+      "reclosed_after_failure": 0,
+      "regrasped_after_failure": 0,
+      "stable_lift_after_retry": 0,
+      "episodes": 64,
+      "no_monitored_attempt": 35,
+      "first_attempt_unresolved": 1,
+      "first_failure_by_reason": {
+        "empty_close": 0,
+        "lost_before_lift": 0,
+        "abandoned_before_lift": 28
+      },
+      "median_retry_success_tick": null
+    },
+    "total_attempts": 29,
+    "failure_types": {
+      "abandoned_before_lift": 28,
+      "None": 1
+    },
+    "start_ticks": [
+      62,
+      40,
+      73,
+      62,
+      70,
+      26,
+      66,
+      67,
+      27,
+      29,
+      68,
+      24,
+      27,
+      30,
+      47,
+      27,
+      73,
+      70,
+      27,
+      38,
+      24,
+      26,
+      35,
+      58,
+      27,
+      21,
+      63,
+      55,
+      32
+    ],
+    "examples": [
+      {
+        "attempts": [
+          {
+            "index": 1,
+            "start_tick": 62,
+            "reopened_tick": null,
+            "grasp_tick": null,
+            "lift_tick": null,
+            "failure_tick": 96,
+            "failure": "abandoned_before_lift",
+            "release_tick": 96
+          }
+        ],
+        "first_attempt_lift": false,
+        "verified_first_failure": true,
+        "reopened_after_failure": true,
+        "reclosed_after_failure": false,
+        "regrasped_after_failure": false,
+        "stable_lift_after_retry": false,
+        "successful_lift_tick": null,
+        "ever_grasp": 0.0,
+        "ever_lift": 0.0,
+        "hold_end": 0.0,
+        "seed": 300101,
+        "tile": 5,
+        "model_id": "1jfe0ivj"
+      },
+      {
+        "attempts": [
+          {
+            "index": 1,
+            "start_tick": 40,
+            "reopened_tick": null,
+            "grasp_tick": null,
+            "lift_tick": null,
+            "failure_tick": 85,
+            "failure": "abandoned_before_lift",
+            "release_tick": 85
+          }
+        ],
+        "first_attempt_lift": false,
+        "verified_first_failure": true,
+        "reopened_after_failure": true,
+        "reclosed_after_failure": false,
+        "regrasped_after_failure": false,
+        "stable_lift_after_retry": false,
+        "successful_lift_tick": null,
+        "ever_grasp": 0.0,
+        "ever_lift": 0.0,
+        "hold_end": 0.0,
+        "seed": 300101,
+        "tile": 6,
+        "model_id": "3rfhrd9i"
+      },
+      {
+        "attempts": [
+          {
+            "index": 1,
+            "start_tick": 73,
+            "reopened_tick": null,
+            "grasp_tick": null,
+            "lift_tick": null,
+            "failure_tick": 118,
+            "failure": "abandoned_before_lift",
+            "release_tick": 118
+          }
+        ],
+        "first_attempt_lift": false,
+        "verified_first_failure": true,
+        "reopened_after_failure": true,
+        "reclosed_after_failure": false,
+        "regrasped_after_failure": false,
+        "stable_lift_after_retry": false,
+        "successful_lift_tick": null,
+        "ever_grasp": 0.0,
+        "ever_lift": 0.0,
+        "hold_end": 0.0,
+        "seed": 300101,
+        "tile": 7,
+        "model_id": "3q783q28"
+      }
+    ]
+  }
+}

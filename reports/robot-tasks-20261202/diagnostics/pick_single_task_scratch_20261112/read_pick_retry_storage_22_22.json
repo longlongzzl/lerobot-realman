@@ -1,0 +1,57 @@
+{
+  "host": "22",
+  "started": "2026-11-27T00:41:10.058836+08:00",
+  "finished": "2026-11-27T00:41:10.826351+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "paths": {
+      "/home/lpy/claude_exp_queue_20261027": [
+        942990462976,
+        812461142016,
+        82556657664
+      ],
+      "/home/lpy": [
+        942990462976,
+        812461142016,
+        82556657664
+      ]
+    },
+    "storage_check": [
+      "def storage_ok():",
+      " if C['host']!='7001':return True",
+      " if shutil.disk_usage('/').free<5*1024**3:return False",
+      " used=int(command(['du','-sb',C['data_root']]).split()[0])",
+      " return used<=25*1024**3",
+      "def save_queue(rows):",
+      " p=R/'queue.tmp';p.write_text(''.join(json.dumps(j)+'\\n' for j in rows));p.replace(R/'queue.jsonl')",
+      "def start(j,gpu,uuid,total,others):",
+      " j['owner']='ops13'",
+      " shared=[dict(lease=str(p),task=d.get('task'),budget_mib=budget(d)) for p,d in others]",
+      " guard=int(j['peak_mib'])",
+      " j['sps_protection']=[dict(lease=str(p),log=d.get('log'),baseline=sps(d.get('log')),baseline_round=round_count(d.get('log'))) for p,d in others if tier1(p,d)]",
+      " lease=pathlib.Path(C['lease_root'])/('gpu%d_queue_%s'%(gpu,j['id']));lease.mkdir(parents=True,exist_ok=True)",
+      " for key in ['exit_code','reason','finished','observed_peak_mib','qualification_checked','qualification_exit_code','adopt_worker_pid']:j.pop(key,None)",
+      " j.update(status='starting',gpu=gpu,gpu_uuid=uuid,guard_mib=guard,lease=str(lease/'owner.json'),shared_with=shared,start_time=time.time())",
+      " atomic(lease/'owner.json',dict(status='starting',task=j['id'],priority_tier=j.get('priority_tier_requested',3),peak_budget_mib=j['peak_mib'],gpu_index=gpu,gpu_uuid=uuid,expected_peak_mib=j['peak_mib'],guard_mib=guard,shared_with=shared,dispatcher_pid=os.getpid(),owner='ops13',started=time.time()))"
+    ],
+    "runs": [
+      {
+        "id": "ours_pick_aligned_home_22_20261126_r1",
+        "status": "failed",
+        "workdir": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261126_r1"
+      },
+      {
+        "id": "ours_pick_aligned_home_22_20261127_r2",
+        "status": "failed",
+        "workdir": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r2"
+      },
+      {
+        "id": "ours_pick_aligned_home_22_20261127_r3",
+        "status": "running",
+        "workdir": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r3"
+      }
+    ],
+    "retry_dir": true
+  }
+}

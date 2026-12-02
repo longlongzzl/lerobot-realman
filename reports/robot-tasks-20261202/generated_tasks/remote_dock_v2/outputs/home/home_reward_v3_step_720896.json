@@ -1,0 +1,12 @@
+{
+  "ready": true,
+  "file": "/data4/py/remote_dock_home_reach_20261201_r3/runs/remote_dock_home_reach_s3_120129/ckpt_89_success0.000.pt",
+  "sha256": "a89657fc4e5602d3b230b03c4682dc8dac19a7bff5b8f1a8c417b9ddee03fe06",
+  "bytes": 6886626,
+  "steps": 720896,
+  "adam_updates": 10538,
+  "success_at_end": 0.0,
+  "protocol": "periodic_16",
+  "source": "RM75RemoteDockHome-v3",
+  "local_filename": "home_reward_v3_step_720896.pt"
+}

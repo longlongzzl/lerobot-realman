@@ -1,0 +1,22 @@
+{
+  "id": "31b875b4796e4c54b21eea373dfec878",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "diag_tower_reference_release_roles_1640_2222_20261126",
+    "result": "queued",
+    "priority": 90,
+    "site": "2222",
+    "gpu": 5,
+    "eligible": [
+      5
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T05:14:43.374415+08:00",
+  "finished": "2026-11-26T05:14:44.611232+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

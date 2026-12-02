@@ -1,0 +1,83 @@
+{
+  "status": "running",
+  "gpu": 0,
+  "steps": 6242304,
+  "adam": 122700,
+  "stage": {
+    "controls": 6045696,
+    "counts": {
+      "arm_hit": 1062,
+      "full_ordered": 0,
+      "hit_stack_during_green_pickup": 0,
+      "near_goal": 0,
+      "red_toppled": 0,
+      "stage_1": 5970847,
+      "stage_2": 74079,
+      "stage_3": 770,
+      "stage_4": 0,
+      "stage_5": 0,
+      "stage_6": 0,
+      "valid_release": 0,
+      "wrong_block": 11114,
+      "wrong_gripper": 8948
+    },
+    "iteration": 492
+  },
+  "eval": {
+    "iteration": 492,
+    "steps": 6045696,
+    "adam": 118977,
+    "episodes": 256,
+    "success": 0,
+    "q": {
+      "end_held4cm_counts": [
+        0,
+        0
+      ],
+      "grasp3_counts": [
+        0,
+        0
+      ],
+      "stable_lift4cm10_counts": [
+        0,
+        0
+      ]
+    },
+    "placements": {
+      "ab_pose_ready_ever": 0,
+      "ab_released_stable10": 0,
+      "ab_released_stable_end": 0,
+      "ab_support_force_seen": 0,
+      "both_released_good10": 0,
+      "both_released_good_end": 0,
+      "ca_pose_ready_ever": 0,
+      "ca_support_force_seen": 0,
+      "red_toppled_after_stable10": 0
+    },
+    "red_above1cm": 0,
+    "green_above1cm": 0,
+    "max_red_held_z_mm": 0.0
+  },
+  "sampled_commands_at_iteration410": {
+    "lanes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "samples": 300,
+    "raw_percentiles": [
+      -0.9119127988815308,
+      -0.5094879567623138,
+      -0.35276809334754944
+    ],
+    "max_per_lane": [
+      -0.41602981090545654,
+      -0.500299870967865,
+      -0.35276809334754944,
+      -0.4394892752170563
+    ],
+    "fraction_close_half": 0.0
+  },
+  "checked_at": "2026-12-01T20:34:19.044655+08:00"
+}

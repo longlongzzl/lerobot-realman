@@ -1,0 +1,182 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T03:11:03.468535+08:00",
+  "finished": "2026-11-26T03:11:04.111534+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "1230": {
+      "lanes": [
+        {
+          "seed": 30004,
+          "lane": 28,
+          "fields": [
+            "episodes",
+            "no_auto_reset",
+            "original_episode_end_steps",
+            "physical_quality",
+            "seed",
+            "success",
+            "success_flags"
+          ],
+          "metric_fields": [
+            "clean_carry_xy",
+            "definition",
+            "end_held4cm_counts",
+            "end_held4cm_flags",
+            "grasp3_counts",
+            "grasp3_flags",
+            "held1cm_ever_flags",
+            "max_held_bottom_clearance_m",
+            "objects",
+            "placement10_flags",
+            "placement_counts",
+            "placement_end_flags",
+            "stable_lift4cm10_counts",
+            "stable_lift4cm10_flags"
+          ],
+          "retained": [
+            true,
+            false
+          ],
+          "last_held": [
+            false,
+            false
+          ],
+          "details": {
+            "end_held4cm_flags": [
+              false,
+              false
+            ],
+            "grasp3_flags": [
+              true,
+              true
+            ],
+            "held1cm_ever_flags": [
+              true,
+              true
+            ],
+            "max_held_bottom_clearance_m": [
+              0.0958593338727951,
+              0.05350102111697197
+            ],
+            "placement10_flags": [
+              true,
+              false
+            ],
+            "placement_end_flags": [
+              true,
+              false
+            ],
+            "stable_lift4cm10_flags": [
+              true,
+              true
+            ]
+          }
+        }
+      ],
+      "checkpoint": true,
+      "checkpoint_sha": "482b5883291087f7beba25a94cdd55fd28ce7894168375a34cc637870c76e801",
+      "model": "621b9528c2d6654b3b74af94b6e8de762adca0fde57d7eba63e977bdc7169a32",
+      "official_sha": "536654809838c907bf8a7298a50ebf48026eeb323761260a34a2b0c1d619f1d5",
+      "camera": [
+        "inputs_1230_30002.npz"
+      ]
+    },
+    "1968": {
+      "lanes": [
+        {
+          "seed": 30001,
+          "lane": 24,
+          "fields": [
+            "episodes",
+            "no_auto_reset",
+            "original_episode_end_steps",
+            "physical_quality",
+            "seed",
+            "success",
+            "success_flags"
+          ],
+          "metric_fields": [
+            "clean_carry_xy",
+            "definition",
+            "end_held4cm_counts",
+            "end_held4cm_flags",
+            "grasp3_counts",
+            "grasp3_flags",
+            "held1cm_ever_flags",
+            "max_held_bottom_clearance_m",
+            "objects",
+            "placement10_flags",
+            "placement_counts",
+            "placement_end_flags",
+            "stable_lift4cm10_counts",
+            "stable_lift4cm10_flags"
+          ],
+          "retained": [
+            true,
+            false
+          ],
+          "last_held": [
+            false,
+            false
+          ],
+          "details": {
+            "end_held4cm_flags": [
+              false,
+              false
+            ],
+            "grasp3_flags": [
+              true,
+              true
+            ],
+            "held1cm_ever_flags": [
+              true,
+              true
+            ],
+            "max_held_bottom_clearance_m": [
+              0.08259850740432739,
+              0.0612199492752552
+            ],
+            "placement10_flags": [
+              true,
+              false
+            ],
+            "placement_end_flags": [
+              true,
+              false
+            ],
+            "stable_lift4cm10_flags": [
+              true,
+              true
+            ]
+          }
+        }
+      ],
+      "checkpoint": false,
+      "checkpoint_sha": null,
+      "model": "044fb90246e9ce49dadfdc056a46d7726cedb243aa281e559bf7886afe1ddbf0",
+      "official_sha": "f2d3b569d2b433b613785bc4602494296a71af4deb7d49362d42367de48249fc",
+      "camera": []
+    },
+    "native": [
+      "camera"
+    ],
+    "task": [
+      "NAMED_CAMERA_INITIALIZER.json",
+      "row.json",
+      "GUARD_CLAIM.json",
+      "LONG_SPEC.json",
+      "pressure_replay.json",
+      "REFERENCE_OPENING_VALIDATION.json",
+      "CPU_READY.json",
+      "LIBRARY_STACK_CPU_PROOF.json",
+      "FRESH_INIT_PROOF.json",
+      "SOURCE_SHA256.json",
+      "HANDOFF_PHYSICS_VERIFICATION.json",
+      "TRAIN_CONFIG.json",
+      "TRAIN_ENV.json",
+      "CPU_RECIPE_ACCEPTANCE.json"
+    ]
+  }
+}

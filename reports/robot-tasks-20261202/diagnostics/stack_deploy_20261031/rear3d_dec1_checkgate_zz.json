@@ -1,0 +1,15 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T15:14:39.826332+08:00",
+  "finished": "2026-12-01T15:14:40.535939+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "age": 624,
+    "ready": true,
+    "health": "kl\": 0.007568119093775749, \"policy_loss\": -0.007184948772192001, \"valid_workspace_samples\": 8731, \"time\": 1796109157.441737, \"healthy\": true}\n{\"iteration\": 4, \"training_steps\": 81920, \"optimizer_steps\": 56, \"kl\": 0.008580787107348442, \"policy_loss\": -0.01942756399512291, \"valid_workspace_samples\": 8619, \"time\": 1796109233.1490638, \"healthy\": true}\n",
+    "events": "13782381365, \"storage_ok\": true}\n{\"time\": 1796109049.7654288, \"event\": \"admission_paused\", \"ram\": 0.7886529166267207, \"storage_ok\": true}\n{\"time\": 1796109080.0123045, \"event\": \"admission_paused\", \"ram\": 0.7876277427899498, \"storage_ok\": true}\n{\"time\": 1796109110.278843, \"event\": \"admission_paused\", \"ram\": 0.7875332125840245, \"storage_ok\": true}\n{\"time\": 1796109140.562577, \"event\": \"admission_paused\", \"ram\": 0.787450713495217, \"storage_ok\": true}\n",
+    "log": "tep 253\neval step 254\neval step 255\neval step 256\neval step 257\neval step 258\neval step 259\neval step 260\neval step 261\neval step 262\neval step 263\neval step 264\neval step 265\neval step 266\neval step 267\neval step 268\neval step 269\neval step 270\neval step 271\neval step 272\neval step 273\neval step 274\neval step 275\neval step 276\neval step 277\neval step 278\neval step 279\neval step 280\neval step 281\n"
+  }
+}

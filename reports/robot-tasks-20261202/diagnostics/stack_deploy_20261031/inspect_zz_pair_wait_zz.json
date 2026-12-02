@@ -1,0 +1,127 @@
+{
+  "host": "zz",
+  "started": "2026-12-02T02:47:10.430744+08:00",
+  "finished": "2026-12-02T02:47:11.073816+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "now": 1796150831.6681564,
+    "serial_ready": true,
+    "serial": {
+      "id": "ours_tower_red_center_distance_s1_zz_20261202_r1",
+      "started": 1796150050.9757724,
+      "workdir": "/data-training/zz/claude_robot_rl/out/ours_tower_red_center_distance_s1_zz_20261202_r1"
+    },
+    "prior_health": true,
+    "storage": true,
+    "samples": 16,
+    "span": 498.2129590511322,
+    "events": [
+      [
+        "daemon.log",
+        0
+      ],
+      [
+        "events.jsonl",
+        14281677
+      ]
+    ],
+    "has_root_health": true,
+    "recent": [
+      {
+        "event": "not_dispatched",
+        "id": "ours_tower_red_center_distance_s1_zz_20261202_r1",
+        "reasons": "[[6, 'actual memory admission', {'reason': 'need 3 idle or 5 minute shared samples'}], [0, 'actual memory admission', {'reason': 'need 3 idle or 5 minute shared samples'}], [1, 'actual memory admission', {'reason': 'need 3 idle or 5 minute shared samples'}], [2, 'actual memory admission', {'reason': 'need 3 idle or 5 minute shared samples'}], [3, 'actual memory admission', {'reason': 'need 3 idle or 5 minute shared samples'}], [4, 'actual memory admission', {'reason': 'need 3 idle or 5 minute shared sampl"
+      },
+      {
+        "event": "not_dispatched",
+        "id": "ours_tower_red_center_distance_s1_zz_20261202_r1",
+        "reasons": "[[6, 'actual memory admission', {'reason': 'need 3 idle or 5 minute shared samples'}], [0, 'actual memory admission', {'reason': 'need 3 idle or 5 minute shared samples'}], [1, 'actual memory admission', {'reason': 'need 3 idle or 5 minute shared samples'}], [2, 'actual memory admission', {'reason': 'need 3 idle or 5 minute shared samples'}], [3, 'actual memory admission', {'reason': 'need 3 idle or 5 minute shared samples'}], [4, 'actual memory admission', {'reason': 'need 3 idle or 5 minute shared sampl"
+      },
+      {
+        "event": "host_admission",
+        "passed": true,
+        "id": "ours_tower_red_center_distance_s1_zz_20261202_r1"
+      },
+      {
+        "event": "dispatched",
+        "id": "ours_tower_red_center_distance_s1_zz_20261202_r1"
+      },
+      {
+        "event": "host_admission",
+        "passed": true,
+        "id": "ours_tower_red_center_distance_s1_zz_20261202_r1"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      },
+      {
+        "event": "admission_paused"
+      }
+    ],
+    "last_admission": "ours_tower_red_center_distance_s1_zz_20261202_r1"
+  }
+}

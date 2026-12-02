@@ -1,0 +1,150 @@
+{
+  "id": "d0b1b3fe6caf4cd098182c9c05a826a3",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "assets": "/data4/py/baseline_resources/maniskill_data",
+    "support": [
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.urdf",
+        "gripper_Left_Support_Link",
+        "<collision>\n      <geometry><mesh filename=\"../../crt_ctag2f90d_gripper_visualization/meshes/Left_Support_Link.STL\" /></geometry>\n    </collision>\n  ",
+        "a4c3248cf9f2c925d18aa9bb2e3659ef0d6a703252b006a3d9f1bc8ec2e917fb"
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.urdf",
+        "gripper_Right_Support_Link",
+        "<collision>\n      <geometry><mesh filename=\"../../crt_ctag2f90d_gripper_visualization/meshes/Right_Support_Link.STL\" /></geometry>\n    </collision>\n  ",
+        "136475599e901768a0195df51634cb3f007d0d5a0c647855056aac31dc62a73b"
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.anywhere.planning.tiny.urdf",
+        "gripper_Left_Support_Link",
+        "<collision>\n      <origin xyz=\"0 0 0\" rpy=\"0 0 0\" />\n      <geometry>\n        <box size=\"0.005000 0.005000 0.005000\" />\n      </geometry>\n    </collision>\n  ",
+        null
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.anywhere.planning.tiny.urdf",
+        "gripper_Right_Support_Link",
+        "<collision>\n      <origin xyz=\"0 0 0\" rpy=\"0 0 0\" />\n      <geometry>\n        <box size=\"0.005000 0.005000 0.005000\" />\n      </geometry>\n    </collision>\n  ",
+        null
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.near_grasp.planning.tiny.urdf",
+        "gripper_Left_Support_Link",
+        "<collision>\n      <origin xyz=\"0 0 0\" rpy=\"0 0 0\" />\n      <geometry>\n        <box size=\"0.005000 0.005000 0.005000\" />\n      </geometry>\n    </collision>\n  ",
+        null
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.near_grasp.planning.tiny.urdf",
+        "gripper_Right_Support_Link",
+        "<collision>\n      <origin xyz=\"0 0 0\" rpy=\"0 0 0\" />\n      <geometry>\n        <box size=\"0.005000 0.005000 0.005000\" />\n      </geometry>\n    </collision>\n  ",
+        null
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/new_RM75-B.urdf",
+        "gripper_Left_Support_Link",
+        "<collision>\n      <geometry><mesh filename=\"../../crt_ctag2f90d_gripper_visualization/meshes/Left_Support_Link.STL\" /></geometry>\n    </collision>\n  ",
+        "a4c3248cf9f2c925d18aa9bb2e3659ef0d6a703252b006a3d9f1bc8ec2e917fb"
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/new_RM75-B.urdf",
+        "gripper_Right_Support_Link",
+        "<collision>\n      <geometry><mesh filename=\"../../crt_ctag2f90d_gripper_visualization/meshes/Right_Support_Link.STL\" /></geometry>\n    </collision>\n  ",
+        "136475599e901768a0195df51634cb3f007d0d5a0c647855056aac31dc62a73b"
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.grasped.planning.tiny.urdf",
+        "gripper_Left_Support_Link",
+        "<collision>\n      <origin xyz=\"0 0 0\" rpy=\"0 0 0\" />\n      <geometry>\n        <box size=\"0.005000 0.005000 0.005000\" />\n      </geometry>\n    </collision>\n  ",
+        null
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.grasped.planning.tiny.urdf",
+        "gripper_Right_Support_Link",
+        "<collision>\n      <origin xyz=\"0 0 0\" rpy=\"0 0 0\" />\n      <geometry>\n        <box size=\"0.005000 0.005000 0.005000\" />\n      </geometry>\n    </collision>\n  ",
+        null
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/org_RM75-B.urdf",
+        "gripper_Left_Support_Link",
+        "<collision>\n      <geometry><mesh filename=\"../../crt_ctag2f90d_gripper_visualization/meshes/Left_Support_Link.STL\" /></geometry>\n    </collision>\n  ",
+        "a4c3248cf9f2c925d18aa9bb2e3659ef0d6a703252b006a3d9f1bc8ec2e917fb"
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/org_RM75-B.urdf",
+        "gripper_Right_Support_Link",
+        "<collision>\n      <geometry><mesh filename=\"../../crt_ctag2f90d_gripper_visualization/meshes/Right_Support_Link.STL\" /></geometry>\n    </collision>\n  ",
+        "136475599e901768a0195df51634cb3f007d0d5a0c647855056aac31dc62a73b"
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/my_RM75-B.urdf",
+        "gripper_Left_Support_Link",
+        "<collision>\n      <geometry><mesh filename=\"../../crt_ctag2f90d_gripper_visualization/meshes/Left_Support_Link.STL\" /></geometry>\n    </collision>\n  ",
+        "a4c3248cf9f2c925d18aa9bb2e3659ef0d6a703252b006a3d9f1bc8ec2e917fb"
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/my_RM75-B.urdf",
+        "gripper_Right_Support_Link",
+        "<collision>\n      <geometry><mesh filename=\"../../crt_ctag2f90d_gripper_visualization/meshes/Right_Support_Link.STL\" /></geometry>\n    </collision>\n  ",
+        "136475599e901768a0195df51634cb3f007d0d5a0c647855056aac31dc62a73b"
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.planning.tiny.urdf",
+        "gripper_Left_Support_Link",
+        "<collision>\n      <origin xyz=\"0 0 0\" rpy=\"0 0 0\" />\n      <geometry>\n        <box size=\"0.005000 0.005000 0.005000\" />\n      </geometry>\n    </collision>\n  ",
+        null
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.planning.tiny.urdf",
+        "gripper_Right_Support_Link",
+        "<collision>\n      <origin xyz=\"0 0 0\" rpy=\"0 0 0\" />\n      <geometry>\n        <box size=\"0.005000 0.005000 0.005000\" />\n      </geometry>\n    </collision>\n  ",
+        null
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B_vhacd.urdf",
+        "gripper_Left_Support_Link",
+        "<collision><geometry><mesh filename=\"vhacd_collision/gripper_Left_Support_Link.obj\" /></geometry></collision>\n  ",
+        null
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B_vhacd.urdf",
+        "gripper_Right_Support_Link",
+        "<collision><geometry><mesh filename=\"vhacd_collision/gripper_Right_Support_Link.obj\" /></geometry></collision>\n  ",
+        null
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/wrong_RM75-B.urdf",
+        "gripper_Left_Support_Link",
+        "<collision>\n      <geometry><mesh filename=\"../../crt_ctag2f90d_gripper_visualization/meshes/Left_Support_Link.STL\" /></geometry>\n    </collision>\n  ",
+        "a4c3248cf9f2c925d18aa9bb2e3659ef0d6a703252b006a3d9f1bc8ec2e917fb"
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/wrong_RM75-B.urdf",
+        "gripper_Right_Support_Link",
+        "<collision>\n      <geometry><mesh filename=\"../../crt_ctag2f90d_gripper_visualization/meshes/Right_Support_Link.STL\" /></geometry>\n    </collision>\n  ",
+        "136475599e901768a0195df51634cb3f007d0d5a0c647855056aac31dc62a73b"
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.partial_progress.planning.tiny.urdf",
+        "gripper_Left_Support_Link",
+        "<collision>\n      <origin xyz=\"0 0 0\" rpy=\"0 0 0\" />\n      <geometry>\n        <box size=\"0.005000 0.005000 0.005000\" />\n      </geometry>\n    </collision>\n  ",
+        null
+      ],
+      [
+        "/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.partial_progress.planning.tiny.urdf",
+        "gripper_Right_Support_Link",
+        "<collision>\n      <origin xyz=\"0 0 0\" rpy=\"0 0 0\" />\n      <geometry>\n        <box size=\"0.005000 0.005000 0.005000\" />\n      </geometry>\n    </collision>\n  ",
+        null
+      ]
+    ],
+    "links": "/data4/py/codex_tower_open_plateau_ppo_s1_2222_20261130_r2:/data4/py/codex_tower_open_plateau_ppo_s1_2222_20261130_r2/inputs:/data4/py/claude_queue:/data4/py/codex_paper_pick_s3_2222_sol2535/pick/experiments/pickcube_fleet8_20261010/runtime"
+  },
+  "host": "2222",
+  "started": "2026-12-01T14:51:15.973280+08:00",
+  "finished": "2026-12-01T14:51:16.086016+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,473 @@
+{
+  "scope": "C1452 8 deterministic episodes, raw dense reward units. A before/after control lies entirely on that side of the 500-Hz turn. A straddling control is separate. First half-second counts complete 20-Hz controls. Height charge reconstructed from logged bristle heights; all episodes timed out without terminal payment.",
+  "rows": [
+    {
+      "lane": 1,
+      "turn_s": 1.732,
+      "before_app": 0.0356475,
+      "straddle_app": 0.0081873,
+      "first_half_app": 0.0804531,
+      "first_half_height_charge": 0.0,
+      "first_half_net": 0.0804531,
+      "all_after_app": 0.0804531,
+      "all_after_panward_app": 0.0804531,
+      "all_after_push": 0.0,
+      "episode_push": 0.0,
+      "episode_app": 0.1242879,
+      "episode_peak_cost": 0.0,
+      "after_last_paid_after_turn_s": 2.1,
+      "app_end_times_in_first_half": [
+        1.8,
+        1.85,
+        1.9,
+        1.95,
+        2.0,
+        2.05,
+        2.1
+      ],
+      "first_half_panward_paid_cm": [
+        0.0839819,
+        0.2321593,
+        0.4882729,
+        0.5732322,
+        0.566049,
+        0.6536245,
+        0.6918506
+      ],
+      "after_turn_score_components": {
+        "start": {
+          "t_s": 1.75,
+          "signed_gap_cm": -5.136,
+          "longitudinal_goal_error_cm": 6.136,
+          "lateral_error_cm": 4.798,
+          "height_error_cm": 13.155,
+          "score": 0.085697
+        },
+        "last_payment": {
+          "t_s": 2.1,
+          "signed_gap_cm": -9.426,
+          "longitudinal_goal_error_cm": 10.426,
+          "lateral_error_cm": 4.642,
+          "height_error_cm": 6.758,
+          "score": 0.139333
+        },
+        "error_terms_final_minus_initial": {
+          "longitudinal": 1.973662,
+          "lateral": -0.058749,
+          "height": -6.290861,
+          "across": -0.070338,
+          "upright": -0.045613
+        },
+        "largest_improvement": "height"
+      }
+    },
+    {
+      "lane": 2,
+      "turn_s": 1.66,
+      "before_app": 0.0762591,
+      "straddle_app": 0.0241975,
+      "first_half_app": 0.1327024,
+      "first_half_height_charge": 0.0,
+      "first_half_net": 0.1327024,
+      "all_after_app": 0.1327024,
+      "all_after_panward_app": 0.1327024,
+      "all_after_push": 0.0,
+      "episode_push": 0.0,
+      "episode_app": 0.2331591,
+      "episode_peak_cost": 0.0,
+      "after_last_paid_after_turn_s": 1.95,
+      "app_end_times_in_first_half": [
+        1.75,
+        1.8,
+        1.85,
+        1.9,
+        1.95
+      ],
+      "first_half_panward_paid_cm": [
+        0.2639066,
+        0.4381798,
+        0.6053051,
+        0.6310749,
+        0.7570487
+      ],
+      "after_turn_score_components": {
+        "start": {
+          "t_s": 1.7,
+          "signed_gap_cm": -3.269,
+          "longitudinal_goal_error_cm": 4.269,
+          "lateral_error_cm": 2.626,
+          "height_error_cm": 10.509,
+          "score": 0.132028
+        },
+        "last_payment": {
+          "t_s": 1.95,
+          "signed_gap_cm": -5.405,
+          "longitudinal_goal_error_cm": 6.405,
+          "lateral_error_cm": 4.975,
+          "height_error_cm": 5.144,
+          "score": 0.220497
+        },
+        "error_terms_final_minus_initial": {
+          "longitudinal": 0.633567,
+          "lateral": 0.714232,
+          "height": -4.147618,
+          "across": -0.204393,
+          "upright": -0.0347
+        },
+        "largest_improvement": "height"
+      }
+    },
+    {
+      "lane": 3,
+      "turn_s": 1.8,
+      "before_app": 0.133681,
+      "straddle_app": 0.0,
+      "first_half_app": 0.206247,
+      "first_half_height_charge": 0.0,
+      "first_half_net": 0.206247,
+      "all_after_app": 0.206247,
+      "all_after_panward_app": 0.206247,
+      "all_after_push": 0.0,
+      "episode_push": 0.0,
+      "episode_app": 0.339928,
+      "episode_peak_cost": 0.0,
+      "after_last_paid_after_turn_s": 2.1,
+      "app_end_times_in_first_half": [
+        1.85,
+        1.9,
+        1.95,
+        2.0,
+        2.05,
+        2.1
+      ],
+      "first_half_panward_paid_cm": [
+        0.1226564,
+        0.2576388,
+        0.2802861,
+        0.4851884,
+        0.5847505,
+        0.5296557
+      ],
+      "after_turn_score_components": {
+        "start": {
+          "t_s": 1.8,
+          "signed_gap_cm": -5.115,
+          "longitudinal_goal_error_cm": 6.115,
+          "lateral_error_cm": 1.801,
+          "height_error_cm": 9.909,
+          "score": 0.139066
+        },
+        "last_payment": {
+          "t_s": 2.1,
+          "signed_gap_cm": -6.554,
+          "longitudinal_goal_error_cm": 7.554,
+          "lateral_error_cm": 1.899,
+          "height_error_cm": 4.145,
+          "score": 0.276564
+        },
+        "error_terms_final_minus_initial": {
+          "longitudinal": 0.546393,
+          "lateral": 0.014448,
+          "height": -3.999976,
+          "across": -0.091709,
+          "upright": -0.044195
+        },
+        "largest_improvement": "height"
+      }
+    },
+    {
+      "lane": 4,
+      "turn_s": 1.7,
+      "before_app": 0.046275,
+      "straddle_app": 0.0,
+      "first_half_app": 0.0807311,
+      "first_half_height_charge": 0.0,
+      "first_half_net": 0.0807311,
+      "all_after_app": 0.0807311,
+      "all_after_panward_app": 0.0807311,
+      "all_after_push": 0.0,
+      "episode_push": 0.0,
+      "episode_app": 0.1270061,
+      "episode_peak_cost": 0.0,
+      "after_last_paid_after_turn_s": 2.0,
+      "app_end_times_in_first_half": [
+        1.75,
+        1.8,
+        1.85,
+        1.9,
+        1.95,
+        2.0
+      ],
+      "first_half_panward_paid_cm": [
+        0.1484529,
+        0.3412765,
+        0.530056,
+        0.6790013,
+        0.8112886,
+        0.8453092
+      ],
+      "after_turn_score_components": {
+        "start": {
+          "t_s": 1.7,
+          "signed_gap_cm": -5.692,
+          "longitudinal_goal_error_cm": 6.692,
+          "lateral_error_cm": 4.11,
+          "height_error_cm": 12.667,
+          "score": 0.089487
+        },
+        "last_payment": {
+          "t_s": 2.0,
+          "signed_gap_cm": -8.31,
+          "longitudinal_goal_error_cm": 9.31,
+          "lateral_error_cm": 6.369,
+          "height_error_cm": 6.163,
+          "score": 0.143308
+        },
+        "error_terms_final_minus_initial": {
+          "longitudinal": 1.163785,
+          "lateral": 0.94705,
+          "height": -6.047735,
+          "across": -0.212217,
+          "upright": -0.047708
+        },
+        "largest_improvement": "height"
+      }
+    },
+    {
+      "lane": 5,
+      "turn_s": 1.732,
+      "before_app": 0.0180983,
+      "straddle_app": 0.0122329,
+      "first_half_app": 0.1366629,
+      "first_half_height_charge": 0.0,
+      "first_half_net": 0.1366629,
+      "all_after_app": 0.1366629,
+      "all_after_panward_app": 0.1366629,
+      "all_after_push": 0.0,
+      "episode_push": 0.0,
+      "episode_app": 0.1669941,
+      "episode_peak_cost": 0.0,
+      "after_last_paid_after_turn_s": 2.1,
+      "app_end_times_in_first_half": [
+        1.8,
+        1.85,
+        1.9,
+        1.95,
+        2.0,
+        2.05,
+        2.1
+      ],
+      "first_half_panward_paid_cm": [
+        0.0608842,
+        0.2285203,
+        0.254447,
+        0.3812689,
+        0.3962673,
+        0.5119063,
+        0.6416543
+      ],
+      "after_turn_score_components": {
+        "start": {
+          "t_s": 1.75,
+          "signed_gap_cm": -3.586,
+          "longitudinal_goal_error_cm": 4.586,
+          "lateral_error_cm": 2.208,
+          "height_error_cm": 13.1,
+          "score": 0.092109
+        },
+        "last_payment": {
+          "t_s": 2.1,
+          "signed_gap_cm": -5.668,
+          "longitudinal_goal_error_cm": 6.668,
+          "lateral_error_cm": 4.872,
+          "height_error_cm": 6.534,
+          "score": 0.183217
+        },
+        "error_terms_final_minus_initial": {
+          "longitudinal": 0.650638,
+          "lateral": 0.754316,
+          "height": -6.366031,
+          "across": -0.397713,
+          "upright": -0.039931
+        },
+        "largest_improvement": "height"
+      }
+    },
+    {
+      "lane": 6,
+      "turn_s": 1.928,
+      "before_app": 0.0750912,
+      "straddle_app": 0.0139338,
+      "first_half_app": 0.102568,
+      "first_half_height_charge": 0.0,
+      "first_half_net": 0.102568,
+      "all_after_app": 0.102568,
+      "all_after_panward_app": 0.102568,
+      "all_after_push": 0.0,
+      "episode_push": 0.0,
+      "episode_app": 0.1915929,
+      "episode_peak_cost": 0.0,
+      "after_last_paid_after_turn_s": 2.25,
+      "app_end_times_in_first_half": [
+        2.0,
+        2.05,
+        2.1,
+        2.15,
+        2.2,
+        2.25
+      ],
+      "first_half_panward_paid_cm": [
+        0.2002607,
+        0.2785862,
+        0.4597809,
+        0.6223139,
+        0.763572,
+        0.6071241
+      ],
+      "after_turn_score_components": {
+        "start": {
+          "t_s": 1.95,
+          "signed_gap_cm": -6.574,
+          "longitudinal_goal_error_cm": 7.574,
+          "lateral_error_cm": 2.762,
+          "height_error_cm": 10.955,
+          "score": 0.111499
+        },
+        "last_payment": {
+          "t_s": 2.25,
+          "signed_gap_cm": -8.592,
+          "longitudinal_goal_error_cm": 9.592,
+          "lateral_error_cm": 3.29,
+          "height_error_cm": 5.581,
+          "score": 0.179878
+        },
+        "error_terms_final_minus_initial": {
+          "longitudinal": 0.962369,
+          "lateral": 0.127963,
+          "height": -4.38818,
+          "across": -0.081651,
+          "upright": -0.029841
+        },
+        "largest_improvement": "height"
+      }
+    },
+    {
+      "lane": 7,
+      "turn_s": 1.794,
+      "before_app": 0.054359,
+      "straddle_app": 0.0101423,
+      "first_half_app": 0.0750895,
+      "first_half_height_charge": 0.0,
+      "first_half_net": 0.0750895,
+      "all_after_app": 0.0750895,
+      "all_after_panward_app": 0.0750895,
+      "all_after_push": 0.0,
+      "episode_push": 0.0,
+      "episode_app": 0.1395908,
+      "episode_peak_cost": 0.0,
+      "after_last_paid_after_turn_s": 2.05,
+      "app_end_times_in_first_half": [
+        1.85,
+        1.9,
+        1.95,
+        2.0,
+        2.05
+      ],
+      "first_half_panward_paid_cm": [
+        0.1173545,
+        0.176012,
+        0.2582288,
+        0.4009537,
+        0.4840868
+      ],
+      "after_turn_score_components": {
+        "start": {
+          "t_s": 1.8,
+          "signed_gap_cm": -8.979,
+          "longitudinal_goal_error_cm": 9.979,
+          "lateral_error_cm": 1.442,
+          "height_error_cm": 11.151,
+          "score": 0.094274
+        },
+        "last_payment": {
+          "t_s": 2.05,
+          "signed_gap_cm": -10.194,
+          "longitudinal_goal_error_cm": 11.194,
+          "lateral_error_cm": 3.62,
+          "height_error_cm": 5.833,
+          "score": 0.144333
+        },
+        "error_terms_final_minus_initial": {
+          "longitudinal": 0.71445,
+          "lateral": 0.441015,
+          "height": -4.459981,
+          "across": -0.331938,
+          "upright": -0.042551
+        },
+        "largest_improvement": "height"
+      }
+    },
+    {
+      "lane": 8,
+      "turn_s": 1.824,
+      "before_app": 0.0265004,
+      "straddle_app": 0.0126982,
+      "first_half_app": 0.2112762,
+      "first_half_height_charge": 0.0,
+      "first_half_net": 0.2112762,
+      "all_after_app": 0.2112762,
+      "all_after_panward_app": 0.2112762,
+      "all_after_push": 0.0,
+      "episode_push": 0.0,
+      "episode_app": 0.2504748,
+      "episode_peak_cost": 0.0,
+      "after_last_paid_after_turn_s": 2.25,
+      "app_end_times_in_first_half": [
+        1.9,
+        1.95,
+        2.0,
+        2.05,
+        2.1,
+        2.15,
+        2.2,
+        2.25
+      ],
+      "first_half_panward_paid_cm": [
+        0.0473121,
+        0.1086624,
+        0.2313796,
+        0.1764547,
+        0.2482224,
+        0.3248272,
+        0.3568143,
+        0.3335548
+      ],
+      "after_turn_score_components": {
+        "start": {
+          "t_s": 1.85,
+          "signed_gap_cm": -4.064,
+          "longitudinal_goal_error_cm": 5.064,
+          "lateral_error_cm": 1.566,
+          "height_error_cm": 12.192,
+          "score": 0.098045
+        },
+        "last_payment": {
+          "t_s": 2.25,
+          "signed_gap_cm": -5.855,
+          "longitudinal_goal_error_cm": 6.855,
+          "lateral_error_cm": 2.288,
+          "height_error_cm": 5.076,
+          "score": 0.238896
+        },
+        "error_terms_final_minus_initial": {
+          "longitudinal": 0.593164,
+          "lateral": 0.111385,
+          "height": -6.068281,
+          "across": -0.607736,
+          "upright": -0.041967
+        },
+        "largest_improvement": "height"
+      }
+    }
+  ]
+}

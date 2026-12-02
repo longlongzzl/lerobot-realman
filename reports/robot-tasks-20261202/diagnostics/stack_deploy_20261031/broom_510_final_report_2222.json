@@ -1,0 +1,68 @@
+{
+  "host": "2222",
+  "started": "2026-11-29T22:35:00.897195+08:00",
+  "finished": "2026-11-29T22:35:02.041672+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "paired_result": {
+      "arms": {
+        "original": {
+          "success": 1,
+          "episodes": 64,
+          "success_rate": 0.015625,
+          "first_miss": 28,
+          "later_hit": 10,
+          "later_success": 1,
+          "distinct_resweep": 0,
+          "successful_distinct_resweep": 0,
+          "conditional_distinct_success_rate": 0.0,
+          "controls": 10002432,
+          "actual_ppo_updates": 147802,
+          "detector": "old",
+          "parent": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3",
+          "checkpoint": "445cb76801479ee0a43929c77110c0adee5c3e4dcc0b394227cc6a8994bbd63d"
+        },
+        "terminal": {
+          "success": 16,
+          "episodes": 64,
+          "success_rate": 0.25,
+          "first_miss": 25,
+          "later_hit": 21,
+          "later_success": 5,
+          "distinct_resweep": 0,
+          "successful_distinct_resweep": 0,
+          "conditional_distinct_success_rate": 0.0,
+          "controls": 10002432,
+          "actual_ppo_updates": 116906,
+          "detector": "old",
+          "parent": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3",
+          "checkpoint": "ae7ebdf0d01569250d1fb8b4c181bdad77fa0ce8c8d58bf7866ebae1eb972520"
+        }
+      },
+      "paired": {
+        "only_original": 1,
+        "only_terminal": 16,
+        "both_success": 0,
+        "neither_success": 47,
+        "both_first_miss": 14
+      },
+      "initial_field_differences": [],
+      "success_rate_difference": 0.234375
+    },
+    "stage_counts": {
+      "original": {
+        "qualified_brushed": 38,
+        "qualified_crossed": 16,
+        "landed": 1,
+        "success": 1
+      },
+      "terminal": {
+        "qualified_brushed": 43,
+        "qualified_crossed": 21,
+        "landed": 16,
+        "success": 16
+      }
+    }
+  }
+}

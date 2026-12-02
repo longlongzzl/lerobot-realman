@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-26T18:56:50.096044+08:00",
+  "finished": "2026-11-26T18:56:50.728813+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "out ['pa_dispatch_resume_review_r3', 'pa_dispatch_trial_review_2228', 'pa_dispatch_review_2206', 'pa_restore_review_2249', 'pa_ppo_review_2203', 'claude_pa_home_20261105', 'dispatcher_ops16', 'dispatcher_a6', 'pa_v9r_s3_telemetry640_20261109']\ncode ['doorclose_return_latched_v17_20261113', 'close_resume_20261105', 'doorclose_zero_retrain_20261111_2310', 'deliver', 'zz_env', 'doorclose_zero_retrain_20261111_2310_r2', 'stack', 'close_migrate_20261105', 'close_reentry1342_review_0915_20261105', 'reference7009', 'ours_a4']\nassets ['greenscreen_2.png', 'reference7009', 'greenscreen.png']\nenvs ['maniskill3']\n ['stack_tower3_l2r4_warm_20261028', 'assets', 'base3s4', 'evidence', 'tmp', 'code', 'envs', 'cache', 'home', 'runs', 'logs', 'dispatcher', 'stack_tower3_l2r4_scratch_20261028', 'bin', 'ARCHIVED_TO_LOCAL_20261106.json', 'env.sh', 'out', 'README.md', 'claude_gpu_leases', 'stack_tower3_l2r5_storage_probe_20261028', 'ours_a', 'artifacts']\nours_a_stack_s_s1 queued None\nours_a_stack_s_s2 queued None\nours_a_stack_s_s3 queued None\n/data-training/zz/claude_robot_rl/assets/reference7009/lerobot-sim2real/lerobot_sim2real/rl/ppo_rgb_grasp_move_visdex_v26.py\n/data-training/zz/claude_robot_rl/assets/reference7009/lerobot-sim2real/lerobot_sim2real/rl/__pycache__/ppo_rgb_grasp_move_visdex_v26.cpython-39.pyc\n/data-training/zz/claude_robot_rl/assets/reference7009/lerobot-sim2real/lerobot_sim2real/scripts/train_ppo_rgb_grasp_move_visdex_v26.py\n\n"
+}

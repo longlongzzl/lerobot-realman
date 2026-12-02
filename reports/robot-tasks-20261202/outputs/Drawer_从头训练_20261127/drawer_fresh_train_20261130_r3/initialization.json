@@ -1,0 +1,12 @@
+{
+  "seed": 714302,
+  "checkpoint": null,
+  "hashes": {
+    "actor_mean": "1e6aedae712505059e1ace87e0e74bdaeaf0d8fb29a08ad819efd05dc560d9a5",
+    "critic": "5b716405d19ac6166af5c166cb7ae1348d81678205c95efc940976bfd29e355c",
+    "feature_net": "73066676228274577b6c7d1bac06a54df6808228bcd068a16864026dd2fd3c26"
+  },
+  "actor_trainable": true,
+  "initial_jaw_bias": 0.5164835453033447,
+  "initial_grip_sigma": 0.24659697711467743
+}

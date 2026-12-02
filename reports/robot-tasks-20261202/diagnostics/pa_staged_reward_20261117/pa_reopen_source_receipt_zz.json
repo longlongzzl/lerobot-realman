@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-27T23:29:51.666204+08:00",
+  "finished": "2026-11-27T23:29:52.700222+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "weights [('latest.pt', 18220218), ('best.pt', 18219298)]\nbest {\n  \"iteration\": 20,\n  \"rank\": [\n    0.0,\n    0,\n    0.0\n  ]\n}\neval_01563.json [('empty_close', 28, 12, 2, 212.5), (None, 10, 0, 0, 0), ('abandoned_before_lift', 11, 11, 4, 117), ('lost_before_lift', 2, 1, 1, 210.0)]\neval_02149.json [('empty_close', 60, 0, 0, 266.5)]\ncache [('background140_2fc518b8ee1d35859f91374b3ad4fcbc41e6daaa8e062699783c62bb68ff9e71.npy', 2391396128), ('background140_2fc518b8ee1d35859f91374b3ad4fcbc41e6daaa8e062699783c62bb68ff9e71.json', 4107862)]\nrecent ['eval_01758.json', 'eval_01954.json', 'eval_02149.json']\n"
+}

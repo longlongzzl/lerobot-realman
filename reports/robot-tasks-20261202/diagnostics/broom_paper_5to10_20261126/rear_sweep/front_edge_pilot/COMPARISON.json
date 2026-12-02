@@ -1,0 +1,224 @@
+{
+  "parent_iteration": 1348,
+  "end_iteration": 1364,
+  "parent_full_sha": "2798a6b9882e162863596a80884abe94200c524828604aed63e5ac382284d5c4",
+  "seed": 965127,
+  "paired_start_check": {
+    "max_abs_initial_difference": {
+      "pan": 0.0,
+      "paper": 0.0,
+      "brush": 0.0,
+      "joints": 0.0,
+      "diameter_m": 0.0,
+      "diameters": 0.0
+    },
+    "equal_meshes": 8,
+    "identical_policy_images": 8
+  },
+  "control": {
+    "rounds": 16,
+    "steps": 131072,
+    "main_updates": 1792,
+    "detector_updates": 0,
+    "episodes": 8,
+    "stage": 0,
+    "early_touch": 7,
+    "staged_push": 0,
+    "success": 2,
+    "approach_reward_steps": 22384,
+    "push_reward_steps": 3,
+    "per_episode": [
+      {
+        "lane": 0,
+        "first_touch": 51,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 64,
+        "success": false,
+        "fail": true
+      },
+      {
+        "lane": 1,
+        "first_touch": 44,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 124,
+        "success": true,
+        "fail": false
+      },
+      {
+        "lane": 2,
+        "first_touch": 50,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 131,
+        "success": true,
+        "fail": false
+      },
+      {
+        "lane": 3,
+        "first_touch": 46,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      {
+        "lane": 4,
+        "first_touch": 53,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 68,
+        "success": false,
+        "fail": true
+      },
+      {
+        "lane": 5,
+        "first_touch": 51,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 95,
+        "success": false,
+        "fail": true
+      },
+      {
+        "lane": 6,
+        "first_touch": null,
+        "stage": null,
+        "early_touch": false,
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      {
+        "lane": 7,
+        "first_touch": 49,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 96,
+        "success": false,
+        "fail": true
+      }
+    ]
+  },
+  "edge": {
+    "rounds": 16,
+    "steps": 131072,
+    "main_updates": 1789,
+    "detector_updates": 0,
+    "episodes": 8,
+    "stage": 0,
+    "early_touch": 8,
+    "staged_push": 0,
+    "success": 3,
+    "approach_reward_steps": 20752,
+    "push_reward_steps": 2,
+    "per_episode": [
+      {
+        "lane": 0,
+        "first_touch": 46,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 119,
+        "success": true,
+        "fail": false
+      },
+      {
+        "lane": 1,
+        "first_touch": 42,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 121,
+        "success": true,
+        "fail": false
+      },
+      {
+        "lane": 2,
+        "first_touch": 45,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 122,
+        "success": true,
+        "fail": false
+      },
+      {
+        "lane": 3,
+        "first_touch": 43,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 99,
+        "success": false,
+        "fail": true
+      },
+      {
+        "lane": 4,
+        "first_touch": 49,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 63,
+        "success": false,
+        "fail": true
+      },
+      {
+        "lane": 5,
+        "first_touch": 45,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 96,
+        "success": false,
+        "fail": true
+      },
+      {
+        "lane": 6,
+        "first_touch": 46,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 500,
+        "success": false,
+        "fail": false
+      },
+      {
+        "lane": 7,
+        "first_touch": 46,
+        "stage": null,
+        "early_touch": true,
+        "push_m": 0.0,
+        "done": true,
+        "step": 94,
+        "success": false,
+        "fail": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "9cf9a96f24aa46d7a2b70044825a225f",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "diag_tower_stage_matched_role_inputs_1640_2222_20261126": {
+      "new_upper": {
+        "episodes": 64,
+        "same": 64,
+        "both": 37,
+        "only_public": 0,
+        "only_reference": 0,
+        "mismatches": []
+      },
+      "roles_lower_phase": {
+        "episodes": 64,
+        "same": 64,
+        "both": 37,
+        "only_public": 0,
+        "only_reference": 0,
+        "mismatches": []
+      }
+    },
+    "diag_tower_own_home_roles_1640_2222_20261126": {
+      "new_upper": {
+        "episodes": 128,
+        "same": 128,
+        "both": 26,
+        "only_public": 0,
+        "only_reference": 0,
+        "mismatches": []
+      },
+      "roles_lower_phase": {
+        "episodes": 128,
+        "same": 128,
+        "both": 26,
+        "only_public": 0,
+        "only_reference": 0,
+        "mismatches": []
+      }
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-26T04:16:09.225555+08:00",
+  "finished": "2026-11-26T04:16:09.519673+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

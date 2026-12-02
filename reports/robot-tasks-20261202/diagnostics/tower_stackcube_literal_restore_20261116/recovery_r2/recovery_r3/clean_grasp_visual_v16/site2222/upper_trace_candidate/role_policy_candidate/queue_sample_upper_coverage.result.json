@@ -1,0 +1,24 @@
+{
+  "id": "00a8917e749b4236adc04152ca52aece",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "diag_tower_sample_upper_1640_2222_20261126",
+    "result": "queued",
+    "priority": 90,
+    "site": "2222",
+    "gpu": 3,
+    "eligible": [
+      3,
+      6,
+      7
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T17:31:17.060431+08:00",
+  "finished": "2026-11-26T17:31:18.658588+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

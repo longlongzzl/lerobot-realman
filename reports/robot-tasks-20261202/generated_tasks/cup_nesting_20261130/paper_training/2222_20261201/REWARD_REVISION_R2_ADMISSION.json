@@ -1,0 +1,35 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T18:28:18.554540+08:00",
+  "finished": "2026-12-01T18:28:21.988022+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "pipeline_cup_nesting_revision_2222_20261201_r2",
+    "status": "queued",
+    "changed": true,
+    "old_reservation_mib": 22528,
+    "measured_parent_peak_mib": 9735,
+    "new_scheduler_reservation_mib": 12706,
+    "budget_basis": "30b measured peak; validated rebuilds=0",
+    "preferred_gpu": 3,
+    "candidates": [
+      {
+        "gpu": 3,
+        "existing_tier1": false,
+        "gpu_util": 0
+      },
+      {
+        "gpu": 5,
+        "existing_tier1": false,
+        "gpu_util": 35
+      },
+      {
+        "gpu": 2,
+        "existing_tier1": true,
+        "gpu_util": 93
+      }
+    ],
+    "time": 1796120902.4249046
+  }
+}

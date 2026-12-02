@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-27T23:30:11.906170+08:00",
+  "finished": "2026-11-27T23:30:12.538318+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "True [('ours_a_stack_s_s1', 'queued'), ('ours_a_stack_s_s2', 'queued'), ('ours_a_stack_s_s3', 'queued'), ('pa_grasp_fresh50m_zz_20261126_r1', 'running'), ('drawer_fresh_train_20261127_r4', 'running')]\n{\n  \"id\": \"drawer_fresh_train_20261127_r4\",\n  \"started\": 1795769414.3994212,\n  \"workdir\": \"/data-training/zz/claude_robot_rl/out/drawer_fresh_train_20261127_r4\"\n}\n"
+}

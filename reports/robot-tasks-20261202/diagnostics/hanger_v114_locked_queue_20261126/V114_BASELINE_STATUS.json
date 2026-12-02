@@ -1,0 +1,527 @@
+{
+  "protocol": "V114 narrow released-support-no-static",
+  "ours": [
+    {
+      "seed": 1,
+      "training_steps": 30013440,
+      "starting_checkpoint": null,
+      "results": [
+        {
+          "checkpoint": "/myhome/lpy/claude_exp_7001/ops17/hanger_seed1/best.pt",
+          "sha256": "1d0ca9f153dc59ada3ad1d0203afafb9371c443c762916767835e2aa070b49ec",
+          "success_at_end": 0,
+          "episodes": 256
+        },
+        {
+          "checkpoint": "/myhome/lpy/claude_exp_7001/ops17/hanger_seed1/resume.pt",
+          "sha256": "b4f25063f94c9f95105826d045a10734c692bf7fa3a8d4021d4bf3ffa87439f1",
+          "success_at_end": 0,
+          "episodes": 256
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "training_steps": 30013440,
+      "starting_checkpoint": null,
+      "results": [
+        {
+          "checkpoint": "/myhome/lpy/claude_exp_7001/ops17/hanger_seed2/best.pt",
+          "sha256": "7aa4c959ec844c52afd1f870008ab14ea2a02c72670099e89335f8734a4d6ec5",
+          "success_at_end": 255,
+          "episodes": 256
+        },
+        {
+          "checkpoint": "/myhome/lpy/claude_exp_7001/ops17/hanger_seed2/resume.pt",
+          "sha256": "998131c83fcfc69e2d5acaaddb82f27a84890c41d34d67ba4eb6ac326c913422",
+          "success_at_end": 236,
+          "episodes": 256
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "training_steps": 30013440,
+      "starting_checkpoint": null,
+      "results": [
+        {
+          "checkpoint": "/home/lpy/claude_exp_queue_20261027/ops17/hanger_seed3/best.pt",
+          "sha256": "abfaf4d622c2a172e55dcb2dc6d01b694c1dd01b823213e9c2b06bbf8b888889",
+          "success_at_end": 248,
+          "episodes": 256
+        },
+        {
+          "checkpoint": "/home/lpy/claude_exp_queue_20261027/ops17/hanger_seed3/resume.pt",
+          "sha256": "5e7964cbd8f93f72139dfe2b8e487bf0f98a6f9cf24c9cc155afa200ddaeeb7b",
+          "success_at_end": 232,
+          "episodes": 256
+        }
+      ]
+    }
+  ],
+  "ordinary_PPO_success_recipe_20261114": [
+    {
+      "seed": 1,
+      "training_steps": 30013440,
+      "checkpoint": "/data4/py/hanger_ppo_success_recipe_20261114_r1/seed1/hanger/runs/final.pt",
+      "sha256": "e195880cf2a95159fc4c5cbaee1dc51ace45393cced8b2fecb7de93e05bc1dba",
+      "episodes": 256,
+      "success_at_end": 0
+    },
+    {
+      "seed": 2,
+      "training_steps": 30013440,
+      "checkpoint": "/myhome/lpy/hanger_ppo_success_recipe_20261114_7009_r1/seed2/hanger/runs/final.pt",
+      "sha256": "709a793bd567b372618e0780677b52008a761e84d3d75164149b3fbfef6ac574",
+      "episodes": 256,
+      "success_at_end": 0
+    },
+    {
+      "seed": 3,
+      "training_steps": 30013440,
+      "checkpoint": "/data4/py/hanger_ppo_success_recipe_20261114_r1/seed3/hanger/runs/final.pt",
+      "sha256": "15d091073e5cf5c10cd4090483ce4349d1c8dc28e8e7ef660eaabdfef47db7a6",
+      "episodes": 256,
+      "success_at_end": 0
+    }
+  ],
+  "Squint": [
+    {
+      "seed": 1,
+      "training_steps": 49999872,
+      "checkpoint": "/data4/py/baseline_sq_fix_20261027/seed1/hanger_squint/runs/final.pt",
+      "sha256": "e5c6cc9f9e50f7f7a835926a14c88fe3314b100104ae48642fd1c99c5daf13f9",
+      "episodes": 256,
+      "success_at_end": 0
+    },
+    {
+      "seed": 2,
+      "training_steps": 49995264,
+      "checkpoint": "/myhome/lpy/claude_exp_queue_20261027/ops14b_resume7009/hanger_squint/runs/final.pt",
+      "sha256": "48570e50ca686f2481cfb1b2605907e59c81944a085cf1017f61c534b7922e0a",
+      "episodes": 256,
+      "success_at_end": 0.0
+    },
+    {
+      "seed": 3,
+      "training_steps": 49999872,
+      "checkpoint": "/data4/py/codex_hanger_squint_s3_resume_sol2520_r2/sandbox/hanger_squint/runs/final.pt",
+      "sha256": "5d9e2f91949c6bd808330352f1390d2645f3a3c78de1b540933a485adde273e5",
+      "episodes": 256,
+      "success_at_end": 0.0
+    }
+  ],
+  "earlier_ordinary_PPO": "Older ~50M lineage separate from the matched 30M group: s1 and s3 terminal 0/256; old seed2 root interrupted during 30M evaluation according to HANGER_PPO_S2_INTERRUPTION_BINDING.json. Do not combine as one three-seed series.",
+  "comparability": "Historical task uses delta gripper and terminal released support; paper draft describes gripper position and includes a stability duration. Cohorts also differ (Ours 930001..930008 vs Squint 910001..910008).",
+  "preflight": [
+    {
+      "task_version": "V114",
+      "locked_variant": "narrow_released_support_no_static",
+      "name": "teacher_seed2",
+      "job_id": "hanger_v114_priv_teacher_20261126_r1",
+      "method": "teacher",
+      "seed": 2,
+      "teacher_ck": "/data4/py/hanger_v114_priv_teacher_20261126_r1/runs/teacher_seed2/best.pt",
+      "qualification": "/data4/py/hanger_v114_priv_teacher_20261126_r1/qualification.json",
+      "init_checkpoint": null,
+      "argv": [
+        "--task",
+        "hanger",
+        "--name",
+        "teacher_seed2",
+        "--seed",
+        "2",
+        "--config",
+        "full",
+        "--eval-envs",
+        "32",
+        "--num-envs",
+        "128",
+        "--max-steps",
+        "45238272",
+        "--success-target",
+        "0.9765625",
+        "--early-stop-min-steps",
+        "30013440",
+        "--early-stop-patience-steps",
+        "5007360"
+      ],
+      "max_total_env_steps": 50000000,
+      "max_training_steps": 45238272,
+      "max_validation_steps": 4710400,
+      "qualification_steps": 51200,
+      "worst_case_total": 49999872
+    },
+    {
+      "task_version": "V114",
+      "locked_variant": "narrow_released_support_no_static",
+      "name": "bc_seed1",
+      "job_id": "hanger_v114_bc_s1_20261126_r1",
+      "method": "bc",
+      "seed": 1,
+      "teacher_ck": "/data4/py/hanger_v114_priv_teacher_20261126_r1/runs/teacher_seed2/best.pt",
+      "qualification": "/data4/py/hanger_v114_priv_teacher_20261126_r1/qualification.json",
+      "init_checkpoint": null,
+      "argv": [
+        "--task",
+        "hanger",
+        "--name",
+        "bc_seed1",
+        "--seed",
+        "1",
+        "--config",
+        "full",
+        "--eval-envs",
+        "32",
+        "--teacher",
+        "/data4/py/hanger_v114_priv_teacher_20261126_r1/runs/teacher_seed2/best.pt",
+        "--teacher-min-success",
+        "0.9765625",
+        "--num-envs",
+        "16",
+        "--disable-early-stop",
+        "--eval-seed",
+        "700001",
+        "--test-seed",
+        "930001",
+        "--demonstration-steps",
+        "1600000",
+        "--eval-every",
+        "1600000"
+      ],
+      "max_labels": 1600000,
+      "threshold": 250,
+      "cohort_size": 256,
+      "backbone": "ImageNet ResNet18",
+      "selection": "fixed label budget; BC one real streaming pass, DAgger native validation each 5000 control iterations",
+      "historical_wrapper": "The legacy 7001 held placeholder used a proposed per-round DAgger validation/early-stop policy. The bounded native run uses a fixed label budget."
+    },
+    {
+      "task_version": "V114",
+      "locked_variant": "narrow_released_support_no_static",
+      "name": "bc_seed2",
+      "job_id": "hanger_v114_bc_s2_20261126_r1",
+      "method": "bc",
+      "seed": 2,
+      "teacher_ck": "/data4/py/hanger_v114_priv_teacher_20261126_r1/runs/teacher_seed2/best.pt",
+      "qualification": "/data4/py/hanger_v114_priv_teacher_20261126_r1/qualification.json",
+      "init_checkpoint": null,
+      "argv": [
+        "--task",
+        "hanger",
+        "--name",
+        "bc_seed2",
+        "--seed",
+        "2",
+        "--config",
+        "full",
+        "--eval-envs",
+        "32",
+        "--teacher",
+        "/data4/py/hanger_v114_priv_teacher_20261126_r1/runs/teacher_seed2/best.pt",
+        "--teacher-min-success",
+        "0.9765625",
+        "--num-envs",
+        "16",
+        "--disable-early-stop",
+        "--eval-seed",
+        "700001",
+        "--test-seed",
+        "930001",
+        "--demonstration-steps",
+        "1600000",
+        "--eval-every",
+        "1600000"
+      ],
+      "max_labels": 1600000,
+      "threshold": 250,
+      "cohort_size": 256,
+      "backbone": "ImageNet ResNet18",
+      "selection": "fixed label budget; BC one real streaming pass, DAgger native validation each 5000 control iterations",
+      "historical_wrapper": "The legacy 7001 held placeholder used a proposed per-round DAgger validation/early-stop policy. The bounded native run uses a fixed label budget."
+    },
+    {
+      "task_version": "V114",
+      "locked_variant": "narrow_released_support_no_static",
+      "name": "bc_seed3",
+      "job_id": "hanger_v114_bc_s3_20261126_r1",
+      "method": "bc",
+      "seed": 3,
+      "teacher_ck": "/data4/py/hanger_v114_priv_teacher_20261126_r1/runs/teacher_seed2/best.pt",
+      "qualification": "/data4/py/hanger_v114_priv_teacher_20261126_r1/qualification.json",
+      "init_checkpoint": null,
+      "argv": [
+        "--task",
+        "hanger",
+        "--name",
+        "bc_seed3",
+        "--seed",
+        "3",
+        "--config",
+        "full",
+        "--eval-envs",
+        "32",
+        "--teacher",
+        "/data4/py/hanger_v114_priv_teacher_20261126_r1/runs/teacher_seed2/best.pt",
+        "--teacher-min-success",
+        "0.9765625",
+        "--num-envs",
+        "16",
+        "--disable-early-stop",
+        "--eval-seed",
+        "700001",
+        "--test-seed",
+        "930001",
+        "--demonstration-steps",
+        "1600000",
+        "--eval-every",
+        "1600000"
+      ],
+      "max_labels": 1600000,
+      "threshold": 250,
+      "cohort_size": 256,
+      "backbone": "ImageNet ResNet18",
+      "selection": "fixed label budget; BC one real streaming pass, DAgger native validation each 5000 control iterations",
+      "historical_wrapper": "The legacy 7001 held placeholder used a proposed per-round DAgger validation/early-stop policy. The bounded native run uses a fixed label budget."
+    },
+    {
+      "task_version": "V114",
+      "locked_variant": "narrow_released_support_no_static",
+      "name": "dagger_seed1",
+      "job_id": "hanger_v114_dagger_s1_20261126_r1",
+      "method": "dagger",
+      "seed": 1,
+      "teacher_ck": "/data4/py/hanger_v114_priv_teacher_20261126_r1/runs/teacher_seed2/best.pt",
+      "qualification": "/data4/py/hanger_v114_priv_teacher_20261126_r1/qualification.json",
+      "init_checkpoint": null,
+      "argv": [
+        "--task",
+        "hanger",
+        "--name",
+        "dagger_seed1",
+        "--seed",
+        "1",
+        "--config",
+        "full",
+        "--eval-envs",
+        "32",
+        "--teacher",
+        "/data4/py/hanger_v114_priv_teacher_20261126_r1/runs/teacher_seed2/best.pt",
+        "--teacher-min-success",
+        "0.9765625",
+        "--num-envs",
+        "32",
+        "--disable-early-stop",
+        "--eval-seed",
+        "700001",
+        "--test-seed",
+        "930001",
+        "--iterations",
+        "50000",
+        "--eval-every",
+        "5000"
+      ],
+      "max_labels": 1600000,
+      "threshold": 250,
+      "cohort_size": 256,
+      "backbone": "ImageNet ResNet18",
+      "selection": "fixed label budget; BC one real streaming pass, DAgger native validation each 5000 control iterations",
+      "historical_wrapper": "The legacy 7001 held placeholder used a proposed per-round DAgger validation/early-stop policy. The bounded native run uses a fixed label budget."
+    },
+    {
+      "task_version": "V114",
+      "locked_variant": "narrow_released_support_no_static",
+      "name": "dagger_seed2",
+      "job_id": "hanger_v114_dagger_s2_20261126_r1",
+      "method": "dagger",
+      "seed": 2,
+      "teacher_ck": "/data4/py/hanger_v114_priv_teacher_20261126_r1/runs/teacher_seed2/best.pt",
+      "qualification": "/data4/py/hanger_v114_priv_teacher_20261126_r1/qualification.json",
+      "init_checkpoint": null,
+      "argv": [
+        "--task",
+        "hanger",
+        "--name",
+        "dagger_seed2",
+        "--seed",
+        "2",
+        "--config",
+        "full",
+        "--eval-envs",
+        "32",
+        "--teacher",
+        "/data4/py/hanger_v114_priv_teacher_20261126_r1/runs/teacher_seed2/best.pt",
+        "--teacher-min-success",
+        "0.9765625",
+        "--num-envs",
+        "32",
+        "--disable-early-stop",
+        "--eval-seed",
+        "700001",
+        "--test-seed",
+        "930001",
+        "--iterations",
+        "50000",
+        "--eval-every",
+        "5000"
+      ],
+      "max_labels": 1600000,
+      "threshold": 250,
+      "cohort_size": 256,
+      "backbone": "ImageNet ResNet18",
+      "selection": "fixed label budget; BC one real streaming pass, DAgger native validation each 5000 control iterations",
+      "historical_wrapper": "The legacy 7001 held placeholder used a proposed per-round DAgger validation/early-stop policy. The bounded native run uses a fixed label budget."
+    },
+    {
+      "task_version": "V114",
+      "locked_variant": "narrow_released_support_no_static",
+      "name": "dagger_seed3",
+      "job_id": "hanger_v114_dagger_s3_20261126_r1",
+      "method": "dagger",
+      "seed": 3,
+      "teacher_ck": "/data4/py/hanger_v114_priv_teacher_20261126_r1/runs/teacher_seed2/best.pt",
+      "qualification": "/data4/py/hanger_v114_priv_teacher_20261126_r1/qualification.json",
+      "init_checkpoint": null,
+      "argv": [
+        "--task",
+        "hanger",
+        "--name",
+        "dagger_seed3",
+        "--seed",
+        "3",
+        "--config",
+        "full",
+        "--eval-envs",
+        "32",
+        "--teacher",
+        "/data4/py/hanger_v114_priv_teacher_20261126_r1/runs/teacher_seed2/best.pt",
+        "--teacher-min-success",
+        "0.9765625",
+        "--num-envs",
+        "32",
+        "--disable-early-stop",
+        "--eval-seed",
+        "700001",
+        "--test-seed",
+        "930001",
+        "--iterations",
+        "50000",
+        "--eval-every",
+        "5000"
+      ],
+      "max_labels": 1600000,
+      "threshold": 250,
+      "cohort_size": 256,
+      "backbone": "ImageNet ResNet18",
+      "selection": "fixed label budget; BC one real streaming pass, DAgger native validation each 5000 control iterations",
+      "historical_wrapper": "The legacy 7001 held placeholder used a proposed per-round DAgger validation/early-stop policy. The bounded native run uses a fixed label budget."
+    }
+  ],
+  "queue": {
+    "at": "2026-11-26T20:38:49.603163+08:00",
+    "host": "2222",
+    "dispatcher_pid": 3809934,
+    "jobs": [
+      {
+        "id": "hanger_v114_ours_s1_repeat_20261126_r1",
+        "status": "queued",
+        "tier": 3,
+        "priority": 90,
+        "manifest_ok": true,
+        "gpu": null,
+        "depends_ok": [],
+        "workdir": "/data4/py/hanger_v114_ours_s1_repeat_20261126_r1",
+        "reason": null
+      },
+      {
+        "id": "hanger_v114_priv_teacher_20261126_r1",
+        "status": "queued",
+        "tier": 3,
+        "priority": 90,
+        "manifest_ok": true,
+        "gpu": null,
+        "depends_ok": [],
+        "workdir": "/data4/py/hanger_v114_priv_teacher_20261126_r1",
+        "reason": null
+      },
+      {
+        "id": "hanger_v114_bc_s1_20261126_r1",
+        "status": "queued",
+        "tier": 3,
+        "priority": 90,
+        "manifest_ok": true,
+        "gpu": null,
+        "depends_ok": [
+          false
+        ],
+        "workdir": "/data4/py/hanger_v114_bc_s1_20261126_r1",
+        "reason": null
+      },
+      {
+        "id": "hanger_v114_bc_s2_20261126_r1",
+        "status": "queued",
+        "tier": 3,
+        "priority": 90,
+        "manifest_ok": true,
+        "gpu": null,
+        "depends_ok": [
+          false
+        ],
+        "workdir": "/data4/py/hanger_v114_bc_s2_20261126_r1",
+        "reason": null
+      },
+      {
+        "id": "hanger_v114_bc_s3_20261126_r1",
+        "status": "queued",
+        "tier": 3,
+        "priority": 90,
+        "manifest_ok": true,
+        "gpu": null,
+        "depends_ok": [
+          false
+        ],
+        "workdir": "/data4/py/hanger_v114_bc_s3_20261126_r1",
+        "reason": null
+      },
+      {
+        "id": "hanger_v114_dagger_s1_20261126_r1",
+        "status": "queued",
+        "tier": 3,
+        "priority": 90,
+        "manifest_ok": true,
+        "gpu": null,
+        "depends_ok": [
+          false
+        ],
+        "workdir": "/data4/py/hanger_v114_dagger_s1_20261126_r1",
+        "reason": null
+      },
+      {
+        "id": "hanger_v114_dagger_s2_20261126_r1",
+        "status": "queued",
+        "tier": 3,
+        "priority": 90,
+        "manifest_ok": true,
+        "gpu": null,
+        "depends_ok": [
+          false
+        ],
+        "workdir": "/data4/py/hanger_v114_dagger_s2_20261126_r1",
+        "reason": null
+      },
+      {
+        "id": "hanger_v114_dagger_s3_20261126_r1",
+        "status": "queued",
+        "tier": 3,
+        "priority": 90,
+        "manifest_ok": true,
+        "gpu": null,
+        "depends_ok": [
+          false
+        ],
+        "workdir": "/data4/py/hanger_v114_dagger_s3_20261126_r1",
+        "reason": null
+      }
+    ]
+  }
+}

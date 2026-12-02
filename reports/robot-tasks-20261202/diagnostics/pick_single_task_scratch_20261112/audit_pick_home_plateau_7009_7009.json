@@ -1,0 +1,83 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T15:57:09.009355+08:00",
+  "finished": "2026-12-01T15:57:09.590448+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "initial": {
+      "step": 0,
+      "stable_fraction": 0.7417969107627869,
+      "strict_held_lift_fraction": 0.709179699420929,
+      "dense_per_any_step": 0.0063271864006916685,
+      "dense_per_stable_step": 0.008529539970967859,
+      "eligible_fraction_given_stable_bounds": [
+        0.9560294591840268,
+        1.0
+      ],
+      "dense_per_eligible_step_bounds": [
+        0.008529539970967859,
+        0.008921838013493683
+      ],
+      "held": 26,
+      "home": 0,
+      "median_held_end_error": 2.6751139163970947
+    },
+    "peak": {
+      "step": 819200,
+      "stable_fraction": 0.760058581829071,
+      "strict_held_lift_fraction": 0.72314453125,
+      "dense_per_any_step": 0.009117409586906433,
+      "dense_per_stable_step": 0.011995666919470216,
+      "eligible_fraction_given_stable_bounds": [
+        0.9514326244560809,
+        1.0
+      ],
+      "dense_per_eligible_step_bounds": [
+        0.011995666919470216,
+        0.012608004614439146
+      ],
+      "held": 27,
+      "home": 0,
+      "median_held_end_error": 2.623108386993408
+    },
+    "final": {
+      "step": 2048000,
+      "stable_fraction": 0.7318359613418579,
+      "strict_held_lift_fraction": 0.692675769329071,
+      "dense_per_any_step": 0.007458357761303584,
+      "dense_per_stable_step": 0.010191297169420742,
+      "eligible_fraction_given_stable_bounds": [
+        0.9464904786299587,
+        1.0
+      ],
+      "dense_per_eligible_step_bounds": [
+        0.010191297169420742,
+        0.010767458732572361
+      ],
+      "held": 27,
+      "home": 0,
+      "median_held_end_error": 2.6978213787078857
+    },
+    "peak_vs_final": {
+      "n": 23,
+      "closer": 2,
+      "median_l2_change": 0.07343769073486328,
+      "first_median_l2": 2.625086545944214,
+      "last_median_l2": 2.6978213787078857
+    },
+    "initial_vs_final": {
+      "n": 25,
+      "closer": 3,
+      "median_l2_change": 0.022843599319458008,
+      "first_median_l2": 2.674248695373535,
+      "last_median_l2": 2.6978213787078857
+    },
+    "minimum_eligible_reward_drop_pct": 10.238765340377576,
+    "observed_conditional_stable_reward_drop_pct": 15.04184604459794,
+    "normalized_home_increase_if_error_falls_by_point1_at_parent_terminal": 0.0010510142446385987,
+    "normalized_base_hold_for_lifted": 0.8333333333333334,
+    "actual_updates": 6260,
+    "planned_updates": 6400
+  }
+}

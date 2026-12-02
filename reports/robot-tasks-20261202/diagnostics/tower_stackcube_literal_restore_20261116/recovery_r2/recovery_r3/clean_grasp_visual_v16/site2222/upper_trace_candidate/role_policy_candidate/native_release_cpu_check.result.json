@@ -1,0 +1,53 @@
+{
+  "id": "099e9d605135413691193d5246e45042",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "model": "d288d2539a4397b026854114698dae9ed884f050a4bbea290beb507e4434b3b3",
+    "fresh_initializer": false,
+    "recorded_handoff": true,
+    "actor_params_unchanged": true,
+    "checks": [
+      {
+        "role_rows": 0,
+        "modified_pixels": 0,
+        "max_mean_error": 0.0,
+        "max_vs_raw": 0.0,
+        "shuffled_logratio_error": 0.0
+      },
+      {
+        "role_rows": 4,
+        "modified_pixels": 2354,
+        "max_mean_error": 1.4901161193847656e-08,
+        "max_vs_raw": 0.4105721712112427,
+        "shuffled_logratio_error": 0.0
+      },
+      {
+        "role_rows": 8,
+        "modified_pixels": 4392,
+        "max_mean_error": 0.0,
+        "max_vs_raw": 0.6843188405036926,
+        "shuffled_logratio_error": 0.0
+      }
+    ],
+    "raw_critic_aux_and_roi_match": true,
+    "optimizer_updates": 0,
+    "camera_sha": "121c996f94768c163763ceee91c3cd25942c3efb6fb751a0863fe6018ffcf2b2",
+    "history": {
+      "passed": true,
+      "CPU_only": true,
+      "completed_ticks": 10,
+      "repeated_observations": true,
+      "partial_reset": true,
+      "elapsed_rollback": true,
+      "skipped_ticks_interrupt_run": true
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-26T04:29:57.187299+08:00",
+  "finished": "2026-11-26T04:30:02.133494+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

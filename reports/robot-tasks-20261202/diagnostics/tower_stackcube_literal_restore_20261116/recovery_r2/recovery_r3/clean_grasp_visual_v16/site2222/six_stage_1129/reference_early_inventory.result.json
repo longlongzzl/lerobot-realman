@@ -1,0 +1,27 @@
+{
+  "id": "41244c102c9d4013a210c7c88112c597",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "cp": true,
+    "model": "59a9fc5caee44362b13954b7f969cb7a3299a8df83f6ac8426d9f98fd8c215d8",
+    "adam": 20966,
+    "seeds": [
+      30001,
+      30002,
+      30003,
+      30004,
+      30005,
+      30006,
+      30007,
+      30008
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-30T17:21:53.430451+08:00",
+  "finished": "2026-11-30T17:21:53.493291+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,22 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:05:52.462818+08:00",
+  "finished": "2026-11-26T18:05:53.146119+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "queue": "/home/lpy/claude_exp_queue_20261027/claude_queue",
+    "latest": [
+      {
+        "id": "pa_simple_grasp_102k_22_20261125_r1",
+        "status": "completed",
+        "exit_code": 0,
+        "gpu": 1,
+        "finished": 1795620016.8468943,
+        "reason": null,
+        "lease": "/home/lpy/claude_gpu_leases/gpu1_queue_pa_simple_grasp_102k_22_20261125_r1/owner.json",
+        "lease_status": "idle"
+      }
+    ]
+  }
+}

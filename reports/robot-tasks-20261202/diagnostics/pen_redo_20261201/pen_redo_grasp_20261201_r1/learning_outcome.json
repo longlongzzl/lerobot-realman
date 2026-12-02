@@ -1,0 +1,59 @@
+{
+  "completed": {},
+  "base_reference": "3395b2b0425410efde42111adf68b9d3fbf318cf4ce52b92a2e59483242fe223",
+  "steps": 16384,
+  "updates": 102,
+  "each_round_updates": [
+    22,
+    80
+  ],
+  "max_possible_updates": 256,
+  "training_start_groups": {
+    "ordinary": {
+      "frames": 4096,
+      "ready": 111,
+      "native_held": 14,
+      "native_clean_and_held": 0,
+      "more_than_80pct_closed": 85,
+      "native_held_tip_over_25mm": 0
+    },
+    "all_curriculum_starts": {
+      "frames": 12288,
+      "ready": 647,
+      "native_held": 361,
+      "native_clean_and_held": 0,
+      "more_than_80pct_closed": 1289,
+      "native_held_tip_over_25mm": 0
+    }
+  },
+  "by_evaluation": {
+    "eval_8194304_26120111": {
+      "approach": 0,
+      "open_le10pct_before15": 0,
+      "ready": 0,
+      "any_close": 16,
+      "close_ready": 0,
+      "contact": 14,
+      "any_held": 0,
+      "clean_first": 0,
+      "clean_retained": 0,
+      "retained_sequence": 0,
+      "native_end_held": 0,
+      "reached_2mm_and_angles": 0,
+      "strict_open_sequence_retained": 0
+    }
+  },
+  "matched_same_seed": {},
+  "ordinary_final_n": 0,
+  "ordinary_final_counts": {
+    "any_held": 0,
+    "clean_first": 0,
+    "clean_retained": 0,
+    "retained_sequence": 0,
+    "open_le10pct_before15": 0,
+    "contact": 0,
+    "close_ready": 0,
+    "open_approach_then_clean_lift_held_at_end": 0
+  },
+  "group_note": "Native subset masks iterate by lane order. This branch checked untouched natural lanes but did not verify which curriculum pose was assigned to each selected lane."
+}

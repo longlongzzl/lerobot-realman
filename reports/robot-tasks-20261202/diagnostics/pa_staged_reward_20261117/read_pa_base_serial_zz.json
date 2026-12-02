@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-28T00:14:35.620588+08:00",
+  "finished": "2026-11-28T00:14:36.309710+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "ball_qualification_adapter 79 ['ns', 'old_serial'] False  def serial(rows):\n  if not old_serial(rows):return False\n  try:\n   p=ns['R']/'serial_start.json'\n   if not p.exists():return True\n   ident=json.loads(p.read_bytes()).get('id')\n   if ident not in JOBS:return True\n   w=ROOT/ident;r=json.loads((w/'native_report.json').read_bytes());f=json.loads((w/'FINAL_STATE.json').read_bytes());ack=json.loads((w/'COLLECTION_FINAL.json').read_bytes());c=r['counts']\n   from short_eval_dispatch import sha\n   if ack['id']!=ident:return False\n   validate_collection(w,ack)\n   return r['passed'] is True and f['complete'] is True and r['scene_seed']==JOBS[ident] and r['long450s_evaluation_complete'] is True and r['roi_mode']=='predicted/autonomous' and r['environment_transitions']==36000 and r['episodes']==4 and r['optimizer_steps']==r['training_steps']==0 and r['model_before']==r['model_after']==f['model_after']==MODEL and c==f['counts'] and c['lane_controls_returned']==36000 and c['lane_physics_returned']==720000 and c['setup_scene_step_attempts']==0 and all(c['counts'][k]==dict(attempted=n,returned=n,rejected=0) for k,n in [('constructor',1),('reset',4),('explicit_reset',3),('scene_setup',2),('physics',180000),('control',9000)])\n  except (OSError,ValueError,KeyError,TypeError,AssertionError):return False\n\n"
+}

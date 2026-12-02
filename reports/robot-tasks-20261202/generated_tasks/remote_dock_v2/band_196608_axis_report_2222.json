@@ -1,0 +1,459 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T01:32:10.583751+08:00",
+  "finished": "2026-12-02T01:32:12.002211+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "exit_code": 0,
+    "gpu": 3,
+    "at_closest_quartiles": {
+      "reach_m": [
+        24.135,
+        29.101,
+        36.961
+      ],
+      "along_long_m": [
+        -35.294,
+        -22.461,
+        -15.915
+      ],
+      "across_m": [
+        -10.906,
+        -3.307,
+        5.191
+      ],
+      "above_grip_m": [
+        10.843,
+        11.208,
+        13.46
+      ],
+      "jaw_alignment": [
+        0.454,
+        0.748,
+        0.934
+      ],
+      "span_m": [
+        28.698,
+        41.137,
+        50.597
+      ],
+      "gripper_command": [
+        0.39,
+        0.651,
+        0.728
+      ]
+    },
+    "within_25mm": 16,
+    "one_or_both_contact": 48,
+    "both_contact": 41,
+    "gripped": [
+      {
+        "seed": 160401,
+        "lane": 0,
+        "first_step": 11,
+        "longest_pair_s": 0.4,
+        "last_pair_step": 16,
+        "held_at_end": false,
+        "max_held_rise_mm": 0.1,
+        "opposed_weight_bearing_steps": 8,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160401,
+        "lane": 2,
+        "first_step": 14,
+        "longest_pair_s": 4.35,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 130,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160401,
+        "lane": 3,
+        "first_step": 12,
+        "longest_pair_s": 1.0,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": 7.8,
+        "opposed_weight_bearing_steps": 12,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160401,
+        "lane": 4,
+        "first_step": 10,
+        "longest_pair_s": 9.65,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 197,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160401,
+        "lane": 5,
+        "first_step": 10,
+        "longest_pair_s": 1.75,
+        "last_pair_step": 299,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 17,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160401,
+        "lane": 6,
+        "first_step": 13,
+        "longest_pair_s": 0.35,
+        "last_pair_step": 17,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 1,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160401,
+        "lane": 7,
+        "first_step": 11,
+        "longest_pair_s": 14.6,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 100,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160401,
+        "lane": 8,
+        "first_step": 10,
+        "longest_pair_s": 7.65,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 209,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160401,
+        "lane": 9,
+        "first_step": 10,
+        "longest_pair_s": 1.15,
+        "last_pair_step": 191,
+        "held_at_end": false,
+        "max_held_rise_mm": 2.7,
+        "opposed_weight_bearing_steps": 16,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160401,
+        "lane": 10,
+        "first_step": 10,
+        "longest_pair_s": 0.4,
+        "last_pair_step": 62,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 11,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160401,
+        "lane": 11,
+        "first_step": 17,
+        "longest_pair_s": 8.35,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 86,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160401,
+        "lane": 12,
+        "first_step": 10,
+        "longest_pair_s": 9.3,
+        "last_pair_step": 296,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 136,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160401,
+        "lane": 13,
+        "first_step": 11,
+        "longest_pair_s": 12.6,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": 1.1,
+        "opposed_weight_bearing_steps": 155,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160401,
+        "lane": 14,
+        "first_step": 10,
+        "longest_pair_s": 14.65,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 293,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160401,
+        "lane": 15,
+        "first_step": 10,
+        "longest_pair_s": 7.2,
+        "last_pair_step": 299,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 157,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160402,
+        "lane": 0,
+        "first_step": 11,
+        "longest_pair_s": 9.45,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 49,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160402,
+        "lane": 1,
+        "first_step": 11,
+        "longest_pair_s": 2.15,
+        "last_pair_step": 151,
+        "held_at_end": false,
+        "max_held_rise_mm": 0.0,
+        "opposed_weight_bearing_steps": 41,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160402,
+        "lane": 2,
+        "first_step": 10,
+        "longest_pair_s": 7.3,
+        "last_pair_step": 190,
+        "held_at_end": false,
+        "max_held_rise_mm": 1.5,
+        "opposed_weight_bearing_steps": 27,
+        "table_load_below_half_steps": 2
+      },
+      {
+        "seed": 160402,
+        "lane": 3,
+        "first_step": 13,
+        "longest_pair_s": 1.6,
+        "last_pair_step": 160,
+        "held_at_end": false,
+        "max_held_rise_mm": 0.1,
+        "opposed_weight_bearing_steps": 14,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160402,
+        "lane": 9,
+        "first_step": 23,
+        "longest_pair_s": 0.15,
+        "last_pair_step": 23,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.5,
+        "opposed_weight_bearing_steps": 0,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160402,
+        "lane": 12,
+        "first_step": 10,
+        "longest_pair_s": 3.9,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 89,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160402,
+        "lane": 14,
+        "first_step": 11,
+        "longest_pair_s": 8.75,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 155,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160402,
+        "lane": 15,
+        "first_step": 136,
+        "longest_pair_s": 1.75,
+        "last_pair_step": 243,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.2,
+        "opposed_weight_bearing_steps": 87,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160403,
+        "lane": 0,
+        "first_step": 25,
+        "longest_pair_s": 7.2,
+        "last_pair_step": 242,
+        "held_at_end": false,
+        "max_held_rise_mm": 3.3,
+        "opposed_weight_bearing_steps": 16,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160403,
+        "lane": 2,
+        "first_step": 177,
+        "longest_pair_s": 0.25,
+        "last_pair_step": 187,
+        "held_at_end": false,
+        "max_held_rise_mm": 0.5,
+        "opposed_weight_bearing_steps": 8,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160403,
+        "lane": 4,
+        "first_step": 10,
+        "longest_pair_s": 8.75,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 77,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160403,
+        "lane": 5,
+        "first_step": 15,
+        "longest_pair_s": 12.35,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 136,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160403,
+        "lane": 6,
+        "first_step": 135,
+        "longest_pair_s": 0.3,
+        "last_pair_step": 138,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.0,
+        "opposed_weight_bearing_steps": 6,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160403,
+        "lane": 7,
+        "first_step": 10,
+        "longest_pair_s": 0.15,
+        "last_pair_step": 43,
+        "held_at_end": false,
+        "max_held_rise_mm": 0.4,
+        "opposed_weight_bearing_steps": 1,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160403,
+        "lane": 8,
+        "first_step": 11,
+        "longest_pair_s": 0.6,
+        "last_pair_step": 20,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 9,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160403,
+        "lane": 9,
+        "first_step": 11,
+        "longest_pair_s": 14.6,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 168,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160403,
+        "lane": 10,
+        "first_step": 10,
+        "longest_pair_s": 6.85,
+        "last_pair_step": 273,
+        "held_at_end": false,
+        "max_held_rise_mm": 0.2,
+        "opposed_weight_bearing_steps": 234,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160403,
+        "lane": 12,
+        "first_step": 11,
+        "longest_pair_s": 1.1,
+        "last_pair_step": 221,
+        "held_at_end": false,
+        "max_held_rise_mm": 0.3,
+        "opposed_weight_bearing_steps": 22,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160403,
+        "lane": 13,
+        "first_step": 11,
+        "longest_pair_s": 14.6,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": -0.0,
+        "opposed_weight_bearing_steps": 181,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160403,
+        "lane": 14,
+        "first_step": 13,
+        "longest_pair_s": 0.4,
+        "last_pair_step": 24,
+        "held_at_end": false,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 0,
+        "table_load_below_half_steps": 0
+      },
+      {
+        "seed": 160403,
+        "lane": 15,
+        "first_step": 10,
+        "longest_pair_s": 14.65,
+        "last_pair_step": 300,
+        "held_at_end": true,
+        "max_held_rise_mm": -0.1,
+        "opposed_weight_bearing_steps": 198,
+        "table_load_below_half_steps": 0
+      }
+    ],
+    "episodes": 48,
+    "counts": {
+      "first_grasp": 36,
+      "first_held_lift": 0,
+      "first_insert": 0,
+      "first_stable_seat": 0,
+      "success_at_end": 0
+    },
+    "checkpoint_sha256": "caec3f6a87b5ef8755b7671c5cb27d02ce721225f1f1806059630149531f44c7"
+  }
+}

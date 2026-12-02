@@ -1,0 +1,186 @@
+{
+  "status": "completed",
+  "gpu": 0,
+  "branches": {
+    "NNN": {
+      "n": 64,
+      "switch": 59,
+      "held": 58,
+      "continuous": 57,
+      "net_toward": 50,
+      "toward_020": 0,
+      "med_motion": -0.0789,
+      "med_end": 1.6796,
+      "med_switch_error": 1.7657
+    },
+    "NNO": {
+      "n": 64,
+      "switch": 59,
+      "held": 59,
+      "continuous": 58,
+      "net_toward": 50,
+      "toward_020": 0,
+      "med_motion": -0.0656,
+      "med_end": 1.6916,
+      "med_switch_error": 1.7657
+    },
+    "NON": {
+      "n": 64,
+      "switch": 59,
+      "held": 2,
+      "continuous": 0,
+      "net_toward": 0,
+      "toward_020": 0,
+      "med_motion": null,
+      "med_end": null,
+      "med_switch_error": 1.7657
+    },
+    "NOO": {
+      "n": 64,
+      "switch": 59,
+      "held": 55,
+      "continuous": 52,
+      "net_toward": 51,
+      "toward_020": 51,
+      "med_motion": -0.9764,
+      "med_end": 0.7827,
+      "med_switch_error": 1.7657
+    },
+    "ONN": {
+      "n": 64,
+      "switch": 61,
+      "held": 53,
+      "continuous": 0,
+      "net_toward": 0,
+      "toward_020": 0,
+      "med_motion": null,
+      "med_end": null,
+      "med_switch_error": 1.067
+    },
+    "ONO": {
+      "n": 64,
+      "switch": 61,
+      "held": 53,
+      "continuous": 0,
+      "net_toward": 0,
+      "toward_020": 0,
+      "med_motion": null,
+      "med_end": null,
+      "med_switch_error": 1.067
+    },
+    "OON": {
+      "n": 64,
+      "switch": 61,
+      "held": 0,
+      "continuous": 0,
+      "net_toward": 0,
+      "toward_020": 0,
+      "med_motion": null,
+      "med_end": null,
+      "med_switch_error": 1.067
+    },
+    "OOO": {
+      "n": 64,
+      "switch": 61,
+      "held": 59,
+      "continuous": 58,
+      "net_toward": 58,
+      "toward_020": 50,
+      "med_motion": -0.2874,
+      "med_end": 0.7714,
+      "med_switch_error": 1.067
+    }
+  },
+  "paired": {
+    "NNN_to_NON": {
+      "n": 64,
+      "both_switched": 59,
+      "same_switch_tick_and_pose": 59,
+      "common_clean": 0,
+      "median_difference_in_motion": null,
+      "more_return_with_B": 0,
+      "reset_max_q": 0.0,
+      "reset_max_cube": 0.0,
+      "median_first_pose_distance": 0.0
+    },
+    "NNN_to_NNO": {
+      "n": 64,
+      "both_switched": 59,
+      "same_switch_tick_and_pose": 59,
+      "common_clean": 57,
+      "median_difference_in_motion": 0.0129,
+      "more_return_with_B": 5,
+      "reset_max_q": 0.0,
+      "reset_max_cube": 0.0,
+      "median_first_pose_distance": 0.0
+    },
+    "NNO_to_NOO": {
+      "n": 64,
+      "both_switched": 59,
+      "same_switch_tick_and_pose": 59,
+      "common_clean": 52,
+      "median_difference_in_motion": -0.9169,
+      "more_return_with_B": 51,
+      "reset_max_q": 0.0,
+      "reset_max_cube": 0.0,
+      "median_first_pose_distance": 0.0
+    },
+    "NON_to_NOO": {
+      "n": 64,
+      "both_switched": 59,
+      "same_switch_tick_and_pose": 59,
+      "common_clean": 0,
+      "median_difference_in_motion": null,
+      "more_return_with_B": 0,
+      "reset_max_q": 0.0,
+      "reset_max_cube": 0.0,
+      "median_first_pose_distance": 0.0
+    },
+    "ONN_to_OON": {
+      "n": 64,
+      "both_switched": 61,
+      "same_switch_tick_and_pose": 61,
+      "common_clean": 0,
+      "median_difference_in_motion": null,
+      "more_return_with_B": 0,
+      "reset_max_q": 0.0,
+      "reset_max_cube": 0.0,
+      "median_first_pose_distance": 0.0
+    },
+    "ONN_to_ONO": {
+      "n": 64,
+      "both_switched": 61,
+      "same_switch_tick_and_pose": 61,
+      "common_clean": 0,
+      "median_difference_in_motion": null,
+      "more_return_with_B": 0,
+      "reset_max_q": 0.0,
+      "reset_max_cube": 0.0,
+      "median_first_pose_distance": 0.0
+    },
+    "ONO_to_OOO": {
+      "n": 64,
+      "both_switched": 61,
+      "same_switch_tick_and_pose": 61,
+      "common_clean": 0,
+      "median_difference_in_motion": null,
+      "more_return_with_B": 0,
+      "reset_max_q": 0.0,
+      "reset_max_cube": 0.0,
+      "median_first_pose_distance": 0.0
+    },
+    "OON_to_OOO": {
+      "n": 64,
+      "both_switched": 61,
+      "same_switch_tick_and_pose": 61,
+      "common_clean": 0,
+      "median_difference_in_motion": null,
+      "more_return_with_B": 0,
+      "reset_max_q": 0.0,
+      "reset_max_cube": 0.0,
+      "median_first_pose_distance": 0.0
+    }
+  },
+  "order": "before lift / after lift arm / after lift gripper, O old and N modern, new-old comparative direction is B-A",
+  "physical": "stable bilateral + hand clear + 4cm lowest vertex + cube-table force < 0.05N, 10 steps to trigger"
+}

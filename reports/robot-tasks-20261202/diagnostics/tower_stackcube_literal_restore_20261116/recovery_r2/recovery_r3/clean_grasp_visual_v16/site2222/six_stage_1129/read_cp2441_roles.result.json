@@ -1,0 +1,36 @@
+{
+  "id": "f1f92c3721b94ec9843f7a8745f158be",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "fixed": {
+      "episodes": 256,
+      "stable10": 156,
+      "role_seen_by_actor": 156,
+      "ordered_lower10": 149,
+      "ordered_switched": 149,
+      "on_last_tick": 0,
+      "delay_ticks": [
+        1
+      ]
+    },
+    "heldout": {
+      "episodes": 256,
+      "stable10": 156,
+      "role_seen_by_actor": 156,
+      "ordered_lower10": 151,
+      "ordered_switched": 151,
+      "on_last_tick": 0,
+      "delay_ticks": [
+        1
+      ]
+    }
+  },
+  "host": "2222",
+  "started": "2026-12-01T15:36:10.339045+08:00",
+  "finished": "2026-12-01T15:36:10.774496+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

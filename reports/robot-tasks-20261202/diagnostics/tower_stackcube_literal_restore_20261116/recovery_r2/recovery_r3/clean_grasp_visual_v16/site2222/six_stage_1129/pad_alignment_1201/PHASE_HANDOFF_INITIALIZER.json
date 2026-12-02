@@ -1,0 +1,20 @@
+{
+  "schema": "tower_phase_handoff_fresh_cpu_v1",
+  "checkpoint_sha256": "8e9567013e3fe5a62d181503165eba01c898d621b1c252e691c843115fff43fe",
+  "model_digest": "fca69146984fdbdcaa68d9aa255b1a59076b25d0413b2dda950f5d6d7c4aafd3",
+  "model_step": 0,
+  "optimizer_steps": 0,
+  "optimizer_states": 0,
+  "parent_checkpoint": null,
+  "policy_protocol": "Tower_phase_handoff_named_boxes_v1",
+  "named_camera_box_features": 20,
+  "phase_handoff_actor_input": 1,
+  "phase_parameter_shape": [
+    256,
+    1
+  ],
+  "phase_parameter_nonzero": 0,
+  "old_policy_loaded": false,
+  "old_Adam_loaded": false,
+  "source_named_initializer_sha256": "d55675f8e1e8d88522972f79683648b1231ca86d934c2199980a616d123a1912"
+}

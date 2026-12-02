@@ -1,0 +1,29 @@
+{
+  "host": "zz",
+  "started": "2026-11-26T18:47:50.499203+08:00",
+  "finished": "2026-11-26T18:47:51.258288+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "host": "node1",
+    "gpus": [
+      "0, NVIDIA A800-SXM4-80GB, 81920, 18964, 23",
+      "1, NVIDIA A800-SXM4-80GB, 81920, 78098, 68",
+      "2, NVIDIA A800-SXM4-80GB, 81920, 56135, 100",
+      "3, NVIDIA A800-SXM4-80GB, 81920, 55035, 100",
+      "4, NVIDIA A800-SXM4-80GB, 81920, 64024, 92",
+      "5, NVIDIA A800-SXM4-80GB, 81920, 15380, 0",
+      "6, NVIDIA A800-SXM4-80GB, 81920, 43404, 58",
+      "7, NVIDIA A800-SXM4-80GB, 81920, 50233, 9"
+    ],
+    "available_memory": 0.8021030354864349,
+    "runtime_paths": [
+      "/data-training/zz/claude_robot_rl",
+      "/data-training/zz/claude_robot_rl/envs/maniskill3/bin/python",
+      "/data-training/zz/claude_robot_rl/out/dispatcher_ops16"
+    ],
+    "disk_free": {
+      "/data-training/zz/claude_robot_rl": 72368386048
+    }
+  }
+}

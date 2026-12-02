@@ -1,0 +1,20 @@
+{
+  "host": "zz",
+  "started": "2026-11-30T21:13:18.037760+08:00",
+  "finished": "2026-11-30T21:13:21.369969+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "pa_closed20_migrated_zz_20261130_r1",
+    "status": "running",
+    "gpu": 1,
+    "migration": {
+      "iteration": 848,
+      "training_completed": 4341760,
+      "model_digest": "713f5947618505a2e87bf5795829f0afd8246e5da9ed4d92d7dd64d6160d994d",
+      "initial_model_digest": "3c870021f19148f0658f2b8562752a350e394d40c7c0f88cd23740b730de0a9b",
+      "source_host": "7009",
+      "target_host": "zz"
+    }
+  }
+}

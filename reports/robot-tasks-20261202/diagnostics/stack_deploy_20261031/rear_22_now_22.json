@@ -1,0 +1,53 @@
+{
+  "host": "22",
+  "started": "2026-11-30T17:42:48.090121+08:00",
+  "finished": "2026-11-30T17:42:48.893953+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1796031831.2160084,
+    "state": "running",
+    "reason": null,
+    "gpu": 1,
+    "hold": null,
+    "running": [
+      {
+        "id": "ours_tower_six_stage_contact_s1_22_20261130_r1",
+        "gpu": 0,
+        "age": 6799
+      },
+      {
+        "id": "ours_pick_episode_home_step_progress_22_20261130_r1",
+        "gpu": 0,
+        "age": 6617
+      },
+      {
+        "id": "broom_rear_stage_510_20261129_r1_from_1291_22",
+        "gpu": 1,
+        "age": 5255
+      }
+    ],
+    "native": {
+      "at": 1796026576.2284048,
+      "gpu": "GPU-592c719b-f855-a49d-9a83-25d5d3e9163a",
+      "start": 1292,
+      "end": 1974
+    },
+    "restore": {
+      "passed": true,
+      "completed_iteration": 1291,
+      "exact_model_main_ROI_four_RNG": true,
+      "parent_evaluation_controls": 0,
+      "simulation_state_restored": false
+    },
+    "gate": true,
+    "guard": {},
+    "it": 1339,
+    "steps": 4800512,
+    "updates": 5528,
+    "cp": 1339,
+    "log": "landed_episodes\": 0, \"iteration_reward_receivers\": 0, \"iteration_reward_episode_rate\": 0.0, \"iteration_landed_reward_episode_rate\": 0.0}\nRESUME15_SAVED {\"path\": \"/home/lpy/claude_exp/broom_rear_5to10_port_1130/broom_rear_stage_510_20261129_r1_from_1291_22/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1339.pt\", \"model\": \"/home/lpy/claude_exp/broom_rear_5to10_port_1130/broom_rear_stage_510_20261129_r1_from_1291_22/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1339_model.pt\", \"completed_iteration\": 1339, \"sha256\": \"b27c1c153d65524253fcac4f19b92165eb1fe4681d841dc3786c403f11fe6348\", \"model_sha256\": \"f8c876edf06bcd5b61747a7000d90c3dba9c33c3cf8d244fccb340526c5e551e\", \"adam_states\": 40, \"roi_adam_states\": 18, \"rng\": [\"torch\", \"cuda\", \"numpy\", \"python\"]}\nEpoch: 1340, global_step=10969088\n/home/lpy/claude_exp/broom_rear_5to10_port_1130/support/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n",
+    "sup": "",
+    "eval_ready": false
+  }
+}

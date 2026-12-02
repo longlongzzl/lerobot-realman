@@ -1,0 +1,38 @@
+{
+  "host": "22",
+  "started": "2026-11-30T20:40:21.657924+08:00",
+  "finished": "2026-11-30T20:40:22.346896+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "roots": {
+      "broom_rear_stage_510_20261129_r1_from_1291_22": {
+        "iteration": 1451,
+        "evaluation_keys": {
+          "evaluated_every_iterations": 10,
+          "periodic_eval_max_transitions": 32000,
+          "dev_evaluation_iterations": [
+            1974
+          ],
+          "eval_controls_cap": 32000,
+          "pending_evaluation_iteration": null,
+          "committed_eval369_root": "/data4/py/broom_sufficient_PPO_ORIGINAL_recovery_20261117_r1",
+          "committed_eval369_cpu_audit_path": "/data4/py/broom_sufficient_PPO_comparison_20261115_r1/independent_recovery_audits/broom_sufficient_PPO_ORIGINAL_recovery_20261117_r1_post369_CPU_AUDIT.json",
+          "committed_eval369_cpu_audit_sha256": "ea667413faaed9b9b3fcc5cc4ef7d4aed7f2074d9fec793565ac3cddf4f69109",
+          "remaining_eval_controls": 32000
+        },
+        "eval_batches": 0,
+        "media": [],
+        "audit": [],
+        "results": false,
+        "files": [
+          "RELEASE.json",
+          "ablation_hooks.py",
+          "original_EVAL_RESULT.json"
+        ]
+      }
+    },
+    "other": [],
+    "gpu": "0, Tesla V100S-PCIE-32GB, 1817 MiB, 32768 MiB, 87 %\n1, Tesla V100S-PCIE-32GB, 23214 MiB, 32768 MiB, 60 %\n"
+  }
+}

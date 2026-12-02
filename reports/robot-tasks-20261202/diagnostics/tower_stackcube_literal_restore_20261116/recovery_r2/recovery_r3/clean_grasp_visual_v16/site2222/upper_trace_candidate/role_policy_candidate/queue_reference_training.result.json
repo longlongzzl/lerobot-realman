@@ -1,0 +1,22 @@
+{
+  "id": "1ea6e7931a894f26b39f53a0bb3cf51f",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_released_stack_roles_ref095_s1_2222_20261126_r1",
+    "result": "queued",
+    "priority": 90,
+    "site": "2222",
+    "gpu": 5,
+    "eligible": [
+      5
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T05:31:54.601739+08:00",
+  "finished": "2026-11-26T05:31:55.517416+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

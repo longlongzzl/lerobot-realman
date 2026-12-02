@@ -1,0 +1,77 @@
+{
+  "natural": {
+    "starts": 32,
+    "ever_grasped": 0,
+    "ever_ready": 0,
+    "within_30mm": 0,
+    "median_closest_mm": 71.41771912574768,
+    "median_gap_at_closest_mm": 66.40283763408661,
+    "median_local_xyz_at_closest_mm": [
+      -5.965312957763672,
+      24.6827449798584,
+      55.00898361206055
+    ],
+    "largest_offset_axis_counts": [
+      4,
+      0,
+      28
+    ]
+  },
+  "handoff": {
+    "policy": {
+      "starts": 52,
+      "held_at_reset": 38,
+      "held_first_action": 0,
+      "held_and_clean_first_20": 0,
+      "held_and_clean_first_32": 0,
+      "lost_during_32": 38,
+      "median_first_loss_if_lost": 1.0,
+      "median_first_jaw_target_rad": 0.36462628841400146,
+      "median_first_gap_mm": 37.04164123535156,
+      "max_reset_mismatch": 0.0
+    },
+    "retain_jaw": {
+      "starts": 52,
+      "held_at_reset": 38,
+      "held_first_action": 38,
+      "held_and_clean_first_20": 0,
+      "held_and_clean_first_32": 0,
+      "lost_during_32": 35,
+      "median_first_loss_if_lost": 5.0,
+      "median_first_jaw_target_rad": 0.8648083806037903,
+      "median_first_gap_mm": 17.971628189086914,
+      "max_reset_mismatch": 0.0
+    },
+    "retain_arm": {
+      "starts": 52,
+      "held_at_reset": 38,
+      "held_first_action": 0,
+      "held_and_clean_first_20": 0,
+      "held_and_clean_first_32": 0,
+      "lost_during_32": 38,
+      "median_first_loss_if_lost": 1.0,
+      "median_first_jaw_target_rad": 0.3684086948633194,
+      "median_first_gap_mm": 36.60276794433594,
+      "max_reset_mismatch": 0.0
+    },
+    "retain_both": {
+      "starts": 52,
+      "held_at_reset": 38,
+      "held_first_action": 38,
+      "held_and_clean_first_20": 21,
+      "held_and_clean_first_32": 16,
+      "lost_during_32": 2,
+      "median_first_loss_if_lost": 5.5,
+      "median_first_jaw_target_rad": 0.8648083806037903,
+      "median_first_gap_mm": 17.342702865600586,
+      "max_reset_mismatch": 0.0
+    }
+  },
+  "near_starts": {
+    "starts": 298,
+    "held": 0,
+    "ready_unheld": 35,
+    "clean_ready_unheld": 35,
+    "median_gap_mm": 25.98711848258972
+  }
+}

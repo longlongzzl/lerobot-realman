@@ -1,0 +1,27 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T14:24:28.907256+08:00",
+  "finished": "2026-12-01T14:24:38.433050+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "cpu_rc": 0,
+    "stdout": "STACK_GRIPPER_INSTALLED mode=abs agent=RM75Robot q=0.455(a+1)\n{\"backend\": {\"source_sha256\": \"5436d3cc399d79ba71d0b37f242ed6a9079c60f92458c7b51eb09f57a43173e8\", \"shared_SO\": \"/home/py/.sapien/physx/105.1-physx-5.3.1.patch0/libPhysXGpu_64.so\", \"shared_SO_sha256\": \"4c582a16509a71faf5592fe9708586dfcc7ab61ae932eabc1ddd81f290818706\", \"shared_SO_bytes\": 236705440, \"install_GPU_calls\": 0, \"filesystem_writes\": 0, \"symlinks\": 0}, \"torch\": \"2.6.0+cu124\", \"sapien\": \"3.0.0b1\", \"kornia\": \"0.8.1\", \"ppo_sha\": \"45368e05a7da0b9658019c677d26be1b48a6aff879a728f0d0e6082a399ec939\", \"mani_skill\": \"/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/__init__.py\", \"asset_dir\": \"/data4/py/baseline_resources/maniskill_data/data\", \"urdf\": \"/data4/py/baseline_resources/maniskill_data/data/robots/RM75_gripper/RM75-B/urdf/RM75-B.urdf\", \"cuda_initialized\": false, \"paths\": {\"background_images_dir\": \"/data4/py/baseline_resources/test2017\", \"table_texture_dir\": \"/data4/py/baseline_resources/wood_texture_650\", \"greenscreen_overlay_path\": \"/data4/py/baseline_resources/greenscreen.png\"}, \"backgrounds\": 40670, \"table_textures\": 647}\n",
+    "stderr": "\u001b[33;1m2026-12-01 06:24:36,057 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n",
+    "manifest_env": {
+      "CUDA_CACHE_MAXSIZE": "8388608",
+      "CUDA_CACHE_PATH": "/data4/py/cup_nesting_paper_s1_2222_20261201_r1/cache/cuda",
+      "CUP_PAPER_HOST": "2222",
+      "MKL_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/data4/py/cup_nesting_paper_s1_2222_20261201_r1/cache/mpl",
+      "MS_ASSET_DIR": "/data4/py/baseline_resources/maniskill_data",
+      "NO_ALBUMENTATIONS_UPDATE": "1",
+      "OMP_NUM_THREADS": "2",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPATH": "/data4/py/cup_nesting_paper_s1_2222_20261201_r1:/data4/py/pen_native_runtime_20261114_r1/runtime:/data4/py/pen_native_runtime_20261114_r1/original",
+      "TMPDIR": "/data4/py/cup_nesting_paper_s1_2222_20261201_r1/cache/tmp",
+      "XDG_CACHE_HOME": "/data4/py/cup_nesting_paper_s1_2222_20261201_r1/cache",
+      "NVIDIA_TF32_OVERRIDE": "0"
+    }
+  }
+}

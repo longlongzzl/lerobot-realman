@@ -1,0 +1,51 @@
+{
+  "decision_file": "claude_runs_20261023/ops22/REUSE_CURRENT_HANGER_3.json",
+  "version": "V114 narrow released-support-no-static",
+  "method": "sim2real_rl",
+  "seeds": [
+    {
+      "seed": 1,
+      "initial_checkpoint": null,
+      "initial_model_sha256": "c072ae58303e2fab7e4455682556ef506d2208884cb8f9fbb77ca5452624ed5e",
+      "training_steps": 30013440,
+      "best_sha256": "1d0ca9f153dc59ada3ad1d0203afafb9371c443c762916767835e2aa070b49ec",
+      "episodes": 256,
+      "best_success_at_end": 0,
+      "final_success_at_end": 0,
+      "initialization_evidence": "claude_runs_20261023/deliver/hanger_ours3seed/evidence/seed1/training_metadata.json",
+      "validation_evidence": "claude_runs_20261023/deliver/hanger_ours3seed/evidence/seed1/summary.json"
+    },
+    {
+      "seed": 2,
+      "initial_checkpoint": null,
+      "initial_model_sha256": "166d69fe53ce1a38ec2f6fffe61cfd51876f5c29f659c34e07159231952a5d13",
+      "training_steps": 30013440,
+      "best_sha256": "7aa4c959ec844c52afd1f870008ab14ea2a02c72670099e89335f8734a4d6ec5",
+      "episodes": 256,
+      "best_success_at_end": 255,
+      "final_success_at_end": 236,
+      "initialization_evidence": "claude_runs_20261023/deliver/hanger_ours3seed/evidence/seed2/training_metadata.json",
+      "validation_evidence": "claude_runs_20261023/deliver/hanger_ours3seed/evidence/seed2/summary.json"
+    },
+    {
+      "seed": 3,
+      "initial_checkpoint": null,
+      "initial_model_sha256": "1c2875769c0325dc766b89a1464f436aa53e73d6654b073f1cf97367ca9ea4fd",
+      "training_steps": 30013440,
+      "best_sha256": "abfaf4d622c2a172e55dcb2dc6d01b694c1dd01b823213e9c2b06bbf8b888889",
+      "episodes": 256,
+      "best_success_at_end": 248,
+      "final_success_at_end": 232,
+      "initialization_evidence": "claude_runs_20261023/deliver/hanger_ours3seed/evidence/seed3/training_metadata.json",
+      "validation_evidence": "claude_runs_20261023/deliver/hanger_ours3seed/evidence/seed3/summary.json"
+    }
+  ],
+  "deployment": {
+    "file": "seed2_best.pt",
+    "sha256": "7aa4c959ec844c52afd1f870008ab14ea2a02c72670099e89335f8734a4d6ec5",
+    "selection_iteration_label": 951,
+    "training_steps": 14592000,
+    "completed_optimizer_iterations": 950,
+    "step_basis": "train.log first validation success_at_end=1.0; best() saves only strict score improvements; validation precedes rollout/update for the labeled iteration"
+  }
+}

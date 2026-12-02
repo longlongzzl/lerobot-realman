@@ -1,0 +1,449 @@
+{
+  "measured_position_feedback": {
+    "checkpoint_sha": "d3954c68149d82a8a59626d2ee2b44b7831e530dd9e2107797c7e0ac05a5feee",
+    "fit_samples": {
+      "held": 607,
+      "before": 2557
+    },
+    "train_seeds": [
+      817051,
+      817052
+    ],
+    "test_seeds": [
+      941214,
+      941216
+    ],
+    "conditions": {
+      "feedback": {
+        "n": 64,
+        "qualified_pick": 55,
+        "physical_held_end": 0,
+        "physical_home_end": 0,
+        "physical_home_ever": 0,
+        "native_home_end": 0,
+        "end_near_target_after_pick": 55,
+        "max_reset_difference": 0.0,
+        "median_entry_error": 1.9438326358795166,
+        "median_best_error_while_held": 1.0778777599334717,
+        "median_end_error_after_pick": 3.851375004160218e-05,
+        "median_end_error_still_held": null,
+        "median_end_error_lost": 3.851375004160218e-05,
+        "median_end_drive_to_home": null,
+        "median_end_drive_to_actual": null
+      },
+      "feedback_closed": {
+        "n": 64,
+        "qualified_pick": 54,
+        "physical_held_end": 50,
+        "physical_home_end": 0,
+        "physical_home_ever": 0,
+        "native_home_end": 0,
+        "end_near_target_after_pick": 4,
+        "max_reset_difference": 0.0,
+        "median_entry_error": 1.9360541701316833,
+        "median_best_error_while_held": 1.34957617521286,
+        "median_end_error_after_pick": 4.943249940872192,
+        "median_end_error_still_held": 5.217345476150513,
+        "median_end_error_lost": 4.283278758521192e-05,
+        "median_end_drive_to_home": null,
+        "median_end_drive_to_actual": null
+      },
+      "parent": {
+        "n": 64,
+        "qualified_pick": 59,
+        "physical_held_end": 58,
+        "physical_home_end": 0,
+        "physical_home_ever": 0,
+        "native_home_end": 0,
+        "end_near_target_after_pick": 0,
+        "max_reset_difference": 0.0,
+        "median_entry_error": 1.935842752456665,
+        "median_best_error_while_held": 1.935842752456665,
+        "median_end_error_after_pick": 2.6781585216522217,
+        "median_end_error_still_held": 2.679800033569336,
+        "median_end_error_lost": 2.671327829360962,
+        "median_end_drive_to_home": null,
+        "median_end_drive_to_actual": null
+      },
+      "student": {
+        "n": 64,
+        "qualified_pick": 54,
+        "physical_held_end": 10,
+        "physical_home_end": 0,
+        "physical_home_ever": 0,
+        "native_home_end": 0,
+        "end_near_target_after_pick": 0,
+        "max_reset_difference": 0.0,
+        "median_entry_error": 1.7013158798217773,
+        "median_best_error_while_held": 0.7668983340263367,
+        "median_end_error_after_pick": 1.232461392879486,
+        "median_end_error_still_held": 1.010173499584198,
+        "median_end_error_lost": 1.2576929926872253,
+        "median_end_drive_to_home": null,
+        "median_end_drive_to_actual": null
+      },
+      "student_gated": {
+        "n": 64,
+        "qualified_pick": 56,
+        "physical_held_end": 8,
+        "physical_home_end": 0,
+        "physical_home_ever": 0,
+        "native_home_end": 0,
+        "end_near_target_after_pick": 0,
+        "max_reset_difference": 0.0,
+        "median_entry_error": 1.933273196220398,
+        "median_best_error_while_held": 0.7504044771194458,
+        "median_end_error_after_pick": 1.21193927526474,
+        "median_end_error_still_held": 1.0003771781921387,
+        "median_end_error_lost": 1.2696512937545776,
+        "median_end_drive_to_home": null,
+        "median_end_drive_to_actual": null
+      }
+    }
+  },
+  "drive_target_ramp": {
+    "checkpoint_sha": "bcb57aa3b50f4356da5b999d308b175609b27ee68aefad93f794823ab4dd77f3",
+    "fit_samples": {
+      "held": 2479,
+      "before": 2557
+    },
+    "train_seeds": [
+      817051,
+      817052
+    ],
+    "test_seeds": [
+      942611,
+      942612
+    ],
+    "conditions": {
+      "old_closed": {
+        "n": 64,
+        "qualified_pick": 54,
+        "physical_held_end": 50,
+        "physical_home_end": 0,
+        "physical_home_ever": 0,
+        "native_home_end": 0,
+        "end_near_target_after_pick": 3,
+        "max_reset_difference": 0.0,
+        "median_entry_error": 1.9331396222114563,
+        "median_best_error_while_held": 1.4788616299629211,
+        "median_end_error_after_pick": 5.248364448547363,
+        "median_end_error_still_held": 5.253953456878662,
+        "median_end_error_lost": 0.0517529405260575,
+        "median_end_drive_to_home": 5.209859371185303,
+        "median_end_drive_to_actual": 0.05346118286252022
+      },
+      "parent": {
+        "n": 64,
+        "qualified_pick": 54,
+        "physical_held_end": 53,
+        "physical_home_end": 0,
+        "physical_home_ever": 0,
+        "native_home_end": 0,
+        "end_near_target_after_pick": 0,
+        "max_reset_difference": 0.0,
+        "median_entry_error": 1.9354465007781982,
+        "median_best_error_while_held": 1.9354465007781982,
+        "median_end_error_after_pick": 2.6788501739501953,
+        "median_end_error_still_held": 2.679628610610962,
+        "median_end_error_lost": 2.063025951385498,
+        "median_end_drive_to_home": 7.646437644958496,
+        "median_end_drive_to_actual": 6.189851760864258
+      },
+      "ramp_closed": {
+        "n": 64,
+        "qualified_pick": 54,
+        "physical_held_end": 16,
+        "physical_home_end": 14,
+        "physical_home_ever": 14,
+        "native_home_end": 14,
+        "end_near_target_after_pick": 54,
+        "max_reset_difference": 0.0,
+        "median_entry_error": 1.9326997995376587,
+        "median_best_error_while_held": 1.6161518692970276,
+        "median_end_error_after_pick": 7.925967111077625e-06,
+        "median_end_error_still_held": 0.09006357565522194,
+        "median_end_error_lost": 5.665323669745703e-06,
+        "median_end_drive_to_home": 0.0,
+        "median_end_drive_to_actual": 7.925967111077625e-06
+      },
+      "ramp_free": {
+        "n": 64,
+        "qualified_pick": 55,
+        "physical_held_end": 0,
+        "physical_home_end": 0,
+        "physical_home_ever": 0,
+        "native_home_end": 0,
+        "end_near_target_after_pick": 55,
+        "max_reset_difference": 0.0,
+        "median_entry_error": 1.9291744232177734,
+        "median_best_error_while_held": 1.6102616786956787,
+        "median_end_error_after_pick": 2.202499490522314e-05,
+        "median_end_error_still_held": null,
+        "median_end_error_lost": 2.202499490522314e-05,
+        "median_end_drive_to_home": 0.0,
+        "median_end_drive_to_actual": 2.202499490522314e-05
+      },
+      "student": {
+        "n": 64,
+        "qualified_pick": 39,
+        "physical_held_end": 8,
+        "physical_home_end": 0,
+        "physical_home_ever": 0,
+        "native_home_end": 0,
+        "end_near_target_after_pick": 0,
+        "max_reset_difference": 0.0,
+        "median_entry_error": 1.8065277338027954,
+        "median_best_error_while_held": 1.624788761138916,
+        "median_end_error_after_pick": 1.4046400785446167,
+        "median_end_error_still_held": 1.5491023659706116,
+        "median_end_error_lost": 1.359795331954956,
+        "median_end_drive_to_home": 1.792159080505371,
+        "median_end_drive_to_actual": 0.5066249370574951
+      },
+      "student_gated": {
+        "n": 64,
+        "qualified_pick": 55,
+        "physical_held_end": 10,
+        "physical_home_end": 0,
+        "physical_home_ever": 0,
+        "native_home_end": 0,
+        "end_near_target_after_pick": 0,
+        "max_reset_difference": 0.0,
+        "median_entry_error": 1.9327751398086548,
+        "median_best_error_while_held": 1.6182031631469727,
+        "median_end_error_after_pick": 1.4189814329147339,
+        "median_end_error_still_held": 1.526583731174469,
+        "median_end_error_lost": 1.4073677062988281,
+        "median_end_drive_to_home": 1.830622673034668,
+        "median_end_drive_to_actual": 0.5599613785743713
+      }
+    }
+  },
+  "autonomous_adapter": {
+    "source_summary": {
+      "fit": {
+        "gate_positives": 7409,
+        "gate_negatives": 2831,
+        "joint_labels": 34769,
+        "grip_labels": 4967,
+        "grip": 1.0,
+        "action_fit_mae": 1.1131313470968962e-07,
+        "gate_train_loss": 0.1181812509894371,
+        "gate_scenes": [
+          942611,
+          942612
+        ],
+        "arm_scenes": [
+          817051,
+          817052
+        ]
+      },
+      "adapter_sha": "5a7964d10f478a769dab43b246fd34481036f2984db746428af31d693f0a7fc7",
+      "parent_sha": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+      "test_seeds": [
+        942621,
+        942622,
+        942623
+      ],
+      "cases": [
+        {
+          "n": 32,
+          "mode": "parent",
+          "seed": 942621,
+          "picked": 26,
+          "switches": 0,
+          "qualified_at_switch": 0,
+          "held_end": 25,
+          "strict_end": 0,
+          "strict_ever": 0,
+          "native_end": 0
+        },
+        {
+          "n": 32,
+          "mode": "physical_gate",
+          "seed": 942621,
+          "picked": 30,
+          "switches": 30,
+          "qualified_at_switch": 30,
+          "held_end": 13,
+          "strict_end": 11,
+          "strict_ever": 11,
+          "native_end": 11
+        },
+        {
+          "n": 32,
+          "mode": "autonomous",
+          "seed": 942621,
+          "picked": 27,
+          "switches": 27,
+          "qualified_at_switch": 27,
+          "held_end": 8,
+          "strict_end": 7,
+          "strict_ever": 7,
+          "native_end": 7
+        },
+        {
+          "n": 32,
+          "mode": "parent",
+          "seed": 942622,
+          "picked": 28,
+          "switches": 0,
+          "qualified_at_switch": 0,
+          "held_end": 24,
+          "strict_end": 0,
+          "strict_ever": 0,
+          "native_end": 0
+        },
+        {
+          "n": 32,
+          "mode": "physical_gate",
+          "seed": 942622,
+          "picked": 32,
+          "switches": 32,
+          "qualified_at_switch": 32,
+          "held_end": 16,
+          "strict_end": 13,
+          "strict_ever": 13,
+          "native_end": 13
+        },
+        {
+          "n": 32,
+          "mode": "autonomous",
+          "seed": 942622,
+          "picked": 28,
+          "switches": 27,
+          "qualified_at_switch": 26,
+          "held_end": 17,
+          "strict_end": 13,
+          "strict_ever": 13,
+          "native_end": 13
+        },
+        {
+          "n": 32,
+          "mode": "parent",
+          "seed": 942623,
+          "picked": 26,
+          "switches": 0,
+          "qualified_at_switch": 0,
+          "held_end": 26,
+          "strict_end": 0,
+          "strict_ever": 0,
+          "native_end": 0
+        },
+        {
+          "n": 32,
+          "mode": "physical_gate",
+          "seed": 942623,
+          "picked": 28,
+          "switches": 28,
+          "qualified_at_switch": 28,
+          "held_end": 15,
+          "strict_end": 14,
+          "strict_ever": 14,
+          "native_end": 14
+        },
+        {
+          "n": 32,
+          "mode": "autonomous",
+          "seed": 942623,
+          "picked": 29,
+          "switches": 29,
+          "qualified_at_switch": 28,
+          "held_end": 6,
+          "strict_end": 5,
+          "strict_ever": 5,
+          "native_end": 5
+        }
+      ]
+    },
+    "conditions": {
+      "parent": {
+        "n": 96,
+        "picked": 80,
+        "switches": 0,
+        "qualified_at_switch": 0,
+        "held_end": 75,
+        "strict_end": 0,
+        "strict_ever": 0,
+        "native_end": 0,
+        "seed_results": [
+          [
+            942621,
+            0,
+            32
+          ],
+          [
+            942622,
+            0,
+            32
+          ],
+          [
+            942623,
+            0,
+            32
+          ]
+        ]
+      },
+      "physical_gate": {
+        "n": 96,
+        "picked": 90,
+        "switches": 90,
+        "qualified_at_switch": 90,
+        "held_end": 44,
+        "strict_end": 38,
+        "strict_ever": 38,
+        "native_end": 38,
+        "seed_results": [
+          [
+            942621,
+            11,
+            32
+          ],
+          [
+            942622,
+            13,
+            32
+          ],
+          [
+            942623,
+            14,
+            32
+          ]
+        ]
+      },
+      "autonomous": {
+        "n": 96,
+        "picked": 84,
+        "switches": 83,
+        "qualified_at_switch": 81,
+        "held_end": 31,
+        "strict_end": 25,
+        "strict_ever": 25,
+        "native_end": 25,
+        "seed_results": [
+          [
+            942621,
+            7,
+            32
+          ],
+          [
+            942622,
+            13,
+            32
+          ],
+          [
+            942623,
+            5,
+            32
+          ]
+        ]
+      }
+    },
+    "reset_match": "exact initial cube translation and seven reset arm joint values for every seed and lane",
+    "parent_local_path": "D:\\codex_project\\机器人\\diagnostics\\pick_home_joint_study_20261201\\parent_full_hold.pt",
+    "parent_sha": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215",
+    "remote_sim_host": "22",
+    "remote_job": "pick_home_drive_adapter_22_20261201_r1"
+  }
+}

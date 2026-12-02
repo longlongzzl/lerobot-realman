@@ -1,0 +1,73 @@
+{
+  "id": "e82fb9496fe7410290cf65c02796d94b",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "nkeys": [
+      "current_simultaneous_full_success",
+      "episodes",
+      "horizon",
+      "iteration",
+      "mean_protocol",
+      "model_digest",
+      "optimizer_steps",
+      "physical_quality_counts",
+      "placement_counts",
+      "policy_protocol",
+      "reward_version",
+      "scenes",
+      "std_protocol",
+      "success",
+      "training_model_step"
+    ],
+    "scene_keys": [
+      "episodes",
+      "no_auto_reset",
+      "original_episode_end_steps",
+      "physical_quality",
+      "seed",
+      "success",
+      "success_flags"
+    ],
+    "physics_keys": [
+      "clean_carry_xy",
+      "definition",
+      "end_held4cm_counts",
+      "end_held4cm_flags",
+      "grasp3_counts",
+      "grasp3_flags",
+      "held1cm_ever_flags",
+      "max_held_bottom_clearance_m",
+      "objects",
+      "placement10_flags",
+      "placement_counts",
+      "placement_end_flags",
+      "stable_lift4cm10_counts",
+      "stable_lift4cm10_flags"
+    ],
+    "overlap": [
+      {
+        "seed": 30003,
+        "lane": 19
+      }
+    ],
+    "lower_ever_and_end": 5,
+    "files": [
+      "camera",
+      "evaluation_0738.json",
+      "milestone_0082.pt",
+      "milestone_0410.pt",
+      "milestone_0820.pt",
+      "milestone_1230.pt",
+      "resume.pt",
+      "watch_0003.pt"
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-27T03:54:35.620491+08:00",
+  "finished": "2026-11-27T03:54:35.725800+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

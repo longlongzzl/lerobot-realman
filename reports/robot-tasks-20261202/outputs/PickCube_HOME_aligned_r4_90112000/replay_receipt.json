@@ -1,0 +1,150 @@
+{
+  "host": "22",
+  "run": "ours_pick_aligned_home_22_20261127_r4",
+  "checkpoint": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r4/runs/ours_pick_aligned_home_22_20261127_r4_1/ckpt_2201_success0.000.pt",
+  "checkpoint_sha256": "45aa161880c3cbae07e88d4f7ad0cd5fca370039d3aefa95c70f138a2640ccfb",
+  "model_step": 90112000,
+  "original_eval": {
+    "control": "absolute",
+    "reward": "pick_carry_home",
+    "phase": "formal_scratch",
+    "evaluation": 45,
+    "n": 32,
+    "seed": 20261010,
+    "checkpoint_iteration": 2201,
+    "ever": {
+      "retry_failed_close": 0,
+      "retry_opened": 0,
+      "retry_regrasped": 0,
+      "grasp_ever": 0,
+      "lift_ever": 0,
+      "current_lift_hold": 0,
+      "verified_failed": 0,
+      "verified_opened": 0,
+      "verified_regrasped": 0,
+      "verified_recovered": 0,
+      "home_success_ever": 0,
+      "home_current": 0
+    },
+    "at_end": {
+      "retry_failed_close": 0,
+      "retry_opened": 0,
+      "retry_regrasped": 0,
+      "grasp_ever": 0,
+      "lift_ever": 0,
+      "current_lift_hold": 0,
+      "verified_failed": 0,
+      "verified_opened": 0,
+      "verified_regrasped": 0,
+      "verified_recovered": 0,
+      "home_success_ever": 0,
+      "home_current": 0
+    },
+    "mean": {
+      "action": -1.933728814125061,
+      "close_saturated": 0.0,
+      "open_command": 1.0,
+      "closed_fraction": 0.0005968226469121873,
+      "pair": 0.0,
+      "home_error_l2": 2.265502452850342,
+      "touch_table": 0.0,
+      "tcp_distance": 0.00909969862550497
+    },
+    "reopen_given_failed": null,
+    "regrasp_given_reopened": null,
+    "time_unix": 1795792895.7470746
+  },
+  "replay_host": "7009",
+  "training_steps": 0,
+  "optimizer_updates": 0,
+  "evaluation_alpha": 1.0,
+  "replay_eval": {
+    "control": "absolute",
+    "reward": "pick_carry_home",
+    "phase": "eval_replay",
+    "evaluation": 1,
+    "n": 32,
+    "seed": 20261010,
+    "checkpoint_iteration": 1,
+    "ever": {
+      "retry_failed_close": 0,
+      "retry_opened": 0,
+      "retry_regrasped": 0,
+      "grasp_ever": 0,
+      "lift_ever": 0,
+      "current_lift_hold": 0,
+      "verified_failed": 0,
+      "verified_opened": 0,
+      "verified_regrasped": 0,
+      "verified_recovered": 0,
+      "home_success_ever": 0,
+      "home_current": 0
+    },
+    "at_end": {
+      "retry_failed_close": 0,
+      "retry_opened": 0,
+      "retry_regrasped": 0,
+      "grasp_ever": 0,
+      "lift_ever": 0,
+      "current_lift_hold": 0,
+      "verified_failed": 0,
+      "verified_opened": 0,
+      "verified_regrasped": 0,
+      "verified_recovered": 0,
+      "home_success_ever": 0,
+      "home_current": 0
+    },
+    "mean": {
+      "action": -1.9315279722213745,
+      "close_saturated": 0.0,
+      "open_command": 1.0,
+      "closed_fraction": 0.0006007280317135155,
+      "pair": 0.0,
+      "home_error_l2": 2.2645676136016846,
+      "touch_table": 0.0,
+      "tcp_distance": 0.010068587027490139
+    },
+    "reopen_given_failed": null,
+    "regrasp_given_reopened": null,
+    "time_unix": 1795795524.39002
+  },
+  "displayed_lanes": [
+    0,
+    8,
+    16,
+    24
+  ],
+  "frames": 321,
+  "fps": 20,
+  "clip_always_open": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "original_eval_counts_match": true,
+  "per_scene": [
+    {
+      "lane": 0,
+      "min_tcp_mm": 5.479397717863321,
+      "open_commands": 320
+    },
+    {
+      "lane": 8,
+      "min_tcp_mm": 4.86602820456028,
+      "open_commands": 320
+    },
+    {
+      "lane": 16,
+      "min_tcp_mm": 2.9621117282658815,
+      "open_commands": 320
+    },
+    {
+      "lane": 24,
+      "min_tcp_mm": 2.111471723765135,
+      "open_commands": 320
+    }
+  ],
+  "video_sha256": "0cb5af0607c7f585312d039a7dac2106c6876e089e4b65d771f6bd8ad4cf4434",
+  "decoded_frames": 321
+}

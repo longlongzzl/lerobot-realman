@@ -1,0 +1,18 @@
+{
+  "id": "stack_pick_grasp95_fresh_22_20261130_r1",
+  "status": "queued",
+  "workdir": "/home/lpy/claude_exp_queue_20261027/stack_pick_grasp95_fresh_22_20261130_r1",
+  "planned_training_steps": 23101440,
+  "authorized_initial_cap": 23106432,
+  "parent_checkpoint": null,
+  "cpu_reference_preflight": {
+    "passed": true,
+    "reward_cases": 8,
+    "capture_credit": true,
+    "predicted_box_route": true,
+    "pick_reward_and_events": true,
+    "synthetic_cpu_optimizer_steps": 1,
+    "hardware_or_simulation_steps": 0
+  },
+  "reward_sha256": "fc0e36d440e46b5755f02d24a261321537e57d09df6521d9a854027b4fc0d90f"
+}

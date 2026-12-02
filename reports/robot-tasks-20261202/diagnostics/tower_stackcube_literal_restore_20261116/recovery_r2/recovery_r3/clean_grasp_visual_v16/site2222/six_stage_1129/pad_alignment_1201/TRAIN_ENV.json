@@ -1,0 +1,47 @@
+{
+  "base_camera_settings": {
+    "pos": [
+      0.7035496563941342,
+      -0.3293347125034253,
+      0.483487136398154
+    ],
+    "target": [
+      -0.62,
+      0.415,
+      -0.205
+    ],
+    "fov": 0.7557
+  },
+  "background_images_dir": "/data4/py/baseline_resources/test2017",
+  "greenscreen_overlay_path": "/data4/py/baseline_resources/greenscreen.png",
+  "table_texture_dir": "/data4/py/baseline_resources/wood_texture_650",
+  "spawn_box_pos": [
+    0.25,
+    0.05
+  ],
+  "spawn_box_half_size": 0.1,
+  "domain_randomization_config": {
+    "robot_color": null,
+    "use_background_randomlization": true,
+    "max_camera_offset": [
+      0,
+      0,
+      0
+    ],
+    "camera_target_noise": 0,
+    "camera_view_rot_noise": 0,
+    "camera_fov_noise": 0,
+    "robot_specular_range": [
+      0.25,
+      0.25
+    ],
+    "robot_roughness_range": [
+      0.6,
+      0.6
+    ],
+    "robot_metallic_range": [
+      0,
+      0
+    ]
+  }
+}

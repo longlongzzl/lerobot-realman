@@ -1,0 +1,22 @@
+{
+  "host": "7001",
+  "started": "2026-11-30T21:43:03.677777+08:00",
+  "finished": "2026-11-30T21:43:21.330870+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "staged": "/myhome/lpy/claude_exp_7001/cup_nesting_paper_s1_20261130_r1",
+    "files": 77,
+    "cpu_rc": 0,
+    "cpu_stdout": "STACK_GRIPPER_INSTALLED mode=abs agent=RM75Robot q=0.455(a+1)\n{\"torch\": \"2.8.0+cu128\", \"sapien\": \"3.0.1\", \"asset_dir\": \"/home/lpy/.maniskill/data\", \"assets\": {\"background_images_dir\": true, \"table_texture_dir\": true, \"greenscreen_overlay_path\": true}, \"cuda\": false, \"augmentation_init\": \"    def __init__(self):\\n        super().__init__()\\n        self.aug = ImageSequential(\\n              make_oneof(\\n                  RandomGaussianNoiseStdK(p=1.0, std_range=(0.0, 0.15)),\\n                  Kaug.RandomMotionBlur(kernel_size=7, angle=(-90., 90.), direction=(-1., 1.), p=1.0),  # 0.046\\n                  FastBCS(p=1.0),\\n                  Kaug.RandomPlanckianJitter(p=1),  # 0.037\\n                  Kaug.RandomChannelDropout(p=1.0),  # 3 0.035\\n                  Kaug.RandomRGBShift(),\\n               #   RandomHueK(hue_range=(-0.1, 0.1), p=1.0),\\n               #  Kaug.RandomMotionBlur(kernel_size=9, angle=(0.0, 360.0), direction=(-1.0, 1.0), p=1.0)\\n                 # Kaug.RandomRGBShift(),  # 0.039 \\u53d8\\u8272\\n                  # Kaug.RandomGaussianNoise(mean=0., std=0.15, p=1),  # 0.038\\n                  # Kaug.RandomSnow(p=1, snow_coefficient=(0.1, 0.6), brightness=(1.0, 5.0)),  # 2  0.08\\n                  # RandomSunFlareK(p=1)\\n              ))\\n\"}\n",
+    "cpu_stderr": "/home/lpy/.conda/envs/maniskill3/lib/python3.9/site-packages/albumentations/check_version.py:147: UserWarning: Error fetching version info <urlopen error [Errno -3] Temporary failure in name resolution>\n  data = fetch_version_info()\n\u001b[33;1m2026-11-30 21:58:47,985 - mani_skill  - WARNING - Env PickCubeSO100-v1 is already registered. Skip registration.\u001b[0m\n",
+    "dispatcher_verified": "def verified(j):\n for n,h in j.get('transfer_manifest',{}).items():\n  p=pathlib.Path(j['workdir'])/n\n  if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=h:return False\n return bool(j.get('transfer_manifest'))\n",
+    "dispatcher_keys": [
+      "data_root",
+      "host",
+      "lease_root",
+      "lease_roots"
+    ],
+    "dispatcher_lease_root": "/home/lpy/claude_gpu_leases"
+  }
+}

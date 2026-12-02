@@ -1,0 +1,22 @@
+{
+  "id": "ff26c51dd0934523846f6c103b6374f3",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "diag_tower_held_goal_response_1640_2222_20261126",
+    "result": "queued",
+    "priority": 90,
+    "site": "2222",
+    "gpu": 3,
+    "eligible": [
+      3
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T16:29:21.666471+08:00",
+  "finished": "2026-11-26T16:29:22.878085+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

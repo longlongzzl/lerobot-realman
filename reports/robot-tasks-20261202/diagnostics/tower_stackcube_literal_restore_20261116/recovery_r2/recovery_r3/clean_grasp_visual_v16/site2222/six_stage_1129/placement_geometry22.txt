@@ -1,0 +1,55 @@
+from pathlib import Path
+import hashlib,json
+import numpy as np
+from collections import Counter
+w=Path('/home/lpy/claude_exp')/('eval_tower_sixstage_home_%04d_%s_22_20261130'%(IT,GROUP))
+art=w/'artifacts'
+receipt=json.loads((w/'evaluation_receipt.json').read_bytes())
+assert receipt['passed'] and receipt['episodes']==256
+def ledger(s,key):
+    p=art/s[key]
+    assert hashlib.sha256(p.read_bytes()).hexdigest()==s[key+'_sha']
+    with np.load(p,allow_pickle=False) as data:
+        return dict(zip(data['fields'].tolist(),np.moveaxis(data['values'],-1,0)))
+c=Counter(); cases=[]
+for scene in json.loads((art/'REPORT.json').read_bytes())['scenes']:
+    rel=ledger(scene,'release_trace');g=ledger(scene,'upper_trace')
+    for i,phys in enumerate(scene['first_ticks']['carried_lower10']):
+        c['episodes']+=1
+        qualified=scene['contact_episode_controls']['green_search'][i]>0
+        c['green_role']+=int(qualified)
+        if phys<=0:continue
+        c['red_lift_then_lower_stable10']+=1
+        c['both']+=int(qualified)
+        end=scene['original_episode_end_steps'][i]
+        upper=np.arange(end)>=phys
+        green=g['grip'][:end,i]>.5
+        before=upper & ~np.maximum.accumulate(upper & green)
+        hit=(g['red_contact'][:end,i]>.5)|(g['blue_contact'][:end,i]>.5)
+        c['physical_pregrasp_eligible']+=int(before.any())
+        c['physical_pregrasp_touch']+=int((before&hit).any())
+        if qualified:continue
+        c['physical_without_handoff']+=1
+        release_start=max(1,phys-9)
+        held=rel['held_before'][:release_start,i]>.5
+        xy=rel['xy_error'][:release_start,i];z=rel['z_error'][:release_start,i]
+        candidates=np.flatnonzero(held)
+        aligned=(xy<=.020)&(z>=.008)&(z<=.060)&held
+        in_window=(xy<=.020)&(z>=-.004)&(z<=.015)&held
+        c['ever_held_above_center']+=int(aligned.any())
+        c['ever_held_in_release_window']+=int(in_window.any())
+        if candidates.size:
+            e=candidates[-1]; dz=float(z[e]);dx=float(xy[e])
+            c['last_held_high_over_center']+=int(dx<=.020 and dz>.015 and dz<=.060)
+            c['last_held_in_release_window']+=int(dx<=.020 and -.004<=dz<=.015)
+            if e+1<end-1:
+                after_z=rel['z_error'][e+1,i]
+                after_xy=rel['xy_error'][e+1,i]
+                over_lost=(dx<=.020 and .008<=dz<=.060 and after_xy<=.020 and after_z>.015)
+                c['first_unheld_still_high_after_centered_grasp']+=int(over_lost)
+                if over_lost:
+                    c['no_blue_finger_during_last_release']+=int(not (g['blue_contact'][e:phys,i]>.5).any())
+            cases.append([scene['seed'],i,phys,dx,dz])
+c=dict(c)
+print(json.dumps(dict(iteration=IT,group=GROUP,counts=c,last_held_sample_count=len(cases))))
+

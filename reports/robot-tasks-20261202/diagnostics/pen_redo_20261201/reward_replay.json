@@ -1,0 +1,32 @@
+{
+  "ppo": {
+    "n": 16,
+    "matches": 16,
+    "clean": 0,
+    "any_hold": 0
+  },
+  "reference_arm": {
+    "n": 16,
+    "matches": 16,
+    "clean": 0,
+    "any_hold": 0
+  },
+  "reference_jaw": {
+    "n": 16,
+    "matches": 16,
+    "clean": 0,
+    "any_hold": 0
+  },
+  "reference": {
+    "n": 16,
+    "matches": 16,
+    "clean": 16,
+    "any_hold": 16
+  },
+  "tolerance_across2_237022": {
+    "n": 16,
+    "matches": 16,
+    "clean": 1,
+    "any_hold": 16
+  }
+}

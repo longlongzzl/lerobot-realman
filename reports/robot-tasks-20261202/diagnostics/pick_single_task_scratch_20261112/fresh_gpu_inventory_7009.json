@@ -1,0 +1,19 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T22:34:01.603390+08:00",
+  "finished": "2026-11-26T22:34:02.238377+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1795706079.6181474,
+    "memory_available_fraction": 0.7036904217032688,
+    "memory_available_bytes": 130735972352,
+    "swap_free": 2144333824,
+    "gpu_rc": 0,
+    "gpus": [
+      "0, GPU-6bbd4ba5-4996-ce7f-501a-fcc2d91a1018, NVIDIA GeForce RTX 3090, 24576, 8718, 48",
+      "1, GPU-c5b58791-2378-5708-bb4a-33af80c09462, NVIDIA GeForce RTX 3090, 24576, 8734, 51"
+    ],
+    "stderr": ""
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "host": "zz",
+  "started": "2026-12-02T02:47:00.864254+08:00",
+  "finished": "2026-12-02T02:47:01.406915+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_red_center_distance_s1_zz_20261202_r1",
+    "status": "running",
+    "gpu": 6,
+    "priority": 90,
+    "a6_card_class": "shared",
+    "peak_mib": 10366,
+    "shared_with": [],
+    "reason": null,
+    "result": {},
+    "guard": {
+      "id": "ours_tower_red_center_distance_s1_zz_20261202_r1",
+      "at": 1796150077.8833911,
+      "pid": 65855,
+      "gpu": 6,
+      "uuid": "GPU-878d9d22-834d-c791-2957-c67c72479ed5",
+      "card_class": "shared",
+      "peers": [],
+      "budget_mib": 10366,
+      "prior_free_mib": 60129,
+      "prior_used_mib": 21024,
+      "prior_util": 77
+    },
+    "pid_alive": true,
+    "steps": 36864,
+    "updates": 768,
+    "actual_reward": "tower_six_stage_red_center_distance_v5",
+    "max_supervised_per_gpu": 2,
+    "recent_healthy": [
+      true,
+      true,
+      true
+    ]
+  }
+}

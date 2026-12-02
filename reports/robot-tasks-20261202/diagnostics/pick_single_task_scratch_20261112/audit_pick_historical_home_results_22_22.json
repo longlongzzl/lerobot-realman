@@ -1,0 +1,223 @@
+{
+  "host": "22",
+  "started": "2026-12-01T14:31:14.605412+08:00",
+  "finished": "2026-12-01T14:31:16.264638+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "short_parent_under_control": {
+      "path": "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/control/initial/evaluations_trace_1.json",
+      "observations": 320,
+      "eval_counts": {
+        "home_current": 0,
+        "home_success_ever": 0,
+        "grasp_ever": 31,
+        "lift_ever": 31,
+        "home_valid_hold": 31
+      },
+      "counts_at_any_step": {
+        "home_current": 0,
+        "home_valid_hold": 31
+      },
+      "sample_n": 32,
+      "seed_args": [
+        "--ppo.seed=1",
+        "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/long/runs/ESigned320_long_20261012_1/final_ckpt.pt"
+      ]
+    },
+    "short_parent_servo_probe": {
+      "path": "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/control/servo_probe/evaluations_trace_1.json",
+      "observations": 320,
+      "eval_counts": {
+        "home_current": 31,
+        "home_success_ever": 31,
+        "grasp_ever": 31,
+        "lift_ever": 31,
+        "home_valid_hold": 31
+      },
+      "counts_at_any_step": {
+        "home_current": 31,
+        "home_valid_hold": 31
+      },
+      "sample_n": 32,
+      "seed_args": [
+        "--ppo.seed=1",
+        "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/long/runs/ESigned320_long_20261012_1/final_ckpt.pt"
+      ]
+    },
+    "short_control_fixed": {
+      "path": "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/control/final_fixed/evaluations_trace_1.json",
+      "observations": 320,
+      "eval_counts": {
+        "home_current": 0,
+        "home_success_ever": 0,
+        "grasp_ever": 31,
+        "lift_ever": 31,
+        "home_valid_hold": 31
+      },
+      "counts_at_any_step": {
+        "home_current": 0,
+        "home_valid_hold": 31
+      },
+      "sample_n": 32,
+      "seed_args": [
+        "--ppo.seed=1",
+        "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/control/short/runs/EHomeRef16_control_short_20261014_1/final_ckpt.pt"
+      ]
+    },
+    "short_dense_fixed": {
+      "path": "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/dense/final_fixed/evaluations_trace_1.json",
+      "observations": 320,
+      "eval_counts": {
+        "home_current": 0,
+        "home_success_ever": 0,
+        "grasp_ever": 31,
+        "lift_ever": 30,
+        "home_valid_hold": 30
+      },
+      "counts_at_any_step": {
+        "home_current": 0,
+        "home_valid_hold": 30
+      },
+      "sample_n": 32,
+      "seed_args": [
+        "--ppo.seed=1",
+        "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/dense/short/runs/EHomeRef16_dense_short_20261014_1/final_ckpt.pt"
+      ]
+    },
+    "short_dense_fresh": {
+      "path": "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/dense/final_fresh/evaluations_trace_1.json",
+      "observations": 320,
+      "eval_counts": {
+        "home_current": 0,
+        "home_success_ever": 0,
+        "grasp_ever": 30,
+        "lift_ever": 30,
+        "home_valid_hold": 30
+      },
+      "counts_at_any_step": {
+        "home_current": 0,
+        "home_valid_hold": 30
+      },
+      "sample_n": 32,
+      "seed_args": [
+        "--ppo.seed=1",
+        "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/dense/short/runs/EHomeRef16_dense_short_20261014_1/final_ckpt.pt"
+      ]
+    },
+    "long_before": {
+      "path": "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_long_20261014/jobs/dense/initial_fixed/evaluations_trace_1.json",
+      "observations": 320,
+      "eval_counts": {
+        "home_current": 0,
+        "home_success_ever": 0,
+        "grasp_ever": 31,
+        "lift_ever": 30,
+        "home_valid_hold": 30
+      },
+      "counts_at_any_step": {
+        "home_current": 0,
+        "home_valid_hold": 30
+      },
+      "sample_n": 32,
+      "seed_args": [
+        "--ppo.seed=1",
+        "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_short_20261014/attempt2/jobs/dense/short/runs/EHomeRef16_dense_short_20261014_1/final_ckpt.pt"
+      ]
+    },
+    "long_final_fixed": {
+      "path": "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_long_20261014/jobs/dense/final_fixed/evaluations_trace_1.json",
+      "observations": 320,
+      "eval_counts": {
+        "home_current": 30,
+        "home_success_ever": 30,
+        "grasp_ever": 30,
+        "lift_ever": 30,
+        "home_valid_hold": 30
+      },
+      "counts_at_any_step": {
+        "home_current": 30,
+        "home_valid_hold": 30
+      },
+      "sample_n": 32,
+      "seed_args": [
+        "--ppo.seed=1",
+        "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_long_20261014/jobs/dense/long/runs/EHomeLong320_dense_long_20261014_1/final_ckpt.pt"
+      ]
+    },
+    "long_final_fresh1": {
+      "path": "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_long_20261014/jobs/dense/final_fresh1/evaluations_trace_1.json",
+      "observations": 320,
+      "eval_counts": {
+        "home_current": 32,
+        "home_success_ever": 32,
+        "grasp_ever": 32,
+        "lift_ever": 32,
+        "home_valid_hold": 32
+      },
+      "counts_at_any_step": {
+        "home_current": 32,
+        "home_valid_hold": 32
+      },
+      "sample_n": 32,
+      "seed_args": [
+        "--ppo.seed=1",
+        "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_long_20261014/jobs/dense/long/runs/EHomeLong320_dense_long_20261014_1/final_ckpt.pt"
+      ]
+    },
+    "long_final_fresh2": {
+      "path": "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_long_20261014/jobs/dense/final_fresh2/evaluations_trace_1.json",
+      "observations": 320,
+      "eval_counts": {
+        "home_current": 29,
+        "home_success_ever": 29,
+        "grasp_ever": 29,
+        "lift_ever": 29,
+        "home_valid_hold": 29
+      },
+      "counts_at_any_step": {
+        "home_current": 29,
+        "home_valid_hold": 29
+      },
+      "sample_n": 32,
+      "seed_args": [
+        "--ppo.seed=1",
+        "--ppo.checkpoint=/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_long_20261014/jobs/dense/long/runs/EHomeLong320_dense_long_20261014_1/final_ckpt.pt"
+      ]
+    },
+    "signed320_before": {
+      "path": "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/initial_fixed/evaluations_trace_1.json",
+      "observations": 320,
+      "eval_counts": {
+        "home_current": 0,
+        "home_success_ever": 0,
+        "grasp_ever": 29,
+        "lift_ever": 29,
+        "home_valid_hold": 29
+      },
+      "counts_at_any_step": {
+        "home_current": 0,
+        "home_valid_hold": 29
+      },
+      "sample_n": 32,
+      "seed_args": []
+    },
+    "signed320_after": {
+      "path": "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/final_fixed/evaluations_trace_1.json",
+      "observations": 320,
+      "eval_counts": {
+        "home_current": 0,
+        "home_success_ever": 0,
+        "grasp_ever": 31,
+        "lift_ever": 31,
+        "home_valid_hold": 31
+      },
+      "counts_at_any_step": {
+        "home_current": 0,
+        "home_valid_hold": 31
+      },
+      "sample_n": 32,
+      "seed_args": []
+    }
+  }
+}

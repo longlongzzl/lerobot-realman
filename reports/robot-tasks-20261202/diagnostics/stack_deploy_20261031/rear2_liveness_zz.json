@@ -1,0 +1,21 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T16:05:10.962733+08:00",
+  "finished": "2026-12-01T16:05:12.102335+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "control": {
+      "status": "running",
+      "secs_since_training": 1023,
+      "ps": [],
+      "results": true
+    },
+    "edge": {
+      "status": "completed",
+      "secs_since_training": 483,
+      "ps": [],
+      "results": true
+    }
+  }
+}

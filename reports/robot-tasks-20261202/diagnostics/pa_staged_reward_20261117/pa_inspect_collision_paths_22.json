@@ -1,0 +1,18 @@
+{
+  "host": "22",
+  "started": "2026-12-01T21:54:26.009358+08:00",
+  "finished": "2026-12-01T21:54:26.661053+08:00",
+  "rc": 1,
+  "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 12, in <module>\n  File \"/usr/lib/python3.6/pathlib.py\", line 1196, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n  File \"/usr/lib/python3.6/pathlib.py\", line 1183, in open\n    opener=self._opener)\n  File \"/usr/lib/python3.6/pathlib.py\", line 1037, in _opener\n    return self._accessor.open(self, flags, mode)\n  File \"/usr/lib/python3.6/pathlib.py\", line 387, in wrapped\n    return strfunc(str(pathobj), *args)\nFileNotFoundError: [Errno 2] No such file or directory: '/data-training/zz/claude_robot_rl/out/pa_closed20_du_resume_20261201_r1/runtime/pick_anything_v11_contact_approach_20261018/parent_v52.py'\n",
+  "data": {
+    "parent": [
+      "ASSET_ROOT = Path(__file__).resolve().parent",
+      "VISDEX_URDF_ROOT = ASSET_ROOT / \"urdf\"",
+      "VISDEX_TEXTURE_ROOT = ASSET_ROOT / \"texture\"",
+      "MOVE_ASSET_PATH = ASSET_ROOT / \"move.glb\""
+    ],
+    "root": "/home/lpy/claude_exp/pa_closed20_mixed_video_20261130_r1/runtime/pick_anything_v11_contact_approach_20261018/urdf",
+    "assets": [],
+    "patch": []
+  }
+}

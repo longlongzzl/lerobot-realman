@@ -1,0 +1,20 @@
+{
+  "current_delta": {
+    "candidates": 16,
+    "valid": 16,
+    "final": 0,
+    "moved": 2,
+    "ever": 0,
+    "joint_home_end": 0,
+    "live_grip_target_max_error_rad": 0.0
+  },
+  "absolute": {
+    "candidates": 16,
+    "valid": 16,
+    "final": 0,
+    "moved": 1,
+    "ever": 0,
+    "joint_home_end": 0,
+    "live_grip_target_max_error_rad": 0.0
+  }
+}

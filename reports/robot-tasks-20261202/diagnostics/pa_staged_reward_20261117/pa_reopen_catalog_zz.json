@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-27T23:34:00.268112+08:00",
+  "finished": "2026-11-27T23:34:00.799033+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "10004480 {'ever_grasp': 2.0, 'ever_lift': 0.0, 'hold_end': 0.0, 'first_attempt_lift': 0, 'verified_first_failure': 44, 'reopened_after_failure': 0, 'reclosed_after_failure': 0, 'regrasped_after_failure': 0, 'stable_lift_after_retry': 0, 'episodes': 64, 'no_monitored_attempt': 17, 'first_attempt_unresolved': 3, 'first_failure_by_reason': {'empty_close': 44, 'lost_before_lift': 0, 'abandoned_before_lift': 0}, 'median_retry_success_tick': None}\n11002880 {'ever_grasp': 1.0, 'ever_lift': 0.0, 'hold_end': 0.0, 'first_attempt_lift': 0, 'verified_first_failure': 60, 'reopened_after_failure': 0, 'reclosed_after_failure': 0, 'regrasped_after_failure': 0, 'stable_lift_after_retry': 0, 'episodes': 64, 'no_monitored_attempt': 4, 'first_attempt_unresolved': 0, 'first_failure_by_reason': {'empty_close': 60, 'lost_before_lift': 0, 'abandoned_before_lift': 0}, 'median_retry_success_tick': None}\n"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "23b79663a1e949eb81d6971be67926c7",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "verified",
+    "iteration": 820,
+    "full": 0,
+    "upper10": 0,
+    "lower10": 7,
+    "lower_and_green_grip": 5,
+    "lower_and_green_lift": 5,
+    "sampled_stage": "clean_carry",
+    "sampled_totals": {
+      "after_lower_release": 104089,
+      "clean_carry": 1362,
+      "held_top_pose": 0,
+      "post_lift": 8372,
+      "red_toppled": 34799,
+      "released_top_pose": 0,
+      "stable_tower": 0,
+      "within_xy20": 0
+    },
+    "checkpoint": "/data4/py/codex_tower_green_postlift_red_topple_s1_2222_20261127_r1/artifacts/native/milestone_0820.pt",
+    "model": "17e636f4d7e035cd3020bca00390fa38613d8848f9b060c2ec96b009cdde71b5",
+    "step": 10076160,
+    "sha": "922dc730aa97393f7a5efb80bbd47a36e489a0afed0b0487c960bc69d4514fd3"
+  },
+  "host": "2222",
+  "started": "2026-11-27T18:25:59.556825+08:00",
+  "finished": "2026-11-27T18:26:01.365234+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

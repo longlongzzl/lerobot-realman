@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "reward_cases": 8,
+  "capture_credit": true,
+  "predicted_box_route": true,
+  "synthetic_cpu_optimizer_steps": 1,
+  "hardware_or_simulation_steps": 0
+}

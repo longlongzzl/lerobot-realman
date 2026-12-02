@@ -1,0 +1,99 @@
+{
+  "id": "9b3e3847ac544a4db3d7ea8ef675c2d1",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "gpu": 1,
+    "rc": 0,
+    "reason": null,
+    "completed_seeds": 8,
+    "episodes": 256,
+    "ordered_lifts": 3,
+    "counts": {
+      "side_contact": 2,
+      "early_break_side": 2,
+      "below50": 2,
+      "final_or_above": 0,
+      "requalified_after_20mm": 0,
+      "full": 0
+    },
+    "low_flight_transitions": {
+      "eligible_consecutive_controls": 100,
+      "moved_inwards_over_01mm": 80,
+      "moved_inwards_and_down_over_01mm": 37,
+      "inwards_and_down_with_higher_carry_pay": 30,
+      "represented_episodes": 3
+    },
+    "lower_anchor": {
+      "ordered_lower": 19,
+      "red_over20": 10,
+      "red_over20_and_full_lower_reward": 2,
+      "both_over20_and_full_lower_reward": 2
+    },
+    "median_best_xy_mm": 44.56399381160736,
+    "rows": [
+      {
+        "seed": 30005,
+        "lane": 21,
+        "lift": 144,
+        "first_hold": 46,
+        "side_contact": true,
+        "early_break_side": true,
+        "below50": true,
+        "final_or_above": false,
+        "best_xy_mm": 44.56399381160736,
+        "max_red_shift_while_held_mm": 109.34385681152344,
+        "max_red_shift_mm": 109.53361511230469,
+        "requalified_after_20mm": false,
+        "first_side_xy_mm": 43.42278465628624,
+        "first_side_z_mm": -28.54665368795395,
+        "peak_red_spin_after_grasp": 17.39421844482422,
+        "full": false
+      },
+      {
+        "seed": 30006,
+        "lane": 17,
+        "lift": 205,
+        "first_hold": 49,
+        "side_contact": false,
+        "early_break_side": false,
+        "below50": false,
+        "final_or_above": false,
+        "best_xy_mm": 54.463040083646774,
+        "max_red_shift_while_held_mm": 0.010662402957677841,
+        "max_red_shift_mm": 0.011444091796875,
+        "requalified_after_20mm": false,
+        "first_side_xy_mm": null,
+        "first_side_z_mm": null,
+        "peak_red_spin_after_grasp": 0.1271616518497467,
+        "full": false
+      },
+      {
+        "seed": 30007,
+        "lane": 31,
+        "lift": 146,
+        "first_hold": 11,
+        "side_contact": true,
+        "early_break_side": true,
+        "below50": true,
+        "final_or_above": false,
+        "best_xy_mm": 43.016284704208374,
+        "max_red_shift_while_held_mm": 24.278791427612305,
+        "max_red_shift_mm": 122.65324401855469,
+        "requalified_after_20mm": false,
+        "first_side_xy_mm": 35.821445286273956,
+        "first_side_z_mm": -13.466812670230865,
+        "peak_red_spin_after_grasp": 12.297513008117676,
+        "full": false
+      }
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-27T02:39:53.286658+08:00",
+  "finished": "2026-11-27T02:39:53.687651+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

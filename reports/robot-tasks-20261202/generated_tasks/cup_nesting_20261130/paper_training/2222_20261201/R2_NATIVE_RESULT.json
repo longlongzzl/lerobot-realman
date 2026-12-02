@@ -1,0 +1,48 @@
+{
+  "host": "2222",
+  "started": "2026-12-01T14:33:01.222312+08:00",
+  "finished": "2026-12-01T14:33:53.142132+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "time": 1796106833.4931598,
+    "row": {
+      "id": "pipeline_cup_nesting_paper_s1_2222_20261201_r2",
+      "status": "failed",
+      "gpu": 2,
+      "worker_pid": 2441236,
+      "supervisor_pid": 2441231,
+      "reason": null,
+      "exit_code": 1,
+      "observed_peak_mib": 9019,
+      "start_time": 1796106709.264452,
+      "finished": 1796106817.593865,
+      "hold_reason": null,
+      "worker_proc_exists": false,
+      "lease": {
+        "status": "idle",
+        "worker_pid": 2441236,
+        "peak_mib": 9019,
+        "gpu_index": 2
+      }
+    },
+    "files": {
+      "pipeline.log": "rgs...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 2 fov 0.7355327789900503 mib 9019\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 3 fov 0.7633710231594073 mib 8955\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 4 fov 0.7377368561543468 mib 8957\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 5 fov 0.7881834285980419 mib 8957\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 6 fov 0.7843126001396045 mib 8957\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 7 fov 0.7690179397253529 mib 8957\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 8 fov 0.7338595220539299 mib 8957\nTraceback (most recent call last):\n  File \"run_paper.py\", line 9, in <module>\n    main()\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r2/paper_entry.py\", line 268, in main\n    audit(out)\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r2/paper_entry.py\", line 202, in audit\n    assert len({texture for row in records for texture in row['table_texture_names']}) > 1\nAssertionError\n\nTraceback (most recent call last):\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r2/run_pipeline.py\", line 21, in <module>\n    guarded(['run_paper.py', 'audit'], 'audit.log')\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r2/run_pipeline.py\", line 16, in guarded\n    raise RuntimeError(f'{command[-1]} returned {process.returncode}')\nRuntimeError: audit returned 1\n",
+      "audit.log": "e `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 1 fov 0.7594876798177216 mib 7239\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 2 fov 0.7355327789900503 mib 9019\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 3 fov 0.7633710231594073 mib 8955\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 4 fov 0.7377368561543468 mib 8957\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 5 fov 0.7881834285980419 mib 8957\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 6 fov 0.7843126001396045 mib 8957\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 7 fov 0.7690179397253529 mib 8957\n/data4/py/pen_native_runtime_20261114_r1/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nNATIVE_DR_REBUILD 8 fov 0.7338595220539299 mib 8957\nTraceback (most recent call last):\n  File \"run_paper.py\", line 9, in <module>\n    main()\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r2/paper_entry.py\", line 268, in main\n    audit(out)\n  File \"/data4/py/cup_nesting_paper_s1_2222_20261201_r2/paper_entry.py\", line 202, in audit\n    assert len({texture for row in records for texture in row['table_texture_names']}) > 1\nAssertionError\n",
+      "supervisor.log": "",
+      "NATIVE_DR.json": {
+        "passed": false,
+        "rebuild_count": 8,
+        "peak_mib": 9019
+      }
+    },
+    "events": [
+      "{\"time\": 1796106709.2639954, \"event\": \"ops14c_vmstat_before_start\", \"id\": \"pipeline_cup_nesting_paper_s1_2222_20261201_r2\", \"output\": \"procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----\\n r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st\\n 7  0      0 131092800 8583504 112299072    0    0     5   119    0    0  4  1 95  0  0\\n 7  1      0 130899984 8583504 112497640    0    0     0 131756 724020 8132  5  2 92  0  0\\n 9  0      0 131202848 8583504 112299072    0    0     0 68804 676337 8814  5  2 92  0  0\\n10  0      0 131108920 8583516 112285920    0    0     0   368 652573 8577  6  2 92  0  0\\n 7  0      0 131017872 8583524 112285864    0    0     8  2740 661749 8011  4  3 92  0  0\\n\"}",
+      "{\"time\": 1796106709.276644, \"event\": \"dispatched\", \"id\": \"pipeline_cup_nesting_paper_s1_2222_20261201_r2\", \"gpu\": 2, \"pid\": 2441231, \"log\": \"/data4/py/cup_nesting_paper_s1_2222_20261201_r2/pipeline.log\"}",
+      "{\"time\": 1796106709.2769787, \"event\": \"dispatch_latency\", \"id\": \"pipeline_cup_nesting_paper_s1_2222_20261201_r2\", \"eligible_at\": 1796106705.2483778, \"latency_seconds\": 4.028543949127197, \"order\": [3, 9, true, 90, \"pipeline_cup_nesting_paper_s1_2222_20261201_r2\"]}",
+      "{\"time\": 1796106817.5948145, \"event\": \"worker_finished\", \"id\": \"pipeline_cup_nesting_paper_s1_2222_20261201_r2\", \"status\": \"failed\", \"worker_pid\": 2441236, \"exit_code\": 1, \"reason\": null, \"observed_peak_mib\": 9019, \"finished\": 1796106817.593865}"
+    ],
+    "last_gpu_start_age_s": 124.2,
+    "serial_start": {}
+  }
+}

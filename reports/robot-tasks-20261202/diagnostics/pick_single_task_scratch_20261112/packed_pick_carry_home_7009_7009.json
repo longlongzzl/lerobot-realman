@@ -1,0 +1,28 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T17:04:10.522650+08:00",
+  "finished": "2026-11-26T17:04:18.333444+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_carry_home_7009_20261126_r1",
+    "preferred_gpu": 1,
+    "immediately_admitted": false,
+    "admission": {
+      "total": 24576,
+      "free": 18716,
+      "current_used": 5860,
+      "new_budget": 19621,
+      "peak_sum": 5521.0,
+      "existing": [
+        {
+          "lease": "/myhome/lpy/claude_gpu_leases/gpu1_queue_eval_dooropen_seed45_R042_256_7009_20261126_r1/owner.json",
+          "peak_mib": 5521.0
+        }
+      ],
+      "untracked": 0
+    },
+    "cpu": "{\"pose_cases\": 128, \"current_grasp_required\": true, \"signal_starts_at_stable_grasp\": true, \"one_shot_completion_raw\": 8, \"drop_revokes_current_and_bonus\": true, \"partial_reset\": true, \"repeated_step_idempotent\": true, \"checkpoint_input\": null, \"optimizer_updates\": 0}\n",
+    "budget": 125829120
+  }
+}

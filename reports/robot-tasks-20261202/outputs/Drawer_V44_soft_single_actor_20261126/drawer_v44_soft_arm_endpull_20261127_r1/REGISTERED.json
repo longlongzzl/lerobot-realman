@@ -1,0 +1,26 @@
+{
+  "job": "drawer_v44_soft_arm_endpull_20261127_r1",
+  "preferred_gpu": 4,
+  "admissions": [
+    [
+      2,
+      false,
+      {
+        "reason": "shared needs budget+8GiB",
+        "free": 24651,
+        "budget": 17700
+      }
+    ],
+    [
+      4,
+      false,
+      {
+        "reason": "shared needs budget+8GiB",
+        "free": 22450,
+        "budget": 17700
+      }
+    ]
+  ],
+  "serial_ready": false,
+  "at": 1795712802.2677672
+}

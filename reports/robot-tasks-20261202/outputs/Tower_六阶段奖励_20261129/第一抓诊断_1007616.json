@@ -1,0 +1,83 @@
+{
+  "current": {
+    "status": "completed",
+    "rc": 0,
+    "completed": 128,
+    "episodes": {
+      "within_4cm": 57,
+      "aligned": 0,
+      "aligned_open": 0,
+      "red_finger_contact": 0,
+      "physical_grasp": 0,
+      "eligible_close": 0,
+      "carrying": 0,
+      "red_open_anywhere": 128,
+      "closed_at_red": 0
+    },
+    "ticks": {
+      "within_4cm": 7487,
+      "aligned": 0,
+      "aligned_open": 0,
+      "red_finger_contact": 0,
+      "physical_grasp": 0,
+      "eligible_close": 0,
+      "carrying": 0,
+      "red_open_anywhere": 38400,
+      "closed_at_red": 0
+    },
+    "median": {
+      "nearest": 0.040708115324378014,
+      "nearest_xy": 0.014917352702468634,
+      "nearest_z": 0.05006938800215721,
+      "opening_at_nearest": 0.9994585514068604
+    },
+    "tcp_api_difference_m": 0.0,
+    "passed": true
+  },
+  "previous": {
+    "status": "completed",
+    "rc": 0,
+    "completed": 128,
+    "episodes": {
+      "within_4cm": 115,
+      "aligned": 44,
+      "aligned_open": 0,
+      "red_finger_contact": 124,
+      "physical_grasp": 84,
+      "eligible_close": 0,
+      "carrying": 0,
+      "red_open_anywhere": 77,
+      "closed_at_red": 38
+    },
+    "ticks": {
+      "within_4cm": 26199,
+      "aligned": 6353,
+      "aligned_open": 0,
+      "red_finger_contact": 26617,
+      "physical_grasp": 14503,
+      "eligible_close": 0,
+      "carrying": 0,
+      "red_open_anywhere": 99,
+      "closed_at_red": 6286
+    },
+    "median": {
+      "nearest": 0.02417426835745573,
+      "nearest_xy": 0.02106702234596014,
+      "nearest_z": 0.022220474667847157,
+      "opening_at_nearest": 0.3513123691082001
+    },
+    "tcp_api_difference_m": 0.0,
+    "matched_initial_rgb": 128,
+    "passed": true
+  },
+  "video": {
+    "file": "D:\\codex_project\\机器人\\outputs\\Tower_六阶段奖励_20261129\\Tower_HOME_1007616_fixed_30001_lane00.mp4",
+    "frames": 75,
+    "seed": 30001,
+    "lane": 0,
+    "full": false,
+    "ordered": false,
+    "step": 1007616,
+    "sha": "1ed28cc7c32580d72fd7c11feb94ec262e7fa2d5ea0adf2ae2b8f066b67d92c5"
+  }
+}

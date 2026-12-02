@@ -1,0 +1,103 @@
+{
+  "id": "rear_live_follow",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1795967555.7862642,
+    "jobs": {
+      "stage": {
+        "id": "broom_rear_stage_510_20261129_r1",
+        "status": "running",
+        "gpu": 6,
+        "preferred_gpu": 6,
+        "reason": null,
+        "exit_code": null,
+        "last_iter": 753,
+        "new_steps": 0,
+        "updates": 0,
+        "recent_updates": [],
+        "restore": 753,
+        "frozen": {
+          "passed": true,
+          "detector": "old",
+          "roi_updates_during_PPO": 0
+        },
+        "pipeline": {
+          "passed": true,
+          "controls": 8192,
+          "candidate": false,
+          "affected_lane_controls": 0,
+          "before_first_ppo": true
+        },
+        "enabled": true,
+        "start": {
+          "at": 1795967165.705272,
+          "gpu": "GPU-c51dd04f-0a37-7711-5512-c5f0ae460d2f",
+          "start": 754,
+          "end": 1974
+        },
+        "guard": {},
+        "approach": 1947,
+        "push": 12,
+        "step_calls": 64,
+        "log": "\"allocated_mib\": 186.10546875, \"reserved_mib\": 354.0, \"fov\": 0.7541922471135379, \"light\": {\"ambient\": 0.49351134508704664, \"direction\": [-0.2726385153124334, 0.741048229670431, -0.613608801493714], \"elevation_deg\": 37.85090273803719, \"shadow\": 1.9839483081564913, \"directional_intensity\": 2.7076600112591795, \"ambient_rgb\": [0.49351134508704664, 0.49351134508704664, 0.49351134508704664], \"directional_rgb\": [2.7076600112591795, 2.7076600112591795, 2.7076600112591795], \"tint_family\": \"neutral\"}}\n/data4/py/broom_20261023/codex_stage19_20261025/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nS2_DR_NATIVE_GATE_PASSED\nV60STD_MANIFEST {\"mismatches\": [], \"fov\": 0.7541922471135379, \"textures\": 647, \"backgrounds\": 40670}\nV32_AUDIT {\"controls\": 64, \"samples\": 8192, \"episode_resets\": 7, \"seen\": {\"clean_held\": 128, \"qualified_brushed\": 64, \"qualified_crossed\": 22, \"qualified_success\": 0, \"failed\": 7}, \"invariant_violations\": 0}\nRESUME15_ZERO_KL {\"zero_update_kl\": -1.3969838619232178e-09, \"tf32\": [false, false], \"fixed_lr_from_stage14\": false}\n",
+        "supervisor": ""
+      },
+      "control": {
+        "id": "broom_rear_control_510_20261129_r1",
+        "status": "running",
+        "gpu": 7,
+        "preferred_gpu": 7,
+        "reason": null,
+        "exit_code": null,
+        "last_iter": 757,
+        "new_steps": 32768,
+        "updates": 512,
+        "recent_updates": [
+          [
+            755,
+            128
+          ],
+          [
+            756,
+            128
+          ],
+          [
+            757,
+            128
+          ]
+        ],
+        "restore": 753,
+        "frozen": {
+          "passed": true,
+          "detector": "old",
+          "roi_updates_during_PPO": 0
+        },
+        "pipeline": {
+          "passed": true,
+          "controls": 8192,
+          "candidate": false,
+          "affected_lane_controls": 0,
+          "before_first_ppo": true
+        },
+        "enabled": false,
+        "start": {
+          "at": 1795966826.341503,
+          "gpu": "GPU-59740857-68b0-e9ff-82c0-197f564059a0",
+          "start": 754,
+          "end": 1974
+        },
+        "guard": {},
+        "approach": 3961,
+        "push": 27,
+        "step_calls": 256,
+        "log": ".4014734029769897], \"time\": 1795967503.3409603, \"process_mib\": 6827, \"allocated_mib\": 251.53466796875, \"reserved_mib\": 656.0, \"iteration_observed_episodes\": 160, \"iteration_landed_episodes\": 18, \"iteration_reward_receivers\": 14, \"iteration_reward_episode_rate\": 0.0875, \"iteration_landed_reward_episode_rate\": 0.7777777777777778}\nRESUME15_SAVED {\"path\": \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_757.pt\", \"model\": \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_757_model.pt\", \"completed_iteration\": 757, \"sha256\": \"287a99e1d3dd3a26736d4dfd6a500e064c98d4cd146b74efa6c4c09ac6b6e94a\", \"model_sha256\": \"611fc62f71d78062bc38d4e2c8e9e186d0ed5e4609db3b07031488eab151e06c\", \"adam_states\": 40, \"roi_adam_states\": 18, \"rng\": [\"torch\", \"cuda\", \"numpy\", \"python\"]}\nEpoch: 758, global_step=6201344\n/data4/py/broom_20261023/codex_stage19_20261025/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n",
+        "supervisor": ""
+      }
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:46:25.011945+08:00",
+  "finished": "2026-11-29T23:52:31.327819+08:00",
+  "persistent_connection": true
+}

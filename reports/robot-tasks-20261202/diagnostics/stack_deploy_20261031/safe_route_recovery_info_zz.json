@@ -1,0 +1,125 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T20:38:53.920079+08:00",
+  "finished": "2026-12-01T20:38:54.458003+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "safe_path": {
+      "scene": {
+        "precharged": 2048,
+        "scope": "log_recovery_segment_only",
+        "origin_scene_precharged": 0,
+        "origin_scene_issued": 0,
+        "origin_scene_completed": 0,
+        "origin_unknown_scene_charges_retained": 128,
+        "supplemental_scene_precharged": 2048,
+        "cumulative_scene_cap": 2048,
+        "issued": 1928,
+        "completed": 1928,
+        "completion_unknown": false,
+        "reset_completion_unknown": true,
+        "reset_poisoned": true,
+        "calls_by_environments": {
+          "8": 1,
+          "128": 15
+        },
+        "refund": 0,
+        "automatic_retry": false,
+        "reset_calls_observed": 1151,
+        "reset_calls_returned": 1150,
+        "reset_counter_persistence": "flushed on scene issue/completion, reconfigure-reset return, or failure",
+        "build_completion_semantics": "_reconfigure returned, not full reset completion",
+        "poison_semantics": "any task reset failure blocks subsequent reset/build before native calls",
+        "failure": {
+          "where": "task_reset_chain",
+          "type": "SceneBudgetError",
+          "message": "Scene cap/shape rejected before issuing a build",
+          "reset_call": 1151,
+          "at": 1796128684.569642
+        }
+      },
+      "guard": {
+        "exit_code": 1,
+        "child_exit_code": 1,
+        "reason": null,
+        "guard_error": null,
+        "cleanup_error": null,
+        "cleanup": {
+          "owned_pgid": 2989679,
+          "leader_waited": true,
+          "signals": [],
+          "all_descendants_exit_not_inferred_from_leader_only": true
+        },
+        "started": 1796117234.5347912,
+        "finished": 1796128690.9661105,
+        "automatic_retry": false,
+        "resource_or_monitoring_errors_not_ignored": true
+      },
+      "checkpoints": [
+        "resume_1454_model.roi.json",
+        "resume_1455.json",
+        "resume_1455_model.roi.json"
+      ],
+      "exception": [
+        "    raise SceneBudgetError('Scene cap/shape rejected before issuing a build')",
+        "scene_accounting.SceneBudgetError: Scene cap/shape rejected before issuing a build",
+        "During handling of the above exception, another exception occurred:",
+        "    raise SceneBudgetError('Previous scene/reset failed or completion unknown; no retry')",
+        "scene_accounting.SceneBudgetError: Previous scene/reset failed or completion unknown; no retry"
+      ],
+      "unfinished": {
+        "1456": {
+          "status": "unknown",
+          "issue_count": 1,
+          "reason": "Previous scene/reset failed or completion unknown; no retry"
+        }
+      },
+      "last_completed": 1455,
+      "remaining_disk_GiB": 3076
+    },
+    "straight_path": {
+      "scene": {
+        "precharged": 2048,
+        "scope": "log_recovery_segment_only",
+        "origin_scene_precharged": 0,
+        "origin_scene_issued": 0,
+        "origin_scene_completed": 0,
+        "origin_unknown_scene_charges_retained": 128,
+        "supplemental_scene_precharged": 2048,
+        "cumulative_scene_cap": 2048,
+        "issued": 1672,
+        "completed": 1672,
+        "completion_unknown": false,
+        "reset_completion_unknown": false,
+        "reset_poisoned": false,
+        "calls_by_environments": {
+          "8": 1,
+          "128": 13
+        },
+        "refund": 0,
+        "automatic_retry": false,
+        "reset_calls_observed": 1414,
+        "reset_calls_returned": 1414,
+        "reset_counter_persistence": "flushed on scene issue/completion, reconfigure-reset return, or failure",
+        "build_completion_semantics": "_reconfigure returned, not full reset completion",
+        "poison_semantics": "any task reset failure blocks subsequent reset/build before native calls"
+      },
+      "guard": {},
+      "checkpoints": [
+        "resume_1415_model.roi.json",
+        "resume_1416.json",
+        "resume_1416_model.roi.json"
+      ],
+      "exception": [],
+      "unfinished": {
+        "1417": {
+          "status": "issued",
+          "issue_count": 1
+        }
+      },
+      "last_completed": 1416,
+      "remaining_disk_GiB": 3076
+    }
+  }
+}

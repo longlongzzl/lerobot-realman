@@ -1,0 +1,29 @@
+{
+  "host": "22",
+  "started": "2026-11-30T16:43:16.116303+08:00",
+  "finished": "2026-11-30T16:43:16.928216+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "iteration": 2441,
+    "group": "baseline_fixed",
+    "counts": {
+      "episodes": 256,
+      "green_role": 35,
+      "red_lift_then_lower_stable10": 156,
+      "both": 35,
+      "physical_pregrasp_eligible": 156,
+      "physical_pregrasp_touch": 4,
+      "physical_without_handoff": 121,
+      "ever_held_above_center": 70,
+      "ever_held_in_release_window": 70,
+      "last_held_high_over_center": 25,
+      "last_held_in_release_window": 64,
+      "first_unheld_still_high_after_centered_grasp": 18,
+      "first_unheld_physically_open": 0,
+      "opening_progress_or_open": 18,
+      "no_blue_finger_during_last_release": 18
+    },
+    "last_held_sample_count": 121
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "host": "7001",
+  "started": "2026-11-30T21:53:35.689341+08:00",
+  "finished": "2026-11-30T21:53:43.729540+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "rc": 0,
+    "stdout": "{\"kornia\": \"0.8.1\", \"observed_branches\": {\"RandomChannelDropout\": 113, \"RandomRGBShift\": 100, \"RandomMotionBlur\": 118, \"RandomGaussianNoiseStdK\": 96, \"RandomPlanckianJitter\": 84, \"FastBCS\": 89}, \"passed\": true}\n",
+    "stderr": "\u001b[33;1m2026-11-30 22:09:09,430 - mani_skill  - WARNING - Env PickCubeSO100-v1 is already registered. Skip registration.\u001b[0m\n"
+  }
+}

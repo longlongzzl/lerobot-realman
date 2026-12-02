@@ -1,0 +1,27 @@
+{
+  "host": "zz",
+  "started": "2026-12-02T02:22:10.299206+08:00",
+  "finished": "2026-12-02T02:22:10.940557+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_tower_red_center_distance_s1_zz_20261202_r1",
+    "status": "queued",
+    "priority": 90,
+    "gpu": null,
+    "allowed_gpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "require_empty_gpu": true,
+    "training_steps": 29995008,
+    "reward_version": "tower_six_stage_red_center_distance_v5",
+    "parent_checkpoint": null
+  }
+}

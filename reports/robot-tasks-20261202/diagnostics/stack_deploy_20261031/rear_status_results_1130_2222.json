@@ -1,0 +1,394 @@
+{
+  "id": "rear_status_results_1130",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1796023899.8046875,
+    "arms": {
+      "stage": {
+        "status": "running",
+        "gpu": 6,
+        "reason": null,
+        "new_steps": 4341760,
+        "updates": 59916,
+        "iteration": 1283,
+        "recent": [
+          [
+            1279,
+            128
+          ],
+          [
+            1280,
+            128
+          ],
+          [
+            1281,
+            128
+          ],
+          [
+            1282,
+            128
+          ],
+          [
+            1283,
+            128
+          ]
+        ],
+        "checkpoint": 1283,
+        "guard": {},
+        "stats": {
+          "counter_semantics": "success/fail are lane-control flags, not episode counts",
+          "controls": 33920,
+          "natural_success": 4378,
+          "natural_fail": 17037,
+          "natural_time_limit": 3649,
+          "max_elapsed": 500,
+          "max_finish": 10,
+          "stop_reward_total": 3130.530123946257,
+          "full_scene_rebuild_interval_controls": 1024,
+          "partial_reset_unchanged": true,
+          "diameter_m": [
+            0.05,
+            0.1
+          ],
+          "arm_std_initial_factor": 1.0,
+          "rear_approach_pay_lane_controls": 604225,
+          "rear_push_pay_lane_controls": 493,
+          "training_miss_counts_first_8_lanes": {
+            "first_miss": 67,
+            "retreat": 27,
+            "later_brush": 33,
+            "distinct_resweep": 0,
+            "later_success": 2,
+            "successful_distinct_resweep": 0
+          }
+        },
+        "development": {},
+        "final_seed_batches": 0,
+        "miss": {},
+        "observer_source": "\"\"\"Read-only geometric event counts on the first eight training lanes.\"\"\"\nimport numpy as np\nimport torch\n\n\nclass SweepObserver:\n    def __init__(self, lanes=8):\n        self.lanes = lanes\n        self.rows = [{} for _ in range(lanes)]\n        self.pending = []\n        self.counts = dict(first_miss=0, retreat=0, later_brush=0, distinct_resweep=0,\n                           later_success=0, successful_distinct_resweep=0)\n\n    @torch.no_grad()\n    def record(self, b, terms):\n        from RM75_sweep_table_v49 import rotation\n        from paper_tensor import scaled_vertices\n        s = slice(0,self.lanes)\n        p, brush = b.paper.pose.raw_pose[s], b.broom.pose.raw_pose[s]\n        rot = rotation(brush)\n        mid = brush[:,:3] + .012*rot[:,:,2]\n        width = rot[:,:2,0]\n        xy = p[:,:2]\n        offset = ((xy-mid[:,:2])*width).sum(-1)/width.square().sum(-1).clamp_min(1e-6)\n        gap = (xy-mid[:,:2]-width*offset.clamp(-.055,.055)[:,None]).norm(dim=-1)\n        goal = b.pan.pose.p[s,:2] + xy.new_tensor([0.,-.045])\n        verts = scaled_vertices(b.paper_local_vertices[s],b.paper_scales[s])\n        top = p[:,2] + (verts*rotation(p)[:,None,2,:]).sum(-1).amax(-1)\n        bottom = brush[:,2] - .055*rot[:,2,0].abs() - .0035*rot[:,2,1].abs() + (.036*rot[:,2,2]).clamp_max(0)\n        eligible = terms['clean_held'][s] & terms['safe'][s] & ~terms['failed'][s]\n        values = torch.cat([xy,mid[:,:2],goal,torch.stack([gap,bottom-top,eligible,terms['qualified_brushed'][s],\n            terms['qualified_success'][s],terms['failed'][s],b.elapsed_steps.reshape(-1).expand(b.num_envs)[s]],-1)],-1)\n        self.pending.append(values.detach())\n        if len(self.pending)==64:\n            for batch in torch.stack(self.pending).cpu().numpy():\n                for state,row in zip(self.rows,batch):\n                    self.observe(state,row)\n            self.pending.clear()\n\n    def observe(self, state, row):\n        p, head, goal = row[:2],row[2:4],row[4:6]\n        gap,height,eligible,brush,success,fail,step=row[6:]\n        if step<=state.get('step',0):\n            state.clear()\n        state['step']=step\n        if state.get('done'):\n            return\n        delta=goal-p\n        direction=delta/max(np.linalg.norm(delta),1e-8)\n        dist=np.linalg.norm(delta)\n        at=state.get('miss')\n        if at is None:\n            if brush or success or fail or step>=500:\n                state['done']=True\n                return\n            if not eligible:\n                state.pop('entry',None)\n            else:\n                along=(head-p)@direction\n                if 'entry' not in state and gap<=.10 and along<=-.005:\n                    state.update(entry=step,head=head.copy(),axis=direction.copy(),origin_dist=dist,advance=0.)\n                if 'entry' in state:\n                    age=step-state['entry']\n                    state['advance']=max(state['advance'],state['origin_dist']-dist)\n                    if 0<age<=20 and (head-state['head'])@state['axis']>=.015 and along>=-.005 and state['advance']<.002 and height<=.015:\n                        self.counts['first_miss']+=1\n                        state.update(miss=step,axis=direction.copy(),peak=head@direction,retreated=False,previous=dist)\n                    if age>20:state.pop('entry',None)\n            return\n        pos=head@state['axis']\n        if 'hit' not in state:\n            state['peak']=max(state['peak'],pos)\n            if not state['retreated'] and state['peak']-pos>=.010:\n                self.counts['retreat']+=1\n                state.update(retreated=True,low=pos)\n            if state['retreated']:state['low']=min(state['low'],pos)\n            if brush:\n                self.counts['later_brush']+=1\n                state.update(hit=step,prehit=state['previous'],stroke=state['retreated'] and pos-state['low']>=.010)\n        if 'hit' in state and step-state['hit']<=5 and state['stroke'] and state['prehit']-dist>=.002 and not state.get('distinct'):\n            state['distinct']=True\n            self.counts['distinct_resweep']+=1\n        if success:\n            self.counts['later_success']+=1\n            self.counts['successful_distinct_resweep']+=int(bool(state.get('distinct')))\n        state['previous']=dist\n        state['done']=bool(success or fail or step>=500)\n\n",
+        "data_files": [
+          "learner/learner.jsonl",
+          "learner/steps.jsonl",
+          "learner/kl.jsonl",
+          "learner/precision.jsonl",
+          "learner/reconfigure.jsonl",
+          "learner/grad_norms.jsonl"
+        ],
+        "recent_training": [
+          {
+            "iteration": 1272,
+            "time": 1796022722.0800507,
+            "iteration_observed_episodes": 161,
+            "iteration_landed_episodes": 10,
+            "iteration_reward_receivers": 5,
+            "iteration_reward_episode_rate": 0.031055900621118012,
+            "iteration_landed_reward_episode_rate": 0.5
+          },
+          {
+            "iteration": 1273,
+            "time": 1796022827.6836321,
+            "iteration_observed_episodes": 170,
+            "iteration_landed_episodes": 16,
+            "iteration_reward_receivers": 9,
+            "iteration_reward_episode_rate": 0.052941176470588235,
+            "iteration_landed_reward_episode_rate": 0.5625
+          },
+          {
+            "iteration": 1274,
+            "time": 1796022932.5850627,
+            "iteration_observed_episodes": 171,
+            "iteration_landed_episodes": 20,
+            "iteration_reward_receivers": 15,
+            "iteration_reward_episode_rate": 0.08771929824561403,
+            "iteration_landed_reward_episode_rate": 0.75
+          },
+          {
+            "iteration": 1275,
+            "time": 1796023036.87356,
+            "iteration_observed_episodes": 162,
+            "iteration_landed_episodes": 14,
+            "iteration_reward_receivers": 9,
+            "iteration_reward_episode_rate": 0.05555555555555555,
+            "iteration_landed_reward_episode_rate": 0.6428571428571429
+          },
+          {
+            "iteration": 1276,
+            "time": 1796023142.175712,
+            "iteration_observed_episodes": 165,
+            "iteration_landed_episodes": 11,
+            "iteration_reward_receivers": 8,
+            "iteration_reward_episode_rate": 0.048484848484848485,
+            "iteration_landed_reward_episode_rate": 0.7272727272727273
+          },
+          {
+            "iteration": 1277,
+            "time": 1796023248.8403194,
+            "iteration_observed_episodes": 162,
+            "iteration_landed_episodes": 5,
+            "iteration_reward_receivers": 3,
+            "iteration_reward_episode_rate": 0.018518518518518517,
+            "iteration_landed_reward_episode_rate": 0.6
+          },
+          {
+            "iteration": 1278,
+            "time": 1796023357.6395452,
+            "iteration_observed_episodes": 158,
+            "iteration_landed_episodes": 9,
+            "iteration_reward_receivers": 4,
+            "iteration_reward_episode_rate": 0.02531645569620253,
+            "iteration_landed_reward_episode_rate": 0.4444444444444444
+          },
+          {
+            "iteration": 1279,
+            "time": 1796023468.3773427,
+            "iteration_observed_episodes": 200,
+            "iteration_landed_episodes": 11,
+            "iteration_reward_receivers": 8,
+            "iteration_reward_episode_rate": 0.04,
+            "iteration_landed_reward_episode_rate": 0.7272727272727273
+          },
+          {
+            "iteration": 1280,
+            "time": 1796023567.2999089,
+            "iteration_observed_episodes": 136,
+            "iteration_landed_episodes": 3,
+            "iteration_reward_receivers": 0,
+            "iteration_reward_episode_rate": 0.0,
+            "iteration_landed_reward_episode_rate": 0.0
+          },
+          {
+            "iteration": 1281,
+            "time": 1796023672.2490456,
+            "iteration_observed_episodes": 182,
+            "iteration_landed_episodes": 8,
+            "iteration_reward_receivers": 7,
+            "iteration_reward_episode_rate": 0.038461538461538464,
+            "iteration_landed_reward_episode_rate": 0.875
+          },
+          {
+            "iteration": 1282,
+            "time": 1796023777.712392,
+            "iteration_observed_episodes": 162,
+            "iteration_landed_episodes": 11,
+            "iteration_reward_receivers": 4,
+            "iteration_reward_episode_rate": 0.024691358024691357,
+            "iteration_landed_reward_episode_rate": 0.36363636363636365
+          },
+          {
+            "iteration": 1283,
+            "time": 1796023880.598358,
+            "iteration_observed_episodes": 146,
+            "iteration_landed_episodes": 11,
+            "iteration_reward_receivers": 7,
+            "iteration_reward_episode_rate": 0.04794520547945205,
+            "iteration_landed_reward_episode_rate": 0.6363636363636364
+          }
+        ]
+      },
+      "control": {
+        "status": "failed",
+        "gpu": 7,
+        "reason": null,
+        "new_steps": 2990080,
+        "updates": 41105,
+        "iteration": 1118,
+        "recent": [
+          [
+            1114,
+            28
+          ],
+          [
+            1115,
+            41
+          ],
+          [
+            1116,
+            128
+          ],
+          [
+            1117,
+            128
+          ],
+          [
+            1118,
+            128
+          ]
+        ],
+        "checkpoint": 1118,
+        "guard": {
+          "exit_code": 1,
+          "child_exit_code": 1,
+          "reason": null,
+          "guard_error": null,
+          "cleanup_error": null,
+          "cleanup": {
+            "owned_pgid": 3166878,
+            "leader_waited": true,
+            "signals": [],
+            "all_descendants_exit_not_inferred_from_leader_only": true
+          },
+          "started": 1795966826.3444836,
+          "finished": 1796005063.2604709,
+          "automatic_retry": false,
+          "resource_or_monitoring_errors_not_ignored": true
+        },
+        "stats": {
+          "counter_semantics": "success/fail are lane-control flags, not episode counts",
+          "controls": 23360,
+          "natural_success": 2415,
+          "natural_fail": 7600,
+          "natural_time_limit": 3239,
+          "max_elapsed": 500,
+          "max_finish": 10,
+          "stop_reward_total": 1715.2800672072917,
+          "full_scene_rebuild_interval_controls": 1024,
+          "partial_reset_unchanged": true,
+          "diameter_m": [
+            0.05,
+            0.1
+          ],
+          "arm_std_initial_factor": 1.0,
+          "rear_approach_pay_lane_controls": 308384,
+          "rear_push_pay_lane_controls": 221,
+          "training_miss_counts_first_8_lanes": {
+            "first_miss": 94,
+            "retreat": 39,
+            "later_brush": 52,
+            "distinct_resweep": 0,
+            "later_success": 5,
+            "successful_distinct_resweep": 0
+          }
+        },
+        "development": {},
+        "final_seed_batches": 0,
+        "miss": {},
+        "observer_source": null,
+        "data_files": [
+          "learner/learner.jsonl",
+          "learner/steps.jsonl",
+          "learner/kl.jsonl",
+          "learner/precision.jsonl",
+          "learner/reconfigure.jsonl",
+          "learner/grad_norms.jsonl"
+        ],
+        "recent_training": [
+          {
+            "iteration": 1107,
+            "time": 1796003807.3224666,
+            "iteration_observed_episodes": 178,
+            "iteration_landed_episodes": 26,
+            "iteration_reward_receivers": 19,
+            "iteration_reward_episode_rate": 0.10674157303370786,
+            "iteration_landed_reward_episode_rate": 0.7307692307692307
+          },
+          {
+            "iteration": 1108,
+            "time": 1796003911.859954,
+            "iteration_observed_episodes": 172,
+            "iteration_landed_episodes": 25,
+            "iteration_reward_receivers": 17,
+            "iteration_reward_episode_rate": 0.09883720930232558,
+            "iteration_landed_reward_episode_rate": 0.68
+          },
+          {
+            "iteration": 1109,
+            "time": 1796004020.5074222,
+            "iteration_observed_episodes": 182,
+            "iteration_landed_episodes": 24,
+            "iteration_reward_receivers": 18,
+            "iteration_reward_episode_rate": 0.0989010989010989,
+            "iteration_landed_reward_episode_rate": 0.75
+          },
+          {
+            "iteration": 1110,
+            "time": 1796004129.841742,
+            "iteration_observed_episodes": 174,
+            "iteration_landed_episodes": 18,
+            "iteration_reward_receivers": 13,
+            "iteration_reward_episode_rate": 0.07471264367816093,
+            "iteration_landed_reward_episode_rate": 0.7222222222222222
+          },
+          {
+            "iteration": 1111,
+            "time": 1796004241.0932336,
+            "iteration_observed_episodes": 212,
+            "iteration_landed_episodes": 18,
+            "iteration_reward_receivers": 9,
+            "iteration_reward_episode_rate": 0.04245283018867924,
+            "iteration_landed_reward_episode_rate": 0.5
+          },
+          {
+            "iteration": 1112,
+            "time": 1796004352.5803216,
+            "iteration_observed_episodes": 174,
+            "iteration_landed_episodes": 22,
+            "iteration_reward_receivers": 11,
+            "iteration_reward_episode_rate": 0.06321839080459771,
+            "iteration_landed_reward_episode_rate": 0.5
+          },
+          {
+            "iteration": 1113,
+            "time": 1796004465.8068683,
+            "iteration_observed_episodes": 185,
+            "iteration_landed_episodes": 26,
+            "iteration_reward_receivers": 19,
+            "iteration_reward_episode_rate": 0.10270270270270271,
+            "iteration_landed_reward_episode_rate": 0.7307692307692307
+          },
+          {
+            "iteration": 1114,
+            "time": 1796004573.6015816,
+            "iteration_observed_episodes": 180,
+            "iteration_landed_episodes": 27,
+            "iteration_reward_receivers": 22,
+            "iteration_reward_episode_rate": 0.12222222222222222,
+            "iteration_landed_reward_episode_rate": 0.8148148148148148
+          },
+          {
+            "iteration": 1115,
+            "time": 1796004680.5234323,
+            "iteration_observed_episodes": 180,
+            "iteration_landed_episodes": 24,
+            "iteration_reward_receivers": 18,
+            "iteration_reward_episode_rate": 0.1,
+            "iteration_landed_reward_episode_rate": 0.75
+          },
+          {
+            "iteration": 1116,
+            "time": 1796004791.1234677,
+            "iteration_observed_episodes": 174,
+            "iteration_landed_episodes": 21,
+            "iteration_reward_receivers": 16,
+            "iteration_reward_episode_rate": 0.09195402298850575,
+            "iteration_landed_reward_episode_rate": 0.7619047619047619
+          },
+          {
+            "iteration": 1117,
+            "time": 1796004902.1180859,
+            "iteration_observed_episodes": 176,
+            "iteration_landed_episodes": 15,
+            "iteration_reward_receivers": 14,
+            "iteration_reward_episode_rate": 0.07954545454545454,
+            "iteration_landed_reward_episode_rate": 0.9333333333333333
+          },
+          {
+            "iteration": 1118,
+            "time": 1796005013.3384123,
+            "iteration_observed_episodes": 173,
+            "iteration_landed_episodes": 17,
+            "iteration_reward_receivers": 10,
+            "iteration_reward_episode_rate": 0.057803468208092484,
+            "iteration_landed_reward_episode_rate": 0.5294117647058824
+          }
+        ],
+        "log_tail": "/vendor/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door.py\", line 403, in step\n    obs, reward, terminated, truncated, info = super().step(action)\n  File \"/data4/py/broom_20261023/codex_stage19_20261025/vendor/mani_skill/envs/tasks/digital_twins/base_env.py\", line 1288, in step\n    reward = self.get_reward(obs=obs, action=action, info=info)\n  File \"/data4/py/broom_20261023/codex_stage19_20261025/vendor/mani_skill/envs/sapien_env.py\", line 648, in get_reward\n    reward = self.compute_normalized_dense_reward(\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/runtime/RM75_sweep_table_v13.py\", line 111, in compute_normalized_dense_reward\n    return self.compute_dense_reward(obs,action,info)/20\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/runtime/train_sweep_v32.py\", line 110, in reward\n    row=dict(controls=count,samples=count*b.num_envs,episode_resets=episode_starts,\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/rear_sweep_reward.py\", line 130, in reward\n    base = previous_reward(env, obs, action, info)\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/brush_height_reward.py\", line 39, in reward\n    terminal = terminal_reward(self, obs, action, info)\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/terminal_sweep_reward.py\", line 26, in reward\n    native_reward(self, obs, action, info)\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/runtime/stop_reward14.py\", line 34, in compute\n    base=reward(self,obs,action,info)\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/runtime/RM75_sweep_table_v60.py\", line 72, in compute_dense_reward\n    assert torch.allclose(rebuilt[fresh], old[fresh], atol=1e-3), float((rebuilt - old)[fresh].abs().max())\nAssertionError: 0.24235820770263672\n"
+      }
+    },
+    "paired": {}
+  },
+  "host": "2222",
+  "started": "2026-11-30T15:31:39.498701+08:00",
+  "finished": "2026-11-30T15:31:39.736639+08:00",
+  "persistent_connection": true
+}

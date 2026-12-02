@@ -1,0 +1,45 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T04:03:12.505162+08:00",
+  "finished": "2026-12-02T04:03:13.589539+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "hanger_v114_ours_s1_original_30m_to_50m_20261130_r1": {
+      "UEVAL_RESULT": {
+        "episodes": 256,
+        "success_once": 0,
+        "success_at_end": 0,
+        "stable10_at_end": 0,
+        "grasp_once": 256,
+        "lift_3cm_once": 255,
+        "clearance_5mm_once": 255,
+        "transport_5cm_once": 255,
+        "release_once": 254,
+        "open_after_release_once": 0,
+        "support_once": 0,
+        "static10_once": 0,
+        "fell_after_lift_once": 5,
+        "open_release_event": 0,
+        "open_after_grasp_event": 0,
+        "open_raw_event": 256,
+        "physical_grasp_once": 256,
+        "mean_return": 395.87,
+        "mean_min_hook_distance": 0.0086,
+        "episodes_min_hook_lt_5cm": 255
+      }
+    },
+    "pipeline_remote_dock_home_side_20261202_r5": {
+      "episodes": 48,
+      "counts": {
+        "first_grasp": 0,
+        "first_held_lift": 0,
+        "first_insert": 0,
+        "first_stable_seat": 0,
+        "success_at_end": 0
+      },
+      "successes": 0,
+      "PAPER_PPO_UPDATE": 1048576
+    }
+  }
+}

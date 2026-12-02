@@ -1,0 +1,32 @@
+{
+  "host": "22",
+  "started": "2026-12-01T22:27:01.629975+08:00",
+  "finished": "2026-12-01T22:27:02.231281+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "round": 1954,
+    "steps": 10004480,
+    "n": 5120,
+    "job": "pa_cp2262_pickhome_scratch_20261201_r1",
+    "root": "/home/lpy/claude_exp/pa_cp2262_pickhome_scratch_20261201_r1",
+    "auto_retry": false,
+    "lease": "/home/lpy/claude_gpu_leases/gpu1_queue_pa_cp2262_pickhome_scratch_20261201_r1/owner.json",
+    "supcmd": [
+      "/usr/bin/python3",
+      "-B",
+      "-u",
+      "/home/lpy/claude_exp_queue_20261027/claude_queue/unified_dispatcher.py",
+      "--worker",
+      "/home/lpy/claude_exp_queue_20261027/claude_queue/pa_cp2262_pickhome_scratch_20261201_r1.launch.json",
+      ""
+    ],
+    "cmd": [
+      "/home/lpy/anaconda3/envs/maniskill3/bin/python",
+      "-Bu",
+      "/home/lpy/claude_exp/pa_cp2262_pickhome_scratch_20261201_r1/train.py",
+      ""
+    ],
+    "python": "/home/lpy/anaconda3/envs/maniskill3/bin/python"
+  }
+}

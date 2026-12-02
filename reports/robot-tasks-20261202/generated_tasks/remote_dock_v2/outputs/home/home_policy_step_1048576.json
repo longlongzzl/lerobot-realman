@@ -1,0 +1,12 @@
+{
+  "ready": true,
+  "file": "/data4/py/remote_dock_home_20261201_r2/runs/remote_dock_home_s2_120129/final_ckpt.pt",
+  "sha256": "dfd7b1ce7194a39e94b6f511449640ecf15cf164a71e2d0467a12d5ad06d26bb",
+  "bytes": 6885986,
+  "steps": 1048576,
+  "adam_updates": 14414,
+  "success_at_end": 0.0,
+  "protocol": "frozen_48",
+  "source": "RM75RemoteDockHome-v2",
+  "local_filename": "home_policy_step_1048576.pt"
+}

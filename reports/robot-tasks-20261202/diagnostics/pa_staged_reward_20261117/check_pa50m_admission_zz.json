@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-26T19:01:16.582196+08:00",
+  "finished": "2026-11-26T19:01:23.064359+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "state queued serial ready True\n['ours_a_stack_s_s1', 'ours_a_stack_s_s2', 'ours_a_stack_s_s3', 'pa_grasp_fresh50m_zz_20261126_r1']\n[]\n0 False {'reason': 'shared needs budget+8GiB', 'free': 18964, 'budget': 14824}\n1 True {'total': 81920, 'free': 78098, 'current_used': 3822, 'new_budget': 14824, 'peak_sum': 20806.0, 'existing': [{'lease': '/data-training/zz/claude_robot_rl/claude_gpu_leases/gpu1_claude_pa_home_v9r_s1/owner.json', 'peak_mib': 17912.0}], 'untr\n2 True {'total': 81920, 'free': 56135, 'current_used': 25785, 'new_budget': 14824, 'peak_sum': 24980, 'existing': [], 'untracked': 24980}\n3 True {'total': 81920, 'free': 55035, 'current_used': 26885, 'new_budget': 14824, 'peak_sum': 26072, 'existing': [], 'untracked': 26072}\n4 True {'total': 81920, 'free': 64024, 'current_used': 17896, 'new_budget': 14824, 'peak_sum': 17094, 'existing': [], 'untracked': 17094}\n5 False {'reason': 'shared needs budget+8GiB', 'free': 15380, 'budget': 14824}\n6 True {'total': 81920, 'free': 52153, 'current_used': 29767, 'new_budget': 14824, 'peak_sum': 22270, 'existing': [], 'untracked': 22270}\n7 True {'total': 81920, 'free': 51950, 'current_used': 29970, 'new_budget': 14824, 'peak_sum': 30829, 'existing': [], 'untracked': 30829}\n"
+}

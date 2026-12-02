@@ -1,0 +1,13 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T21:52:21.733321+08:00",
+  "finished": "2026-12-01T21:52:22.242632+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "root": "/data-training/zz/claude_robot_rl/out/pa_cp2262_pickhome_scratch_20261201_r1",
+    "pins": 72,
+    "source_checkpoint": false,
+    "steps": 50000000
+  }
+}

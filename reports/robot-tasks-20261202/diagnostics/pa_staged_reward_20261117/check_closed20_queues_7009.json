@@ -1,0 +1,8 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T22:57:36.362128+08:00",
+  "finished": "2026-11-29T22:57:37.072931+08:00",
+  "rc": 1,
+  "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\nAttributeError: module 'unified_dispatcher' has no attribute 'serial_ready'\n",
+  "stdout": ""
+}

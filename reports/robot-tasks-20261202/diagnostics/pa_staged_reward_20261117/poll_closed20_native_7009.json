@@ -1,0 +1,17 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T23:00:07.904273+08:00",
+  "finished": "2026-11-29T23:00:08.465496+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "gpu": 1,
+    "reason": null,
+    "controls": 0,
+    "FAILURE.json": {
+      "traceback": "Traceback (most recent call last):\n  File \"/myhome/lpy/pa_relocated_acquire_first_20261117_r1/mirror/pa_cp2262_recipe_closed20_scratch50m_7009_20261129_r1/train.py\", line 335, in <module>\n    try:main()\n  File \"/myhome/lpy/pa_relocated_acquire_first_20261117_r1/mirror/pa_cp2262_recipe_closed20_scratch50m_7009_20261129_r1/train.py\", line 71, in main\n    from lift_peak_retention_guard import PeakRetentionGuard\nModuleNotFoundError: No module named 'lift_peak_retention_guard'\n"
+    },
+    "log": "\u001b[33;1m2026-11-29 23:40:44,078 - mani_skill  - WARNING - Env RM75OpenDoor-v1 is already registered. Skip registration.\u001b[0m\n\u001b[33;1m2026-11-29 23:40:44,106 - mani_skill  - WARNING - Env RM75GraspMoveVisdex-v1 is already registered. Skip registration.\u001b[0m\nTraceback (most recent call last):\n  File \"/myhome/lpy/pa_relocated_acquire_first_20261117_r1/mirror/pa_cp2262_recipe_closed20_scratch50m_7009_20261129_r1/train.py\", line 335, in <module>\n    try:main()\n  File \"/myhome/lpy/pa_relocated_acquire_first_20261117_r1/mirror/pa_cp2262_recipe_closed20_scratch50m_7009_20261129_r1/train.py\", line 71, in main\n    from lift_peak_retention_guard import PeakRetentionGuard\nModuleNotFoundError: No module named 'lift_peak_retention_guard'\n"
+  }
+}

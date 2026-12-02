@@ -1,0 +1,14 @@
+{
+  "host": "7009",
+  "started": "2026-11-27T23:23:40.190710+08:00",
+  "finished": "2026-11-27T23:23:42.079294+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job": "eval_pick_aligned_r4_90112000_video_7009_20261127",
+    "status": "queued",
+    "gpu": 0,
+    "checkpoint": "45aa161880c3cbae07e88d4f7ad0cd5fca370039d3aefa95c70f138a2640ccfb",
+    "steps": 90112000
+  }
+}

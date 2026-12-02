@@ -1,0 +1,21 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T14:46:37.481841+08:00",
+  "finished": "2026-12-01T14:46:37.968816+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "gpu": 2,
+    "iteration": 1319,
+    "episodes": null,
+    "progress": "{\"healthy\": true, \"phase\": \"frozen model and initial camera verified\", \"time\": 1796107190.5887158}\n{\"healthy\": true, \"phase\": \"deterministic policy rollout 1\", \"time\": 1796107191.7103207}\n{\"healthy\": true, \"phase\": \"deterministic policy rollout 20\", \"time\": 1796107209.4478855}\n",
+    "log": ")` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n[ROI] discovered roi keys: ('dustpan', 'paper', 'gripper')\n[sweep] build scene\n[sweep] base table built\n[sweep] desk built\n[sweep] pan built\n[sweep] broom built\n[sweep] paper built\n[sweep] scene complete\n/data-training/zz/claude_robot_rl/out/eval_broom_rear3d_video_1201_r1/runtime/RM75_sweep_table_v56.py:32: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).\n  self._camera_eyes=torch.tensor(self.base_camera_settings['pos'],device=self.device).float().repeat(self.num_envs,1)\n/data-training/zz/claude_robot_rl/out/eval_broom_rear3d_video_1201_r1/runtime/RM75_sweep_table_v56.py:33: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).\n  self._camera_targets=torch.tensor(self.base_camera_settings['target'],device=self.device).float().repeat(self.num_envs,1)\n[sweep] lighting\nV60STD_MANIFEST {\"mismatches\": [], \"fov\": 0.7786656795874484, \"textures\": 647, \"backgrounds\": 40670}\n",
+    "result": {},
+    "serial": {
+      "id": "drawer_approach_ablation_20261201_r1",
+      "started": 1796107506.759666,
+      "workdir": "/data-training/zz/claude_robot_rl/out/drawer_approach_ablation_20261201_r1"
+    }
+  }
+}

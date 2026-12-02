@@ -1,0 +1,14 @@
+{
+  "id": "rear_start_compare",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "pid": 3227888,
+    "expected_episodes": 64,
+    "report": "/data4/py/broom_size_profile_5to10_20261126/rear_sweep_sources_20261129/PAIRED_EVAL.json"
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:46:13.830746+08:00",
+  "finished": "2026-11-29T23:46:14.254066+08:00",
+  "persistent_connection": true
+}

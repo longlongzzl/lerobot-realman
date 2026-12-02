@@ -1,0 +1,85 @@
+{
+  "utc": "2026-12-01T15:40:19Z",
+  "arms": {
+    "safe_path": {
+      "job": "broom_route_ten_safe_path_1476_r1",
+      "status": "running",
+      "gpu": 3,
+      "rounds": 15,
+      "latest_round": 1491,
+      "new_steps": 122880,
+      "total_steps": 1171456,
+      "new_updates": 1920,
+      "last_updates": 128,
+      "parent": 1476,
+      "end": 2568,
+      "limit": 10000000,
+      "additional": 8945664,
+      "planned_total": 9994240,
+      "restore": true,
+      "detector_frozen": true,
+      "reward_check": true,
+      "zero_update_kl": -2.3283064365386963e-09,
+      "saved": 1491,
+      "model_sha": "f607978a1292abde324bf56fcfef37865328d0a80258a680d4c621f826cbc79c",
+      "stage_ready": true,
+      "train_contact_charges": 0,
+      "train_push_paid_steps": 0,
+      "milestones": {
+        "1604": {
+          "status": null,
+          "batches": 0,
+          "evaluated": 0
+        },
+        "1860": {
+          "status": null,
+          "batches": 0,
+          "evaluated": 0
+        }
+      },
+      "final_eval": 0,
+      "guard": null,
+      "log": ""
+    },
+    "straight_path": {
+      "job": "broom_route_ten_straight_path_1476_r1",
+      "status": "running",
+      "gpu": 4,
+      "rounds": 2,
+      "latest_round": 1478,
+      "new_steps": 16384,
+      "total_steps": 1064960,
+      "new_updates": 256,
+      "last_updates": 128,
+      "parent": 1476,
+      "end": 2568,
+      "limit": 10000000,
+      "additional": 8945664,
+      "planned_total": 9994240,
+      "restore": true,
+      "detector_frozen": true,
+      "reward_check": true,
+      "zero_update_kl": -2.561137080192566e-09,
+      "saved": 1478,
+      "model_sha": "6e0e7d35766268830a5f4e6b04e0e824fc6bd154fac3556d2a431f1f752f0d00",
+      "stage_ready": true,
+      "train_contact_charges": 0,
+      "train_push_paid_steps": 0,
+      "milestones": {
+        "1604": {
+          "status": null,
+          "batches": 0,
+          "evaluated": 0
+        },
+        "1860": {
+          "status": null,
+          "batches": 0,
+          "evaluated": 0
+        }
+      },
+      "final_eval": 0,
+      "guard": null,
+      "log": ""
+    }
+  }
+}

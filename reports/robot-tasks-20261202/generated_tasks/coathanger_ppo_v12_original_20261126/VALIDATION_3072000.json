@@ -1,0 +1,105 @@
+{
+  "validation": [
+    {
+      "step": 768000,
+      "episodes": 32,
+      "ever_grasped": 3,
+      "ever_held_clear_5mm": 0,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0,
+      "grasp_frames": 11
+    },
+    {
+      "step": 1536000,
+      "episodes": 32,
+      "ever_grasped": 4,
+      "ever_held_clear_5mm": 1,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0,
+      "grasp_frames": 40
+    },
+    {
+      "step": 2304000,
+      "episodes": 32,
+      "ever_grasped": 3,
+      "ever_held_clear_5mm": 0,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0,
+      "grasp_frames": 42
+    },
+    {
+      "step": 3072000,
+      "episodes": 32,
+      "ever_grasped": 2,
+      "ever_held_clear_5mm": 1,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0,
+      "grasp_frames": 26
+    }
+  ],
+  "partial_scenes": 0,
+  "last_round": {
+    "iteration": 200,
+    "step": 3072000,
+    "actual": 38,
+    "planned": 64,
+    "kl": 0.23562753200531006,
+    "memory": {
+      "process_mib": 10371,
+      "allocated_mib": 1226.32958984375,
+      "reserved_mib": 2868.0
+    },
+    "elapsed": 4728.71462701587,
+    "sps": 649.64799893858
+  },
+  "total_updates": 10840,
+  "shortened": 100,
+  "n_rounds": 200,
+  "controls": {
+    "hanger_ppo_realview_20261125_s2_r1": [
+      [
+        768000,
+        0,
+        0
+      ],
+      [
+        1536000,
+        0,
+        0
+      ],
+      [
+        2304000,
+        0,
+        0
+      ],
+      [
+        3072000,
+        0,
+        0
+      ]
+    ],
+    "hanger_ppo_precontact_close_s2_20261125_r2": [
+      [
+        768000,
+        80,
+        0
+      ],
+      [
+        1536000,
+        1894,
+        6
+      ],
+      [
+        2304000,
+        2329,
+        0
+      ],
+      [
+        3072000,
+        1997,
+        0
+      ]
+    ]
+  },
+  "checked_at": 1795687065.7171772
+}

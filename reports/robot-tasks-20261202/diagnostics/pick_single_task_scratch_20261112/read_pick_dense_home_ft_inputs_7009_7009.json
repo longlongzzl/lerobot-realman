@@ -1,0 +1,302 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T16:07:23.384863+08:00",
+  "finished": "2026-12-01T16:07:24.172462+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "gpus": [
+      "0, NVIDIA GeForce RTX 3090, 24576, 8727, 60",
+      "1, NVIDIA GeForce RTX 3090, 24576, 24257, 0"
+    ],
+    "active": [
+      [
+        "eval_dooropen_seed45_R083_256_7009_20261126_r1",
+        null,
+        "queued"
+      ],
+      [
+        "eval_dooropen_seed45_R084_256_7009_20261126_r1",
+        null,
+        "queued"
+      ],
+      [
+        "eval_dooropen_seed45_R088_256_7009_20261126_r1",
+        null,
+        "queued"
+      ],
+      [
+        "eval_dooropen_seed45_R089_256_7009_20261126_r1",
+        null,
+        "queued"
+      ],
+      [
+        "eval_dooropen_seed45_R093_256_7009_20261126_r1",
+        null,
+        "queued"
+      ],
+      [
+        "eval_dooropen_seed45_R094_256_7009_20261126_r1",
+        null,
+        "queued"
+      ],
+      [
+        "ours_pick_episode_home_step_progress_7009_20261130_r1",
+        0,
+        "running"
+      ]
+    ],
+    "runs": {
+      "ours_pick_reflong_full_hold_7009_20261125_r1": {
+        "status": "completed",
+        "gpu": 0,
+        "last_fixed": {
+          "step": 124928000,
+          "seed": 20261010,
+          "grasp": 29,
+          "lift": 25,
+          "held": 24,
+          "home": null
+        },
+        "best": [
+          {
+            "step": 122880000,
+            "seed": 20261010,
+            "grasp": 29,
+            "lift": 27,
+            "held": 27,
+            "home": null
+          },
+          {
+            "step": 108544000,
+            "seed": 20261010,
+            "grasp": 27,
+            "lift": 27,
+            "held": 27,
+            "home": null
+          },
+          {
+            "step": 120832000,
+            "seed": 20261010,
+            "grasp": 27,
+            "lift": 25,
+            "held": 25,
+            "home": null
+          },
+          {
+            "step": 112640000,
+            "seed": 20261010,
+            "grasp": 28,
+            "lift": 26,
+            "held": 24,
+            "home": null
+          },
+          {
+            "step": 124928000,
+            "seed": 20261010,
+            "grasp": 29,
+            "lift": 25,
+            "held": 24,
+            "home": null
+          }
+        ],
+        "final_weights": [
+          {
+            "path": "/myhome/lpy/claude_exp_queue_20261027/pick_reflong_full_hold_20261125_r1/runs/ours_pick_reflong_full_hold_7009_20261125_r1_1/final_ckpt.pt",
+            "sha256": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215"
+          }
+        ],
+        "last_heldout": [
+          {
+            "step": null,
+            "seed": 941213,
+            "grasp": 30,
+            "lift": 29,
+            "held": 29,
+            "home": null
+          },
+          {
+            "step": null,
+            "seed": 941214,
+            "grasp": 32,
+            "lift": 30,
+            "held": 30,
+            "home": null
+          },
+          {
+            "step": null,
+            "seed": 941215,
+            "grasp": 31,
+            "lift": 29,
+            "held": 29,
+            "home": null
+          },
+          {
+            "step": null,
+            "seed": 941216,
+            "grasp": 29,
+            "lift": 29,
+            "held": 28,
+            "home": null
+          }
+        ],
+        "workdir": "/myhome/lpy/claude_exp_queue_20261027/pick_reflong_full_hold_20261125_r1",
+        "peak": 15499
+      },
+      "ours_pick_full_hold_gated_home_7009_20261127_r1": {
+        "status": "completed",
+        "gpu": 0,
+        "last_fixed": {
+          "step": 124928000,
+          "seed": 20261010,
+          "grasp": 29,
+          "lift": 25,
+          "held": 24,
+          "home": null
+        },
+        "best": [
+          {
+            "step": 122880000,
+            "seed": 20261010,
+            "grasp": 29,
+            "lift": 27,
+            "held": 27,
+            "home": null
+          },
+          {
+            "step": 108544000,
+            "seed": 20261010,
+            "grasp": 27,
+            "lift": 27,
+            "held": 27,
+            "home": null
+          },
+          {
+            "step": 120832000,
+            "seed": 20261010,
+            "grasp": 27,
+            "lift": 25,
+            "held": 25,
+            "home": null
+          },
+          {
+            "step": 112640000,
+            "seed": 20261010,
+            "grasp": 28,
+            "lift": 26,
+            "held": 24,
+            "home": null
+          },
+          {
+            "step": 124928000,
+            "seed": 20261010,
+            "grasp": 29,
+            "lift": 25,
+            "held": 24,
+            "home": null
+          }
+        ],
+        "final_weights": [
+          {
+            "path": "/myhome/lpy/claude_exp_queue_20261027/pick_full_hold_gated_home_20261127_r1/runs/ours_pick_full_hold_gated_home_7009_20261127_r1_1/final_ckpt.pt",
+            "sha256": "8471e2804ad818e425804d505bf25fb42409a2cd6943ce19ce6fe7bd6f6d7215"
+          }
+        ],
+        "last_heldout": [
+          {
+            "step": null,
+            "seed": 941213,
+            "grasp": 30,
+            "lift": 29,
+            "held": 29,
+            "home": null
+          },
+          {
+            "step": null,
+            "seed": 941214,
+            "grasp": 32,
+            "lift": 30,
+            "held": 30,
+            "home": null
+          },
+          {
+            "step": null,
+            "seed": 941215,
+            "grasp": 31,
+            "lift": 29,
+            "held": 29,
+            "home": null
+          },
+          {
+            "step": null,
+            "seed": 941216,
+            "grasp": 29,
+            "lift": 29,
+            "held": 28,
+            "home": null
+          }
+        ],
+        "workdir": "/myhome/lpy/claude_exp_queue_20261027/pick_full_hold_gated_home_20261127_r1",
+        "peak": 15497
+      },
+      "ours_pick_episode_home_step_progress_7009_20261130_r1": {
+        "status": "running",
+        "gpu": 0,
+        "last_fixed": {
+          "step": 69632000,
+          "seed": 20261010,
+          "grasp": 23,
+          "lift": 19,
+          "held": 18,
+          "home": 0
+        },
+        "best": [
+          {
+            "step": 67584000,
+            "seed": 20261010,
+            "grasp": 30,
+            "lift": 24,
+            "held": 21,
+            "home": 0
+          },
+          {
+            "step": 69632000,
+            "seed": 20261010,
+            "grasp": 23,
+            "lift": 19,
+            "held": 18,
+            "home": 0
+          },
+          {
+            "step": 63488000,
+            "seed": 20261010,
+            "grasp": 29,
+            "lift": 18,
+            "held": 17,
+            "home": 0
+          },
+          {
+            "step": 65536000,
+            "seed": 20261010,
+            "grasp": 31,
+            "lift": 16,
+            "held": 16,
+            "home": 0
+          },
+          {
+            "step": 59392000,
+            "seed": 20261010,
+            "grasp": 29,
+            "lift": 6,
+            "held": 1,
+            "home": 0
+          }
+        ],
+        "final_weights": [],
+        "last_heldout": [],
+        "workdir": "/myhome/lpy/claude_exp_queue_20261027/pick_episode_home_step_progress_7009_20261130_r1",
+        "peak": 15497
+      }
+    }
+  }
+}

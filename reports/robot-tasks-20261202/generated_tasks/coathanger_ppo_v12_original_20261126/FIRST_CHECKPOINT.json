@@ -1,0 +1,9 @@
+{
+  "file": "/data4/py/hanger_ppo_v12_original_realview_s2_20261126_r1/hanger/runs/handoff3.pt",
+  "sha256": "68de5c7cfe6d2c506ccdc3c3d8c55dff4f145ed36808ceb320235ef804365427",
+  "metadata": {
+    "step": 46080,
+    "iteration": 3,
+    "sha256": "68de5c7cfe6d2c506ccdc3c3d8c55dff4f145ed36808ceb320235ef804365427"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "154dadcf2629435fbab201b434bcd9e0",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "episodes": 1024,
+    "episode_counts": {
+      "raw_top_pose": 0,
+      "raw_top_force": 92,
+      "lower_and_top_pose": 0,
+      "held_at_supported_pose": 0,
+      "loaded_at_supported_pose": 0,
+      "any_supported_xy20_held": 0,
+      "success": 0
+    },
+    "controls": {
+      "raw_top_pose": 0,
+      "raw_top_force": 644,
+      "lower_and_top_pose": 0,
+      "held_at_supported_pose": 0,
+      "loaded_at_supported_pose": 0,
+      "any_supported_xy20_held": 0,
+      "success": 0
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-26T18:14:15.918831+08:00",
+  "finished": "2026-11-26T18:14:16.238296+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

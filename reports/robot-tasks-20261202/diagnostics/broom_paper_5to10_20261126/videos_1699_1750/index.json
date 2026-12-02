@@ -1,0 +1,241 @@
+{
+  "seed": 965127,
+  "checkpoints": [
+    {
+      "iter": 1699,
+      "sha": "766455c7305618080ef5c435f68ec01f140b2c92ae9824b89aac3920282ba684",
+      "src": "/data4/py/broom_size_profile_5to10_20261126/broom_original_5to10/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1699_model.pt"
+    },
+    {
+      "iter": 1750,
+      "sha": "3e463301ccf769514a3e9f7d1504d7abadb5a5fec6ebc76e4c7fda921e17d60b",
+      "src": "/data4/py/broom_size_profile_5to10_20261126/broom_terminal_5to10/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1750_model.pt"
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "file": "scene_01.mp4",
+      "diameter_cm": 7.059333588239765,
+      "original": {
+        "lane": 0,
+        "events": {},
+        "file": "lane_0.mp4",
+        "frames": 250,
+        "step": 500,
+        "success": false,
+        "failed": false,
+        "timeout": true
+      },
+      "terminal": {
+        "lane": 0,
+        "events": {},
+        "file": "lane_0.mp4",
+        "frames": 250,
+        "step": 500,
+        "success": false,
+        "failed": false,
+        "timeout": true
+      },
+      "duration": 26.0
+    },
+    {
+      "scene": 2,
+      "file": "scene_02.mp4",
+      "diameter_cm": 6.594255539458254,
+      "original": {
+        "lane": 1,
+        "events": {
+          "qualified_brushed": 28,
+          "qualified_crossed": 32,
+          "paper_landed_qualified": 51
+        },
+        "file": "lane_1.mp4",
+        "frames": 65,
+        "step": 129,
+        "success": true,
+        "failed": false,
+        "timeout": false
+      },
+      "terminal": {
+        "lane": 1,
+        "events": {},
+        "file": "lane_1.mp4",
+        "frames": 250,
+        "step": 500,
+        "success": false,
+        "failed": false,
+        "timeout": true
+      },
+      "duration": 26.0
+    },
+    {
+      "scene": 3,
+      "file": "scene_03.mp4",
+      "diameter_cm": 8.019968892917888,
+      "original": {
+        "lane": 2,
+        "events": {
+          "qualified_brushed": 30,
+          "qualified_crossed": 34
+        },
+        "file": "lane_2.mp4",
+        "frames": 44,
+        "step": 87,
+        "success": false,
+        "failed": true,
+        "timeout": false
+      },
+      "terminal": {
+        "lane": 2,
+        "events": {},
+        "file": "lane_2.mp4",
+        "frames": 250,
+        "step": 500,
+        "success": false,
+        "failed": false,
+        "timeout": true
+      },
+      "duration": 26.0
+    },
+    {
+      "scene": 4,
+      "file": "scene_04.mp4",
+      "diameter_cm": 6.950233509551753,
+      "original": {
+        "lane": 3,
+        "events": {
+          "qualified_brushed": 29
+        },
+        "file": "lane_3.mp4",
+        "frames": 250,
+        "step": 500,
+        "success": false,
+        "failed": false,
+        "timeout": true
+      },
+      "terminal": {
+        "lane": 3,
+        "events": {},
+        "file": "lane_3.mp4",
+        "frames": 250,
+        "step": 500,
+        "success": false,
+        "failed": false,
+        "timeout": true
+      },
+      "duration": 26.0
+    },
+    {
+      "scene": 5,
+      "file": "scene_05.mp4",
+      "diameter_cm": 6.174458377974329,
+      "original": {
+        "lane": 4,
+        "events": {},
+        "file": "lane_4.mp4",
+        "frames": 250,
+        "step": 500,
+        "success": false,
+        "failed": false,
+        "timeout": true
+      },
+      "terminal": {
+        "lane": 4,
+        "events": {},
+        "file": "lane_4.mp4",
+        "frames": 250,
+        "step": 500,
+        "success": false,
+        "failed": false,
+        "timeout": true
+      },
+      "duration": 26.0
+    },
+    {
+      "scene": 6,
+      "file": "scene_06.mp4",
+      "diameter_cm": 9.3004085774296,
+      "original": {
+        "lane": 5,
+        "events": {
+          "qualified_brushed": 31
+        },
+        "file": "lane_5.mp4",
+        "frames": 250,
+        "step": 500,
+        "success": false,
+        "failed": false,
+        "timeout": true
+      },
+      "terminal": {
+        "lane": 5,
+        "events": {},
+        "file": "lane_5.mp4",
+        "frames": 250,
+        "step": 500,
+        "success": false,
+        "failed": false,
+        "timeout": true
+      },
+      "duration": 26.0
+    },
+    {
+      "scene": 7,
+      "file": "scene_07.mp4",
+      "diameter_cm": 9.287922588449053,
+      "original": {
+        "lane": 6,
+        "events": {
+          "qualified_brushed": 29,
+          "qualified_crossed": 35
+        },
+        "file": "lane_6.mp4",
+        "frames": 39,
+        "step": 78,
+        "success": false,
+        "failed": true,
+        "timeout": false
+      },
+      "terminal": {
+        "lane": 6,
+        "events": {},
+        "file": "lane_6.mp4",
+        "frames": 250,
+        "step": 500,
+        "success": false,
+        "failed": false,
+        "timeout": true
+      },
+      "duration": 26.0
+    },
+    {
+      "scene": 8,
+      "file": "scene_08.mp4",
+      "diameter_cm": 8.08462816755106,
+      "original": {
+        "lane": 7,
+        "events": {
+          "qualified_brushed": 30
+        },
+        "file": "lane_7.mp4",
+        "frames": 38,
+        "step": 76,
+        "success": false,
+        "failed": true,
+        "timeout": false
+      },
+      "terminal": {
+        "lane": 7,
+        "events": {},
+        "file": "lane_7.mp4",
+        "frames": 250,
+        "step": 500,
+        "success": false,
+        "failed": false,
+        "timeout": true
+      },
+      "duration": 26.0
+    }
+  ]
+}

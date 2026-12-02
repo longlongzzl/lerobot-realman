@@ -1,0 +1,86 @@
+{
+  "physics_hz": 500,
+  "method": "Minimum projection of the bristle box center onto the fixed paper-to-pan axis during the first overlapping pass, then compare the half second on either side. Goal shortfall is along the reward axis, using the front bristle face and rear paper edge.",
+  "rows": [
+    {
+      "lane": 1,
+      "turn_s": 1.732,
+      "travel_toward_rear_in_preceding_half_second_cm": 10.180016519415446,
+      "travel_toward_pan_in_next_half_second_cm": 5.53914343846292,
+      "signed_rear_gap_at_turn_cm": -5.190869751379743,
+      "axial_shortfall_to_ideal_gap_cm": 6.190869751379743,
+      "stage_ever": false,
+      "touch_ever": false
+    },
+    {
+      "lane": 2,
+      "turn_s": 1.66,
+      "travel_toward_rear_in_preceding_half_second_cm": 11.283119632518739,
+      "travel_toward_pan_in_next_half_second_cm": 6.1151775997615685,
+      "signed_rear_gap_at_turn_cm": -3.2538334905585766,
+      "axial_shortfall_to_ideal_gap_cm": 4.253833490558577,
+      "stage_ever": false,
+      "touch_ever": false
+    },
+    {
+      "lane": 3,
+      "turn_s": 1.8,
+      "travel_toward_rear_in_preceding_half_second_cm": 9.55801808260163,
+      "travel_toward_pan_in_next_half_second_cm": 5.0653141430964705,
+      "signed_rear_gap_at_turn_cm": -5.114573235299684,
+      "axial_shortfall_to_ideal_gap_cm": 6.114573235299684,
+      "stage_ever": false,
+      "touch_ever": false
+    },
+    {
+      "lane": 4,
+      "turn_s": 1.7,
+      "travel_toward_rear_in_preceding_half_second_cm": 10.134388300750862,
+      "travel_toward_pan_in_next_half_second_cm": 7.003057853187107,
+      "signed_rear_gap_at_turn_cm": -5.692378463726804,
+      "axial_shortfall_to_ideal_gap_cm": 6.692378463726804,
+      "stage_ever": false,
+      "touch_ever": false
+    },
+    {
+      "lane": 5,
+      "turn_s": 1.732,
+      "travel_toward_rear_in_preceding_half_second_cm": 6.674934224067808,
+      "travel_toward_pan_in_next_half_second_cm": 3.760052324031682,
+      "signed_rear_gap_at_turn_cm": -3.575936428767401,
+      "axial_shortfall_to_ideal_gap_cm": 4.575936428767402,
+      "stage_ever": false,
+      "touch_ever": false
+    },
+    {
+      "lane": 6,
+      "turn_s": 1.928,
+      "travel_toward_rear_in_preceding_half_second_cm": 8.173471401440263,
+      "travel_toward_pan_in_next_half_second_cm": 5.443067884228939,
+      "signed_rear_gap_at_turn_cm": -6.5887593274754686,
+      "axial_shortfall_to_ideal_gap_cm": 7.588759327475468,
+      "stage_ever": false,
+      "touch_ever": false
+    },
+    {
+      "lane": 7,
+      "turn_s": 1.794,
+      "travel_toward_rear_in_preceding_half_second_cm": 6.677838727199392,
+      "travel_toward_pan_in_next_half_second_cm": 4.468848860789752,
+      "signed_rear_gap_at_turn_cm": -8.977564375127608,
+      "axial_shortfall_to_ideal_gap_cm": 9.977564375127608,
+      "stage_ever": false,
+      "touch_ever": false
+    },
+    {
+      "lane": 8,
+      "turn_s": 1.824,
+      "travel_toward_rear_in_preceding_half_second_cm": 3.050162737956482,
+      "travel_toward_pan_in_next_half_second_cm": 2.333880892018482,
+      "signed_rear_gap_at_turn_cm": -4.028903272488118,
+      "axial_shortfall_to_ideal_gap_cm": 5.028903272488118,
+      "stage_ever": false,
+      "touch_ever": false
+    }
+  ]
+}

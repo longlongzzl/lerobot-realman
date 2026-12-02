@@ -1,0 +1,121 @@
+{
+  "task_sha256": "36b1162a5f12c3d6e8e2ac695ba9e92bac223d2752fb08dc1b4fb8a5998823e5",
+  "seeds": [
+    251101,
+    251102,
+    251103,
+    251104,
+    251105,
+    251106,
+    251107,
+    251108
+  ],
+  "initial_scenes": 256,
+  "fixed_action_trajectories": 1280,
+  "pairs": {
+    "full>miss": {
+      "pairs": 22,
+      "old_wins": 22,
+      "candidate_wins": 22
+    },
+    "full>touch": {
+      "pairs": 29,
+      "old_wins": 29,
+      "candidate_wins": 29
+    },
+    "full>lift": {
+      "pairs": 28,
+      "old_wins": 28,
+      "candidate_wins": 28
+    },
+    "lift>touch": {
+      "pairs": 113,
+      "old_wins": 112,
+      "candidate_wins": 112
+    },
+    "lift>nogrip": {
+      "pairs": 127,
+      "old_wins": 126,
+      "candidate_wins": 126
+    }
+  },
+  "full_early_tilt_episodes": 142,
+  "full_early_tilt_steps": 3084,
+  "aligned_tilt_angles_deg": [
+    0,
+    5,
+    10,
+    20,
+    36,
+    90,
+    150
+  ],
+  "candidate_progress": [
+    0.0,
+    0.03333333134651184,
+    0.06666667014360428,
+    0.13333332538604736,
+    0.24000000953674316,
+    0.6000000238418579,
+    1.0
+  ],
+  "scope": "Offline reward comparison on archived script actions. Same trajectories and physical outcomes for both columns.",
+  "trace_sha256": {
+    "251101": {
+      "full": "9e7b711c73a38f4b6be377e0f2ba12b2590ad52cde51f953a7831b620f50e8af",
+      "miss": "126ba421d4afa44e78d8743dbcc4f87c8eeb8583105390fbf2a3bd1a1386dbef",
+      "touch": "0d551cf41929e8c947e3eb67fc802ef57923dae8738bc46859287da455571f04",
+      "lift": "d59449aaaa2748a5133fd4f3b27dbe2dde42d901060f01066b593e0dcaf8ec37",
+      "nogrip": "115bb33f4d36e5c0dd52d7964f91dd534cad31fb060623e31962fb865646d45c"
+    },
+    "251102": {
+      "full": "9091cae751f5cbe6390e70094c1f3f2ef950b9fa88e729ffd1468d05e14c8bdd",
+      "miss": "599f9c9966650d4132847e360dd0dde45305d22b655c544c72062cb27a131161",
+      "touch": "ddc2fb6d9a6f4ffa08c77ccbce5de37c7f78a0152535de739d96913cbabd5d78",
+      "lift": "7aec00b0f8b576eaaed9fade1b9be712f8d1df275802c035be2dd037b47e7897",
+      "nogrip": "72ed4cb93f1d21b9d4e59c5188910192511a77f14133c6217bbb06c12c3518f2"
+    },
+    "251103": {
+      "full": "dc54f84a393ee7e5c850deea9b52efeb8762d217b8fc8cb4d7073a2acaecb46c",
+      "miss": "cf23deb6890a3af8002765449f40618aa15ca74c5b925a44419bc08b0437493e",
+      "touch": "9e4521f17b59987b7fb0d4a351a0036f6afc6ba3cd634275f04e7ac9dde021ea",
+      "lift": "d119b563c77eeb1e5022c1885d5c5d83263c12284bc293313a836f8e2b0a50af",
+      "nogrip": "9ba841b91e7fbfbb4ccf198a05fb15c6e967c6e85c70163d9582f80f3460b057"
+    },
+    "251104": {
+      "full": "c51489cb354eab33e138564a5840d27f2323dd1c0c2b93d622caa525ae937928",
+      "miss": "c8cea98d997b766af13c50f8d0de440c7d6dcd19a0e034462614b021d7c04235",
+      "touch": "a74da2d5e1c7776ffada3fef4f650faeb3bfd1889503b3eb632681b8876bf0e4",
+      "lift": "9a270d658087b05d75075902b278a288a1a6f79432f9fe645e73a0d3aaea5e28",
+      "nogrip": "f9276a198906e57749e239bbe437dcccd2983f307969c6c8ec4037039aef6f66"
+    },
+    "251105": {
+      "full": "986ab0b719573984f949367d6450aa7801341ddfc108218309a650592e2f1bf8",
+      "miss": "fe944303d3e30631e4eb5c08f6f273e64d81b0bc163e2138bd676c99c44f5db3",
+      "touch": "f7e32d19f1bc2d6bada556f4699a4f4686700c45c6b0fb7c2ae52e69b85337bd",
+      "lift": "5142090eef08deb11c23125eb79d556d908cfe48e140dfbaaba8ced37fc7a4e1",
+      "nogrip": "24ed91cfa7195773ee5b3df75bd20ba9d3c0ab02660c5612271d91169fa52bcc"
+    },
+    "251106": {
+      "full": "e8dbcc5affcfc0ace851996a704090c5f42d3d410e5e407848df739fcc06a226",
+      "miss": "e15a6e43cd27511b28a02114b5a6d69c4c4d6b28ad5bca2d49d1d7c8e895886b",
+      "touch": "a6d3299a21325ce9ae177ffa16df0e373f01dcb73b16ae5f44f8722dc88b75be",
+      "lift": "7c72c1e091917be56f2a7c882029ffc3de4bd90a29e5fd86ec615f40f2a5bcae",
+      "nogrip": "0f7234223beaf79d627b19f66d8ceb7d346818f493180ddb23e3758b9426ea0a"
+    },
+    "251107": {
+      "full": "783a5459838d739ebe0260802eff8616e78be693d196220ad56c3d3cf3d1d514",
+      "miss": "08f915e3937fd100515e245663e7f1ca6d4cc6fcf648fdde55bb4d208ee8a1c8",
+      "touch": "b839ab678342ed81324a199f60cbb4bb068c80399297a04861fcf2909846ebbc",
+      "lift": "b38aea45b2648e5c36ac5abaef5e6c532714c872fce8d80cbbd6747a95b4b99e",
+      "nogrip": "690f73619170c8a4fe48185a465cc7a79d7babf8f7a7b3989fc8526dd9a82c17"
+    },
+    "251108": {
+      "full": "8450dbcf8ab4cdb69f7b77735f0154990dcd79eeda64e7277e366d677308864a",
+      "miss": "d75e8f7889e9662c2066f33bb88e116520ff93dc1cbbc621c568575f831718f5",
+      "touch": "1a5d3db51a80a3498407fab3ea15226cd056d668398606007bbe99078957f542",
+      "lift": "e9d613a9ee573cd90afbe6c6ee3622390f2f053acf2274ae273f99dbdc2af043",
+      "nogrip": "376710fb642853682986d6be76646ded085c3a5ea980e189bf6e668dae7e33eb"
+    }
+  }
+}

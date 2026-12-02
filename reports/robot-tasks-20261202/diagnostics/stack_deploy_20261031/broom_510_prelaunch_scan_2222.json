@@ -1,0 +1,429 @@
+{
+  "host": "2222",
+  "started": "2026-11-26T18:06:13.573504+08:00",
+  "finished": "2026-11-26T18:06:16.555783+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job": {
+      "dependencies": [],
+      "peak_mib": 22528,
+      "measured_peak_mib": 13982,
+      "validated_rebuilds": 0,
+      "evaluation_peak_covered": false,
+      "measurement_provenance": {
+        "source": "existing same128env paperDR PPO long run, native/evaluation peak13982; repair-profile peak still to measure",
+        "new_profile_measured": false,
+        "reservation_kind": "conservative full-card22528; measured historical13982 unchanged"
+      },
+      "priority": 41,
+      "priority_tier_requested": 3,
+      "ops14c_peak_budget": 22528,
+      "guard_retry": true,
+      "automatic_retry": false,
+      "id": "broom_original_10m_753_2222_20261125_r1",
+      "status": "completed",
+      "method": "original_reward_equal_10m",
+      "task": "broom_paper_2to6",
+      "workdir": "/data4/py/broom_original_10m_753_2222_20261125_r1",
+      "exclusive_card": true,
+      "command": [
+        "/data4/py/baseline_validation_22/venv/bin/python",
+        "-B",
+        "-u",
+        "/data4/py/broom_original_10m_753_2222_20261125_r1/trial_supervisor.py"
+      ],
+      "log": "/data4/py/broom_original_10m_753_2222_20261125_r1/train.log",
+      "supervisor_log": "/data4/py/broom_original_10m_753_2222_20261125_r1/supervisor.log",
+      "preferred_gpu": 6,
+      "max_runtime_seconds": 604800,
+      "checkpoint": "/data4/py/broom_original_10m_753_2222_20261125_r1/reference/full.pt",
+      "checkpoint_sha256": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3",
+      "resume_checkpoint": "/data4/py/broom_original_10m_753_2222_20261125_r1/manual_resume_only.pt",
+      "training_steps": 10002432,
+      "optimizer_steps": 156288,
+      "evaluation_steps": 32000,
+      "budget": {
+        "new_policy_controls": 10002432,
+        "new_eval_controls": 32000,
+        "scene_cap": 10952
+      },
+      "budget_basis": "ops14c measured peak +1024 MiB",
+      "admission_evidence": {
+        "total": 24576,
+        "free": 24252,
+        "current_used": 324,
+        "new_budget": 22528,
+        "peak_sum": 0,
+        "existing": [],
+        "untracked": 0
+      },
+      "owner": "ops14c",
+      "sps_protection": [],
+      "gpu": 6,
+      "gpu_uuid": "GPU-c51dd04f-0a37-7711-5512-c5f0ae460d2f",
+      "guard_mib": 22528,
+      "lease": "/data4/py/claude_gpu_leases/gpu6_queue_broom_original_10m_753_2222_20261125_r1/owner.json",
+      "shared_with": [],
+      "start_time": 1795542701.3488593,
+      "supervisor_pid": 2988115,
+      "worker_pid": 2988121,
+      "exit_code": 0,
+      "reason": null,
+      "observed_peak_mib": 13668,
+      "finished": 1795683728.7312517
+    },
+    "env": {
+      "BROOM_DR_CANONICAL_JOB": "broom_original_10m_753_2222_20261125_r1",
+      "BROOM_REPAIR_REWARD": "1",
+      "BROOM_ACTION_REPAIR_ARM": "N",
+      "BROOM_STD_RESOURCES": "/data4/py/baseline_resources",
+      "MS_ASSET_DIR": "/data4/py/baseline_resources/maniskill_data",
+      "OPENBLAS_NUM_THREADS": "2",
+      "NO_ALBUMENTATIONS_UPDATE": "1",
+      "PYTHONPATH": "/data4/py/broom_original_10m_753_2222_20261125_r1:/data4/py/broom_original_10m_753_2222_20261125_r1/runtime:/data4/py/broom_20261023/codex_stage19_20261025/vendor",
+      "BROOM_DRY_CONFIG": "0",
+      "BROOM_DR_ALLOWED_GPU_UUIDS": "[\"GPU-08acb409-8727-6471-b25a-d8c2dc6b2b8c\", \"GPU-bcd52731-658d-c951-813d-6867131676ca\", \"GPU-cb9fb717-933e-4c22-b9bb-a4855eab89ea\", \"GPU-2d1fc295-5e80-d8ff-08a7-d3daeec3a2b3\", \"GPU-403257aa-d3d2-50fe-7449-6ec7211ff206\", \"GPU-c51dd04f-0a37-7711-5512-c5f0ae460d2f\", \"GPU-59740857-68b0-e9ff-82c0-197f564059a0\"]",
+      "BROOM_DR_CANONICAL_QUEUE_ROOT": "/data4/py/claude_queue",
+      "CUDA_CACHE_MAXSIZE": "33554432",
+      "PYTHONUTF8": "1",
+      "PYTHONIOENCODING": "utf-8",
+      "MATERIAL26_OUT": "/data4/py/broom_original_10m_753_2222_20261125_r1/native_readbacks/material26_readbacks.jsonl.gz",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "BROOM_START_ITER": "754",
+      "BROOM_RESUME_STATE": "/data4/py/broom_original_10m_753_2222_20261125_r1/reference/full.pt",
+      "OMP_NUM_THREADS": "2",
+      "TMPDIR": "/data4/py/broom_original_10m_753_2222_20261125_r1/tmp"
+    },
+    "card": {
+      "0": [
+        true,
+        [
+          false,
+          {
+            "total": 24576,
+            "free": 13830,
+            "current_used": 10746,
+            "new_budget": 22528,
+            "peak_sum": 10371.0,
+            "existing": [
+              {
+                "lease": "/data4/py/claude_gpu_leases/gpu0_queue_hanger_ppo_v12_original_realview_s2_2222_20261126_r1/owner.json",
+                "peak_mib": 10371.0
+              }
+            ],
+            "untracked": 0
+          }
+        ],
+        10746,
+        "38"
+      ],
+      "1": [
+        false,
+        [
+          false,
+          {
+            "reason": "GPU1 reserved for <=1h short jobs; ops14c entries are long training"
+          }
+        ],
+        325,
+        "0"
+      ],
+      "2": [
+        true,
+        [
+          false,
+          {
+            "total": 24576,
+            "free": 17721,
+            "current_used": 6855,
+            "new_budget": 22528,
+            "peak_sum": 6513,
+            "existing": [
+              {
+                "lease": "/data4/py/claude_gpu_leases/gpu2_queue_doorclose_paper_dagger_s4_20261126_r2/owner.json",
+                "peak_mib": 6513
+              }
+            ],
+            "untracked": 0
+          }
+        ],
+        6855,
+        "39"
+      ],
+      "3": [
+        true,
+        [
+          false,
+          {
+            "total": 24576,
+            "free": 20395,
+            "current_used": 4181,
+            "new_budget": 22528,
+            "peak_sum": 3839,
+            "existing": [
+              {
+                "lease": "/data4/py/claude_gpu_leases/gpu3_queue_diag_tower_pair_upper_noise_1640_2222_20261126/owner.json",
+                "peak_mib": 3839
+              }
+            ],
+            "untracked": 0
+          }
+        ],
+        4181,
+        "49"
+      ],
+      "4": [
+        true,
+        [
+          false,
+          {
+            "total": 24576,
+            "free": 18879,
+            "current_used": 5697,
+            "new_budget": 22528,
+            "peak_sum": 5355,
+            "existing": [
+              {
+                "lease": "/data4/py/claude_gpu_leases/gpu4_queue_pen_segment_continue_4m_20261125_r1/owner.json",
+                "peak_mib": 5355
+              }
+            ],
+            "untracked": 0
+          }
+        ],
+        5697,
+        "94"
+      ],
+      "5": [
+        true,
+        [
+          false,
+          {
+            "total": 24576,
+            "free": 16849,
+            "current_used": 7727,
+            "new_budget": 22528,
+            "peak_sum": 7443,
+            "existing": [
+              {
+                "lease": "/data4/py/claude_gpu_leases/gpu5_queue_ours_tower_released_stack_roles_ref095_s1_2222_20261126_r1/owner.json",
+                "peak_mib": 7443
+              }
+            ],
+            "untracked": 0
+          }
+        ],
+        7727,
+        "42"
+      ],
+      "6": [
+        true,
+        [
+          true,
+          {
+            "total": 24576,
+            "free": 24251,
+            "current_used": 325,
+            "new_budget": 22528,
+            "peak_sum": 0,
+            "existing": [],
+            "untracked": 0
+          }
+        ],
+        325,
+        "0"
+      ],
+      "7": [
+        true,
+        [
+          true,
+          {
+            "total": 24576,
+            "free": 24248,
+            "current_used": 328,
+            "new_budget": 22528,
+            "peak_sum": 0,
+            "existing": [],
+            "untracked": 0
+          }
+        ],
+        328,
+        "0"
+      ]
+    },
+    "verified_source": "def verified(j):\n for n,h in j.get('transfer_manifest',{}).items():\n  p=pathlib.Path(j['workdir'])/n\n  if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=h:return False\n return bool(j.get('transfer_manifest'))\n",
+    "supervisor": "import hashlib,json,os,shutil,signal,subprocess,sys,time\nfrom pathlib import Path\nroot=Path(__file__).resolve().parent\ndef read(p):return json.loads(p.read_text())\nplan=read(root/'TRAINING_PLAN.json')\nassert os.environ['BROOM_DR_CANONICAL_JOB']==root.name and read(root/'CPU_STAGE.json')['passed']\nassert read(root/'RELEASE.json')['joint_approved']\nwith (root/'NATIVE_START.json').open('x') as f:json.dump(dict(at=time.time(),gpu=os.environ['CUDA_VISIBLE_DEVICES'],start=754,end=1974),f)\nfrom guard_fix import directory_apparent_size,run_supervised\nassert hashlib.sha256((root/'guard_fix.py').read_bytes()).hexdigest()=='067231083c24e01a087aaa77eab8ee6d4a3f4216bbde413c0934441893573726'\nstopping=[]\nfor sig in (signal.SIGTERM,signal.SIGINT):signal.signal(sig,lambda signum,frame:stopping.append(signum))\ndef monitor(p,elapsed):\n    if stopping or (root/'stop_request.json').exists() or (Path(os.environ['BROOM_DR_CANONICAL_QUEUE_ROOT'])/(root.name+'.yield.json')).exists():return 'stop_requested'\n    if directory_apparent_size(root)['bytes']>plan['output_ceiling_bytes']:return 'output_ceiling'\n    if shutil.disk_usage(root).free<5*1024**3:return 'disk_floor'\n    if elapsed>plan['max_wall_seconds']:return 'wall_clock_limit'\nguard=run_supervised([sys.executable,'-B','-u',str(root/'train.py')],cwd=root,env=os.environ.copy(),monitor=monitor,poll_seconds=5,term_timeout=20)\nwith (root/'TRAINING_GUARD.json').open('x') as f:json.dump(guard,f)\nif guard['exit_code']!=0 or guard['reason']:raise SystemExit(guard['exit_code'] or 1)\nb=read(root/'BUDGET.json');score=read(root/'evaluations/iteration_1974/EVAL_RESULT.json')\nassert set(map(int,b['completed']))==set(range(754,1975)) and sum(b['eval_completed'].values())==32000\nassert score['episodes']==64 and score['actor_steps']==14196736\nassert read(root/'evaluations/iteration_1974/RNG_AND_TRAINING_ENV_UNCHANGED.json')['passed']\ncp=read(root/'runtime/runs/broom_s2_paper_dr_ft_1023/resume_1974.json')\nassert hashlib.sha256(Path(cp['path']).read_bytes()).hexdigest()==cp['sha256']\nassert read(root/'SCENE_BUDGET.json')['completed']==plan['scene_instances_precharged']\nwith (root/'COMPLETED.json').open('x') as f:\n    json.dump(dict(success=score['success'],episodes=64,new_policy_controls=10002432,optimizer_updates=sum(b['completed'].values()),checkpoint=cp),f)\n\nsubprocess.run([sys.executable,'-B',str(root/'assess_misses.py')],cwd=root,check=True)\n",
+    "files": [
+      "original_ARM_COMPLETED.json",
+      "PARTIAL_TARGET_TRAINING_BINDING.json",
+      "paper_tensor.py",
+      "TRAINING_PLAN.json",
+      "STAGING_ONLY.json",
+      "partial_target_isolation.py",
+      "ablation_hooks.py",
+      "route_potential.py",
+      "recovery_runtime.py",
+      "reference",
+      "trial_health.py",
+      "trial_supervisor.py",
+      "original_effective_ppo.py",
+      "verify_size_profile.py",
+      "native_readbacks",
+      "long_original_CPU_audit.py",
+      "ASSET_PREFLIGHT.json",
+      "runtime",
+      "LONG_NATIVE_REVIEW.json",
+      "checks",
+      "action_profile.py",
+      "run_guard.py",
+      "paper_randomization.py",
+      "task_private15.py",
+      "servo_math.py",
+      "zero_rollout_handoff.py",
+      "long_candidate_CPU_audit.py",
+      "original_EVAL_RESULT.json",
+      "train_state_compare.py",
+      "audit_rng_snapshot_CPU.py",
+      "near_highwater_training_integration.py",
+      "env.py",
+      "assess_misses.py",
+      "scene_accounting.py",
+      "tmp",
+      "rng_snapshot.py",
+      "RECOVERY_SCENE_PRECHARGES.json",
+      "learner",
+      "adaptive_height.py",
+      "sweep_training_observer.py",
+      "qvel_probe_runtime.py",
+      "private15_training_binding.py",
+      "arm_driver.py",
+      "long_original_CPU_audit_v1_before_manifest_config.py",
+      "guard_fix.py",
+      "TAIL_HISTORICAL_COSTS.json",
+      "repair_math.py",
+      "paper_actor.py",
+      "cache",
+      "partial_target_training_audit.py",
+      "tail_CPU_audit.py",
+      "recovery_source_CPU_audit.py",
+      "bounded_material_log.py",
+      "RESET_BINDING_PREINSTALL.json",
+      "ablation_budget.py",
+      "paper_size_profile.py",
+      "train.py",
+      "trial_geometry_preflight.py",
+      "broom_retry_reaim.py",
+      "tail_budget_adapter.py",
+      "HWM_TRAINING_CONFIGURATION.json",
+      "repair_runtime.py",
+      "heading_alignment.py",
+      "PARTIAL_TARGET_INSTALL.json",
+      "verify_terminal_payment.py",
+      "vision_integration.py",
+      "LONG_CPU_STAGE_RESULT.json"
+    ],
+    "plan": {
+      "parent_full_sha256": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3",
+      "parent_iteration": 753,
+      "parent_training_steps": 6168576,
+      "parent_model_sha256": "99b8bccd92372e2185f7a7418df275beb0abb06da992146587e43120c581658d",
+      "parent_adam_states": 40,
+      "parent_roi_adam_states": 18,
+      "parent_learning_rates": [
+        {
+          "group": "actor13",
+          "lr": 2.5e-05
+        },
+        {
+          "group": "backbone13",
+          "lr": 2.5e-05
+        },
+        {
+          "group": "network",
+          "lr": 3e-07
+        },
+        {
+          "group": "critic",
+          "lr": 0.0001
+        },
+        {
+          "group": "actor13",
+          "lr": 2.5e-05
+        }
+      ],
+      "output_ceiling_bytes": 12884901888,
+      "root_free_floor_bytes": 5368709120,
+      "automatic_retry": false,
+      "new_canonical_job": "broom_original_5to10",
+      "group_root": "/data4/py/broom_size_profile_5to10_20261126/broom_original_5to10",
+      "detector": "old",
+      "diameter_m": [
+        0.05,
+        0.1
+      ],
+      "selected_parent_arm": "C",
+      "detector_schema": "legacy18",
+      "origin_root": "/data4/py/broom_sufficient_PPO_ORIGINAL_log_recovery_20261119_r3",
+      "origin_job": "broom_sufficient_PPO_ORIGINAL_20261115_r1",
+      "origin_parent_iteration": 239,
+      "previous_output_ceiling_bytes": 4294967296,
+      "output_cap_revision_reason": "Measured background cache plus planned checkpoints and four evaluations exceed4GiB before material readbacks; manual resource-only joint revision",
+      "warmup_provenance_root": "/data4/py/broom_sufficient_PPO_ORIGINAL_20261115_r1",
+      "parent_checkpoint_phase": "post_evaluation",
+      "committed_eval369_root": "/data4/py/broom_sufficient_PPO_ORIGINAL_recovery_20261117_r1",
+      "retry_reaim": false
+    },
+    "disk_GiB": 12777.4,
+    "old_refs": {
+      "trial_supervisor.py": [
+        "assert os.environ['BROOM_DR_CANONICAL_JOB']==root.name and read(root/'CPU_STAGE.json')['passed']",
+        "assert read(root/'RELEASE.json')['joint_approved']"
+      ],
+      "long_original_CPU_audit.py": [
+        "S=Path('/data4/py/broom_partial_target_ISOLATED_20261115_r1')",
+        "sys.path[:0]=[str(R),str(R/'runtime'),'/data4/py/broom_20261023/codex_stage19_20261025/vendor']",
+        "actual_cfg=json.loads(Path('/data4/py/broom_actual_training_config_CPU_20261115_r1/ACTUAL_CONFIG.json').read_text())",
+        "sample=torch.load('/data4/py/broom_training_state_collect_20261115_r2/STATES_975101.pt',map_location='cpu',weights_only=False)"
+      ],
+      "run_guard.py": [
+        "json.dump(dict(at=time.time(), job=environment['BROOM_DR_CANONICAL_JOB'], automatic_retry=False), stream)",
+        "request = Path(environment['BROOM_DR_CANONICAL_QUEUE_ROOT']) / (environment['BROOM_DR_CANONICAL_JOB'] + '.yield.json')"
+      ],
+      "zero_rollout_handoff.py": [
+        "budget.require(os.environ.get('BROOM_DR_CANONICAL_JOB')==root.name,'handoff requires this canonical job')"
+      ],
+      "long_candidate_CPU_audit.py": [
+        "S=Path('/data4/py/broom_partial_target_ISOLATED_20261115_r1')",
+        "sys.path[:0]=[str(R),str(R/'runtime'),'/data4/py/broom_20261023/codex_stage19_20261025/vendor']",
+        "actual_cfg=json.loads(Path('/data4/py/broom_actual_training_config_CPU_20261115_r1/ACTUAL_CONFIG.json').read_text())",
+        "sample=torch.load('/data4/py/broom_training_state_collect_20261115_r2/STATES_975101.pt',map_location='cpu',weights_only=False)"
+      ],
+      "audit_rng_snapshot_CPU.py": [
+        "VENDOR = Path('/data4/py/broom_20261023/codex_stage19_20261025/vendor/mani_skill/envs/utils/randomization/batched_rng.py')",
+        "HOOKS = Path('/data4/py/broom_sufficient_PPO_ORIGINAL_20261115_r1/ablation_hooks.py')"
+      ],
+      "arm_driver.py": [
+        "assert os.environ['BROOM_DR_CANONICAL_JOB'] == root.name"
+      ],
+      "long_original_CPU_audit_v1_before_manifest_config.py": [
+        "S=Path('/data4/py/broom_partial_target_ISOLATED_20261115_r1')",
+        "sys.path[:0]=[str(R),str(R/'runtime'),'/data4/py/broom_20261023/codex_stage19_20261025/vendor']",
+        "actual_cfg=json.loads(Path('/data4/py/broom_actual_training_config_CPU_20261115_r1/ACTUAL_CONFIG.json').read_text())",
+        "sample=torch.load('/data4/py/broom_training_state_collect_20261115_r2/STATES_975101.pt',map_location='cpu',weights_only=False)"
+      ],
+      "tail_CPU_audit.py": [
+        "os.environ['BROOM_DR_CANONICAL_JOB'] = fixture.name"
+      ],
+      "recovery_source_CPU_audit.py": [
+        "stage=json.loads((R/'LONG_CPU_STAGE_RESULT.json').read_text());assert stage['CPU_stage_passed']"
+      ],
+      "train.py": [
+        "if os.environ.get('BROOM_DR_CANONICAL_JOB') != ROOT.name:"
+      ],
+      "tail_budget_adapter.py": [
+        "require(os.environ.get('BROOM_DR_CANONICAL_JOB') == ROOT.name, 'wrong recovery job')"
+      ]
+    }
+  }
+}

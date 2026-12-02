@@ -1,0 +1,72 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T15:35:26.391900+08:00",
+  "finished": "2026-12-01T15:35:26.946828+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "comparison": [
+      {
+        "phase": "zero",
+        "seed": 20261010,
+        "held": 26,
+        "home": 0,
+        "minimum_held_error_l2": 2.558074474334717,
+        "median_held_error_l2": 2.6751139163970947,
+        "median_dense_normalized": 0.004747076445510111
+      },
+      {
+        "phase": "final_fixed",
+        "seed": 20261010,
+        "held": 27,
+        "home": 0,
+        "minimum_held_error_l2": 1.839604377746582,
+        "median_held_error_l2": 2.6978213787078857,
+        "median_dense_normalized": 0.004536303718686839
+      }
+    ],
+    "reset_read_sequence": [
+      [
+        910,
+        "if self.agent is not None:"
+      ],
+      [
+        911,
+        "self.agent.reset()"
+      ],
+      [
+        916,
+        "self._initialize_episode(env_idx, options)"
+      ],
+      [
+        918,
+        "self._initialize_episode(env_idx, options)"
+      ],
+      [
+        925,
+        "self.scene._gpu_apply_all()"
+      ],
+      [
+        927,
+        "self.scene._gpu_fetch_all()"
+      ],
+      [
+        930,
+        "if self.agent is not None:"
+      ],
+      [
+        931,
+        "if isinstance(self.agent.controller, dict):"
+      ],
+      [
+        932,
+        "for controller in self.agent.controller.values():"
+      ],
+      [
+        935,
+        "self.agent.controller.reset()"
+      ]
+    ],
+    "joint_noise_l2_rms_model": 0.052915026221291815
+  }
+}

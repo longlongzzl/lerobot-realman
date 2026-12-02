@@ -1,0 +1,182 @@
+{
+  "host": "7001",
+  "started": "2026-11-30T19:46:46.075988+08:00",
+  "finished": "2026-11-30T19:46:47.390258+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "rows": [
+      [
+        "ours_tower_lightonly_zeroopt_7001_20261111_r3",
+        "failed",
+        "/myhome/lpy/claude_exp_7001/codex_tower_lightonly_probe_20261111_r3",
+        false,
+        71,
+        "None"
+      ],
+      [
+        "ours_tower_lightonly_zeroopt_7001_20261111_r4",
+        "failed",
+        "/myhome/lpy/claude_exp_7001/codex_tower_lightonly_probe_20261111_r4",
+        false,
+        71,
+        "None"
+      ],
+      [
+        "ours_tower_lightonly_zeroopt_7001_20261111_r5",
+        "completed",
+        "/myhome/lpy/claude_exp_7001/codex_tower_lightonly_probe_20261111_r5",
+        false,
+        0,
+        "None"
+      ],
+      [
+        "ours_tower_runtime_stack_fresh_s1_7001_20261117_r2",
+        "completed",
+        "/myhome/lpy/claude_exp_7001/codex_tower_runtime_stack_fresh_s1_20261117_r2",
+        true,
+        0,
+        "None"
+      ],
+      [
+        "ours_tower_stack_transport_fresh_s1_7001_20261119",
+        "completed",
+        "/myhome/lpy/claude_exp_7001/codex_tower_stack_transport_fresh_s1_20261119",
+        true,
+        0,
+        "None"
+      ],
+      [
+        "ours_tower_stack_release_handoff_s1_7001_20261122",
+        "completed",
+        "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122",
+        true,
+        0,
+        "None"
+      ]
+    ],
+    "storage": true,
+    "free": 45168099328,
+    "dispatcher": "269c15927e68381d25a032c902d35d748abf356b6d8c1fdef3cc978f99a719e1",
+    "parent": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122",
+    "spec": {
+      "queue": "/myhome/lpy/claude_exp_7001/claude_queue",
+      "workdir": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122",
+      "dispatcher_sha256": "269c15927e68381d25a032c902d35d748abf356b6d8c1fdef3cc978f99a719e1",
+      "fixture": false,
+      "allowed_gpu_uuids": [
+        "GPU-2a1e9bd5-bd46-9e58-d901-5a95262f7c98",
+        "GPU-028db440-ca6e-8d55-17ee-bc772e77b6ea",
+        "GPU-cbb7e193-f4cf-0fe1-83a3-fec765571eb9",
+        "GPU-f440fbb2-7aac-3a52-d9de-65eaf6c4800c"
+      ],
+      "readonly_links": {},
+      "queue_environment": {
+        "CUDA_CACHE_MAXSIZE": "8388608",
+        "CUDA_CACHE_PATH": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/cuda",
+        "HF_HOME": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/hf",
+        "HF_HUB_CACHE": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/hf/hub",
+        "HOME": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/home",
+        "HUGGINGFACE_HUB_CACHE": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/hf/hub",
+        "MPLCONFIGDIR": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/mpl",
+        "MS_ASSET_DIR": "/home/lpy/baseline_resources/maniskill_data",
+        "NO_ALBUMENTATIONS_UPDATE": "1",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONFAULTHANDLER": "1",
+        "PYTHONPATH": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122:/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/inputs:/myhome/lpy/claude_exp_7001/claude_queue:/home/lpy/pickcube_fleet8_20261010/runtime",
+        "STACK_ACTOR_LR": ".0003",
+        "STACK_BOUND_C": "0",
+        "STACK_CRITIC_WARM": "0",
+        "STACK_LOG": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/native/original_stack_stats.jsonl",
+        "STACK_LOGSTD_G": "",
+        "STACK_RESUME": "",
+        "STACK_SAVE_EVERY": "0",
+        "STACK_SEG_ITERS": "0",
+        "STACK_START_ITER": "1",
+        "TEMP": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/tmp",
+        "TMP": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/tmp",
+        "TMPDIR": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/tmp",
+        "TORCH_HOME": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/torch",
+        "XDG_CACHE_HOME": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/xdg",
+        "XDG_CONFIG_HOME": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/config",
+        "__GL_SHADER_DISK_CACHE_PATH": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/nvidia",
+        "__GL_SHADER_DISK_CACHE_SIZE": "8388608",
+        "STACK_GRIPPER": "abs",
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "2",
+        "PYTHONNOUSERSITE": "1"
+      },
+      "max_runtime_seconds": 172800,
+      "native_environment": {
+        "CUDA_CACHE_MAXSIZE": "8388608",
+        "CUDA_CACHE_PATH": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/cuda",
+        "HF_HOME": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/hf",
+        "HF_HUB_CACHE": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/hf/hub",
+        "HOME": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/home",
+        "HUGGINGFACE_HUB_CACHE": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/hf/hub",
+        "MPLCONFIGDIR": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/mpl",
+        "MS_ASSET_DIR": "/home/lpy/baseline_resources/maniskill_data",
+        "NO_ALBUMENTATIONS_UPDATE": "1",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONFAULTHANDLER": "1",
+        "PYTHONPATH": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122:/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/inputs:/myhome/lpy/claude_exp_7001/claude_queue:/home/lpy/pickcube_fleet8_20261010/runtime",
+        "STACK_ACTOR_LR": ".0003",
+        "STACK_BOUND_C": "0",
+        "STACK_CRITIC_WARM": "0",
+        "STACK_LOG": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/native/original_stack_stats.jsonl",
+        "STACK_LOGSTD_G": "",
+        "STACK_RESUME": "",
+        "STACK_SAVE_EVERY": "0",
+        "STACK_SEG_ITERS": "0",
+        "STACK_START_ITER": "1",
+        "TEMP": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/tmp",
+        "TMP": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/tmp",
+        "TMPDIR": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/tmp",
+        "TORCH_HOME": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/torch",
+        "XDG_CACHE_HOME": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/xdg",
+        "XDG_CONFIG_HOME": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/config",
+        "__GL_SHADER_DISK_CACHE_PATH": "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/artifacts/cache/nvidia",
+        "__GL_SHADER_DISK_CACHE_SIZE": "8388608",
+        "STACK_GRIPPER": "abs",
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "2",
+        "PYTHONNOUSERSITE": "1"
+      },
+      "learning_source_sha256": "8b1b1197ebe92ed7c5492b1b18bd87ec248b917606d56367b356d05cb8b1af96",
+      "source_sha256": "8b1b1197ebe92ed7c5492b1b18bd87ec248b917606d56367b356d05cb8b1af96",
+      "resource_reference": {
+        "V16_native_training_peak_2222_MiB": 7437,
+        "host": "7009",
+        "only_empty_card": true,
+        "execution_site": "7001"
+      },
+      "physx_shared_library": {
+        "bytes": 236705440,
+        "loader_source_sha256": "c94fcf2aee877b5577474813f94b4e17f7fac4f6f95819d1973c8acc90db177a",
+        "path": "/home/lpy/.sapien/physx/105.1-physx-5.3.1.patch0/libPhysXGpu_64.so",
+        "sha256": "4c582a16509a71faf5592fe9708586dfcc7ab61ae932eabc1ddd81f290818706",
+        "shared_existing_readonly": true,
+        "version": "105.1-physx-5.3.1.patch0"
+      }
+    },
+    "site": "\"\"\"Enter once through the canonical ZZ dispatcher, verifying the empty-card lease.\"\"\"\nfrom pathlib import Path\nimport hashlib,json,os,sys,time,subprocess\nw=Path(__file__).resolve().parent\ns=json.loads((w/'LONG_SPEC.json').read_bytes());q=Path(s['queue'])\njob=json.loads((q/(s['id']+'.launch.json')).read_bytes())\nassert job['id']==s['id'] and job['workdir']==str(w)\nassert str(q/'unified_dispatcher.py') in Path('/proc',str(os.getppid()),'cmdline').read_bytes().replace(b'\\0',b' ').decode()\nassert b'--worker' in Path('/proc',str(os.getppid()),'cmdline').read_bytes() and not job.get('shared_with')\ngpu=os.environ['CUDA_VISIBLE_DEVICES'];assert gpu==job['gpu_uuid'] and job['gpu'] in job['allowed_gpus']\nvalues=subprocess.check_output(['nvidia-smi','--id='+gpu,'--query-gpu=memory.used,utilization.gpu','--format=csv,noheader,nounits'],text=True)\nused,util=map(int,values.strip().split(','))\nassert used<=2048 and util<=10,(used,util)\nassert not subprocess.check_output(['nvidia-smi','--id='+gpu,'--query-compute-apps=pid','--format=csv,noheader,nounits'],text=True).strip()\nassert hashlib.sha256((q/'unified_dispatcher.py').read_bytes()).hexdigest()==s['dispatcher_sha256']\nassert hashlib.sha256(Path(s['checkpoint']).read_bytes()).hexdigest()==s['checkpoint_sha256']\nwith (w/'GUARD_CLAIM.json').open('x') as out:\n    json.dump(dict(id=s['id'],at=time.time(),pid=os.getpid(),gpu=job['gpu'],uuid=gpu,prior_used_mib=used,prior_util=util),out)\nos.environ.update(TOWER_LONG_NONCE=s['nonce'],TOWER_SELECTED_GPU_UUID=gpu)\nos.execv(sys.executable,[sys.executable,'-B','-u',str(w/'long_entry.py')])\n",
+    "row": {
+      "host": null,
+      "command": [
+        "/home/lpy/baseline_suite/venv/bin/python",
+        "-B",
+        "-u",
+        "/myhome/lpy/claude_exp_7001/ours_tower_stack_release_handoff_s1_7001_20261122/site_entry.py"
+      ],
+      "measured_peak_mib": 7437,
+      "peak_mib": null,
+      "allowed_gpus": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "kind": "bounded-fresh-training"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "seed": 20261010,
+    "n": 32,
+    "grasp": 30,
+    "held_nominal": 25,
+    "failed": 7,
+    "opened": 7,
+    "recovered": 4,
+    "strict_home": 0,
+    "physical_held": 25,
+    "continuous": 25,
+    "closer": 2,
+    "med": 0.2134333848953247
+  },
+  {
+    "seed": 941214,
+    "n": 32,
+    "grasp": 31,
+    "held_nominal": 24,
+    "failed": 9,
+    "opened": 8,
+    "recovered": 5,
+    "strict_home": 0,
+    "physical_held": 24,
+    "continuous": 23,
+    "closer": 0,
+    "med": 0.13693368434906006
+  },
+  {
+    "seed": 941216,
+    "n": 32,
+    "grasp": 29,
+    "held_nominal": 27,
+    "failed": 5,
+    "opened": 5,
+    "recovered": 3,
+    "strict_home": 0,
+    "physical_held": 27,
+    "continuous": 26,
+    "closer": 0,
+    "med": 0.15474730730056763
+  }
+]

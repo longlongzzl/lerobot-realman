@@ -1,0 +1,65 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T21:49:38.725437+08:00",
+  "finished": "2026-12-01T21:49:39.215204+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "roots": [
+      "VISDEX_URDF_ROOT = ASSET_ROOT / \"urdf\"",
+      "    if not VISDEX_URDF_ROOT.exists():",
+      "            f\"{VISDEX_URDF_ROOT}\"",
+      "    for model_dir in VISDEX_URDF_ROOT.iterdir():",
+      "    model_dir = VISDEX_URDF_ROOT / model_id",
+      "            model_dir = VISDEX_URDF_ROOT / model_id"
+    ],
+    "pid": 1047748,
+    "lease": {
+      "status": "running",
+      "task": "pa_closed20_du_resume_20261201_r1",
+      "priority_tier": 2,
+      "peak_budget_mib": 14824,
+      "gpu_index": 1,
+      "gpu_uuid": "GPU-34981d15-d4cf-c01a-6806-cf9ec6fad89d",
+      "expected_peak_mib": 14824,
+      "guard_mib": 14824,
+      "shared_with": [],
+      "dispatcher_pid": 1047724,
+      "owner": "ops13",
+      "ops16": true,
+      "started": 1796106197.546107,
+      "a6_card_class": "empty",
+      "supervisor_pid": 1047748,
+      "worker_pid": 1047960,
+      "worker_birth": "1365729602",
+      "log": "/data-training/zz/claude_robot_rl/out/pa_closed20_du_resume_20261201_r1/train.log",
+      "peak_mib": 7948,
+      "tracked_pids": [
+        1047960,
+        1047989,
+        1047990
+      ],
+      "tracked_births": {
+        "1047960": "1365729602",
+        "1047989": "1365729967",
+        "1047990": "1365729967"
+      },
+      "updated": 1796132976.4010117,
+      "host_rss_peak_bytes": 17519104000,
+      "host_resource": {
+        "time": 1796132976.813897,
+        "available_bytes": 808321343488,
+        "swap_free_bytes": 8192,
+        "psi_full_avg60": 0.0
+      }
+    },
+    "held": "\"\"\"Additional dense credit for measured height during bilateral contact.\"\"\"\n\nimport torch\n\nEXTRA_RAW_WEIGHT = 6.0\nTARGET_HEIGHT_M = 0.04\nVERSION = \"v8_acquire_held_height_weight9\"\n\n\ndef held_lift_bonus(height, bilateral_contact):\n    \"\"\"Pay for real object height with contact, up to the existing 4 cm target.\"\"\"\n    finite = torch.isfinite(height)\n    fraction = torch.where(finite, height, 0.0).div(TARGET_HEIGHT_M).clamp(0.0, 1.0)\n    return EXTRA_RAW_WEIGHT * fraction * bilateral_contact.to(height.dtype)\n",
+    "admission": "def admission(j,g,u,total,free,others):\n if any(str(p) in j.get('avoid_shared_leases',[]) for p,d in others):return False,dict(reason='prior tier1 SPS regression; wait for another sharing slot')\n if not new_budget(j):return False,dict(reason='no measured/smoke peak evidence')\n apps=[]\n for row in command(['nvidia-smi','--query-compute-apps=gpu_uuid,pid,used_memory','--format=csv,noheader,nounits']).splitlines():\n  uu,pid,used=[x.strip() for x in row.split(',')]\n  if uu==u:apps.append((int(pid),int(used)))\n accounted=set();peaks=[]\n for p,d in others:\n  ids=set()\n  for key in ['worker_pid','supervisor_pid']:\n   if live(d.get(key)):ids.update(proc_tree(d[key]))\n  actual=sum(v for pid,v in apps if pid in ids and pid not in accounted);accounted.update(ids)\n  peak=measured(d)\n  # A starting worker has not allocated CUDA yet: reserve its NEW budget until observable.\n  if d.get('status')=='starting' or (d.get('owner')=='ops13' and time.time()-d.get('started',0)<120):peak=max(peak or 0,budget(d))\n  peaks.append(dict(lease=str(p),peak_mib=max(peak or actual,actual)))\n untracked=sum(v for pid,v in apps if pid not in accounted)\n peak_sum=sum(x['peak_mib'] for x in peaks)+untracked\n estimate=j.get('measured_peak_mib') or j.get('cold_start_estimate_mib'); b=j['peak_mib']\n detail=dict(total=total,free=free,current_used=total-free,new_budget=b,peak_sum=peak_sum,existing=peaks,untracked=untracked)\n return free>=estimate+2048 and total-free+b+1536<=total and peak_sum+b+1536<=total,detail\n\n\n# zz additions do not change the ops13 worker or PPO algorithm.\n_ZZ_IDLE={}\ndef zz_gate():\n try:\n  gate=json.loads((pathlib.Path(C['data_root'])/'evidence/ACCEPTED.json').read_text())\n  if gate.get('passed') is not True:return False\n  for name,digest in gate['required_sha256'].items():\n   p=pathlib.Path(C['data_root'])/name\n   if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=digest:return False\n  return True\n except Exception:return False\ndef zz_sample_idle():\n now=time.time()\n fo",
+    "geom": [
+      "/data-training/zz/claude_robot_rl/out/pa_closed20_du_resume_20261201_r1/runtime/pick_anything_v11_contact_approach_20261018/urdf/w8jm91ti",
+      "/data-training/zz/claude_robot_rl/out/pa_closed20_du_resume_20261201_r1/runtime/pick_anything_v11_contact_approach_20261018/urdf/bgdxgad8",
+      "/data-training/zz/claude_robot_rl/out/pa_closed20_du_resume_20261201_r1/runtime/pick_anything_v11_contact_approach_20261018/urdf/59052",
+      "/data-training/zz/claude_robot_rl/out/pa_closed20_du_resume_20261201_r1/runtime/pick_anything_v11_contact_approach_20261018/urdf/2kp2e9k7"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "rear_confirm",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1795967667.2149577,
+    "jobs": {
+      "stage": {
+        "id": "broom_rear_stage_510_20261129_r1",
+        "status": "running",
+        "gpu": 6,
+        "preferred_gpu": 6,
+        "reason": null,
+        "exit_code": null,
+        "last_iter": 755,
+        "new_steps": 16384,
+        "updates": 256,
+        "recent_updates": [
+          [
+            754,
+            128
+          ],
+          [
+            755,
+            128
+          ]
+        ],
+        "restore": 753,
+        "frozen": {
+          "passed": true,
+          "detector": "old",
+          "roi_updates_during_PPO": 0
+        },
+        "pipeline": {
+          "passed": true,
+          "controls": 8192,
+          "candidate": false,
+          "affected_lane_controls": 0,
+          "before_first_ppo": true
+        },
+        "enabled": true,
+        "start": {
+          "at": 1795967165.705272,
+          "gpu": "GPU-c51dd04f-0a37-7711-5512-c5f0ae460d2f",
+          "start": 754,
+          "end": 1974
+        },
+        "guard": {},
+        "approach": 2794,
+        "push": 14,
+        "step_calls": 128,
+        "log": "663772583], \"time\": 1795967658.414331, \"process_mib\": 6827, \"allocated_mib\": 257.55517578125, \"reserved_mib\": 656.0, \"iteration_observed_episodes\": 186, \"iteration_landed_episodes\": 17, \"iteration_reward_receivers\": 15, \"iteration_reward_episode_rate\": 0.08064516129032258, \"iteration_landed_reward_episode_rate\": 0.8823529411764706}\nRESUME15_SAVED {\"path\": \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_755.pt\", \"model\": \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_755_model.pt\", \"completed_iteration\": 755, \"sha256\": \"42b03590388d0c005ac162791a0c2262cde2779f1260c03f77a9a40f791d50ba\", \"model_sha256\": \"d08f1ba87195c03423a21a62a3e2d2a79a25932cb46d2fc5e5c16491c5a07ed1\", \"adam_states\": 40, \"roi_adam_states\": 18, \"rng\": [\"torch\", \"cuda\", \"numpy\", \"python\"]}\nEpoch: 756, global_step=6184960\n/data4/py/broom_20261023/codex_stage19_20261025/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n",
+        "supervisor": ""
+      },
+      "control": {
+        "id": "broom_rear_control_510_20261129_r1",
+        "status": "running",
+        "gpu": 7,
+        "preferred_gpu": 7,
+        "reason": null,
+        "exit_code": null,
+        "last_iter": 758,
+        "new_steps": 40960,
+        "updates": 640,
+        "recent_updates": [
+          [
+            756,
+            128
+          ],
+          [
+            757,
+            128
+          ],
+          [
+            758,
+            128
+          ]
+        ],
+        "restore": 753,
+        "frozen": {
+          "passed": true,
+          "detector": "old",
+          "roi_updates_during_PPO": 0
+        },
+        "pipeline": {
+          "passed": true,
+          "controls": 8192,
+          "candidate": false,
+          "affected_lane_controls": 0,
+          "before_first_ppo": true
+        },
+        "enabled": false,
+        "start": {
+          "at": 1795966826.341503,
+          "gpu": "GPU-59740857-68b0-e9ff-82c0-197f564059a0",
+          "start": 754,
+          "end": 1974
+        },
+        "guard": {},
+        "approach": 4406,
+        "push": 31,
+        "step_calls": 320,
+        "log": " -1.401849389076233], \"time\": 1795967605.1326716, \"process_mib\": 6827, \"allocated_mib\": 251.53466796875, \"reserved_mib\": 656.0, \"iteration_observed_episodes\": 157, \"iteration_landed_episodes\": 15, \"iteration_reward_receivers\": 12, \"iteration_reward_episode_rate\": 0.07643312101910828, \"iteration_landed_reward_episode_rate\": 0.8}\nRESUME15_SAVED {\"path\": \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_758.pt\", \"model\": \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_758_model.pt\", \"completed_iteration\": 758, \"sha256\": \"1d92a865f18976e084f2953dac782a952fc1b847614deea6289d4d3c76a55c92\", \"model_sha256\": \"09b912853e816df904e2cd7e193729fe46e8b287c5b9726adfd3cd9df14ef07f\", \"adam_states\": 40, \"roi_adam_states\": 18, \"rng\": [\"torch\", \"cuda\", \"numpy\", \"python\"]}\nEpoch: 759, global_step=6209536\n/data4/py/broom_20261023/codex_stage19_20261025/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n",
+        "supervisor": ""
+      }
+    },
+    "verified_checkpoints": {
+      "stage": {
+        "completed_iteration": 755,
+        "path": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_755.pt",
+        "sha256": "42b03590388d0c005ac162791a0c2262cde2779f1260c03f77a9a40f791d50ba",
+        "adam_states": 40
+      },
+      "control": {
+        "completed_iteration": 758,
+        "path": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/runtime/runs/broom_s2_paper_dr_ft_1023/resume_758.pt",
+        "sha256": "1d92a865f18976e084f2953dac782a952fc1b847614deea6289d4d3c76a55c92",
+        "adam_states": 40
+      }
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:52:44.969828+08:00",
+  "finished": "2026-11-29T23:54:22.861460+08:00",
+  "persistent_connection": true
+}

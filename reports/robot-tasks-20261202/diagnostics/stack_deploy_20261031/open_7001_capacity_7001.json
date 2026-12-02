@@ -1,0 +1,28 @@
+{
+  "host": "7001",
+  "started": "2026-11-30T19:51:55.323562+08:00",
+  "finished": "2026-11-30T19:51:56.649551+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "storage": true,
+    "gpus": [
+      {
+        "gpu": 2,
+        "used": "8969",
+        "util": "2",
+        "lease": false,
+        "admission": "(True, {'total': 24564, 'free': 15124, 'current_used': 9440, 'new_budget': 10366, 'peak_sum': 8910, 'existing': [], 'untracked': 8910})",
+        "pending": []
+      },
+      {
+        "gpu": 3,
+        "used": "9166",
+        "util": "3",
+        "lease": false,
+        "admission": "(True, {'total': 24564, 'free': 14927, 'current_used': 9637, 'new_budget': 10366, 'peak_sum': 9098, 'existing': [], 'untracked': 9098})",
+        "pending": []
+      }
+    ]
+  }
+}

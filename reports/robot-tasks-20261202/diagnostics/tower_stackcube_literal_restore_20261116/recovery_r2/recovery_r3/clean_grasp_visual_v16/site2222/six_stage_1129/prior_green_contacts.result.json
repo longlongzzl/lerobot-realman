@@ -1,0 +1,34 @@
+{
+  "id": "659381dde9824f3f98fe287d455cf40c",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "fixed": {
+      "episodes": 256,
+      "after_lower_before_grip": 156,
+      "touched_before_grip": 33,
+      "red_only": 20,
+      "blue_only": 2,
+      "both": 11,
+      "steps": 895,
+      "upright": 584
+    },
+    "heldout": {
+      "episodes": 256,
+      "after_lower_before_grip": 156,
+      "touched_before_grip": 42,
+      "red_only": 19,
+      "blue_only": 6,
+      "both": 17,
+      "steps": 945,
+      "upright": 825
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-29T22:55:43.093143+08:00",
+  "finished": "2026-11-29T22:55:43.451808+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

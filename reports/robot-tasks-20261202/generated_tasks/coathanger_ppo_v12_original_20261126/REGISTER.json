@@ -1,0 +1,10 @@
+{
+  "id": "hanger_ppo_v12_original_realview_s2_2222_20261126_r1",
+  "status": "queued",
+  "priority": 10,
+  "priority_tier_requested": 1,
+  "preferred_gpu": 2,
+  "workdir": "/data4/py/hanger_ppo_v12_original_realview_s2_20261126_r1/hanger",
+  "match_count": 1,
+  "verified_at": 1795681911.0362828
+}

@@ -1,0 +1,20 @@
+{
+  "host": "7009",
+  "started": "2026-11-27T23:33:52.399123+08:00",
+  "finished": "2026-11-27T23:33:59.460228+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_full_hold_gated_home_7009_20261127_r1",
+    "status": "queued",
+    "gpu": 0,
+    "budget": 125829120,
+    "cpu": {
+      "reward_exact_in_acquisition": true,
+      "randomized_cases": 8192,
+      "native_control_observations": true,
+      "no_home_reward_without_lift": true,
+      "gate_threshold_honored": true
+    }
+  }
+}

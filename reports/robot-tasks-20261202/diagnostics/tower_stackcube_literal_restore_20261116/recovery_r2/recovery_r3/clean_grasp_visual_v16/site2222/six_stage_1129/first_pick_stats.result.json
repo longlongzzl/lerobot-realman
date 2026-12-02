@@ -1,0 +1,47 @@
+{
+  "id": "e3aeeba9a2784a5dada5eacb74568de4",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "rc": 0,
+    "completed": 128,
+    "episodes": {
+      "within_4cm": 57,
+      "aligned": 0,
+      "aligned_open": 0,
+      "red_finger_contact": 0,
+      "physical_grasp": 0,
+      "eligible_close": 0,
+      "carrying": 0,
+      "red_open_anywhere": 128,
+      "closed_at_red": 0
+    },
+    "ticks": {
+      "within_4cm": 7487,
+      "aligned": 0,
+      "aligned_open": 0,
+      "red_finger_contact": 0,
+      "physical_grasp": 0,
+      "eligible_close": 0,
+      "carrying": 0,
+      "red_open_anywhere": 38400,
+      "closed_at_red": 0
+    },
+    "median": {
+      "nearest": 0.040708115324378014,
+      "nearest_xy": 0.014917352702468634,
+      "nearest_z": 0.05006938800215721,
+      "opening_at_nearest": 0.9994585514068604
+    },
+    "tcp_api_difference_m": 0.0,
+    "passed": true
+  },
+  "host": "2222",
+  "started": "2026-11-30T17:26:20.922089+08:00",
+  "finished": "2026-11-30T17:26:21.115863+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

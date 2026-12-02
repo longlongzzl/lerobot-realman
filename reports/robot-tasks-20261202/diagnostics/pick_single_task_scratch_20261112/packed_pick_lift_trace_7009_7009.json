@@ -1,0 +1,28 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T16:24:20.458680+08:00",
+  "finished": "2026-11-26T16:24:22.337589+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_pick_reflong_lift_trace_7009_20261126_r1",
+    "gpu": 1,
+    "admission": {
+      "total": 24576,
+      "free": 18730,
+      "current_used": 5846,
+      "new_budget": 10144,
+      "peak_sum": 8378.0,
+      "existing": [
+        {
+          "lease": "/myhome/lpy/claude_gpu_leases/gpu1_queue_eval_dooropen_seed45_R052_256_7009_20261126_r1/owner.json",
+          "peak_mib": 8378.0
+        }
+      ],
+      "untracked": 0
+    },
+    "step": 77824000,
+    "total_controls": 10240,
+    "updates": 0
+  }
+}

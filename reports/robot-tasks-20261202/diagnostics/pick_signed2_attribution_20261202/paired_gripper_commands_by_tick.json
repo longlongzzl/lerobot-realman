@@ -1,0 +1,331 @@
+{
+  "branch_order": "prelift actor, postlift arm, postlift gripper; F=fully closed",
+  "median_across_switched": "all post-trigger lanes still in their scheduled 320-step episode, including physical contact losses. The two shadow outputs are evaluated on the exact same per-branch observation.",
+  "stages": {
+    "NNN": {
+      "1": {
+        "n": 59,
+        "bilateral": 58,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.7642,
+        "joint_closed_fraction": 0.8572,
+        "d_to_fixed_home": 1.7738
+      },
+      "5": {
+        "n": 59,
+        "bilateral": 58,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.7426,
+        "joint_closed_fraction": 0.8564,
+        "d_to_fixed_home": 1.7823
+      },
+      "10": {
+        "n": 59,
+        "bilateral": 58,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.7235,
+        "joint_closed_fraction": 0.8561,
+        "d_to_fixed_home": 1.7674
+      },
+      "15": {
+        "n": 58,
+        "bilateral": 57,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.7144,
+        "joint_closed_fraction": 0.8535,
+        "d_to_fixed_home": 1.7487
+      },
+      "20": {
+        "n": 58,
+        "bilateral": 57,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.6996,
+        "joint_closed_fraction": 0.8536,
+        "d_to_fixed_home": 1.7362
+      },
+      "30": {
+        "n": 57,
+        "bilateral": 56,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.6937,
+        "joint_closed_fraction": 0.8514,
+        "d_to_fixed_home": 1.7134
+      },
+      "50": {
+        "n": 57,
+        "bilateral": 56,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.6916,
+        "joint_closed_fraction": 0.8511,
+        "d_to_fixed_home": 1.6972
+      }
+    },
+    "NON": {
+      "1": {
+        "n": 59,
+        "bilateral": 58,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.7642,
+        "joint_closed_fraction": 0.8553,
+        "d_to_fixed_home": 1.7529
+      },
+      "5": {
+        "n": 59,
+        "bilateral": 57,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.7631,
+        "joint_closed_fraction": 0.8573,
+        "d_to_fixed_home": 1.5935
+      },
+      "10": {
+        "n": 59,
+        "bilateral": 55,
+        "actual_target": 0.9546,
+        "shadow_modern_target": 0.9546,
+        "shadow_old_target": 0.6979,
+        "joint_closed_fraction": 0.8267,
+        "d_to_fixed_home": 1.4373
+      },
+      "15": {
+        "n": 58,
+        "bilateral": 43,
+        "actual_target": 0.5222,
+        "shadow_modern_target": 0.5222,
+        "shadow_old_target": 0.662,
+        "joint_closed_fraction": 0.6774,
+        "d_to_fixed_home": 1.3793
+      },
+      "20": {
+        "n": 58,
+        "bilateral": 11,
+        "actual_target": 0.0324,
+        "shadow_modern_target": 0.0324,
+        "shadow_old_target": 0.6978,
+        "joint_closed_fraction": 0.5499,
+        "d_to_fixed_home": 1.3583
+      },
+      "30": {
+        "n": 57,
+        "bilateral": 0,
+        "actual_target": -0.3523,
+        "shadow_modern_target": -0.3523,
+        "shadow_old_target": 0.0979,
+        "joint_closed_fraction": 0.3265,
+        "d_to_fixed_home": 1.0135
+      },
+      "50": {
+        "n": 57,
+        "bilateral": 13,
+        "actual_target": 0.3853,
+        "shadow_modern_target": 0.3853,
+        "shadow_old_target": 0.1073,
+        "joint_closed_fraction": 0.6412,
+        "d_to_fixed_home": 1.1039
+      }
+    },
+    "NOO": {
+      "1": {
+        "n": 59,
+        "bilateral": 58,
+        "actual_target": 0.7642,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.7642,
+        "joint_closed_fraction": 0.835,
+        "d_to_fixed_home": 1.7523
+      },
+      "5": {
+        "n": 59,
+        "bilateral": 58,
+        "actual_target": 0.7609,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.7609,
+        "joint_closed_fraction": 0.793,
+        "d_to_fixed_home": 1.59
+      },
+      "10": {
+        "n": 59,
+        "bilateral": 57,
+        "actual_target": 0.7017,
+        "shadow_modern_target": 0.9417,
+        "shadow_old_target": 0.7017,
+        "joint_closed_fraction": 0.7481,
+        "d_to_fixed_home": 1.4349
+      },
+      "15": {
+        "n": 58,
+        "bilateral": 57,
+        "actual_target": 0.6567,
+        "shadow_modern_target": 0.4923,
+        "shadow_old_target": 0.6567,
+        "joint_closed_fraction": 0.7293,
+        "d_to_fixed_home": 1.3864
+      },
+      "20": {
+        "n": 58,
+        "bilateral": 56,
+        "actual_target": 0.6574,
+        "shadow_modern_target": 0.1825,
+        "shadow_old_target": 0.6574,
+        "joint_closed_fraction": 0.7258,
+        "d_to_fixed_home": 1.383
+      },
+      "30": {
+        "n": 57,
+        "bilateral": 57,
+        "actual_target": 0.6671,
+        "shadow_modern_target": -0.2942,
+        "shadow_old_target": 0.6671,
+        "joint_closed_fraction": 0.725,
+        "d_to_fixed_home": 1.2332
+      },
+      "50": {
+        "n": 57,
+        "bilateral": 55,
+        "actual_target": 0.5759,
+        "shadow_modern_target": -0.256,
+        "shadow_old_target": 0.5759,
+        "joint_closed_fraction": 0.7099,
+        "d_to_fixed_home": 0.7922
+      }
+    },
+    "NOF": {
+      "1": {
+        "n": 59,
+        "bilateral": 58,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.7642,
+        "joint_closed_fraction": 0.8553,
+        "d_to_fixed_home": 1.7529
+      },
+      "5": {
+        "n": 59,
+        "bilateral": 57,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.7631,
+        "joint_closed_fraction": 0.8573,
+        "d_to_fixed_home": 1.5935
+      },
+      "10": {
+        "n": 59,
+        "bilateral": 58,
+        "actual_target": 1.0,
+        "shadow_modern_target": 0.9546,
+        "shadow_old_target": 0.6948,
+        "joint_closed_fraction": 0.8589,
+        "d_to_fixed_home": 1.4376
+      },
+      "15": {
+        "n": 58,
+        "bilateral": 56,
+        "actual_target": 1.0,
+        "shadow_modern_target": 0.5483,
+        "shadow_old_target": 0.6407,
+        "joint_closed_fraction": 0.8561,
+        "d_to_fixed_home": 1.3922
+      },
+      "20": {
+        "n": 58,
+        "bilateral": 56,
+        "actual_target": 1.0,
+        "shadow_modern_target": 0.2155,
+        "shadow_old_target": 0.6335,
+        "joint_closed_fraction": 0.8542,
+        "d_to_fixed_home": 1.396
+      },
+      "30": {
+        "n": 57,
+        "bilateral": 55,
+        "actual_target": 1.0,
+        "shadow_modern_target": -0.2829,
+        "shadow_old_target": 0.6622,
+        "joint_closed_fraction": 0.8514,
+        "d_to_fixed_home": 1.2742
+      },
+      "50": {
+        "n": 57,
+        "bilateral": 55,
+        "actual_target": 1.0,
+        "shadow_modern_target": -0.3061,
+        "shadow_old_target": 0.5545,
+        "joint_closed_fraction": 0.8504,
+        "d_to_fixed_home": 0.8502
+      }
+    },
+    "NNF": {
+      "1": {
+        "n": 59,
+        "bilateral": 58,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.7642,
+        "joint_closed_fraction": 0.8572,
+        "d_to_fixed_home": 1.7738
+      },
+      "5": {
+        "n": 59,
+        "bilateral": 58,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.7426,
+        "joint_closed_fraction": 0.8564,
+        "d_to_fixed_home": 1.7823
+      },
+      "10": {
+        "n": 59,
+        "bilateral": 58,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.7235,
+        "joint_closed_fraction": 0.8561,
+        "d_to_fixed_home": 1.7674
+      },
+      "15": {
+        "n": 58,
+        "bilateral": 57,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.7144,
+        "joint_closed_fraction": 0.8535,
+        "d_to_fixed_home": 1.7487
+      },
+      "20": {
+        "n": 58,
+        "bilateral": 57,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.6996,
+        "joint_closed_fraction": 0.8536,
+        "d_to_fixed_home": 1.7362
+      },
+      "30": {
+        "n": 57,
+        "bilateral": 56,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.6937,
+        "joint_closed_fraction": 0.8514,
+        "d_to_fixed_home": 1.7134
+      },
+      "50": {
+        "n": 57,
+        "bilateral": 56,
+        "actual_target": 1.0,
+        "shadow_modern_target": 1.0,
+        "shadow_old_target": 0.6916,
+        "joint_closed_fraction": 0.8511,
+        "d_to_fixed_home": 1.6972
+      }
+    }
+  }
+}

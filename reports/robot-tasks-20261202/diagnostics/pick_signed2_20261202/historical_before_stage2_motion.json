@@ -1,0 +1,94 @@
+{
+  "E2201": {
+    "paths": [
+      "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_short_20261012/jobs/phased/initial_fixed/evaluations_trace_1.json",
+      "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_short_20261012/jobs/phased/initial_heldout/evaluations_trace_1.json"
+    ],
+    "n": 64,
+    "strict_ever": 0,
+    "ever_within_half": 0,
+    "lifted": 60,
+    "qualified_end": 59,
+    "closer": 0,
+    "mean_first": 1.3176281957303064,
+    "mean_terminal": 1.9785473447735027,
+    "clean": 58,
+    "clean_closer": 0
+  },
+  "ESigned8": {
+    "paths": [
+      "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_short_20261012/jobs/phased/final_fixed/evaluations_trace_1.json",
+      "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_short_20261012/jobs/phased/final_heldout/evaluations_trace_1.json"
+    ],
+    "n": 64,
+    "strict_ever": 0,
+    "ever_within_half": 0,
+    "lifted": 57,
+    "qualified_end": 57,
+    "closer": 0,
+    "mean_first": 1.2953929545586569,
+    "mean_terminal": 1.7517970465777213,
+    "clean": 57,
+    "clean_closer": 0
+  },
+  "signed_long_steps_0": {
+    "paths": [
+      "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/long/evaluations_trace_1.json"
+    ],
+    "n": 32,
+    "strict_ever": 0,
+    "ever_within_half": 0,
+    "lifted": 31,
+    "qualified_end": 31,
+    "closer": 0,
+    "mean_first": 1.2953387864174382,
+    "mean_terminal": 1.7827720026816092,
+    "clean": 31,
+    "clean_closer": 0
+  },
+  "signed_long_steps_1024000": {
+    "paths": [
+      "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/long/evaluations_trace_2.json"
+    ],
+    "n": 32,
+    "strict_ever": 0,
+    "ever_within_half": 0,
+    "lifted": 31,
+    "qualified_end": 28,
+    "closer": 3,
+    "mean_first": 1.253157832792827,
+    "mean_terminal": 1.4580413401126862,
+    "clean": 22,
+    "clean_closer": 2
+  },
+  "signed_long_steps_2048000": {
+    "paths": [
+      "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/long/evaluations_trace_3.json"
+    ],
+    "n": 32,
+    "strict_ever": 0,
+    "ever_within_half": 0,
+    "lifted": 30,
+    "qualified_end": 29,
+    "closer": 24,
+    "mean_first": 1.1454529145668293,
+    "mean_terminal": 0.9792356141682329,
+    "clean": 23,
+    "clean_closer": 21
+  },
+  "signed_long_steps_3072000": {
+    "paths": [
+      "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/jobs/phased/long/evaluations_trace_4.json"
+    ],
+    "n": 32,
+    "strict_ever": 0,
+    "ever_within_half": 0,
+    "lifted": 30,
+    "qualified_end": 30,
+    "closer": 30,
+    "mean_first": 1.0780263503392538,
+    "mean_terminal": 0.7740636467933655,
+    "clean": 28,
+    "clean_closer": 28
+  }
+}

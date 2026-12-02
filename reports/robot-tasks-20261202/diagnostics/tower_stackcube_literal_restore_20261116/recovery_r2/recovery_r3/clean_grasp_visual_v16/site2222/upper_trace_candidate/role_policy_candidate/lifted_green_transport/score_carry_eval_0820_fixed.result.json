@@ -1,0 +1,75 @@
+{
+  "id": "2691fba544a74237b84bb016dec10a8e",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "episodes": 256,
+    "ordered_grips": 4,
+    "ordered_lifts": 1,
+    "kept_lower": 8,
+    "full": 0,
+    "ordered_full": 0,
+    "summary": {
+      "ever_xy10": 0,
+      "ever_xy20": 0,
+      "ever_position_ok": 0,
+      "ever_top_pose": 0,
+      "ever_top_load": 1,
+      "held_at_end": 0,
+      "ever_pose_even_if_gate_off": 0,
+      "ever_held_xy20_even_if_gate_off": 0,
+      "near_with_gate_off": 0,
+      "near_with_finger_on_red": 0,
+      "first_streak_exit": {
+        "base_unstable": 1
+      }
+    },
+    "clip": [
+      30007,
+      24
+    ],
+    "model": "4620b80cc939e324a2463d4e2e5cd504a1b902019a96e70242a3bbfedf840b4a",
+    "rows": [
+      {
+        "seed": 30007,
+        "lane": 24,
+        "grip": 161,
+        "lift": 173,
+        "best_tick": 210,
+        "xy_at_lift_mm": 84.12,
+        "xy_best_mm": 41.75,
+        "z_at_xy_best_mm": -26.11,
+        "dist_best_mm": 49.24,
+        "z_at_best_mm": -26.11,
+        "xy_at_best_mm": 41.75,
+        "max_far_z_mm": -25.747486114501953,
+        "max_z_gap_mm": -25.747486114501953,
+        "above_target_away": false,
+        "remaining": 127,
+        "ever_xy10": false,
+        "ever_xy20": false,
+        "ever_position_ok": false,
+        "ever_top_pose": false,
+        "ever_top_load": true,
+        "ever_pose_even_if_gate_off": false,
+        "ever_held_xy20_even_if_gate_off": false,
+        "near_with_gate_off": false,
+        "near_with_finger_on_red": false,
+        "best_held_base_geometric_mm": 43.97,
+        "xy_per_final_held_tick_mm": 41.75,
+        "held_first_streak": 38,
+        "first_streak_exit": "base_unstable",
+        "held_at_end": false,
+        "first_streak_last_jaw": 0.9241047501564026,
+        "clip_lane": true
+      }
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-27T00:32:23.267964+08:00",
+  "finished": "2026-11-27T00:32:23.484296+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

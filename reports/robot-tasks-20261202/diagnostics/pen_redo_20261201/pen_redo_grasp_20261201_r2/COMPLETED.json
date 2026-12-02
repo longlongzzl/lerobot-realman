@@ -1,0 +1,17 @@
+{
+  "steps": 8259840,
+  "iteration": 1009,
+  "updates": 126668,
+  "at": 1796116682.696841,
+  "transitions": 8192.0,
+  "ready": 616.0,
+  "center_ready": 438.0,
+  "added_ready": 178.0,
+  "ready_closed_sum": 112.60208841634449,
+  "held_ticks": 0.0,
+  "finger_table_ticks": 1996.0,
+  "arm_table_ticks": 0.0,
+  "raw_reward_difference": 21.210437893867493,
+  "off_gate_mismatches": 0.0,
+  "checkpoint_sha": "5e96e54aafede10b5204489cc7d95f08609d4eda2c0b3ef69817bed659cdd8c2"
+}

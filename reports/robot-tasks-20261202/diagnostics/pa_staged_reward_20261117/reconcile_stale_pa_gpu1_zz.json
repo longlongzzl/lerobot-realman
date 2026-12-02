@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-30T21:10:49.803368+08:00",
+  "finished": "2026-11-30T21:10:50.589785+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "(True, {'uuid': 'GPU-34981d15-d4cf-c01a-6806-cf9ec6fad89d', 'used_mib': 572, 'utilization': 0})\n"
+}

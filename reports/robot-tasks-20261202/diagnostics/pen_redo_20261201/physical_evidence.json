@@ -1,0 +1,650 @@
+{
+  "events_by_mode": {
+    "ppo": {
+      "events": {
+        "reached_2mm": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "first_contact": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "held": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "both_pads_force": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "native_clean_held_by_lane": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "end_pen_center_mm": {
+        "min": 8.309633255004883,
+        "median": 8.349796295166016,
+        "max": 8.350372314453125
+      },
+      "end_pen_tip_mm": {
+        "min": 7.064733028411865,
+        "median": 7.098784446716309,
+        "max": 7.099371433258057
+      },
+      "max_table_force_N": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    "reference_arm": {
+      "events": {
+        "reached_2mm": [
+          114,
+          114,
+          114,
+          114,
+          114,
+          114,
+          115,
+          114,
+          114,
+          114,
+          115,
+          114,
+          114,
+          114,
+          115,
+          114
+        ],
+        "first_contact": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "held": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "both_pads_force": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "reached_2mm": {
+        "left_force": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "right_force": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "pre_xy": {
+          "min": 0.00015547596558462828,
+          "median": 0.0001575103960931301,
+          "max": 0.000937817501835525
+        },
+        "pre_rotation": {
+          "min": 0.018516166135668755,
+          "median": 0.018535468727350235,
+          "max": 0.10527725517749786
+        },
+        "gripper_closed_fraction": {
+          "min": 0.059362687170505524,
+          "median": 0.11185029149055481,
+          "max": 0.2903010845184326
+        },
+        "robot_pen_force": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "native_clean": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0
+        },
+        "prior_command": {
+          "min": 0.05755046010017395,
+          "median": 0.1115899384021759,
+          "max": 0.2895800769329071
+        }
+      },
+      "native_clean_held_by_lane": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "end_pen_center_mm": {
+        "min": 8.309633255004883,
+        "median": 8.349796295166016,
+        "max": 8.350372314453125
+      },
+      "end_pen_tip_mm": {
+        "min": 7.064733028411865,
+        "median": 7.098784446716309,
+        "max": 7.099371433258057
+      },
+      "max_table_force_N": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    "reference_jaw": {
+      "events": {
+        "reached_2mm": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "first_contact": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "held": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "both_pads_force": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "native_clean_held_by_lane": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "end_pen_center_mm": {
+        "min": 8.309633255004883,
+        "median": 8.349796295166016,
+        "max": 8.350372314453125
+      },
+      "end_pen_tip_mm": {
+        "min": 7.064733028411865,
+        "median": 7.098784446716309,
+        "max": 7.099371433258057
+      },
+      "max_table_force_N": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    "reference": {
+      "events": {
+        "reached_2mm": [
+          114,
+          114,
+          114,
+          114,
+          114,
+          114,
+          115,
+          114,
+          114,
+          114,
+          115,
+          114,
+          114,
+          114,
+          115,
+          114
+        ],
+        "first_contact": [
+          190,
+          190,
+          190,
+          190,
+          190,
+          190,
+          186,
+          190,
+          190,
+          190,
+          185,
+          190,
+          190,
+          190,
+          186,
+          190
+        ],
+        "held": [
+          190,
+          190,
+          190,
+          190,
+          190,
+          190,
+          191,
+          190,
+          190,
+          190,
+          191,
+          190,
+          190,
+          190,
+          191,
+          190
+        ],
+        "both_pads_force": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "reached_2mm": {
+        "left_force": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "right_force": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "pre_xy": {
+          "min": 0.00015547596558462828,
+          "median": 0.0001575103960931301,
+          "max": 0.000937817501835525
+        },
+        "pre_rotation": {
+          "min": 0.018516166135668755,
+          "median": 0.018535468727350235,
+          "max": 0.10527725517749786
+        },
+        "gripper_closed_fraction": {
+          "min": 0.00048176065320149064,
+          "median": 0.0004936616169288754,
+          "max": 0.0005062766722403467
+        },
+        "robot_pen_force": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "native_clean": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0
+        },
+        "prior_command": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        }
+      },
+      "held": {
+        "left_force": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "right_force": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "pre_xy": {
+          "min": 0.00015547596558462828,
+          "median": 0.00016166837303899229,
+          "max": 0.0010076325852423906
+        },
+        "pre_rotation": {
+          "min": 0.01852903887629509,
+          "median": 0.01857401803135872,
+          "max": 0.10527725517749786
+        },
+        "gripper_closed_fraction": {
+          "min": 0.850904643535614,
+          "median": 0.8510410785675049,
+          "max": 0.8510597944259644
+        },
+        "robot_pen_force": {
+          "min": 6.0038323402404785,
+          "median": 13.3214111328125,
+          "max": 25.22374725341797
+        },
+        "native_clean": {
+          "min": 0.0,
+          "median": 1.0,
+          "max": 1.0
+        },
+        "prior_command": {
+          "min": 0.8550000190734863,
+          "median": 0.8550000190734863,
+          "max": 0.8550000190734863
+        }
+      },
+      "native_clean_held_by_lane": [
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        0,
+        110,
+        110,
+        110,
+        0,
+        110,
+        110,
+        110,
+        0,
+        110
+      ],
+      "end_pen_center_mm": {
+        "min": 81.20806121826172,
+        "median": 81.30340576171875,
+        "max": 84.72465515136719
+      },
+      "end_pen_tip_mm": {
+        "min": 79.96575927734375,
+        "median": 80.050537109375,
+        "max": 83.42616271972656
+      },
+      "max_table_force_N": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    }
+  },
+  "reference_vs_reference_arm": {
+    "0_110": {
+      "delta": {
+        "min": 0.16043341308296455,
+        "median": 0.17641874003279945,
+        "max": 0.41031097143559325
+      },
+      "positive": 16
+    },
+    "110_180": {
+      "delta": {
+        "min": 0.530487237051835,
+        "median": 1.1198231601106876,
+        "max": 1.318868077323625
+      },
+      "positive": 16
+    },
+    "180_210": {
+      "delta": {
+        "min": -3.2388075642841123,
+        "median": 2.3687858734672504,
+        "max": 3.3184945187931643
+      },
+      "positive": 13
+    },
+    "210_299": {
+      "delta": {
+        "min": -12.8636769417588,
+        "median": 15.86580930582226,
+        "max": 16.936818357974868
+      },
+      "positive": 13
+    },
+    "0_299": {
+      "delta": {
+        "min": -1.5158591346596335,
+        "median": 2.8598555520253788,
+        "max": 3.1970602276139175
+      },
+      "positive": 13
+    }
+  },
+  "reference_vs_ppo": {
+    "0_110": {
+      "delta": {
+        "min": -0.8481101462082865,
+        "median": -0.2930533585701838,
+        "max": 1.9771201521626143
+      },
+      "positive": 7
+    },
+    "110_180": {
+      "delta": {
+        "min": 2.22807404087696,
+        "median": 2.8797426789281735,
+        "max": 4.106488160360444
+      },
+      "positive": 16
+    },
+    "180_210": {
+      "delta": {
+        "min": -2.3298472869801463,
+        "median": 3.1543758059291775,
+        "max": 4.481251818299193
+      },
+      "positive": 13
+    },
+    "210_299": {
+      "delta": {
+        "min": -10.636441970550429,
+        "median": 17.88056047115539,
+        "max": 19.76672878266652
+      },
+      "positive": 13
+    },
+    "0_299": {
+      "delta": {
+        "min": -1.6879530512008625,
+        "median": 3.058966267104876,
+        "max": 5.7531892711258
+      },
+      "positive": 15
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T21:01:22.597592+08:00",
+  "finished": "2026-11-30T21:03:01.875083+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "reason": null,
+    "gpu": 0,
+    "files": [
+      "lane_5.mp4",
+      "lane_2.mp4",
+      "lane_6.mp4",
+      "lane_3.mp4",
+      "lane_1.mp4",
+      "lane_0.mp4",
+      "lane_7.mp4",
+      "lane_4.mp4"
+    ],
+    "result": true,
+    "log": {
+      "clip.log": "_profile_5to10_20261126/video_rear_frozen_1130/broom_rear_clip_c1452_1130_r1/runtime/RM75_sweep_table_v56.py:32: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).\n  self._camera_eyes=torch.tensor(self.base_camera_settings['pos'],device=self.device).float().repeat(self.num_envs,1)\n/data4/py/broom_size_profile_5to10_20261126/video_rear_frozen_1130/broom_rear_clip_c1452_1130_r1/runtime/RM75_sweep_table_v56.py:33: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).\n  self._camera_targets=torch.tensor(self.base_camera_settings['target'],device=self.device).float().repeat(self.num_envs,1)\n[sweep] lighting\nV60STD_MANIFEST {\"mismatches\": [], \"fov\": 0.7786656795874484, \"textures\": 647, \"backgrounds\": 40670}\nVIDEO_RESULT [(500, False), (500, False), (500, False), (500, False), (500, False), (500, False), (500, False), (500, False)]\nFROZEN_REFERENCE_COMPLETE\n",
+      "supervisor.log": ""
+    }
+  }
+}

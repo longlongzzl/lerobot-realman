@@ -1,0 +1,14 @@
+{
+  "host": "22",
+  "started": "2026-11-30T16:06:09.084583+08:00",
+  "finished": "2026-11-30T16:06:09.672218+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "job": "eval_tower_sixstage_home_2441_baseline_fixed_22_20261130",
+    "iteration": 2441,
+    "group": "baseline_fixed",
+    "gpu": 1
+  }
+}

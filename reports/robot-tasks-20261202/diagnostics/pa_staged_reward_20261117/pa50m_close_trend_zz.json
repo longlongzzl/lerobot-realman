@@ -1,0 +1,57 @@
+{
+  "host": "zz",
+  "started": "2026-11-27T23:21:06.530707+08:00",
+  "finished": "2026-11-27T23:21:07.047053+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": [
+    [
+      8002560,
+      {
+        "empty_close": 28,
+        "lost_before_lift": 2,
+        "abandoned_before_lift": 11
+      },
+      24,
+      42,
+      18,
+      181
+    ],
+    [
+      9000960,
+      {
+        "empty_close": 51,
+        "lost_before_lift": 0,
+        "abandoned_before_lift": 0
+      },
+      17,
+      44,
+      17,
+      240
+    ],
+    [
+      10004480,
+      {
+        "empty_close": 44,
+        "lost_before_lift": 0,
+        "abandoned_before_lift": 0
+      },
+      0,
+      26,
+      18,
+      300
+    ],
+    [
+      11002880,
+      {
+        "empty_close": 60,
+        "lost_before_lift": 0,
+        "abandoned_before_lift": 0
+      },
+      0,
+      49.5,
+      19,
+      190
+    ]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "host": "zz",
+  "started": "2026-11-30T22:10:05.982007+08:00",
+  "finished": "2026-11-30T22:10:06.788583+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "archived": "/data-training/zz/claude_robot_rl/out/dispatcher_ops16/drawer_fresh_train_20261130_r3.serial_archived_for_broom_3d_1130.json",
+    "terminal": "failed",
+    "exit_code": 1,
+    "lease_status": "idle",
+    "original_gate_ready": true
+  }
+}

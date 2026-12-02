@@ -1,0 +1,78 @@
+{
+  "v3": {
+    "count": 64,
+    "grasp": 59,
+    "held_and_opened_6cm": 44,
+    "held_for_3cm_pull_to_6cm": 43,
+    "end_held_open": 39,
+    "ever_open_regardless_of_grasp": 44,
+    "native_success_once": 44,
+    "shown": {
+      "seed": 761101,
+      "lane_zero_based": 1,
+      "video": "V3_抓住拉开.mp4",
+      "first_grasp_s": 1.6,
+      "first_held_open_s": 2.95,
+      "end_ext_cm": 8.0,
+      "max_ext_cm": 8.0
+    },
+    "by_seed": {
+      "761101": {
+        "count": 32,
+        "grasp": 29,
+        "held_and_opened_6cm": 20,
+        "held_for_3cm_pull_to_6cm": 19,
+        "end_held_open": 17,
+        "ever_open_regardless_of_grasp": 20,
+        "native_success_once": 20
+      },
+      "761102": {
+        "count": 32,
+        "grasp": 30,
+        "held_and_opened_6cm": 24,
+        "held_for_3cm_pull_to_6cm": 24,
+        "end_held_open": 22,
+        "ever_open_regardless_of_grasp": 24,
+        "native_success_once": 24
+      }
+    }
+  },
+  "v33": {
+    "count": 64,
+    "grasp": 0,
+    "held_and_opened_6cm": 0,
+    "held_for_3cm_pull_to_6cm": 0,
+    "end_held_open": 0,
+    "ever_open_regardless_of_grasp": 0,
+    "native_success_once": 0,
+    "shown": {
+      "seed": 761101,
+      "lane_zero_based": 0,
+      "video": "V33_自然起点.mp4",
+      "first_grasp_s": null,
+      "first_held_open_s": null,
+      "end_ext_cm": 0.0,
+      "max_ext_cm": 0.0
+    },
+    "by_seed": {
+      "761101": {
+        "count": 32,
+        "grasp": 0,
+        "held_and_opened_6cm": 0,
+        "held_for_3cm_pull_to_6cm": 0,
+        "end_held_open": 0,
+        "ever_open_regardless_of_grasp": 0,
+        "native_success_once": 0
+      },
+      "761102": {
+        "count": 32,
+        "grasp": 0,
+        "held_and_opened_6cm": 0,
+        "held_for_3cm_pull_to_6cm": 0,
+        "end_held_open": 0,
+        "ever_open_regardless_of_grasp": 0,
+        "native_success_once": 0
+      }
+    }
+  }
+}

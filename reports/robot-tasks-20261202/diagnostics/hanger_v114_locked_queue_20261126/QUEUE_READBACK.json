@@ -1,0 +1,107 @@
+{
+  "at": "2026-11-26T20:38:49.603163+08:00",
+  "host": "2222",
+  "dispatcher_pid": 3809934,
+  "jobs": [
+    {
+      "id": "hanger_v114_ours_s1_repeat_20261126_r1",
+      "status": "queued",
+      "tier": 3,
+      "priority": 90,
+      "manifest_ok": true,
+      "gpu": null,
+      "depends_ok": [],
+      "workdir": "/data4/py/hanger_v114_ours_s1_repeat_20261126_r1",
+      "reason": null
+    },
+    {
+      "id": "hanger_v114_priv_teacher_20261126_r1",
+      "status": "queued",
+      "tier": 3,
+      "priority": 90,
+      "manifest_ok": true,
+      "gpu": null,
+      "depends_ok": [],
+      "workdir": "/data4/py/hanger_v114_priv_teacher_20261126_r1",
+      "reason": null
+    },
+    {
+      "id": "hanger_v114_bc_s1_20261126_r1",
+      "status": "queued",
+      "tier": 3,
+      "priority": 90,
+      "manifest_ok": true,
+      "gpu": null,
+      "depends_ok": [
+        false
+      ],
+      "workdir": "/data4/py/hanger_v114_bc_s1_20261126_r1",
+      "reason": null
+    },
+    {
+      "id": "hanger_v114_bc_s2_20261126_r1",
+      "status": "queued",
+      "tier": 3,
+      "priority": 90,
+      "manifest_ok": true,
+      "gpu": null,
+      "depends_ok": [
+        false
+      ],
+      "workdir": "/data4/py/hanger_v114_bc_s2_20261126_r1",
+      "reason": null
+    },
+    {
+      "id": "hanger_v114_bc_s3_20261126_r1",
+      "status": "queued",
+      "tier": 3,
+      "priority": 90,
+      "manifest_ok": true,
+      "gpu": null,
+      "depends_ok": [
+        false
+      ],
+      "workdir": "/data4/py/hanger_v114_bc_s3_20261126_r1",
+      "reason": null
+    },
+    {
+      "id": "hanger_v114_dagger_s1_20261126_r1",
+      "status": "queued",
+      "tier": 3,
+      "priority": 90,
+      "manifest_ok": true,
+      "gpu": null,
+      "depends_ok": [
+        false
+      ],
+      "workdir": "/data4/py/hanger_v114_dagger_s1_20261126_r1",
+      "reason": null
+    },
+    {
+      "id": "hanger_v114_dagger_s2_20261126_r1",
+      "status": "queued",
+      "tier": 3,
+      "priority": 90,
+      "manifest_ok": true,
+      "gpu": null,
+      "depends_ok": [
+        false
+      ],
+      "workdir": "/data4/py/hanger_v114_dagger_s2_20261126_r1",
+      "reason": null
+    },
+    {
+      "id": "hanger_v114_dagger_s3_20261126_r1",
+      "status": "queued",
+      "tier": 3,
+      "priority": 90,
+      "manifest_ok": true,
+      "gpu": null,
+      "depends_ok": [
+        false
+      ],
+      "workdir": "/data4/py/hanger_v114_dagger_s3_20261126_r1",
+      "reason": null
+    }
+  ]
+}

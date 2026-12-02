@@ -1,0 +1,40 @@
+{
+  "desk_source": "generated_tasks/sweep_table_v1/assets/desk.glb",
+  "desk_sha256": "1c275b7489bccd3729d143dc85379b659f6c49b66e45226d825f2b655d6ab9b4",
+  "qpos": [
+    0.7853981633974483,
+    1.1120043,
+    0.0592641,
+    -1.8746263,
+    0.111035,
+    -1.5921114,
+    1.013642
+  ],
+  "pad_midpoint_m": [
+    0.14394114911556244,
+    -0.0819210633635521,
+    0.2589232921600342
+  ],
+  "old_near_start_range_m": [
+    0.020955270156264305,
+    0.021486522629857063
+  ],
+  "same_bottle_samples": 256,
+  "new_start_range_m": [
+    0.0839102290432711,
+    0.12053907106468352
+  ],
+  "desk_rays": 98,
+  "support_height_range_m": [
+    0.0974201038479805,
+    0.09771957248449326
+  ],
+  "robot_object_contacts": [],
+  "settled_steps": 120,
+  "dt": 0.004166666666666667,
+  "bottle_holder_drift_m": [
+    0.0006803870783187449,
+    0.0005725428345613182
+  ],
+  "scope": "Local SAPIEN CPU reset geometry, nominal objects, fixed arm drives. No policy or DR rollout."
+}

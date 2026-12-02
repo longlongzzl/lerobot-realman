@@ -1,0 +1,12 @@
+{
+  "host": "7009",
+  "started": "2026-11-30T20:51:57.016898+08:00",
+  "finished": "2026-11-30T20:51:57.772352+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "path": "/myhome/lpy/pa_relocated_acquire_first_20261117_r1/mirror/pa_current_video_export_20261130/video_inputs.tar",
+    "sha256": "b83a146374e2d0290d55f12f1bf83c39fdaefb6c15bfac446b633a803c025fc1",
+    "bytes": 18452480
+  }
+}

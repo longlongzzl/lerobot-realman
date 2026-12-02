@@ -1,0 +1,93 @@
+{
+  "id": "86e874d44efa4a77a03ecc393dbcd394",
+  "rc": 0,
+  "stderr": "",
+  "data": [
+    {
+      "name": "inputs_2050_30002.npz",
+      "lanes": [
+        0,
+        1,
+        31,
+        2
+      ],
+      "ticks": [
+        0,
+        296
+      ],
+      "n": 75,
+      "arrays": {
+        "rgb": [
+          [
+            75,
+            4,
+            128,
+            128,
+            3
+          ],
+          "uint8"
+        ],
+        "state": [
+          [
+            75,
+            4,
+            23
+          ],
+          "float32"
+        ],
+        "action": [
+          [
+            75,
+            4,
+            8
+          ],
+          "float32"
+        ],
+        "active": [
+          [
+            75,
+            4
+          ],
+          "bool"
+        ],
+        "lanes": [
+          [
+            4
+          ],
+          "int64"
+        ],
+        "tick": [
+          [
+            75
+          ],
+          "int64"
+        ],
+        "full": [
+          [
+            4
+          ],
+          "bool"
+        ],
+        "lower": [
+          [
+            4
+          ],
+          "bool"
+        ],
+        "green": [
+          [
+            4
+          ],
+          "bool"
+        ]
+      }
+    }
+  ],
+  "host": "2222",
+  "started": "2026-11-27T09:34:28.467647+08:00",
+  "finished": "2026-11-27T09:34:28.844127+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

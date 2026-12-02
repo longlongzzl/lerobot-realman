@@ -1,0 +1,19 @@
+{
+  "id": "25acf414e1c8444a9385d52fbffd61aa",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_tower_ref_roles_1640_fixed_2222_20261126",
+    "status": "queued",
+    "priority": 90,
+    "gpu": 1,
+    "episodes": 256
+  },
+  "host": "2222",
+  "started": "2026-11-26T16:08:54.918483+08:00",
+  "finished": "2026-11-26T16:08:57.713118+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

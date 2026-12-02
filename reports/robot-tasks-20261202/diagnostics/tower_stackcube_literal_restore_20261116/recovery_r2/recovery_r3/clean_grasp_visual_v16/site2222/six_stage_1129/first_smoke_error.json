@@ -1,0 +1,16 @@
+{
+  "id": "e60d9105a7f94ffdabdb92e8d2cb53ce",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "last": "\n  File \"/data4/py/eval_tower_sixstage_reward_readback_2222_20261129/native_replay.py\", line 217, in <module>\n    scene=rollout(env,net,seed)\n  File \"/data4/py/eval_tower_sixstage_reward_readback_2222_20261129/native_replay.py\", line 81, in rollout\n    gate=validate(u)\n  File \"/data4/py/codex_tower_six_stage_contact_s1_2222_20261129_r1/native_reference_gate.py\", line 29, in validate\n    if not torch.isfinite(actual).all()or not torch.allclose(actual,expected,atol=1e-6,rtol=0)or not torch.equal(actual,repeated):raise ValueError('actual initial reward does not match the six-stage initial reward')\nValueError: actual initial reward does not match the six-stage initial reward\n",
+    "scenes": 0
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:05:07.319356+08:00",
+  "finished": "2026-11-29T23:05:07.375169+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "Offline reward comparison on the same archived released, stable Stack starts. Interpolation is a mathematical reward check.",
+  "released_starts": 219,
+  "placed_bank_sha256": "c11c7e473f06251202a8b30900d859dd3321fcf1aff12616577c9376b18e37d0",
+  "source_joint_limit_sha256": "e2f7d65c81b9f292f5bb8bf0a0f93df861e9a331e61276424ce53b5bfb899fea",
+  "q_home_offset_median_l2_rad": 0.04978809505701065,
+  "q_home_offset_max_l2_rad": 0.08955667167901993,
+  "return_goal_initial_min_l2_rad": 0.4615354835987091,
+  "return_goal_initial_median_l2_rad": 0.7403841018676758,
+  "previous_reward_median_at_stable_start_ignoring_table": 7.513704435292659,
+  "simple_reward_median_at_stable_start_ignoring_table": 7.751665115356445,
+  "previous_position_gradient_median": 1.1105417013168335,
+  "simple_reward_strictly_improves_on_joint_interpolation": 219,
+  "simulation_controls": 0,
+  "ppo_updates": 0
+}

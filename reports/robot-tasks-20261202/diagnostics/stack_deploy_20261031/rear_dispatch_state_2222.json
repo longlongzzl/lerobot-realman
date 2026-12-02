@@ -1,0 +1,190 @@
+{
+  "id": "rear_dispatch_state",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "files": [
+      [
+        "gpu_starts.jsonl",
+        13
+      ],
+      [
+        "queue.jsonl",
+        14
+      ],
+      [
+        "events.jsonl",
+        14
+      ],
+      [
+        "last_gpu_start",
+        14
+      ],
+      [
+        "broom_rear_stage_510_20261129_r1.launch.json",
+        14
+      ],
+      [
+        "memory_state.json",
+        26
+      ],
+      [
+        "memory_watchdog.jsonl",
+        26
+      ],
+      [
+        "broom_rear_control_510_20261129_r1.launch.json",
+        353
+      ],
+      [
+        "eval_tower_sixstage_reward_readback_2222_20261129_r3.result.json",
+        361
+      ],
+      [
+        "eval_tower_sixstage_reward_readback_2222_20261129_r3.launch.json",
+        693
+      ],
+      [
+        "pen_oracle_ppo_20261129_r1.launch.json",
+        1032
+      ],
+      [
+        "hanger_v114_ours_s5_20261129_r1.launch.json",
+        1371
+      ],
+      [
+        "eval_tower_sixstage_reward_readback_2222_20261129_r2.result.json",
+        1390
+      ],
+      [
+        "eval_tower_sixstage_reward_readback_2222_20261129_r2.launch.json",
+        1710
+      ],
+      [
+        "pen_align_sensitivity_20261129_r2.result.json",
+        1771
+      ],
+      [
+        "pen_align_sensitivity_20261129_r2.launch.json",
+        2050
+      ],
+      [
+        "pen_align_sensitivity_20261129_r1.result.json",
+        2136
+      ],
+      [
+        "pen_align_sensitivity_20261129_r1.launch.json",
+        2389
+      ]
+    ],
+    "jobs": [
+      {
+        "dependencies": [],
+        "peak_mib": 22528,
+        "measured_peak_mib": 13982,
+        "validated_rebuilds": 0,
+        "evaluation_peak_covered": false,
+        "priority": 41,
+        "priority_tier_requested": 3,
+        "ops14c_peak_budget": 22528,
+        "guard_retry": true,
+        "automatic_retry": false,
+        "max_runtime_seconds": 604800,
+        "checkpoint_sha256": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3",
+        "training_steps": 10002432,
+        "optimizer_steps": 156288,
+        "evaluation_steps": 32000,
+        "id": "broom_rear_stage_510_20261129_r1",
+        "method": "rear_staging_and_push",
+        "status": "running",
+        "task": "broom_paper_5to10",
+        "workdir": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1",
+        "exclusive_card": true,
+        "log": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/train.log",
+        "supervisor_log": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/supervisor.log",
+        "checkpoint": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/reference/full.pt",
+        "resume_checkpoint": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/manual_resume_only.pt",
+        "budget_basis": "ops14c measured peak +1024 MiB",
+        "preferred_gpu": 6,
+        "admission_evidence": {
+          "total": 24576,
+          "free": 24252,
+          "current_used": 324,
+          "new_budget": 22528,
+          "peak_sum": 0,
+          "existing": [],
+          "untracked": 0
+        },
+        "vmstat_before_start": {
+          "time": 1795967165.0602665,
+          "output": "procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----\n r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st\n 5  0      0 299288960 12167092 166960128    0    0     5   118    0    0  4  1 95  0  0\n 4  0      0 299328768 12167092 166960128    0    0     0  2816 7103 10242  5  1 94  0  0\n 4  0      0 299328736 12167092 166960176    0    0     0  1296 5460 6383  4  0 96  0  0\n 5  0      0 299739008 12167092 166960224    0    0     0     4 6141 6640  4  0 95  0  0\n 4  0      0 299735552 12167092 166961216    0    0     0  1300 5772 7465  5  0 95  0  0\n"
+        },
+        "owner": "ops14c",
+        "sps_protection": [],
+        "gpu": 6,
+        "gpu_uuid": "GPU-c51dd04f-0a37-7711-5512-c5f0ae460d2f",
+        "guard_mib": 22528,
+        "lease": "/data4/py/claude_gpu_leases/gpu6_queue_broom_rear_stage_510_20261129_r1/owner.json",
+        "shared_with": [],
+        "start_time": 1795967165.0609748,
+        "supervisor_pid": 3227526
+      },
+      {
+        "dependencies": [],
+        "peak_mib": 22528,
+        "measured_peak_mib": 13982,
+        "validated_rebuilds": 0,
+        "evaluation_peak_covered": false,
+        "priority": 41,
+        "priority_tier_requested": 3,
+        "ops14c_peak_budget": 22528,
+        "guard_retry": true,
+        "automatic_retry": false,
+        "max_runtime_seconds": 604800,
+        "checkpoint_sha256": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3",
+        "training_steps": 10002432,
+        "optimizer_steps": 156288,
+        "evaluation_steps": 32000,
+        "id": "broom_rear_control_510_20261129_r1",
+        "method": "peak_height_only",
+        "status": "running",
+        "task": "broom_paper_5to10",
+        "workdir": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1",
+        "exclusive_card": true,
+        "log": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/train.log",
+        "supervisor_log": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/supervisor.log",
+        "checkpoint": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/reference/full.pt",
+        "resume_checkpoint": "/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1/manual_resume_only.pt",
+        "budget_basis": "ops14c measured peak +1024 MiB",
+        "preferred_gpu": 7,
+        "admission_evidence": {
+          "total": 24576,
+          "free": 24248,
+          "current_used": 328,
+          "new_budget": 22528,
+          "peak_sum": 0,
+          "existing": [],
+          "untracked": 0
+        },
+        "vmstat_before_start": {
+          "time": 1795966825.6974711,
+          "output": "procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----\n r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st\n 4  0      0 313462240 12166632 160568688    0    0     5   118    0    0  4  1 95  0  0\n 3  0      0 313417504 12166632 160568800    0    0     0     0 5668 7280  3  0 96  0  0\n 4  0      0 313402624 12166636 160568816    0    0     0   276 6652 8058  4  1 96  0  0\n 3  0      0 313410944 12166636 160568944    0    0     0  2220 5653 6833  3  0 96  0  0\n 3  0      0 313411104 12166636 160569104    0    0     0     4 4419 5586  3  0 97  0  0\n"
+        },
+        "owner": "ops14c",
+        "sps_protection": [],
+        "gpu": 7,
+        "gpu_uuid": "GPU-59740857-68b0-e9ff-82c0-197f564059a0",
+        "guard_mib": 22528,
+        "lease": "/data4/py/claude_gpu_leases/gpu7_queue_broom_rear_control_510_20261129_r1/owner.json",
+        "shared_with": [],
+        "start_time": 1795966825.6982028,
+        "supervisor_pid": 3166850
+      }
+    ],
+    "processes": "queue/ops14c_dispatcher.py --worker /data4/py/claude_queue/hanger_v114_ours_s4_20261129_r1.launch.json\n3048921    1372 python3         /usr/bin/python3 -B -u /data4/py/claude_queue/ops14c_dispatcher.py --worker /data4/py/claude_queue/hanger_v114_ours_s5_20261129_r1.launch.json\n3094945    1033 python3         /usr/bin/python3 -B -u /data4/py/claude_queue/ops14c_dispatcher.py --worker /data4/py/claude_queue/pen_oracle_ppo_20261129_r1.launch.json\n3166850     354 python3         /usr/bin/python3 -B -u /data4/py/claude_queue/ops14c_dispatcher.py --worker /data4/py/claude_queue/broom_rear_control_510_20261129_r1.launch.json\n3227526      15 python3         /usr/bin/python3 -B -u /data4/py/claude_queue/ops14c_dispatcher.py --worker /data4/py/claude_queue/broom_rear_stage_510_20261129_r1.launch.json\n3809934 1802747 python3         /usr/bin/python3 -B -u /data4/py/claude_queue/ops14c_dispatcher.py"
+  },
+  "host": "2222",
+  "started": "2026-11-29T23:46:14.916129+08:00",
+  "finished": "2026-11-29T23:46:15.175312+08:00",
+  "persistent_connection": true
+}

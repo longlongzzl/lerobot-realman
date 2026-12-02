@@ -1,0 +1,66 @@
+{
+  "info": {
+    "iteration": 816,
+    "training_steps": 4177920,
+    "seed": 300104,
+    "stats": {
+      "ever_grasp": 0.0,
+      "ever_lift": 0.0,
+      "hold_end": 0.0,
+      "first_attempt_lift": 0,
+      "verified_first_failure": 0,
+      "reopened_after_failure": 0,
+      "reclosed_after_failure": 0,
+      "regrasped_after_failure": 0,
+      "stable_lift_after_retry": 0,
+      "episodes": 16,
+      "no_monitored_attempt": 16,
+      "first_attempt_unresolved": 0,
+      "first_failure_by_reason": {
+        "empty_close": 0,
+        "lost_before_lift": 0,
+        "abandoned_before_lift": 0
+      },
+      "median_retry_success_tick": null
+    },
+    "frames": 321,
+    "fps": 20,
+    "source": "actor observation rgb_0",
+    "shape": [
+      16,
+      128,
+      128,
+      3
+    ],
+    "model_digest": "c58e84a9e17dc61438d45ea18ec635ae0a52cb1f4735b074a1721adfcf61d2fb",
+    "sha256": "4aaaa8df14a13671476a2a56ab20cc4a4f91761fc0645c398a5058a9e2294632",
+    "bytes": 88511372,
+    "budget": {
+      "training_attempted": 0,
+      "training_completed": 0,
+      "evaluation_attempted": 5120,
+      "evaluation_completed": 5120,
+      "physical_attempted": 5120,
+      "physical_completed": 5120,
+      "main_attempted": 0,
+      "main_completed": 0,
+      "critic_attempted": 0,
+      "critic_completed": 0,
+      "roi_attempted": 0,
+      "roi_completed": 0,
+      "optimizer_attempted": 0,
+      "optimizer_completed": 0,
+      "training_cap": 0,
+      "evaluation_cap": 5120,
+      "physical_cap": 5120,
+      "optimizer_cap": 0,
+      "phase": "evaluation",
+      "updated": 1796043343.6290705
+    }
+  },
+  "decoded_frames": 321,
+  "recording_host": "22",
+  "native_exit": -11,
+  "note": "Native process exited with SIGSEGV after video writer closed and receipt was saved. Full local video decode passed.",
+  "delivered_sha256": "5aab32dffdd5e82753cd5ff0ca4bbb10b3335bec2e7a62aac38cb568bc5bd0af"
+}

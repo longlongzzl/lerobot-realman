@@ -1,0 +1,29 @@
+{
+  "host": "22",
+  "started": "2026-12-01T20:51:37.601798+08:00",
+  "finished": "2026-12-01T20:51:38.175940+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "files": [
+      "native.log",
+      "geometry.npz",
+      "supervisor.log",
+      "SIM_RESULT_VERIFIED.json",
+      "CLAIM.json",
+      "REPORT.json",
+      "NATIVE_REPORT.json",
+      "TEARDOWN_READY.json"
+    ],
+    "root": [],
+    "native": 0,
+    "sim": {
+      "seeds": [
+        30001,
+        30002
+      ],
+      "weights_unchanged": true
+    },
+    "log": "rning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "completed",
+  "exit_code": 0,
+  "gpu": 1,
+  "video": {
+    "file": "dock_policy_rollout.mp4",
+    "control_fps": 20,
+    "frames": 300,
+    "lane": 10,
+    "scene_seed": 160402,
+    "sha256": "2700a44918afd540bf92dd6866a8c00bf47e273db22787ddc983622c46d14383",
+    "episode": {
+      "seed": 160402,
+      "lane": 10,
+      "first_grasp": 65,
+      "first_held_lift": null,
+      "first_insert": null,
+      "first_stable_seat": null,
+      "success_at_end": false,
+      "min_reach_m": 0.017156729474663734
+    }
+  },
+  "checkpoint_sha256": "51ec4c43109f4a70be4c7f5ab83a0df32cd31ef9d934b38de2bcb00d9b1acbca",
+  "selection": "Best previously scored episode by completed stage, then closest approach. Counts refer to the video replay."
+}

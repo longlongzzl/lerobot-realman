@@ -1,0 +1,9 @@
+{
+  "id": "eval_pick_home_liftshare_paired_7009_20261201_r1",
+  "status": "queued",
+  "parent_ready": false,
+  "hold": "Waiting for the verified final result of ours_pick_home_liftshare_7009_20261201_r1",
+  "deps": [
+    "ours_pick_home_liftshare_7009_20261201_r1"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "job": "drawer_fresh_train_20261130_r2",
+  "preferred_gpu": 4,
+  "admissions": [
+    [
+      2,
+      true,
+      {
+        "total": 81920,
+        "free": 49004,
+        "current_used": 32916,
+        "new_budget": 17700,
+        "peak_sum": 32280,
+        "existing": [],
+        "untracked": 32280
+      }
+    ],
+    [
+      4,
+      true,
+      {
+        "total": 81920,
+        "free": 69138,
+        "current_used": 12782,
+        "new_budget": 17700,
+        "peak_sum": 12022,
+        "existing": [
+          {
+            "lease": "/data-training/zz/claude_robot_rl/claude_gpu_leases/gpu4_queue_drawer_fresh_train_20261130_r1/owner.json",
+            "peak_mib": 11606
+          }
+        ],
+        "untracked": 416
+      }
+    ]
+  ],
+  "serial_ready": true,
+  "at": 1796032762.798393
+}

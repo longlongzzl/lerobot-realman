@@ -1,0 +1,89 @@
+{
+  "host": "zz",
+  "started": "2026-11-30T22:03:14.530013+08:00",
+  "finished": "2026-11-30T22:03:19.694390+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "gate": true,
+    "storage": true,
+    "mem": 0.8316920575228834,
+    "b": true,
+    "paths": {
+      "BROOM_STD_RESOURCES": true,
+      "MS_ASSET_DIR": true,
+      "VK_ICD_FILENAMES": true
+    },
+    "card": [
+      {
+        "i": 0,
+        "free": "19055",
+        "util": "0",
+        "others": 0,
+        "ok": false,
+        "detail": "{'reason': 'shared needs budget+8GiB', 'free': 19055, 'budget': 17803}"
+      },
+      {
+        "i": 1,
+        "free": "73004",
+        "util": "64",
+        "others": 1,
+        "ok": true,
+        "detail": "{'total': 81920, 'free': 73004, 'current_used': 8916, 'new_budget': 17803, 'peak_sum': 8042, 'existing': [{'lease': '/data-training/zz/claude_robot_rl/claude_gpu_leases/gpu1_queue_pa_closed20_migrated_zz_20261130_r1/owner.json', 'peak_mib': 7626}], 'untracked': 416}"
+      },
+      {
+        "i": 2,
+        "free": "70277",
+        "util": "65",
+        "others": 0,
+        "ok": true,
+        "detail": "{'total': 81920, 'free': 70277, 'current_used': 11643, 'new_budget': 17803, 'peak_sum': 10838, 'existing': [], 'untracked': 10838}"
+      },
+      {
+        "i": 3,
+        "free": "55035",
+        "util": "0",
+        "others": 0,
+        "ok": true,
+        "detail": "{'total': 81920, 'free': 55035, 'current_used': 26885, 'new_budget': 17803, 'peak_sum': 26072, 'existing': [], 'untracked': 26072}"
+      },
+      {
+        "i": 4,
+        "free": "68878",
+        "util": "72",
+        "others": 1,
+        "ok": true,
+        "detail": "{'total': 81920, 'free': 68878, 'current_used': 13042, 'new_budget': 17803, 'peak_sum': 12208, 'existing': [{'lease': '/data-training/zz/claude_robot_rl/claude_gpu_leases/gpu4_queue_drawer_fresh_train_20261130_r1/owner.json', 'peak_mib': 11792}], 'untracked': 416}"
+      },
+      {
+        "i": 5,
+        "free": "15380",
+        "util": "0",
+        "others": 0,
+        "ok": false,
+        "detail": "{'reason': 'shared needs budget+8GiB', 'free': 15380, 'budget': 17803}"
+      },
+      {
+        "i": 6,
+        "free": "67354",
+        "util": "66",
+        "others": 0,
+        "ok": true,
+        "detail": "{'total': 81920, 'free': 67354, 'current_used': 14566, 'new_budget': 17803, 'peak_sum': 13764, 'existing': [], 'untracked': 13764}"
+      },
+      {
+        "i": 7,
+        "free": "67207",
+        "util": "0",
+        "others": 0,
+        "ok": true,
+        "detail": "{'total': 81920, 'free': 67207, 'current_used': 14713, 'new_budget': 17803, 'peak_sum': 13914, 'existing': [], 'untracked': 13914}"
+      }
+    ],
+    "recent": [
+      "{\"time\": 1796047328.12923, \"event\": \"admission_paused\", \"ram\": 0.8300492156733792, \"storage_ok\": true}",
+      "{\"time\": 1796047358.3670914, \"event\": \"admission_paused\", \"ram\": 0.829926727695297, \"storage_ok\": true}",
+      "{\"time\": 1796047388.5969405, \"event\": \"admission_paused\", \"ram\": 0.8316960439188321, \"storage_ok\": true}"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T20:51:55.375058+08:00",
+  "finished": "2026-12-01T20:51:56.460242+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "marker": {
+      "id": "broom_route_safe_path_1348_1201_r1_from1455",
+      "started": 1796128936.7187927,
+      "workdir": "/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455"
+    },
+    "ready": false,
+    "gate": true,
+    "job": [
+      [
+        "broom_route_safe_path_1348_1201_r1",
+        "failed",
+        2,
+        null
+      ],
+      [
+        "broom_route_straight_path_1348_1201_r1",
+        "running",
+        6,
+        null
+      ],
+      [
+        "eval_broom_route_1364_1201_r1",
+        "completed",
+        3,
+        null
+      ],
+      [
+        "eval_broom_route_1412_1201_r1",
+        "completed",
+        3,
+        null
+      ],
+      [
+        "broom_route_safe_path_1348_1201_r1_from1455",
+        "failed",
+        2,
+        null
+      ],
+      [
+        "broom_route_safe_path_1348_1201_r1_from1455_v2",
+        "queued",
+        null,
+        null
+      ]
+    ],
+    "tools": [
+      "close_hold4800_failure_serial_close_20261110",
+      "drawer_fresh_train_20261130_r3.serial_archived_for_broom_3d_1130.json",
+      "serial_start.claude_archived_20261106_2229.json",
+      "serial_start.failed_close_s1_launch_20261106.json",
+      "serial_start.failed_precuda_asset.json",
+      "serial_start.json",
+      "stack_dynamic_failure_serial_close_20261110",
+      "stack_restore0_failure_serial_close_20261110",
+      "stack_restore0_r2_failure_serial_close_20261110"
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T22:43:34.081377+08:00",
+  "finished": "2026-12-01T22:43:34.965459+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "safe_path": {
+      "status": "completed",
+      "allowed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "checkpoint": {
+        "path": "/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455_v2/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1476.pt",
+        "model": "/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455_v2/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1476_model.pt",
+        "completed_iteration": 1476,
+        "sha256": "9cac86b20d03de2d54b89c3f77d0ef61218098d19ffa8f9dcefe5df63edd5885",
+        "model_sha256": "c4b056a8f083c6d54bc49ed1d986d0bb72b8b0070c9484f6ea8382d104acbdf9",
+        "adam_states": 40,
+        "roi_adam_states": 18,
+        "rng": [
+          "torch",
+          "cuda",
+          "numpy",
+          "python"
+        ]
+      },
+      "filter": [
+        "STAGING_ONLY.json",
+        "ASSET_PREFLIGHT.json",
+        "RELEASE.json",
+        "original_ARM_COMPLETED.json",
+        "PARTIAL_TARGET_TRAINING_BINDING.json",
+        "HWM_TRAINING_CONFIGURATION.json",
+        "TAIL_HISTORICAL_COSTS.json",
+        "RECOVERY_SCENE_PRECHARGES.json",
+        "RESET_BINDING_PREINSTALL.json",
+        "original_EVAL_RESULT.json",
+        "TRAINING_PLAN.json",
+        "LONG_NATIVE_REVIEW.json",
+        "LONG_CPU_STAGE_RESULT.json",
+        "CPU_STAGE.json",
+        "PARTIAL_TARGET_INSTALL.json"
+      ],
+      "plan": {
+        "parent_iteration": 1455,
+        "new_phase_training_cap": 16171008,
+        "max_wall_seconds": 57600,
+        "output_ceiling_bytes": 6442450944,
+        "end_iteration": 1476,
+        "arm_training_cap": 172032,
+        "source_iteration": 753,
+        "train_build_offset": 7
+      },
+      "scenes": {
+        "8": 5,
+        "128": 10
+      },
+      "files": [
+        "tail_budget_adapter.py",
+        "ablation_budget.py",
+        "pilot_eval.py"
+      ]
+    },
+    "straight_path": {
+      "status": "completed",
+      "allowed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "checkpoint": {
+        "path": "/data-training/zz/claude_robot_rl/out/broom_route_straight_path_1348_1201_r1_from1455_v2/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1476.pt",
+        "model": "/data-training/zz/claude_robot_rl/out/broom_route_straight_path_1348_1201_r1_from1455_v2/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1476_model.pt",
+        "completed_iteration": 1476,
+        "sha256": "b78d9c21b80c29b14cf051e16f8d6a1343c49bd5765e25cb0f0c1d70313d8037",
+        "model_sha256": "6d571ade28d02df36e95a3afae527b88f08532c411448a7824dfcbf85116efad",
+        "adam_states": 40,
+        "roi_adam_states": 18,
+        "rng": [
+          "torch",
+          "cuda",
+          "numpy",
+          "python"
+        ]
+      },
+      "filter": [
+        "TRAINING_PLAN.json",
+        "TAIL_HISTORICAL_COSTS.json",
+        "RECOVERY_SCENE_PRECHARGES.json",
+        "original_ARM_COMPLETED.json",
+        "STAGING_ONLY.json",
+        "PARTIAL_TARGET_TRAINING_BINDING.json",
+        "CPU_STAGE.json",
+        "PARTIAL_TARGET_INSTALL.json",
+        "original_EVAL_RESULT.json",
+        "ASSET_PREFLIGHT.json",
+        "LONG_NATIVE_REVIEW.json",
+        "LONG_CPU_STAGE_RESULT.json",
+        "RELEASE.json",
+        "RESET_BINDING_PREINSTALL.json",
+        "HWM_TRAINING_CONFIGURATION.json"
+      ],
+      "plan": {
+        "parent_iteration": 1455,
+        "new_phase_training_cap": 16171008,
+        "max_wall_seconds": 57600,
+        "output_ceiling_bytes": 6442450944,
+        "end_iteration": 1476,
+        "arm_training_cap": 172032,
+        "source_iteration": 753,
+        "train_build_offset": 7
+      },
+      "scenes": {
+        "8": 5,
+        "128": 10
+      },
+      "files": [
+        "tail_budget_adapter.py",
+        "ablation_budget.py",
+        "pilot_eval.py"
+      ]
+    },
+    "cards": "0, NVIDIA A800-SXM4-80GB, 19010, 0\n1, NVIDIA A800-SXM4-80GB, 70091, 85\n2, NVIDIA A800-SXM4-80GB, 54457, 68\n3, NVIDIA A800-SXM4-80GB, 49862, 0\n4, NVIDIA A800-SXM4-80GB, 64965, 98\n5, NVIDIA A800-SXM4-80GB, 15380, 0\n6, NVIDIA A800-SXM4-80GB, 67062, 39\n7, NVIDIA A800-SXM4-80GB, 58155, 75\n",
+    "disk_free_gib": 3075,
+    "ready": false,
+    "prior_jobs": []
+  }
+}

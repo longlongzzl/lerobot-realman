@@ -1,0 +1,182 @@
+{
+  "controls": 29995008,
+  "adam_updates": 382758,
+  "baseline_fixed": {
+    "model": "2356666f7204a81d22040b463cad6e2867b02fcb08d0ca7c8f6a358200278afc",
+    "seeds": [
+      30001,
+      30002,
+      30003,
+      30004,
+      30005,
+      30006,
+      30007,
+      30008
+    ],
+    "counts": {
+      "episodes": 256,
+      "recorded_lowers": 185,
+      "toppled_recorded": 20,
+      "ordered_lowers": 181,
+      "toppled_ordered": 19,
+      "toppled_ticks": 2326,
+      "upright_after_release": 38563,
+      "tilt_before_release": 9562,
+      "ordered_green_lifts": 42,
+      "full": 0
+    }
+  },
+  "fixed": {
+    "model": "90d9fe4b7552ae90589568c872735a38986755c5c435ec69f80f4ccc541947f2",
+    "seeds": [
+      30001,
+      30002,
+      30003,
+      30004,
+      30005,
+      30006,
+      30007,
+      30008
+    ],
+    "counts": {
+      "episodes": 256,
+      "recorded_lowers": 156,
+      "toppled_recorded": 21,
+      "ordered_lowers": 149,
+      "toppled_ordered": 18,
+      "toppled_ticks": 1762,
+      "upright_after_release": 31698,
+      "tilt_before_release": 12418,
+      "ordered_green_lifts": 49,
+      "full": 0
+    },
+    "video": {
+      "file": "D:\\codex_project\\机器人\\outputs\\Tower_三木块_红块碰倒惩罚_20261127\\Tower_HOME_29995008_fixed_30008_lane27.mp4",
+      "frames": 75,
+      "seed": 30008,
+      "lane": 27,
+      "full": false,
+      "ordered": false,
+      "step": 29995008,
+      "sha": "eaf99defc45d3233e21dec45e8a150e201ba5e5fe1dd6f8520133cacd8fb9a55"
+    },
+    "after_ordered_green_lift": {
+      "within_20mm_while_held_and_lower_supported": 0,
+      "reached_placement_tolerance": 0,
+      "stable_upper_pose": 0,
+      "first_hold_ended": {
+        "grip_lost": 31,
+        "episode_end": 14,
+        "base_unstable": 4
+      }
+    }
+  },
+  "heldout": {
+    "model": "90d9fe4b7552ae90589568c872735a38986755c5c435ec69f80f4ccc541947f2",
+    "seeds": [
+      554063,
+      408791,
+      729134,
+      612047,
+      315914,
+      845162,
+      943281,
+      253709
+    ],
+    "counts": {
+      "episodes": 256,
+      "recorded_lowers": 156,
+      "toppled_recorded": 22,
+      "ordered_lowers": 151,
+      "toppled_ordered": 22,
+      "toppled_ticks": 2587,
+      "upright_after_release": 30931,
+      "tilt_before_release": 13328,
+      "ordered_green_lifts": 53,
+      "full": 0
+    },
+    "video": {
+      "file": "D:\\codex_project\\机器人\\outputs\\Tower_三木块_红块碰倒惩罚_20261127\\Tower_HOME_29995008_heldout_554063_lane27.mp4",
+      "frames": 75,
+      "seed": 554063,
+      "lane": 27,
+      "full": false,
+      "ordered": false,
+      "step": 29995008,
+      "sha": "82283cbaba8052bc5d2224b8c2733549cb8392d170bdcdbf934f5aa966647998"
+    },
+    "after_ordered_green_lift": {
+      "within_20mm_while_held_and_lower_supported": 0,
+      "reached_placement_tolerance": 0,
+      "stable_upper_pose": 0,
+      "first_hold_ended": {
+        "grip_lost": 29,
+        "base_unstable": 6,
+        "episode_end": 18
+      }
+    }
+  },
+  "baseline_heldout": {
+    "model": "2356666f7204a81d22040b463cad6e2867b02fcb08d0ca7c8f6a358200278afc",
+    "seeds": [
+      554063,
+      408791,
+      729134,
+      612047,
+      315914,
+      845162,
+      943281,
+      253709
+    ],
+    "counts": {
+      "episodes": 256,
+      "recorded_lowers": 181,
+      "toppled_recorded": 11,
+      "ordered_lowers": 176,
+      "toppled_ordered": 10,
+      "toppled_ticks": 1676,
+      "upright_after_release": 38943,
+      "tilt_before_release": 9282,
+      "ordered_green_lifts": 34,
+      "full": 0
+    }
+  },
+  "paired_after_ordered_lower": {
+    "fixed": {
+      "both_completed_lower": 113,
+      "old_only_topple": 13,
+      "new_only_topple": 14,
+      "both_topple": 0,
+      "neither_toppled": 86
+    },
+    "heldout": {
+      "both_completed_lower": 109,
+      "old_only_topple": 2,
+      "new_only_topple": 12,
+      "both_topple": 2,
+      "neither_toppled": 93
+    }
+  },
+  "reward": {
+    "raw_toppled_penalty": 2,
+    "normalized_toppled_penalty": 0.25,
+    "tilt_threshold_degrees": 30,
+    "armed_after_released_lower_controls": 10
+  },
+  "training": {
+    "seed": 1,
+    "optimizer_states_at_start": 0,
+    "best_full_on_256": 0,
+    "formal_evaluations": 30,
+    "exposure": {
+      "after_lower_release": 5079643,
+      "clean_carry": 45596,
+      "held_top_pose": 1,
+      "post_lift": 236845,
+      "red_toppled": 303060,
+      "released_top_pose": 0,
+      "stable_tower": 0,
+      "within_xy20": 43
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T21:48:52.611392+08:00",
+  "finished": "2026-12-01T21:48:53.491742+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "gpus": "0, GPU-7b4aa17b-1dd7-9b93-2f14-79f02ac00ff5, 19010 MiB, 0 %\n1, GPU-34981d15-d4cf-c01a-6806-cf9ec6fad89d, 72682 MiB, 69 %\n2, GPU-6ebf0dad-3ec7-7770-e361-bc0cd524011d, 59221 MiB, 73 %\n3, GPU-635e5f6a-94d3-1343-2305-4855401e619e, 52184 MiB, 64 %\n4, GPU-df044d70-bfa8-5b77-067e-16e8451fe9e8, 65889 MiB, 100 %\n5, GPU-05b072a6-c7df-b5ff-fd5e-430955c01aaa, 15380 MiB, 0 %\n6, GPU-878d9d22-834d-c791-2957-c67c72479ed5, 62562 MiB, 73 %\n7, GPU-b8329079-b7eb-db97-10f9-10579c408705, 57656 MiB, 75 %",
+    "apps": "GPU-7b4aa17b-1dd7-9b93-2f14-79f02ac00ff5, /data-training/lpy/comfyui-h3/env-fast/bin/python, 416 MiB\nGPU-7b4aa17b-1dd7-9b93-2f14-79f02ac00ff5, /home/lyt/miniconda3/envs/lyt_isaac50/bin/python, 6896 MiB\nGPU-7b4aa17b-1dd7-9b93-2f14-79f02ac00ff5, VLLM::EngineCore, 54714 MiB\nGPU-34981d15-d4cf-c01a-6806-cf9ec6fad89d, /data-training/lpy/comfyui-h3/env-fast/bin/python, 416 MiB\nGPU-34981d15-d4cf-c01a-6806-cf9ec6fad89d, /data-training/zz/claude_robot_rl/envs/maniskill3/bin/python, 7884 MiB\nGPU-6ebf0dad-3ec7-7770-e361-bc0cd524011d, /data-training/lpy/comfyui-h3/env-fast/bin/python, 416 MiB\nGPU-6ebf0dad-3ec7-7770-e361-bc0cd524011d, /data-training/lpy/comfyui-h3/env-fast/bin/python, 416 MiB\nGPU-6ebf0dad-3ec7-7770-e361-bc0cd524011d, /home/lyt/miniconda3/envs/lyt_isaac50/bin/python, 7456 MiB\nGPU-6ebf0dad-3ec7-7770-e361-bc0cd524011d, /data-training/zz/claude_robot_rl/envs/maniskill3/bin/python, 13582 MiB\nGPU-635e5f6a-94d3-1343-2305-4855401e619e, /data-training/lpy/comfyui-h3/env-fast/bin/python, 416 MiB\nGPU-635e5f6a-94d3-1343-2305-4855401e619e, ./build-cuda/bin/llama-server, 8964 MiB\nGPU-635e5f6a-94d3-1343-2305-4855401e619e, build-cuda/bin/llama-server, 16692 MiB\nGPU-635e5f6a-94d3-1343-2305-4855401e619e, /root/kissqy_training/engine/.venv/bin/python, 2846 MiB\nGPU-df044d70-bfa8-5b77-067e-16e8451fe9e8, /data-training/lpy/comfyui-h3/env-fast/bin/python, 416 MiB\nGPU-df044d70-bfa8-5b77-067e-16e8451fe9e8, /data-training/zz/claude_robot_rl/envs/maniskill3/bin/python, 11792 MiB\nGPU-df044d70-bfa8-5b77-067e-16e8451fe9e8, /root/kissqy_training/engine/.venv/bin/python, 2984 MiB\nGPU-05b072a6-c7df-b5ff-fd5e-430955c01aaa, /data-training/lpy/comfyui-h3/env-fast/bin/python, 416 MiB\nGPU-05b072a6-c7df-b5ff-fd5e-430955c01aaa, /data-training/lpy/dba/.venv-tts/bin/python, 3782 MiB\nGPU-05b072a6-c7df-b5ff-fd5e-430955c01aaa, /data-training/lpy/dba/.venv-asr/bin/python, 2406 MiB\nGPU-05b072a6-c7df-b5ff-fd5e-430955c01aaa, VLLM::EngineCore, 5250 MiB\nGPU-05b072a6-c7df-b5ff-fd5e-430955c01aaa, VLLM::EngineCore, 53860 MiB\nGPU-878d9d22-834d-c791-2957-c67c72479ed5, /data-training/lpy/comfyui-h3/env-fast/bin/python, 416 MiB\nGPU-878d9d22-834d-c791-2957-c67c72479ed5, /data-training/lpy/world-crafter-qwen/build-cuda/bin/llama-server, 10832 MiB\nGPU-878d9d22-834d-c791-2957-c67c72479ed5, /data-training/zz/claude_robot_rl/envs/maniskill3/bin/python, 7290 MiB\nGPU-b8329079-b7eb-db97-10f9-10579c408705, /data-training/lpy/comfyui-h3/env-fast/bin/python, 416 MiB\nGPU-b8329079-b7eb-db97-10f9-10579c408705, /data-training/lpy/world-crafter-qwen/build-cuda/bin/llama-server, 2666 MiB\nGPU-b8329079-b7eb-db97-10f9-10579c408705, /data-training/lpy/world-crafter-qwen/build-cuda/bin/llama-server, 10832 MiB\nGPU-b8329079-b7eb-db97-10f9-10579c408705, /data-training/zz/claude_robot_rl/envs/maniskill3/bin/python, 9022 MiB\nGPU-b8329079-b7eb-db97-10f9-10579c408705, /root/kissqy_training/engine/.venv/bin/python, 494 MiB",
+    "budget": {
+      "training_attempted": 8532480,
+      "training_completed": 8532480,
+      "evaluation_attempted": 184320,
+      "evaluation_completed": 184320,
+      "physical_attempted": 8716800,
+      "physical_completed": 8716800,
+      "main_attempted": 106624,
+      "main_completed": 85233,
+      "critic_attempted": 106624,
+      "critic_completed": 14303,
+      "roi_attempted": 5935,
+      "roi_completed": 5051,
+      "optimizer_attempted": 219183,
+      "optimizer_completed": 104587,
+      "training_cap": 50000000,
+      "evaluation_cap": 1044480,
+      "optimizer_cap": 1289112,
+      "physical_cap": 51044480,
+      "phase": "train",
+      "updated": 1796132933.679253
+    },
+    "assets": {
+      "asset_cache.py": [],
+      "parent_v52.py": [
+        "    visdex_scale: float,",
+        "                scale=[visdex_scale] * 3,",
+        "                    scale=[visdex_scale] * 3,",
+        "                    scale=[visdex_scale] * 3,",
+        "            scale=[visdex_scale] * 3,",
+        "    # source VisDex mesh. Keep the distribution centered on the 0.50 base",
+        "    visdex_scale_multiplier_range: Sequence[float] = (0.80, 1.20)",
+        "    visdex_scale_factor: float = 0.50",
+        "        self.all_visdex_texture_paths = self._discover_texture_paths(",
+        "    def _get_visdex_scaled_bounds(cls, model_id: str, scale: float) -> np.ndarray:",
+        "                    f\"Could not find visual/collision mesh for VisDex model: {model_id}\"",
+        "        return cls._visdex_bounds_cache[model_id] * float(scale)",
+        "            (VISDEX_RESET_CATEGORY_INITIAL, self.reset_state_path_initial),",
+        "            (VISDEX_RESET_CATEGORY_PREGRASP, self.reset_state_path_pregrasp),",
+        "            (VISDEX_RESET_CATEGORY_GRASPED, self.reset_state_path_grasped),",
+        "            (VISDEX_RESET_CATEGORY_LIFTED, self.reset_state_path_lifted),",
+        "        if not self.all_visdex_texture_paths:",
+        "        self._load_texture_cache(self.all_visdex_texture_paths)",
+        "                self.all_visdex_texture_paths,",
+        "                    low=self.domain_randomization_config.visdex_scale_multiplier_range[0],"
+      ]
+    }
+  }
+}

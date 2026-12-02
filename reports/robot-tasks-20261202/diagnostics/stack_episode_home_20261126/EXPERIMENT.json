@@ -1,0 +1,40 @@
+{
+  "initialization": "random_model_empty_adam",
+  "parent_checkpoint": null,
+  "training_seed": 20261125,
+  "authorized_model_step_cap": 36864,
+  "batch": {
+    "num_envs": 128,
+    "rollout": 96,
+    "rounds": 3,
+    "planned_model_steps": 36864,
+    "minibatch_size": 384,
+    "num_minibatches": 32,
+    "update_epochs": 8,
+    "max_optimizer_updates": 768
+  },
+  "curriculum": {
+    "normal": 0.5,
+    "empty_closed": 0.3,
+    "placed_away_from_home": 0.2
+  },
+  "home": {
+    "actual_arm_l2_lt": 0.2,
+    "actual_arm_abs_velocity_max_lt": 0.2,
+    "consecutive_controls": 10,
+    "released_stable_stack_required": true,
+    "target": "actual seven-joint episode start or paired placed-source reset",
+    "shaped_term": "8 - mean absolute joint error - 2 * table contact",
+    "physical_hold_and_speed_acceptance": true
+  },
+  "episode_horizon": 320,
+  "control": "absolute gripper q=.455*(clip(a)+1); original delta arm unchanged",
+  "control_freq": 20,
+  "task_version": "RM75StackTowerGraspEpisodeHome-v1",
+  "reward_sha256": "abce1523faead623acf2137613cdea4a5349e601d9bd537ccc6a6f38f23fd30b",
+  "authorization": {
+    "authorized": false,
+    "reason": "Offline HOME candidate only"
+  },
+  "experiment_design": "Episode-specific HOME target and mean absolute arm error during the existing stable released stack phase."
+}

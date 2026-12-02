@@ -1,0 +1,62 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T18:05:52.438499+08:00",
+  "finished": "2026-11-26T18:05:53.231964+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "queue": "/myhome/lpy/claude_exp_queue_20261027/claude_queue",
+    "latest": [
+      {
+        "id": "pa_grasp_retry_baseline_7009_20261125_r1",
+        "status": "completed",
+        "exit_code": 0,
+        "gpu": 0,
+        "finished": 1795602853.092412,
+        "reason": null,
+        "lease": "/myhome/lpy/claude_gpu_leases/gpu0_queue_pa_grasp_retry_baseline_7009_20261125_r1/owner.json",
+        "lease_status": "idle"
+      },
+      {
+        "id": "pa_grasp_retry_short_7009_20261125_r1",
+        "status": "failed",
+        "exit_code": 1,
+        "gpu": 0,
+        "finished": 1795605965.0924597,
+        "reason": null,
+        "lease": "/myhome/lpy/claude_gpu_leases/gpu0_queue_pa_grasp_retry_short_7009_20261125_r1/owner.json",
+        "lease_status": "idle"
+      },
+      {
+        "id": "pa_grasp_retry_short_7009_20261125_r2",
+        "status": "completed",
+        "exit_code": 0,
+        "gpu": 0,
+        "finished": 1795606974.0457633,
+        "reason": null,
+        "lease": "/myhome/lpy/claude_gpu_leases/gpu0_queue_pa_grasp_retry_short_7009_20261125_r2/owner.json",
+        "lease_status": "idle"
+      },
+      {
+        "id": "pa_grasp_retry_ablate_hold_7009_20261125_r1",
+        "status": "failed",
+        "exit_code": 1,
+        "gpu": 0,
+        "finished": 1795617800.877918,
+        "reason": null,
+        "lease": "/myhome/lpy/claude_gpu_leases/gpu0_queue_pa_grasp_retry_ablate_hold_7009_20261125_r1/owner.json",
+        "lease_status": "idle"
+      },
+      {
+        "id": "pa_grasp_retry_ablate_weight_7009_20261125_r1",
+        "status": "failed",
+        "exit_code": 1,
+        "gpu": 0,
+        "finished": 1795617943.7707245,
+        "reason": null,
+        "lease": "/myhome/lpy/claude_gpu_leases/gpu0_queue_pa_grasp_retry_ablate_weight_7009_20261125_r1/owner.json",
+        "lease_status": "idle"
+      }
+    ]
+  }
+}

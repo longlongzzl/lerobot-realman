@@ -1,0 +1,30 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T14:38:35.692800+08:00",
+  "finished": "2026-12-01T14:38:36.213064+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "task.py": [
+      "'from episode_home_progress import EpisodeHomeProgress, PROGRESS_REWARD_PER_RAD'",
+      "'        self._home_progress = EpisodeHomeProgress(self.num_envs, self.device)'",
+      "'        progress = self._home_progress.update(self._elapsed_steps, error_mean, stable)'",
+      "'        reward = carry_reward + current.float() + 8. * event.float()'",
+      "'                    home_stable_grasp=stable, home_progress=progress, home_reward=reward)'",
+      "'        self._home_progress.reset(env_idx)'"
+    ],
+    "train.py": [
+      "\"assert not any('checkpoint' in arg.lower() for arg in sys.argv[1:])\"",
+      "\"                'home_toward_fraction': (info['home_progress'] > 1e-5).float(),\"",
+      "\"                'mean_abs_home_progress_rad': info['home_progress'].abs(),\"",
+      "\"if PHASE != 'heldout':\"",
+      "\"    assert not any(a.startswith('--ppo.checkpoint') for a in sys.argv)\""
+    ],
+    "runtime/lerobot_sim2real/rl/ppo_rgb.py": [
+      "'    if args.checkpoint:'",
+      "'                        roi_debug_dir = os.path.dirname(args.checkpoint) if args.checkpoint else \"runs/roi_debug\"'",
+      "'        if iteration < args.alpha* 1000 :'",
+      "'                                          deterministic=True, alpha=0.0)'"
+    ]
+  }
+}

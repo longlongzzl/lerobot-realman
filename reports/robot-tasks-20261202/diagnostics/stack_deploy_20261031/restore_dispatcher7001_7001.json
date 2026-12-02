@@ -1,0 +1,8 @@
+{
+  "host": "7001",
+  "started": "2026-11-30T20:54:26.344645+08:00",
+  "finished": "2026-11-30T20:54:27.354510+08:00",
+  "rc": 1,
+  "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 16, in <module>\nAssertionError\n",
+  "stdout": ""
+}

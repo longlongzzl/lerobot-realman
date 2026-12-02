@@ -1,0 +1,21 @@
+{
+  "kind": "frozen_policy_cabinet_evaluation",
+  "weight": "1e6c12cf96facc1a2ac3f5ae700a2dd9fa3cbf29c0052638133ef19c4f3f780c",
+  "tuned_weight": "e445ce818277982eefb15c755d86fb222e6c0a491fa7cc44c78f0fccc9391f65",
+  "mass_kg": [
+    1,
+    5,
+    15
+  ],
+  "larger_mass_kg": [
+    5,
+    15
+  ],
+  "table_mu": 0.5,
+  "seeds": [
+    761101,
+    761102
+  ],
+  "training_cap_per_arm": 0,
+  "evaluation_steps": 230400
+}

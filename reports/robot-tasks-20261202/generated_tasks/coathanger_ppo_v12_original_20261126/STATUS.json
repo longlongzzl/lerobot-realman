@@ -1,0 +1,290 @@
+{
+  "id": "hanger_ppo_v12_original_realview_s2_2222_20261126_r1",
+  "status": "running",
+  "priority": 10,
+  "priority_tier_requested": 1,
+  "gpu": 0,
+  "reason": null,
+  "exit_code": null,
+  "worker_pid": null,
+  "supervisor_pid": 1976251,
+  "BASELINE_SPENT.json": {
+    "native_transitions_attempted": 8141184,
+    "native_transitions_completed": 8141056,
+    "reconfigure_attempts": 196,
+    "adam_attempted": 21780,
+    "adam_updates": 21780,
+    "training_steps": 8064000
+  },
+  "NATIVE_GATE.json": {
+    "passed": true,
+    "delta_gripper": true,
+    "standard_camera_DR": true,
+    "reward_sha256": "7cc7c903a33d3eab131571df9b4ded6e7017210a793395e25f6c1222698c4a5c",
+    "new_optimizer_updates": 0,
+    "spent_at_gate": {
+      "native_transitions_attempted": 8192,
+      "native_transitions_completed": 8192,
+      "reconfigure_attempts": 11,
+      "adam_attempted": 0,
+      "adam_updates": 0,
+      "training_steps": 0
+    }
+  },
+  "STARTUP_CLAIM.json": {
+    "pid": 1976258,
+    "at": 1795682106.745535,
+    "revision": "hanger-ppo-v12-original-realview-r1"
+  },
+  "INITIALIZATION.json": {
+    "seed": 2,
+    "checkpoint": null,
+    "model_digest": "ea4cdaf1bd904b7b077dcac41e4dec62607359772cb569fe111f14a39379f694",
+    "model_tensors": 19,
+    "optimizer_states": 0,
+    "global_step": 0,
+    "Ours_weights_loaded": false,
+    "old_PPO_weights_loaded": false
+  },
+  "latest_health": {
+    "iteration": 525,
+    "step": 8064000,
+    "actual": 33,
+    "planned": 64,
+    "kl": 0.23877878487110138,
+    "memory": {
+      "process_mib": 10371,
+      "allocated_mib": 1226.71240234375,
+      "reserved_mib": 2868.0
+    },
+    "elapsed": 12961.397400090005,
+    "sps": 622.1551382807386
+  },
+  "train_log_tail": "g: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nB1_HEALTH {\"iteration\": 524, \"step\": 8048640, \"actual\": 26, \"planned\": 64, \"kl\": 0.261124849319458, \"memory\": {\"process_mib\": 10371, \"allocated_mib\": 1220.9716796875, \"reserved_mib\": 2868.0}, \"elapsed\": 12940.8929661219, \"sps\": 621.9539883536465}\nB3_BASELINE_UPDATE_WARNING {\"iteration\": 524, \"step\": 8048640, \"actual\": 26, \"planned\": 64, \"kl\": 0.261124849319458, \"memory\": {\"process_mib\": 10371, \"allocated_mib\": 1220.9716796875, \"reserved_mib\": 2868.0}, \"elapsed\": 12940.8929661219, \"sps\": 621.9539883536465}\nSPS: 622\nEpoch: 525, global_step=8048640\n/data4/py/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nB1_HEALTH {\"iteration\": 525, \"step\": 8064000, \"actual\": 33, \"planned\": 64, \"kl\": 0.23877878487110138, \"memory\": {\"process_mib\": 10371, \"allocated_mib\": 1226.71240234375, \"reserved_mib\": 2868.0}, \"elapsed\": 12961.397400090005, \"sps\": 622.1551382807386}\nSPS: 622\nEpoch: 526, global_step=8064000\n/data4/py/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n",
+  "verified_at": 1795695081.2664573,
+  "NATIVE_V12.json": {
+    "revision": "hanger-ppo-v12-original-realview-r1",
+    "effective_mode": "normalized_dense",
+    "lanes": 128,
+    "normalized_divisor": 12.0,
+    "training_seed": 2,
+    "raw_mean": 0.02579662948846817,
+    "core_sha256": "ea51c54562a60359c723fc2caec31fb1684f928dfd4e1c404a4b1cfca1b1d824",
+    "adapter_sha256": "80f53dcaa4a3ef95f7517d01b77545433245e33538978fb9473722ee7ca25cae"
+  },
+  "BASELINE_STAGE_COUNTS.json": {
+    "gate": {
+      "lane_controls": 8192,
+      "grasp_frames": 0,
+      "lift3cm_frames": 0,
+      "success_frames": 0,
+      "aligned_held_frames": 0,
+      "release_ready_frames": 0,
+      "saturated_gripper_frames": 0
+    },
+    "training": {
+      "lane_controls": 8064000,
+      "grasp_frames": 605469,
+      "lift3cm_frames": 3474,
+      "success_frames": 0,
+      "aligned_held_frames": 116,
+      "release_ready_frames": 0,
+      "saturated_gripper_frames": 3666379
+    },
+    "validation": {
+      "lane_controls": 64000,
+      "grasp_frames": 6478,
+      "lift3cm_frames": 8,
+      "success_frames": 0,
+      "aligned_held_frames": 0,
+      "release_ready_frames": 0,
+      "saturated_gripper_frames": 28103
+    }
+  },
+  "EVALUATION_PROGRESS.jsonl": [
+    {
+      "step": 2304000,
+      "episodes": 32,
+      "success_at_end": 0.0,
+      "phase": "validation",
+      "metrics": {
+        "lane_controls": 6400,
+        "grasp_frames": 42,
+        "lift3cm_frames": 0,
+        "success_frames": 0,
+        "aligned_held_frames": 0,
+        "release_ready_frames": 0,
+        "saturated_gripper_frames": 1507
+      }
+    },
+    {
+      "step": 3072000,
+      "episodes": 32,
+      "success_at_end": 0.0,
+      "phase": "validation",
+      "metrics": {
+        "lane_controls": 6400,
+        "grasp_frames": 26,
+        "lift3cm_frames": 2,
+        "success_frames": 0,
+        "aligned_held_frames": 0,
+        "release_ready_frames": 0,
+        "saturated_gripper_frames": 1684
+      }
+    },
+    {
+      "step": 3840000,
+      "episodes": 32,
+      "success_at_end": 0.0,
+      "phase": "validation",
+      "metrics": {
+        "lane_controls": 6400,
+        "grasp_frames": 294,
+        "lift3cm_frames": 1,
+        "success_frames": 0,
+        "aligned_held_frames": 0,
+        "release_ready_frames": 0,
+        "saturated_gripper_frames": 3425
+      }
+    },
+    {
+      "step": 4608000,
+      "episodes": 32,
+      "success_at_end": 0.0,
+      "phase": "validation",
+      "metrics": {
+        "lane_controls": 6400,
+        "grasp_frames": 215,
+        "lift3cm_frames": 0,
+        "success_frames": 0,
+        "aligned_held_frames": 0,
+        "release_ready_frames": 0,
+        "saturated_gripper_frames": 3368
+      }
+    },
+    {
+      "step": 5376000,
+      "episodes": 32,
+      "success_at_end": 0.0,
+      "phase": "validation",
+      "metrics": {
+        "lane_controls": 6400,
+        "grasp_frames": 1288,
+        "lift3cm_frames": 0,
+        "success_frames": 0,
+        "aligned_held_frames": 0,
+        "release_ready_frames": 0,
+        "saturated_gripper_frames": 4080
+      }
+    },
+    {
+      "step": 6144000,
+      "episodes": 32,
+      "success_at_end": 0.0,
+      "phase": "validation",
+      "metrics": {
+        "lane_controls": 6400,
+        "grasp_frames": 1570,
+        "lift3cm_frames": 0,
+        "success_frames": 0,
+        "aligned_held_frames": 0,
+        "release_ready_frames": 0,
+        "saturated_gripper_frames": 4052
+      }
+    },
+    {
+      "step": 6912000,
+      "episodes": 32,
+      "success_at_end": 0.0,
+      "phase": "validation",
+      "metrics": {
+        "lane_controls": 6400,
+        "grasp_frames": 811,
+        "lift3cm_frames": 0,
+        "success_frames": 0,
+        "aligned_held_frames": 0,
+        "release_ready_frames": 0,
+        "saturated_gripper_frames": 3509
+      }
+    },
+    {
+      "step": 7680000,
+      "episodes": 32,
+      "success_at_end": 0.0,
+      "phase": "validation",
+      "metrics": {
+        "lane_controls": 6400,
+        "grasp_frames": 2181,
+        "lift3cm_frames": 5,
+        "success_frames": 0,
+        "aligned_held_frames": 0,
+        "release_ready_frames": 0,
+        "saturated_gripper_frames": 3475
+      }
+    }
+  ],
+  "GRASP_LIFT_EVAL.jsonl": [
+    {
+      "episodes": 4,
+      "ever_grasped": 2,
+      "ever_held_clear_5mm": 1,
+      "ever_held_clear_3cm": 1,
+      "final_success": 0
+    },
+    {
+      "episodes": 4,
+      "ever_grasped": 2,
+      "ever_held_clear_5mm": 2,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0
+    },
+    {
+      "episodes": 4,
+      "ever_grasped": 2,
+      "ever_held_clear_5mm": 2,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0
+    },
+    {
+      "episodes": 4,
+      "ever_grasped": 3,
+      "ever_held_clear_5mm": 3,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0
+    },
+    {
+      "episodes": 4,
+      "ever_grasped": 3,
+      "ever_held_clear_5mm": 3,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0
+    },
+    {
+      "episodes": 4,
+      "ever_grasped": 2,
+      "ever_held_clear_5mm": 2,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0
+    },
+    {
+      "episodes": 4,
+      "ever_grasped": 2,
+      "ever_held_clear_5mm": 2,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0
+    },
+    {
+      "episodes": 4,
+      "ever_grasped": 3,
+      "ever_held_clear_5mm": 3,
+      "ever_held_clear_3cm": 0,
+      "final_success": 0
+    }
+  ],
+  "matched_initial_weights": true,
+  "checkpoints": [
+    "runs/resume.pt",
+    "runs/best.pt",
+    "runs/handoff3.pt"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "host": "22",
+  "started": "2026-11-27T00:40:13.906303+08:00",
+  "finished": "2026-11-27T00:40:21.716298+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "ours_pick_aligned_home_22_20261127_r3",
+    "status": "queued",
+    "gpu": 1,
+    "guard": 26540,
+    "parent": "ours_pick_aligned_home_22_20261126_r1",
+    "parent_checkpoint": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261126_r1/runs/ours_pick_aligned_home_22_20261126_r1_1/ckpt_101_success0.000.pt",
+    "parent_checkpoint_sha256": "d1d43ee97aa083b38c81c9e033554e6bb8a679882eed55dac6b28660e3931280",
+    "checkpoint_model_steps": 4096000,
+    "charged_steps": 4751360,
+    "remaining_steps": 121077760,
+    "cumulative_cap": 125829120,
+    "fresh_adam": true,
+    "rng_restored": false,
+    "model_tensors": 60
+  }
+}

@@ -1,0 +1,964 @@
+{
+  "id": "df0020961cdf4bcd9fe9feca6f44f587",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "eval_tower_green_postlift_1230_fixed_2222_20261126": {
+      "ordered_lifts": 5,
+      "max_reconstruction_error": 4.76837158203125e-07,
+      "controls": {
+        "far_held": 453,
+        "table_debit": 0,
+        "below_red_top": 396,
+        "below_without_debit": 396,
+        "below_in_horizontal_range": 0
+      },
+      "episodes": {
+        "far_held": 5,
+        "table_debit": 0,
+        "below_red_top": 5,
+        "below_without_debit": 5,
+        "below_in_horizontal_range": 0
+      },
+      "rows": [
+        {
+          "seed": 30001,
+          "lane": 16,
+          "far_held": 30,
+          "table_debit": 0,
+          "below_red_top": 30,
+          "below_without_debit": 30,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -32.993920147418976
+        },
+        {
+          "seed": 30002,
+          "lane": 16,
+          "far_held": 80,
+          "table_debit": 0,
+          "below_red_top": 80,
+          "below_without_debit": 80,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -29.7306627035141
+        },
+        {
+          "seed": 30004,
+          "lane": 31,
+          "far_held": 183,
+          "table_debit": 0,
+          "below_red_top": 126,
+          "below_without_debit": 126,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -16.983352601528168
+        },
+        {
+          "seed": 30008,
+          "lane": 15,
+          "far_held": 1,
+          "table_debit": 0,
+          "below_red_top": 1,
+          "below_without_debit": 1,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -36.35665401816368
+        },
+        {
+          "seed": 30008,
+          "lane": 23,
+          "far_held": 159,
+          "table_debit": 0,
+          "below_red_top": 159,
+          "below_without_debit": 159,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -34.91726145148277
+        }
+      ]
+    },
+    "eval_tower_green_postlift_1394_fixed_2222_20261126": {
+      "ordered_lifts": 19,
+      "max_reconstruction_error": 4.76837158203125e-07,
+      "controls": {
+        "far_held": 1244,
+        "table_debit": 34,
+        "below_red_top": 1233,
+        "below_without_debit": 1199,
+        "below_in_horizontal_range": 50
+      },
+      "episodes": {
+        "far_held": 18,
+        "table_debit": 6,
+        "below_red_top": 18,
+        "below_without_debit": 18,
+        "below_in_horizontal_range": 8
+      },
+      "rows": [
+        {
+          "seed": 30001,
+          "lane": 19,
+          "far_held": 206,
+          "table_debit": 0,
+          "below_red_top": 206,
+          "below_without_debit": 206,
+          "below_in_horizontal_range": 4,
+          "min_gap_without_debit_mm": -44.5530042052269
+        },
+        {
+          "seed": 30002,
+          "lane": 13,
+          "far_held": 10,
+          "table_debit": 0,
+          "below_red_top": 10,
+          "below_without_debit": 10,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -22.72982895374298
+        },
+        {
+          "seed": 30003,
+          "lane": 7,
+          "far_held": 70,
+          "table_debit": 10,
+          "below_red_top": 70,
+          "below_without_debit": 60,
+          "below_in_horizontal_range": 2,
+          "min_gap_without_debit_mm": -49.79107528924942
+        },
+        {
+          "seed": 30003,
+          "lane": 14,
+          "far_held": 74,
+          "table_debit": 0,
+          "below_red_top": 74,
+          "below_without_debit": 74,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -44.183891266584396
+        },
+        {
+          "seed": 30003,
+          "lane": 18,
+          "far_held": 69,
+          "table_debit": 0,
+          "below_red_top": 69,
+          "below_without_debit": 69,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -28.161048889160156
+        },
+        {
+          "seed": 30004,
+          "lane": 13,
+          "far_held": 29,
+          "table_debit": 1,
+          "below_red_top": 29,
+          "below_without_debit": 28,
+          "below_in_horizontal_range": 1,
+          "min_gap_without_debit_mm": -47.99148440361023
+        },
+        {
+          "seed": 30005,
+          "lane": 5,
+          "far_held": 61,
+          "table_debit": 6,
+          "below_red_top": 54,
+          "below_without_debit": 48,
+          "below_in_horizontal_range": 9,
+          "min_gap_without_debit_mm": -45.48650234937668
+        },
+        {
+          "seed": 30005,
+          "lane": 6,
+          "far_held": 127,
+          "table_debit": 0,
+          "below_red_top": 127,
+          "below_without_debit": 127,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -45.40979862213135
+        },
+        {
+          "seed": 30005,
+          "lane": 15,
+          "far_held": 121,
+          "table_debit": 4,
+          "below_red_top": 117,
+          "below_without_debit": 113,
+          "below_in_horizontal_range": 29,
+          "min_gap_without_debit_mm": -45.53857073187828
+        },
+        {
+          "seed": 30005,
+          "lane": 19,
+          "far_held": 0,
+          "table_debit": 0,
+          "below_red_top": 0,
+          "below_without_debit": 0,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": null
+        },
+        {
+          "seed": 30006,
+          "lane": 3,
+          "far_held": 30,
+          "table_debit": 0,
+          "below_red_top": 30,
+          "below_without_debit": 30,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -28.678633272647858
+        },
+        {
+          "seed": 30006,
+          "lane": 6,
+          "far_held": 29,
+          "table_debit": 11,
+          "below_red_top": 29,
+          "below_without_debit": 18,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -44.34213042259216
+        },
+        {
+          "seed": 30006,
+          "lane": 8,
+          "far_held": 9,
+          "table_debit": 0,
+          "below_red_top": 9,
+          "below_without_debit": 9,
+          "below_in_horizontal_range": 1,
+          "min_gap_without_debit_mm": -26.81257575750351
+        },
+        {
+          "seed": 30006,
+          "lane": 23,
+          "far_held": 46,
+          "table_debit": 0,
+          "below_red_top": 46,
+          "below_without_debit": 46,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -26.543110609054565
+        },
+        {
+          "seed": 30007,
+          "lane": 14,
+          "far_held": 171,
+          "table_debit": 0,
+          "below_red_top": 171,
+          "below_without_debit": 171,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -41.703835129737854
+        },
+        {
+          "seed": 30007,
+          "lane": 23,
+          "far_held": 5,
+          "table_debit": 0,
+          "below_red_top": 5,
+          "below_without_debit": 5,
+          "below_in_horizontal_range": 1,
+          "min_gap_without_debit_mm": -21.215811371803284
+        },
+        {
+          "seed": 30008,
+          "lane": 3,
+          "far_held": 167,
+          "table_debit": 0,
+          "below_red_top": 167,
+          "below_without_debit": 167,
+          "below_in_horizontal_range": 3,
+          "min_gap_without_debit_mm": -44.27763447165489
+        },
+        {
+          "seed": 30008,
+          "lane": 10,
+          "far_held": 19,
+          "table_debit": 2,
+          "below_red_top": 19,
+          "below_without_debit": 17,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -48.50614815950394
+        },
+        {
+          "seed": 30008,
+          "lane": 16,
+          "far_held": 1,
+          "table_debit": 0,
+          "below_red_top": 1,
+          "below_without_debit": 1,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -23.7698033452034
+        }
+      ]
+    },
+    "eval_tower_green_postlift_1640_fixed_2222_20261126": {
+      "ordered_lifts": 21,
+      "max_reconstruction_error": 4.76837158203125e-07,
+      "controls": {
+        "far_held": 1136,
+        "table_debit": 87,
+        "below_red_top": 920,
+        "below_without_debit": 833,
+        "below_in_horizontal_range": 18
+      },
+      "episodes": {
+        "far_held": 21,
+        "table_debit": 7,
+        "below_red_top": 21,
+        "below_without_debit": 21,
+        "below_in_horizontal_range": 3
+      },
+      "rows": [
+        {
+          "seed": 30001,
+          "lane": 2,
+          "far_held": 3,
+          "table_debit": 0,
+          "below_red_top": 3,
+          "below_without_debit": 3,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -29.155489057302475
+        },
+        {
+          "seed": 30001,
+          "lane": 5,
+          "far_held": 8,
+          "table_debit": 0,
+          "below_red_top": 8,
+          "below_without_debit": 8,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -24.909108877182007
+        },
+        {
+          "seed": 30001,
+          "lane": 19,
+          "far_held": 13,
+          "table_debit": 0,
+          "below_red_top": 13,
+          "below_without_debit": 13,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -20.865321159362793
+        },
+        {
+          "seed": 30002,
+          "lane": 12,
+          "far_held": 30,
+          "table_debit": 0,
+          "below_red_top": 30,
+          "below_without_debit": 30,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -14.098122715950012
+        },
+        {
+          "seed": 30002,
+          "lane": 27,
+          "far_held": 37,
+          "table_debit": 9,
+          "below_red_top": 37,
+          "below_without_debit": 28,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -49.65502768754959
+        },
+        {
+          "seed": 30003,
+          "lane": 12,
+          "far_held": 12,
+          "table_debit": 0,
+          "below_red_top": 12,
+          "below_without_debit": 12,
+          "below_in_horizontal_range": 1,
+          "min_gap_without_debit_mm": -27.434609830379486
+        },
+        {
+          "seed": 30003,
+          "lane": 27,
+          "far_held": 70,
+          "table_debit": 26,
+          "below_red_top": 70,
+          "below_without_debit": 44,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -44.264450669288635
+        },
+        {
+          "seed": 30004,
+          "lane": 6,
+          "far_held": 89,
+          "table_debit": 12,
+          "below_red_top": 89,
+          "below_without_debit": 77,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -42.72713139653206
+        },
+        {
+          "seed": 30005,
+          "lane": 5,
+          "far_held": 166,
+          "table_debit": 0,
+          "below_red_top": 143,
+          "below_without_debit": 143,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -19.481390714645386
+        },
+        {
+          "seed": 30005,
+          "lane": 19,
+          "far_held": 119,
+          "table_debit": 19,
+          "below_red_top": 92,
+          "below_without_debit": 73,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -43.59777271747589
+        },
+        {
+          "seed": 30005,
+          "lane": 22,
+          "far_held": 96,
+          "table_debit": 5,
+          "below_red_top": 96,
+          "below_without_debit": 91,
+          "below_in_horizontal_range": 3,
+          "min_gap_without_debit_mm": -47.927454113960266
+        },
+        {
+          "seed": 30006,
+          "lane": 31,
+          "far_held": 150,
+          "table_debit": 0,
+          "below_red_top": 9,
+          "below_without_debit": 9,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -4.5529380440711975
+        },
+        {
+          "seed": 30007,
+          "lane": 4,
+          "far_held": 8,
+          "table_debit": 0,
+          "below_red_top": 8,
+          "below_without_debit": 8,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -25.296330451965332
+        },
+        {
+          "seed": 30007,
+          "lane": 13,
+          "far_held": 13,
+          "table_debit": 0,
+          "below_red_top": 13,
+          "below_without_debit": 13,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -25.541380047798157
+        },
+        {
+          "seed": 30007,
+          "lane": 14,
+          "far_held": 36,
+          "table_debit": 0,
+          "below_red_top": 36,
+          "below_without_debit": 36,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -21.859027445316315
+        },
+        {
+          "seed": 30007,
+          "lane": 25,
+          "far_held": 55,
+          "table_debit": 0,
+          "below_red_top": 30,
+          "below_without_debit": 30,
+          "below_in_horizontal_range": 14,
+          "min_gap_without_debit_mm": -11.808052659034729
+        },
+        {
+          "seed": 30008,
+          "lane": 9,
+          "far_held": 25,
+          "table_debit": 4,
+          "below_red_top": 25,
+          "below_without_debit": 21,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -46.04148864746094
+        },
+        {
+          "seed": 30008,
+          "lane": 14,
+          "far_held": 102,
+          "table_debit": 12,
+          "below_red_top": 102,
+          "below_without_debit": 90,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -47.85625636577606
+        },
+        {
+          "seed": 30008,
+          "lane": 27,
+          "far_held": 6,
+          "table_debit": 0,
+          "below_red_top": 6,
+          "below_without_debit": 6,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -26.586003601551056
+        },
+        {
+          "seed": 30008,
+          "lane": 28,
+          "far_held": 96,
+          "table_debit": 0,
+          "below_red_top": 96,
+          "below_without_debit": 96,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -23.865215480327606
+        },
+        {
+          "seed": 30008,
+          "lane": 30,
+          "far_held": 2,
+          "table_debit": 0,
+          "below_red_top": 2,
+          "below_without_debit": 2,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -20.249947905540466
+        }
+      ]
+    },
+    "eval_tower_green_postlift_2441_fixed_2222_20261126": {
+      "ordered_lifts": 42,
+      "max_reconstruction_error": 4.76837158203125e-07,
+      "controls": {
+        "far_held": 2492,
+        "table_debit": 9,
+        "below_red_top": 2479,
+        "below_without_debit": 2470,
+        "below_in_horizontal_range": 143
+      },
+      "episodes": {
+        "far_held": 41,
+        "table_debit": 3,
+        "below_red_top": 41,
+        "below_without_debit": 41,
+        "below_in_horizontal_range": 12
+      },
+      "rows": [
+        {
+          "seed": 30001,
+          "lane": 12,
+          "far_held": 11,
+          "table_debit": 0,
+          "below_red_top": 11,
+          "below_without_debit": 11,
+          "below_in_horizontal_range": 2,
+          "min_gap_without_debit_mm": -27.510546147823334
+        },
+        {
+          "seed": 30001,
+          "lane": 14,
+          "far_held": 84,
+          "table_debit": 0,
+          "below_red_top": 84,
+          "below_without_debit": 84,
+          "below_in_horizontal_range": 1,
+          "min_gap_without_debit_mm": -17.647571861743927
+        },
+        {
+          "seed": 30001,
+          "lane": 31,
+          "far_held": 3,
+          "table_debit": 0,
+          "below_red_top": 3,
+          "below_without_debit": 3,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -32.83609077334404
+        },
+        {
+          "seed": 30002,
+          "lane": 10,
+          "far_held": 34,
+          "table_debit": 4,
+          "below_red_top": 30,
+          "below_without_debit": 26,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -48.09556156396866
+        },
+        {
+          "seed": 30002,
+          "lane": 12,
+          "far_held": 182,
+          "table_debit": 0,
+          "below_red_top": 182,
+          "below_without_debit": 182,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -17.996609210968018
+        },
+        {
+          "seed": 30003,
+          "lane": 7,
+          "far_held": 168,
+          "table_debit": 0,
+          "below_red_top": 168,
+          "below_without_debit": 168,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -12.979969382286072
+        },
+        {
+          "seed": 30003,
+          "lane": 8,
+          "far_held": 29,
+          "table_debit": 0,
+          "below_red_top": 29,
+          "below_without_debit": 29,
+          "below_in_horizontal_range": 8,
+          "min_gap_without_debit_mm": -21.42707258462906
+        },
+        {
+          "seed": 30003,
+          "lane": 11,
+          "far_held": 3,
+          "table_debit": 0,
+          "below_red_top": 3,
+          "below_without_debit": 3,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -35.66095978021622
+        },
+        {
+          "seed": 30003,
+          "lane": 12,
+          "far_held": 12,
+          "table_debit": 0,
+          "below_red_top": 12,
+          "below_without_debit": 12,
+          "below_in_horizontal_range": 1,
+          "min_gap_without_debit_mm": -28.763949871063232
+        },
+        {
+          "seed": 30003,
+          "lane": 13,
+          "far_held": 96,
+          "table_debit": 0,
+          "below_red_top": 96,
+          "below_without_debit": 96,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -31.67116269469261
+        },
+        {
+          "seed": 30003,
+          "lane": 15,
+          "far_held": 176,
+          "table_debit": 0,
+          "below_red_top": 176,
+          "below_without_debit": 176,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -27.789097279310226
+        },
+        {
+          "seed": 30003,
+          "lane": 20,
+          "far_held": 74,
+          "table_debit": 0,
+          "below_red_top": 74,
+          "below_without_debit": 74,
+          "below_in_horizontal_range": 70,
+          "min_gap_without_debit_mm": -25.661662220954895
+        },
+        {
+          "seed": 30003,
+          "lane": 28,
+          "far_held": 11,
+          "table_debit": 0,
+          "below_red_top": 11,
+          "below_without_debit": 11,
+          "below_in_horizontal_range": 1,
+          "min_gap_without_debit_mm": -33.14575180411339
+        },
+        {
+          "seed": 30003,
+          "lane": 30,
+          "far_held": 188,
+          "table_debit": 0,
+          "below_red_top": 179,
+          "below_without_debit": 179,
+          "below_in_horizontal_range": 19,
+          "min_gap_without_debit_mm": -10.247007012367249
+        },
+        {
+          "seed": 30004,
+          "lane": 0,
+          "far_held": 24,
+          "table_debit": 0,
+          "below_red_top": 24,
+          "below_without_debit": 24,
+          "below_in_horizontal_range": 9,
+          "min_gap_without_debit_mm": -16.60972833633423
+        },
+        {
+          "seed": 30004,
+          "lane": 2,
+          "far_held": 4,
+          "table_debit": 0,
+          "below_red_top": 4,
+          "below_without_debit": 4,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -19.383057951927185
+        },
+        {
+          "seed": 30004,
+          "lane": 14,
+          "far_held": 11,
+          "table_debit": 0,
+          "below_red_top": 11,
+          "below_without_debit": 11,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -28.906557708978653
+        },
+        {
+          "seed": 30004,
+          "lane": 19,
+          "far_held": 18,
+          "table_debit": 0,
+          "below_red_top": 18,
+          "below_without_debit": 18,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -39.187952876091
+        },
+        {
+          "seed": 30005,
+          "lane": 5,
+          "far_held": 200,
+          "table_debit": 0,
+          "below_red_top": 200,
+          "below_without_debit": 200,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -20.447008311748505
+        },
+        {
+          "seed": 30005,
+          "lane": 12,
+          "far_held": 81,
+          "table_debit": 0,
+          "below_red_top": 81,
+          "below_without_debit": 81,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -44.732481241226196
+        },
+        {
+          "seed": 30005,
+          "lane": 15,
+          "far_held": 16,
+          "table_debit": 0,
+          "below_red_top": 16,
+          "below_without_debit": 16,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -17.02170819044113
+        },
+        {
+          "seed": 30005,
+          "lane": 19,
+          "far_held": 0,
+          "table_debit": 0,
+          "below_red_top": 0,
+          "below_without_debit": 0,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": null
+        },
+        {
+          "seed": 30005,
+          "lane": 23,
+          "far_held": 8,
+          "table_debit": 0,
+          "below_red_top": 8,
+          "below_without_debit": 8,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -34.62867811322212
+        },
+        {
+          "seed": 30005,
+          "lane": 25,
+          "far_held": 14,
+          "table_debit": 3,
+          "below_red_top": 14,
+          "below_without_debit": 11,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -37.14869171380997
+        },
+        {
+          "seed": 30005,
+          "lane": 28,
+          "far_held": 79,
+          "table_debit": 0,
+          "below_red_top": 79,
+          "below_without_debit": 79,
+          "below_in_horizontal_range": 4,
+          "min_gap_without_debit_mm": -42.4363873898983
+        },
+        {
+          "seed": 30006,
+          "lane": 6,
+          "far_held": 173,
+          "table_debit": 0,
+          "below_red_top": 173,
+          "below_without_debit": 173,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -16.35388284921646
+        },
+        {
+          "seed": 30006,
+          "lane": 8,
+          "far_held": 13,
+          "table_debit": 0,
+          "below_red_top": 13,
+          "below_without_debit": 13,
+          "below_in_horizontal_range": 7,
+          "min_gap_without_debit_mm": -25.585100054740906
+        },
+        {
+          "seed": 30006,
+          "lane": 13,
+          "far_held": 16,
+          "table_debit": 0,
+          "below_red_top": 16,
+          "below_without_debit": 16,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -26.500821113586426
+        },
+        {
+          "seed": 30006,
+          "lane": 15,
+          "far_held": 117,
+          "table_debit": 0,
+          "below_red_top": 117,
+          "below_without_debit": 117,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -37.7686470746994
+        },
+        {
+          "seed": 30006,
+          "lane": 17,
+          "far_held": 1,
+          "table_debit": 0,
+          "below_red_top": 1,
+          "below_without_debit": 1,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -43.52360963821411
+        },
+        {
+          "seed": 30006,
+          "lane": 20,
+          "far_held": 6,
+          "table_debit": 0,
+          "below_red_top": 6,
+          "below_without_debit": 6,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -40.502093732357025
+        },
+        {
+          "seed": 30006,
+          "lane": 31,
+          "far_held": 111,
+          "table_debit": 0,
+          "below_red_top": 111,
+          "below_without_debit": 111,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -33.03856775164604
+        },
+        {
+          "seed": 30007,
+          "lane": 2,
+          "far_held": 31,
+          "table_debit": 0,
+          "below_red_top": 31,
+          "below_without_debit": 31,
+          "below_in_horizontal_range": 6,
+          "min_gap_without_debit_mm": -22.975414991378784
+        },
+        {
+          "seed": 30007,
+          "lane": 10,
+          "far_held": 22,
+          "table_debit": 0,
+          "below_red_top": 22,
+          "below_without_debit": 22,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -20.307883620262146
+        },
+        {
+          "seed": 30007,
+          "lane": 13,
+          "far_held": 147,
+          "table_debit": 0,
+          "below_red_top": 147,
+          "below_without_debit": 147,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -13.024933636188507
+        },
+        {
+          "seed": 30007,
+          "lane": 14,
+          "far_held": 2,
+          "table_debit": 0,
+          "below_red_top": 2,
+          "below_without_debit": 2,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -27.980875223875046
+        },
+        {
+          "seed": 30007,
+          "lane": 20,
+          "far_held": 180,
+          "table_debit": 0,
+          "below_red_top": 180,
+          "below_without_debit": 180,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -14.41703736782074
+        },
+        {
+          "seed": 30007,
+          "lane": 21,
+          "far_held": 59,
+          "table_debit": 0,
+          "below_red_top": 59,
+          "below_without_debit": 59,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -39.97260332107544
+        },
+        {
+          "seed": 30007,
+          "lane": 31,
+          "far_held": 50,
+          "table_debit": 0,
+          "below_red_top": 50,
+          "below_without_debit": 50,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -21.821796894073486
+        },
+        {
+          "seed": 30008,
+          "lane": 14,
+          "far_held": 23,
+          "table_debit": 0,
+          "below_red_top": 23,
+          "below_without_debit": 23,
+          "below_in_horizontal_range": 15,
+          "min_gap_without_debit_mm": -15.261568129062653
+        },
+        {
+          "seed": 30008,
+          "lane": 27,
+          "far_held": 6,
+          "table_debit": 2,
+          "below_red_top": 6,
+          "below_without_debit": 4,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -24.960055947303772
+        },
+        {
+          "seed": 30008,
+          "lane": 30,
+          "far_held": 9,
+          "table_debit": 0,
+          "below_red_top": 9,
+          "below_without_debit": 9,
+          "below_in_horizontal_range": 0,
+          "min_gap_without_debit_mm": -18.119215965270996
+        }
+      ]
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-27T11:49:43.070023+08:00",
+  "finished": "2026-11-27T11:49:43.509608+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

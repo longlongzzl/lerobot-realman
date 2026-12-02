@@ -1,0 +1,19 @@
+{
+  "kind": "v42_record_opened_episode",
+  "weight": "26153c4162b6498caaf1130386a16b8bb32883925caa0d244ba981245836a734",
+  "reference": "1e6c12cf96facc1a2ac3f5ae700a2dd9fa3cbf29c0052638133ef19c4f3f780c",
+  "scenes": [
+    "free_5kg"
+  ],
+  "environment": "V44 reference",
+  "eval_seeds": [
+    761101
+  ],
+  "lanes": 32,
+  "native_horizon": 120,
+  "extended_horizon": 240,
+  "control_hz": 20,
+  "training_cap_per_arm": 0,
+  "evaluation_steps": 7680,
+  "recorded_lane": 4
+}

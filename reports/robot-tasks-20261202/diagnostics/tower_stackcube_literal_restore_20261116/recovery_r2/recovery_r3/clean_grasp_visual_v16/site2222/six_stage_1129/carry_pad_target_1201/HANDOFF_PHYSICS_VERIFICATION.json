@@ -1,0 +1,90 @@
+{
+  "rows": [
+    {
+      "lane": 0,
+      "branch": "advance",
+      "ticks": 300,
+      "protected": 221,
+      "changed": 129,
+      "unsupported_changes": 0,
+      "max_error": 1.1920928955078125e-07,
+      "full": 231,
+      "full_supported": 231,
+      "exact_physics_history": true
+    },
+    {
+      "lane": 0,
+      "branch": "upper",
+      "ticks": 300,
+      "protected": 222,
+      "changed": 9,
+      "unsupported_changes": 0,
+      "max_error": 1.1920928955078125e-07,
+      "full": null,
+      "full_supported": null,
+      "exact_physics_history": true
+    },
+    {
+      "lane": 2,
+      "branch": "advance",
+      "ticks": 300,
+      "protected": 110,
+      "changed": 103,
+      "unsupported_changes": 0,
+      "max_error": 1.1920928955078125e-07,
+      "full": null,
+      "full_supported": null,
+      "exact_physics_history": true
+    },
+    {
+      "lane": 2,
+      "branch": "upper",
+      "ticks": 300,
+      "protected": 231,
+      "changed": 10,
+      "unsupported_changes": 0,
+      "max_error": 1.1920928955078125e-07,
+      "full": null,
+      "full_supported": null,
+      "exact_physics_history": true
+    },
+    {
+      "lane": 7,
+      "branch": "advance",
+      "ticks": 300,
+      "protected": 19,
+      "changed": 18,
+      "unsupported_changes": 0,
+      "max_error": 1.1920928955078125e-07,
+      "full": null,
+      "full_supported": null,
+      "exact_physics_history": true
+    },
+    {
+      "lane": 7,
+      "branch": "upper",
+      "ticks": 300,
+      "protected": 216,
+      "changed": 10,
+      "unsupported_changes": 0,
+      "max_error": 0.0,
+      "full": null,
+      "full_supported": null,
+      "exact_physics_history": true
+    }
+  ],
+  "ticks": 1800,
+  "unsupported_changes": 0,
+  "changed": 279,
+  "source": {
+    "parent_reward_module_sha256": "f5c8c57885f3e7a25291098a01dac5672393a15f9e261496f165750e99419c9a",
+    "files": {
+      "literal_two_placements.py": "8ad1dc4e90b13d0f70308f138471ebb2f1f3d6a6efaafbe8e95f328402c19145",
+      "lower_support_credit.py": "88a237c8bd9ba87842117ec8d46ffea63ffca44e6c542446d9bb68c0bd859ab2"
+    },
+    "normalizer": 8,
+    "phase": "current released, stable lower layer and red/blue contact norm > 0.05 N",
+    "raw_lower_score_on_phase": 8,
+    "training_started": false
+  }
+}

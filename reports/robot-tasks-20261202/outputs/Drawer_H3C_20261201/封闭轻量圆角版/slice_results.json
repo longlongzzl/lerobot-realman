@@ -1,0 +1,83 @@
+{
+  "total_g": 528.2684078216553,
+  "total_hours": 11.444157511393229,
+  "parts": [
+    {
+      "part": "01_closed_cabinet_back_down",
+      "mass_g": 287.3280029296875,
+      "s": 25862.787109375,
+      "bbox": {
+        "depth": 192.0,
+        "height": 150.0,
+        "width": 310.0,
+        "x": 10.000009536743164,
+        "y": 64.0,
+        "z": 0.0
+      }
+    },
+    {
+      "part": "02_lower_front",
+      "mass_g": 35.384422302246094,
+      "s": 2573.66064453125,
+      "bbox": {
+        "depth": 87.0,
+        "height": 2.0,
+        "width": 304.3999938964844,
+        "x": 12.800000190734863,
+        "y": 116.5,
+        "z": 0.0
+      }
+    },
+    {
+      "part": "03_working_drawer",
+      "mass_g": 188.78836059570312,
+      "s": 10819.654296875,
+      "bbox": {
+        "depth": 145.0,
+        "height": 87.0,
+        "width": 304.3999938964844,
+        "x": 12.800000190734863,
+        "y": 87.50000762939453,
+        "z": 0.0
+      }
+    },
+    {
+      "part": "04_rounded_handle",
+      "mass_g": 16.767621994018555,
+      "s": 1942.864990234375,
+      "bbox": {
+        "depth": 48.0,
+        "height": 16.0,
+        "width": 128.0,
+        "x": 101.0,
+        "y": 136.0,
+        "z": 0.0
+      }
+    }
+  ],
+  "profile": {
+    "machine": "Bambu Lab H3C 0.4 nozzle",
+    "process": "0.20mm Standard @BBL H3C",
+    "filament": "Bambu PLA Basic @BBL H3C",
+    "software": "BambuStudio 02.09.01.70",
+    "infill_pct": 15,
+    "wall_loops": 2
+  },
+  "three_walls_mm": [
+    80,
+    80,
+    80
+  ],
+  "max_static_intersection_mm3": 0.0,
+  "sweep_ext_mm": [
+    0,
+    80,
+    1
+  ],
+  "M4_nut_insertion_and_screw_clearance": true,
+  "ballast_plate_mm": [
+    120,
+    70,
+    8
+  ]
+}

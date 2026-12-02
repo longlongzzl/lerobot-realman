@@ -1,0 +1,24 @@
+{
+  "id": "60e2c66b4bec4b3a8ab92d3502baf89c",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "diag_tower_natural_green_release_1640_2222_20261126",
+    "result": "queued",
+    "priority": 90,
+    "site": "2222",
+    "gpu": 3,
+    "eligible": [
+      3,
+      6,
+      7
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-26T17:11:55.883055+08:00",
+  "finished": "2026-11-26T17:11:57.622361+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

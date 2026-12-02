@@ -1,0 +1,95 @@
+{
+  "host": "22",
+  "started": "2026-11-30T15:55:08.823301+08:00",
+  "finished": "2026-11-30T15:55:09.361566+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "EVALUATION_SPEC.json": {
+      "native_entry": "/home/lpy/claude_exp/eval_tower_release_replay_v19_2441_22_20261122/record_native_release_2441.py",
+      "native_entry_sha256": "1907c4dc2cb6e0d1990861e6efad15b673d5f7d8a18e42c27d9683a20a82fe94",
+      "native_report": "/home/lpy/claude_exp/eval_tower_release_replay_v19_2441_22_20261122/artifacts/NATIVE_REPORT.json",
+      "native_argv": [],
+      "evaluation_protocol_sha256": "f9e84fc748275f21068466de2422482a0f9d56ae5629ecc4a425d21bffdc3d87"
+    },
+    "RESOURCE.json": {
+      "measured_peak_mib": 7437,
+      "source": "Same-site 32-scene frozen actor evaluation budget."
+    },
+    "RUNTIME.json": {
+      "python": "/home/lpy/anaconda3/envs/maniskill3/bin/python",
+      "number_of_envs": 32,
+      "episodes": 256,
+      "seconds": 3600
+    },
+    "PROTOCOL.json": {
+      "task": "Tower",
+      "task_version": "TowerV19-native-release-cp2441",
+      "method": "Frozen unassisted V19 natural red release and green acquisition, eight formal seeds and captured initial Python and NumPy scene RNG.",
+      "seed": 30001,
+      "scene_seeds": [
+        30001,
+        30002,
+        30003,
+        30004,
+        30005,
+        30006,
+        30007,
+        30008
+      ],
+      "checkpoint_sha256": "cd00b79bf7fbc8d652aeb7bd295c15950c3eda0e28fdaa22e3167dec51c645a9",
+      "evaluation_episodes": 256,
+      "max_episode_steps": 300,
+      "success_metric": "success_at_end",
+      "deterministic": true,
+      "training_steps": 0,
+      "optimizer_steps": 0,
+      "same_version_sources": [
+        "/home/lpy/claude_exp/ours_tower_stack_release_handoff_s1_22_20261122/full_task_factory.py",
+        "/home/lpy/claude_exp/ours_tower_stack_release_handoff_s1_22_20261122/full_task_contract.py",
+        "/home/lpy/claude_exp/ours_tower_stack_release_handoff_s1_22_20261122/literal_two_placements.py",
+        "/home/lpy/claude_exp/ours_tower_stack_release_handoff_s1_22_20261122/clean_grasp_reward.py",
+        "/home/lpy/claude_exp/ours_tower_stack_release_handoff_s1_22_20261122/lower_support_credit.py",
+        "/home/lpy/claude_exp/ours_tower_stack_release_handoff_s1_22_20261122/original_red_release_score.py",
+        "/home/lpy/claude_exp/eval_tower_release_replay_v19_2441_22_20261122/record_native_release_2441.py"
+      ]
+    },
+    "recipe.json": {
+      "id": "eval_tower_release_replay_v19_2441_22_20261122",
+      "queue": "/home/lpy/claude_exp_queue_20261027/claude_queue",
+      "task": "/home/lpy/claude_exp/ours_tower_stack_release_handoff_s1_22_20261122",
+      "physx": {
+        "bytes": 236705440,
+        "loader_source_sha256": "5436d3cc399d79ba71d0b37f242ed6a9079c60f92458c7b51eb09f57a43173e8",
+        "path": "/home/lpy/.sapien/physx/105.1-physx-5.3.1.patch0/libPhysXGpu_64.so",
+        "sha256": "4c582a16509a71faf5592fe9708586dfcc7ab61ae932eabc1ddd81f290818706",
+        "shared_existing_readonly": true,
+        "version": "105.1-physx-5.3.1.patch0"
+      },
+      "episodes": 256,
+      "seed": 30001,
+      "cards": [
+        0,
+        1
+      ],
+      "seeds": [
+        30001,
+        30002,
+        30003,
+        30004,
+        30005,
+        30006,
+        30007,
+        30008
+      ],
+      "iteration": 2441,
+      "model_step": 29995008,
+      "model_digest": "29a1dfb28b35540a039e6fed9773118c4a80249caf640d388924932683884ff0",
+      "full_checkpoint_sha256": "7a396649e6b5379509b5b7420e3050a2eda2e049dc82fd698c12d315cc22cdfb",
+      "weights_sha256": "cd00b79bf7fbc8d652aeb7bd295c15950c3eda0e28fdaa22e3167dec51c645a9",
+      "site": "22",
+      "task_version": "TowerV19-native-release-cp2441",
+      "earlier_formal_seeds": []
+    }
+  }
+}

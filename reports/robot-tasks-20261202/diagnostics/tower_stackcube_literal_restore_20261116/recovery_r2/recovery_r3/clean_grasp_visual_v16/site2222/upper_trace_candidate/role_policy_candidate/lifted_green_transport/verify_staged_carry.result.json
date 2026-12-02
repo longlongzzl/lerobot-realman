@@ -1,0 +1,43 @@
+{
+  "id": "1181afbd9e0f4defb7a06da9afea3425",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "initial": {
+      "path": "/data4/py/codex_tower_green_postlift_stack_s1_2222_20261126_r1/artifacts/inputs/phase_handoff_step0.pt",
+      "sha256": "8e9567013e3fe5a62d181503165eba01c898d621b1c252e691c843115fff43fe",
+      "bytes": 7762017,
+      "model_digest": "fca69146984fdbdcaa68d9aa255b1a59076b25d0413b2dda950f5d6d7c4aafd3",
+      "model_step": 0,
+      "optimizer_steps": 0,
+      "optimizer_states": 0,
+      "parent_checkpoint": null
+    },
+    "assets": {
+      "background_images_dir": 40670,
+      "table_texture_dir": 647
+    },
+    "status": "staged",
+    "measured_resource": 7785,
+    "pins": 76,
+    "training_budget": 29995008,
+    "physics_validation": {
+      "episodes": 128,
+      "active": 38111,
+      "changed_branch": 350,
+      "top_pose": 189,
+      "tower_stable_controls": 80,
+      "unexpected": 0,
+      "report_sha256": "d823309f9afb5fc15db83a9c07e3ba592457078f6517f99211fe3253924add9c"
+    },
+    "reward_version": "tower_green_postlift_stack_v1",
+    "priority": 90
+  },
+  "host": "2222",
+  "started": "2026-11-26T17:56:37.970049+08:00",
+  "finished": "2026-11-26T17:56:38.193504+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

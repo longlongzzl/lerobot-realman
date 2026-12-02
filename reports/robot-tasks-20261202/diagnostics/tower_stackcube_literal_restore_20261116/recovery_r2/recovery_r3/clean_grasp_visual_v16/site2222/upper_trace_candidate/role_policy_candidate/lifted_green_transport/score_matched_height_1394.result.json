@@ -1,0 +1,1368 @@
+{
+  "id": "73e2e0c809d14fdaa54e2c5828c9d5c8",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "gpu": 1,
+    "reason": null,
+    "rc": 0,
+    "completed_seeds": 16,
+    "official_lifts": 19,
+    "matched": 19,
+    "unmatched": [],
+    "matched_initial_rgb_across_256": 256,
+    "models": "66d546ace7d8ee41419212ee41d69d42a999ee1597e434c5857382bd1cad9613",
+    "summary": {
+      "native": {
+        "low_side": 6,
+        "first_streak_side_on_loss": 4,
+        "far_up": 2,
+        "far_hover12": 0,
+        "xy20": 0,
+        "top_pose": 0,
+        "full": 0
+      },
+      "assisted": {
+        "low_side": 5,
+        "first_streak_side_on_loss": 3,
+        "far_up": 15,
+        "far_hover12": 6,
+        "xy20": 2,
+        "top_pose": 1,
+        "full": 0
+      }
+    },
+    "rows": [
+      {
+        "seed": 30001,
+        "lane": 19,
+        "lift": 91,
+        "first_correction": 92,
+        "native": {
+          "low_side": true,
+          "first_streak_side_on_loss": true,
+          "held_steps": 15,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 41.870247572660446,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 1.9586600828915834,
+          "max_red_shift_episode_mm": 1.9586600828915834,
+          "full": false,
+          "change_requests": 206,
+          "max_command_xy_error_mm": 0.0595641577092465
+        },
+        "assisted": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 82,
+          "far_up": true,
+          "far_hover12": true,
+          "best_xy_mm": 30.70160187780857,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.006717168616887648,
+          "max_red_shift_episode_mm": 0.006717998985550366,
+          "full": false,
+          "change_requests": 51,
+          "max_command_xy_error_mm": 0.20332592248450965
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0006221532821655273,
+            "z_difference_mm": 1.823611557483673,
+            "xy_difference_mm": 0.07063895463943481
+          },
+          "4": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.008943929776549338,
+            "z_difference_mm": 10.774306952953339,
+            "xy_difference_mm": -0.34239888191223145
+          },
+          "8": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.03761627544241714,
+            "z_difference_mm": 18.132269382476807,
+            "xy_difference_mm": -5.728714168071747
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": 0.8320100825373897,
+            "z_difference_mm": 12.200973927974701,
+            "xy_difference_mm": 0.2510547637939453
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": 1.2449695804691374,
+            "z_difference_mm": 22.146113216876984,
+            "xy_difference_mm": -25.050539523363113
+          }
+        },
+        "at_native_first_side": {
+          "t": 106,
+          "assisted_still_carrying": true,
+          "assisted_base_supported": true,
+          "native_xy_mm": 38.3090078830719,
+          "assisted_xy_mm": 33.08451920747757,
+          "native_z_mm": -4.097200930118561,
+          "assisted_z_mm": 9.289048612117767
+        }
+      },
+      {
+        "seed": 30002,
+        "lane": 13,
+        "lift": 266,
+        "first_correction": 267,
+        "native": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 11,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 55.94043433666229,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 119.62573230266571,
+          "max_red_shift_episode_mm": 119.62573230266571,
+          "full": false,
+          "change_requests": 11,
+          "max_command_xy_error_mm": 0.060202637541806325
+        },
+        "assisted": {
+          "low_side": true,
+          "first_streak_side_on_loss": true,
+          "held_steps": 15,
+          "far_up": true,
+          "far_hover12": false,
+          "best_xy_mm": 12.638900429010391,
+          "xy20": true,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 85.80204844474792,
+          "max_red_shift_episode_mm": 85.80204844474792,
+          "full": false,
+          "change_requests": 11,
+          "max_command_xy_error_mm": 0.060111673519713804
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0007964372634887695,
+            "z_difference_mm": 1.8187612295150757,
+            "xy_difference_mm": 0.0640377402305603
+          },
+          "4": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.012809741258621214,
+            "z_difference_mm": 10.154485702514648,
+            "xy_difference_mm": -3.297775983810425
+          },
+          "8": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0724392409033642,
+            "z_difference_mm": 21.90548926591873,
+            "xy_difference_mm": -16.820043325424194
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": 2.1530493668422883,
+            "z_difference_mm": 11.952288448810577,
+            "xy_difference_mm": -17.272165045142174
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": 2.999179190736818,
+            "z_difference_mm": -21.447110921144485,
+            "xy_difference_mm": -49.966998398303986
+          }
+        }
+      },
+      {
+        "seed": 30003,
+        "lane": 7,
+        "lift": 119,
+        "first_correction": 120,
+        "native": {
+          "low_side": true,
+          "first_streak_side_on_loss": true,
+          "held_steps": 10,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 39.599157869815826,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 39.48783129453659,
+          "max_red_shift_episode_mm": 39.48783129453659,
+          "full": false,
+          "change_requests": 70,
+          "max_command_xy_error_mm": 0.06034236866980791
+        },
+        "assisted": {
+          "low_side": true,
+          "first_streak_side_on_loss": false,
+          "held_steps": 18,
+          "far_up": true,
+          "far_hover12": false,
+          "best_xy_mm": 23.405488580465317,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 116.77868664264679,
+          "max_red_shift_episode_mm": 116.77868664264679,
+          "full": false,
+          "change_requests": 18,
+          "max_command_xy_error_mm": 0.06271736492635682
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0009195804595947266,
+            "z_difference_mm": 1.8076598644256592,
+            "xy_difference_mm": 0.10044127702713013
+          },
+          "4": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.014298737764358518,
+            "z_difference_mm": 10.538563132286072,
+            "xy_difference_mm": -0.3733336925506592
+          },
+          "8": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.05182397253317198,
+            "z_difference_mm": 18.45196634531021,
+            "xy_difference_mm": -4.330843687057495
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": 2.9867039371087105,
+            "z_difference_mm": 28.10705453157425,
+            "xy_difference_mm": -11.516589671373367
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": 1.4570819338093925,
+            "z_difference_mm": 115.8764511346817,
+            "xy_difference_mm": 32.46081620454788
+          }
+        },
+        "at_native_first_side": {
+          "t": 129,
+          "assisted_still_carrying": true,
+          "assisted_base_supported": true,
+          "native_xy_mm": 43.2630255818367,
+          "assisted_xy_mm": 30.509617179632187,
+          "native_z_mm": -19.059911370277405,
+          "assisted_z_mm": 4.4880211353302
+        }
+      },
+      {
+        "seed": 30003,
+        "lane": 14,
+        "lift": 166,
+        "first_correction": 167,
+        "native": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 75,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 96.18640691041946,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.006198883056640625,
+          "max_red_shift_episode_mm": 0.006485686753876507,
+          "full": false,
+          "change_requests": 75,
+          "max_command_xy_error_mm": 0.05798041820526123
+        },
+        "assisted": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 10,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 119.62433159351349,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.006198883056640625,
+          "max_red_shift_episode_mm": 0.006485686753876507,
+          "full": false,
+          "change_requests": 10,
+          "max_command_xy_error_mm": 0.05933691863901913
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0007191896438598633,
+            "z_difference_mm": 1.86099112033844,
+            "xy_difference_mm": 0.027351081371307373
+          },
+          "4": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.006181369319558143,
+            "z_difference_mm": 12.665249407291412,
+            "xy_difference_mm": 2.437695860862732
+          },
+          "8": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.024844572233381212,
+            "z_difference_mm": 24.365946650505066,
+            "xy_difference_mm": 0.13236701488494873
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": -1.2394117750987055,
+            "z_difference_mm": -55.74227124452591,
+            "xy_difference_mm": -55.374570190906525
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": -3.239720782034692,
+            "z_difference_mm": -61.453819274902344,
+            "xy_difference_mm": -49.72545802593231
+          }
+        }
+      },
+      {
+        "seed": 30003,
+        "lane": 18,
+        "lift": 146,
+        "first_correction": 147,
+        "native": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 70,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 184.18936431407928,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.02760017741820775,
+          "max_red_shift_episode_mm": 0.0276345217571361,
+          "full": false,
+          "change_requests": 70,
+          "max_command_xy_error_mm": 0.06218340422492474
+        },
+        "assisted": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 76,
+          "far_up": true,
+          "far_hover12": true,
+          "best_xy_mm": 184.18936431407928,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.02760017741820775,
+          "max_red_shift_episode_mm": 0.0276345217571361,
+          "full": false,
+          "change_requests": 47,
+          "max_command_xy_error_mm": 0.08287996024591848
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.00027430057525634766,
+            "z_difference_mm": 1.794658601284027,
+            "xy_difference_mm": -0.0765770673751831
+          },
+          "4": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.002232424288988113,
+            "z_difference_mm": 12.65069842338562,
+            "xy_difference_mm": 1.1831969022750854
+          },
+          "8": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0003275125516168778,
+            "z_difference_mm": 28.036363422870636,
+            "xy_difference_mm": 10.824590921401978
+          },
+          "16": {
+            "both_still_held": true,
+            "assisted_minus_native": -0.04129603642955599,
+            "z_difference_mm": 25.928311049938202,
+            "xy_difference_mm": 34.075334668159485
+          },
+          "32": {
+            "both_still_held": true,
+            "assisted_minus_native": -0.13263550364805823,
+            "z_difference_mm": 36.63858771324158,
+            "xy_difference_mm": 82.36923813819885
+          }
+        }
+      },
+      {
+        "seed": 30004,
+        "lane": 13,
+        "lift": 254,
+        "first_correction": 255,
+        "native": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 30,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 48.61825332045555,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.003198720833097468,
+          "max_red_shift_episode_mm": 0.007463682322850218,
+          "full": false,
+          "change_requests": 30,
+          "max_command_xy_error_mm": 0.059654281358234584
+        },
+        "assisted": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 11,
+          "far_up": true,
+          "far_hover12": false,
+          "best_xy_mm": 68.31374019384384,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.0013486991292666062,
+          "max_red_shift_episode_mm": 0.007463682322850218,
+          "full": false,
+          "change_requests": 11,
+          "max_command_xy_error_mm": 0.06078355363570154
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0005702972412109375,
+            "z_difference_mm": 1.8163695931434631,
+            "xy_difference_mm": 0.0863000750541687
+          },
+          "4": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.008059091821312904,
+            "z_difference_mm": 11.663012206554413,
+            "xy_difference_mm": 0.14647096395492554
+          },
+          "8": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.038397352320572536,
+            "z_difference_mm": 22.59206771850586,
+            "xy_difference_mm": -4.305362701416016
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": -1.2125365486111392,
+            "z_difference_mm": -82.72776007652283,
+            "xy_difference_mm": -0.080842524766922
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": -2.9455119788212842,
+            "z_difference_mm": -7.450580596923828e-05,
+            "xy_difference_mm": -82.53736048936844
+          }
+        }
+      },
+      {
+        "seed": 30005,
+        "lane": 5,
+        "lift": 132,
+        "first_correction": 133,
+        "native": {
+          "low_side": true,
+          "first_streak_side_on_loss": false,
+          "held_steps": 24,
+          "far_up": true,
+          "far_hover12": false,
+          "best_xy_mm": 25.05307085812092,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 19.783372059464455,
+          "max_red_shift_episode_mm": 25.063710287213326,
+          "full": false,
+          "change_requests": 62,
+          "max_command_xy_error_mm": 0.06090040551498532
+        },
+        "assisted": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 10,
+          "far_up": true,
+          "far_hover12": true,
+          "best_xy_mm": 24.831954389810562,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.008203816832974553,
+          "max_red_shift_episode_mm": 0.008203816832974553,
+          "full": false,
+          "change_requests": 47,
+          "max_command_xy_error_mm": 0.07017212192295119
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0003192424774169922,
+            "z_difference_mm": 1.79947167634964,
+            "xy_difference_mm": 0.02156198024749756
+          },
+          "4": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0058470569252967826,
+            "z_difference_mm": 11.645473539829254,
+            "xy_difference_mm": -1.905784010887146
+          },
+          "8": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0321856974666356,
+            "z_difference_mm": 24.98621493577957,
+            "xy_difference_mm": -8.371755480766296
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": -1.3307543800098156,
+            "z_difference_mm": -75.96159726381302,
+            "xy_difference_mm": 65.39446860551834
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": -2.316982582328702,
+            "z_difference_mm": -1.4901161193847656e-05,
+            "xy_difference_mm": 84.93411540985107
+          }
+        },
+        "at_native_first_side": {
+          "t": 201,
+          "assisted_still_carrying": true,
+          "assisted_base_supported": true,
+          "native_xy_mm": 30.002979561686516,
+          "assisted_xy_mm": 149.6444046497345,
+          "native_z_mm": -0.2635195851325989,
+          "assisted_z_mm": -74.89972561597824
+        }
+      },
+      {
+        "seed": 30005,
+        "lane": 6,
+        "lift": 125,
+        "first_correction": 126,
+        "native": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 128,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 60.88397651910782,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.010137697245227173,
+          "max_red_shift_episode_mm": 0.010137697245227173,
+          "full": false,
+          "change_requests": 128,
+          "max_command_xy_error_mm": 0.06334677163977176
+        },
+        "assisted": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 13,
+          "far_up": true,
+          "far_hover12": false,
+          "best_xy_mm": 58.241039514541626,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.0030157830224197824,
+          "max_red_shift_episode_mm": 0.010137697245227173,
+          "full": false,
+          "change_requests": 13,
+          "max_command_xy_error_mm": 0.06120522448327392
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0008257627487182617,
+            "z_difference_mm": 1.8267706036567688,
+            "xy_difference_mm": 0.1600906252861023
+          },
+          "4": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.016071221336722372,
+            "z_difference_mm": 11.33207231760025,
+            "xy_difference_mm": -2.4856626987457275
+          },
+          "8": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.04991371250324276,
+            "z_difference_mm": 18.37853342294693,
+            "xy_difference_mm": -2.1748319268226624
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": -0.6731701375030232,
+            "z_difference_mm": -57.89738893508911,
+            "xy_difference_mm": 70.76971977949142
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": -2.389718112121716,
+            "z_difference_mm": -48.89749735593796,
+            "xy_difference_mm": 12.989163398742676
+          }
+        }
+      },
+      {
+        "seed": 30005,
+        "lane": 15,
+        "lift": 112,
+        "first_correction": 113,
+        "native": {
+          "low_side": true,
+          "first_streak_side_on_loss": false,
+          "held_steps": 2,
+          "far_up": true,
+          "far_hover12": false,
+          "best_xy_mm": 34.378547221422195,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 6.97714788839221,
+          "max_red_shift_episode_mm": 6.97714788839221,
+          "full": false,
+          "change_requests": 120,
+          "max_command_xy_error_mm": 0.0692790636094287
+        },
+        "assisted": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 2,
+          "far_up": true,
+          "far_hover12": true,
+          "best_xy_mm": 33.23256969451904,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.00910996095626615,
+          "max_red_shift_episode_mm": 0.00910996095626615,
+          "full": false,
+          "change_requests": 73,
+          "max_command_xy_error_mm": 0.1663588045630604
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0007731914520263672,
+            "z_difference_mm": 1.7743706703186035,
+            "xy_difference_mm": 0.13506412506103516
+          },
+          "4": {
+            "both_still_held": false,
+            "assisted_minus_native": 0.29537915724515906,
+            "z_difference_mm": 7.595784962177277,
+            "xy_difference_mm": -0.9913891553878784
+          },
+          "8": {
+            "both_still_held": false,
+            "assisted_minus_native": 0.5937862656284333,
+            "z_difference_mm": 3.997214138507843,
+            "xy_difference_mm": 0.1164563000202179
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": 0.5920227642082451,
+            "z_difference_mm": 11.14729791879654,
+            "xy_difference_mm": 15.46470820903778
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": 0.7426887796186726,
+            "z_difference_mm": -14.202818274497986,
+            "xy_difference_mm": 23.474618792533875
+          }
+        },
+        "at_native_first_side": {
+          "t": 136,
+          "assisted_still_carrying": false,
+          "assisted_base_supported": true,
+          "native_xy_mm": 45.687101781368256,
+          "assisted_xy_mm": 70.51314413547516,
+          "native_z_mm": -18.287166953086853,
+          "assisted_z_mm": -25.248289108276367
+        }
+      },
+      {
+        "seed": 30005,
+        "lane": 19,
+        "lift": 76,
+        "first_correction": 77,
+        "native": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 1,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 57.73703008890152,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 9.283222258090973,
+          "max_red_shift_episode_mm": 9.283222258090973,
+          "full": false,
+          "change_requests": 1,
+          "max_command_xy_error_mm": 0.05933611828368157
+        },
+        "assisted": {
+          "low_side": true,
+          "first_streak_side_on_loss": false,
+          "held_steps": 1,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 49.11033436655998,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 17.581388354301453,
+          "max_red_shift_episode_mm": 152.5077223777771,
+          "full": false,
+          "change_requests": 9,
+          "max_command_xy_error_mm": 0.059545214753597975
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": false,
+            "assisted_minus_native": 0.0006421804428100586,
+            "z_difference_mm": 1.4052912592887878,
+            "xy_difference_mm": 0.5656145513057709
+          },
+          "4": {
+            "both_still_held": false,
+            "assisted_minus_native": -0.005513447623699902,
+            "z_difference_mm": 14.561276882886887,
+            "xy_difference_mm": 2.566155046224594
+          },
+          "8": {
+            "both_still_held": false,
+            "assisted_minus_native": -0.5360976084068929,
+            "z_difference_mm": -0.0007674098014831543,
+            "xy_difference_mm": 13.279490172863007
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": -0.4332785869602231,
+            "z_difference_mm": -2.2351741790771484e-05,
+            "xy_difference_mm": 13.295065611600876
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": 0.2151056292358957,
+            "z_difference_mm": 80.17407357692719,
+            "xy_difference_mm": 6.985239684581757
+          }
+        }
+      },
+      {
+        "seed": 30006,
+        "lane": 3,
+        "lift": 140,
+        "first_correction": 141,
+        "native": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 31,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 132.31708109378815,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.017006554116960615,
+          "max_red_shift_episode_mm": 0.01889629493234679,
+          "full": false,
+          "change_requests": 31,
+          "max_command_xy_error_mm": 0.06010909783071838
+        },
+        "assisted": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 81,
+          "far_up": true,
+          "far_hover12": true,
+          "best_xy_mm": 132.31708109378815,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.017006554116960615,
+          "max_red_shift_episode_mm": 0.01889629493234679,
+          "full": false,
+          "change_requests": 72,
+          "max_command_xy_error_mm": 0.062084931414574385
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0003299713134765625,
+            "z_difference_mm": 1.7988607287406921,
+            "xy_difference_mm": 0.17087161540985107
+          },
+          "4": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.007353041708469389,
+            "z_difference_mm": 10.446757078170776,
+            "xy_difference_mm": -4.007518291473389
+          },
+          "8": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.02616331161004118,
+            "z_difference_mm": 22.892378270626068,
+            "xy_difference_mm": -2.8334707021713257
+          },
+          "16": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.05074235242633497,
+            "z_difference_mm": 32.10674226284027,
+            "xy_difference_mm": 0.21474063396453857
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": 0.17584756544321656,
+            "z_difference_mm": 37.700578570365906,
+            "xy_difference_mm": -6.734475493431091
+          }
+        }
+      },
+      {
+        "seed": 30006,
+        "lane": 6,
+        "lift": 168,
+        "first_correction": 169,
+        "native": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 4,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 151.20857954025269,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.019567760318750516,
+          "max_red_shift_episode_mm": 0.021002497305744328,
+          "full": false,
+          "change_requests": 30,
+          "max_command_xy_error_mm": 0.06018810017849319
+        },
+        "assisted": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 2,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 156.7641645669937,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.015986493963282555,
+          "max_red_shift_episode_mm": 0.021002497305744328,
+          "full": false,
+          "change_requests": 19,
+          "max_command_xy_error_mm": 0.06447644409490749
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.00039649009704589844,
+            "z_difference_mm": 1.865573227405548,
+            "xy_difference_mm": 0.016480684280395508
+          },
+          "4": {
+            "both_still_held": false,
+            "assisted_minus_native": -0.49106261339783663,
+            "z_difference_mm": -21.793708205223083,
+            "xy_difference_mm": 13.018280267715454
+          },
+          "8": {
+            "both_still_held": false,
+            "assisted_minus_native": -0.5571407648289509,
+            "z_difference_mm": -3.153972327709198,
+            "xy_difference_mm": 13.740047812461853
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": -0.5104077796302173,
+            "z_difference_mm": -8.195638656616211e-05,
+            "xy_difference_mm": 17.608776688575745
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": -1.2014694065619118,
+            "z_difference_mm": -65.1562362909317,
+            "xy_difference_mm": 14.04707133769989
+          }
+        }
+      },
+      {
+        "seed": 30006,
+        "lane": 8,
+        "lift": 148,
+        "first_correction": 149,
+        "native": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 10,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 48.616018146276474,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.0019660499219753547,
+          "max_red_shift_episode_mm": 0.0019660499219753547,
+          "full": false,
+          "change_requests": 10,
+          "max_command_xy_error_mm": 0.05907726881559938
+        },
+        "assisted": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 43,
+          "far_up": true,
+          "far_hover12": false,
+          "best_xy_mm": 23.858921602368355,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.0019660499219753547,
+          "max_red_shift_episode_mm": 44.36760023236275,
+          "full": false,
+          "change_requests": 43,
+          "max_command_xy_error_mm": 0.07029885455267504
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0009062290191650391,
+            "z_difference_mm": 1.8348470330238342,
+            "xy_difference_mm": 0.1359507441520691
+          },
+          "4": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.017030674591660497,
+            "z_difference_mm": 11.441238224506378,
+            "xy_difference_mm": -2.514272928237915
+          },
+          "8": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.06681989213240778,
+            "z_difference_mm": 23.828670382499695,
+            "xy_difference_mm": -2.764616161584854
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": 1.5650903833589194,
+            "z_difference_mm": 90.38428962230682,
+            "xy_difference_mm": -22.070836275815964
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": 3.7818332037762774,
+            "z_difference_mm": 100.5149632692337,
+            "xy_difference_mm": -42.82964766025543
+          }
+        }
+      },
+      {
+        "seed": 30006,
+        "lane": 23,
+        "lift": 111,
+        "first_correction": 112,
+        "native": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 47,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 99.97168183326721,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.023900240194052458,
+          "max_red_shift_episode_mm": 0.023912092729005963,
+          "full": false,
+          "change_requests": 47,
+          "max_command_xy_error_mm": 0.059247038734611124
+        },
+        "assisted": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 12,
+          "far_up": true,
+          "far_hover12": false,
+          "best_xy_mm": 98.82277250289917,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.023900240194052458,
+          "max_red_shift_episode_mm": 0.023912092729005963,
+          "full": false,
+          "change_requests": 26,
+          "max_command_xy_error_mm": 0.0608043119427748
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.00046503543853759766,
+            "z_difference_mm": 1.8513128161430359,
+            "xy_difference_mm": 0.0441819429397583
+          },
+          "4": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.007479641899466514,
+            "z_difference_mm": 12.002944946289062,
+            "xy_difference_mm": -1.141279935836792
+          },
+          "8": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.03483893911239886,
+            "z_difference_mm": 21.633639931678772,
+            "xy_difference_mm": -8.219443261623383
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": -0.7461811093733051,
+            "z_difference_mm": -66.63790345191956,
+            "xy_difference_mm": -13.771399855613708
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": -2.3776048413265256,
+            "z_difference_mm": -66.84952974319458,
+            "xy_difference_mm": -15.253007411956787
+          }
+        }
+      },
+      {
+        "seed": 30007,
+        "lane": 14,
+        "lift": 124,
+        "first_correction": 125,
+        "native": {
+          "low_side": true,
+          "first_streak_side_on_loss": true,
+          "held_steps": 1,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 38.376305252313614,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 5.199073348194361,
+          "max_red_shift_episode_mm": 5.199073348194361,
+          "full": false,
+          "change_requests": 171,
+          "max_command_xy_error_mm": 0.0733809283701703
+        },
+        "assisted": {
+          "low_side": true,
+          "first_streak_side_on_loss": true,
+          "held_steps": 1,
+          "far_up": true,
+          "far_hover12": true,
+          "best_xy_mm": 38.376305252313614,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 5.91104943305254,
+          "max_red_shift_episode_mm": 5.91104943305254,
+          "full": false,
+          "change_requests": 62,
+          "max_command_xy_error_mm": 0.06166425737319514
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": false,
+            "assisted_minus_native": -5.310773849487305e-05,
+            "z_difference_mm": 1.7787367105484009,
+            "xy_difference_mm": -0.056371092796325684
+          },
+          "4": {
+            "both_still_held": false,
+            "assisted_minus_native": -0.001194018304347992,
+            "z_difference_mm": 4.112809896469116,
+            "xy_difference_mm": -0.9741336107254028
+          },
+          "8": {
+            "both_still_held": false,
+            "assisted_minus_native": -0.5438210159431439,
+            "z_difference_mm": 4.024237394332886,
+            "xy_difference_mm": -5.577243864536285
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": -0.4901569830269127,
+            "z_difference_mm": 30.4848775267601,
+            "xy_difference_mm": -6.575934588909149
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": -0.39037102460534007,
+            "z_difference_mm": 33.02743285894394,
+            "xy_difference_mm": 1.8830373883247375
+          }
+        },
+        "at_native_first_side": {
+          "t": 125,
+          "assisted_still_carrying": true,
+          "assisted_base_supported": false,
+          "native_xy_mm": 37.57515177130699,
+          "assisted_xy_mm": 37.518780678510666,
+          "native_z_mm": -18.449045717716217,
+          "assisted_z_mm": -16.670309007167816
+        }
+      },
+      {
+        "seed": 30007,
+        "lane": 23,
+        "lift": 126,
+        "first_correction": 127,
+        "native": {
+          "low_side": true,
+          "first_streak_side_on_loss": true,
+          "held_steps": 6,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 46.053409576416016,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 112.0537519454956,
+          "max_red_shift_episode_mm": 112.0537519454956,
+          "full": false,
+          "change_requests": 6,
+          "max_command_xy_error_mm": 0.05989059354760684
+        },
+        "assisted": {
+          "low_side": true,
+          "first_streak_side_on_loss": true,
+          "held_steps": 11,
+          "far_up": true,
+          "far_hover12": false,
+          "best_xy_mm": 6.272503174841404,
+          "xy20": true,
+          "top_pose": true,
+          "max_red_shift_while_held_mm": 40.36714509129524,
+          "max_red_shift_episode_mm": 76.65123045444489,
+          "full": false,
+          "change_requests": 5,
+          "max_command_xy_error_mm": 0.06021857188898139
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.000989079475402832,
+            "z_difference_mm": 1.8281638622283936,
+            "xy_difference_mm": 0.01592189073562622
+          },
+          "4": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.012972958877682683,
+            "z_difference_mm": 11.019013822078705,
+            "xy_difference_mm": 0.4246160387992859
+          },
+          "8": {
+            "both_still_held": false,
+            "assisted_minus_native": 1.7302350233925283,
+            "z_difference_mm": 14.004819095134735,
+            "xy_difference_mm": -26.091905310750008
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": 5.875839544522041,
+            "z_difference_mm": -67.6947608590126,
+            "xy_difference_mm": -27.312923222780228
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": 6.477416071332621,
+            "z_difference_mm": -60.76579540967941,
+            "xy_difference_mm": -11.631421744823456
+          }
+        },
+        "at_native_first_side": {
+          "t": 132,
+          "assisted_still_carrying": true,
+          "assisted_base_supported": true,
+          "native_xy_mm": 43.73328387737274,
+          "assisted_xy_mm": 34.37378630042076,
+          "native_z_mm": -7.469259202480316,
+          "assisted_z_mm": 5.81243634223938
+        }
+      },
+      {
+        "seed": 30008,
+        "lane": 3,
+        "lift": 132,
+        "first_correction": 133,
+        "native": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 11,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 45.26573419570923,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 1.325481222011149,
+          "max_red_shift_episode_mm": 1.325481222011149,
+          "full": false,
+          "change_requests": 167,
+          "max_command_xy_error_mm": 0.059206384321441874
+        },
+        "assisted": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 169,
+          "far_up": true,
+          "far_hover12": false,
+          "best_xy_mm": 34.6873477101326,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.020967623640899546,
+          "max_red_shift_episode_mm": 0.020967623640899546,
+          "full": false,
+          "change_requests": 140,
+          "max_command_xy_error_mm": 0.11267652735114098
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0007346868515014648,
+            "z_difference_mm": 1.8467754125595093,
+            "xy_difference_mm": 0.10394304990768433
+          },
+          "4": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.012183901846408841,
+            "z_difference_mm": 11.24514639377594,
+            "xy_difference_mm": -0.7500126957893372
+          },
+          "8": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.056143854234597446,
+            "z_difference_mm": 21.480008959770203,
+            "xy_difference_mm": -7.8960321843624115
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": 0.5398814260084162,
+            "z_difference_mm": 19.24978941679001,
+            "xy_difference_mm": -1.5741661190986633
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": 0.7494068367694688,
+            "z_difference_mm": 43.978460133075714,
+            "xy_difference_mm": -47.21779748797417
+          }
+        }
+      },
+      {
+        "seed": 30008,
+        "lane": 10,
+        "lift": 219,
+        "first_correction": 220,
+        "native": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 20,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 63.10568004846573,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.015872303265496157,
+          "max_red_shift_episode_mm": 0.015872303265496157,
+          "full": false,
+          "change_requests": 20,
+          "max_command_xy_error_mm": 0.06069507071515545
+        },
+        "assisted": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 5,
+          "far_up": true,
+          "far_hover12": false,
+          "best_xy_mm": 49.00556802749634,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.015872303265496157,
+          "max_red_shift_episode_mm": 0.015872303265496157,
+          "full": false,
+          "change_requests": 71,
+          "max_command_xy_error_mm": 0.12483446334954351
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.0006285905838012695,
+            "z_difference_mm": 1.840837299823761,
+            "xy_difference_mm": 0.11743605136871338
+          },
+          "4": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.012158945247530934,
+            "z_difference_mm": 10.187961161136627,
+            "xy_difference_mm": -2.522394061088562
+          },
+          "8": {
+            "both_still_held": false,
+            "assisted_minus_native": -0.21226730433187993,
+            "z_difference_mm": 11.512786149978638,
+            "xy_difference_mm": -9.655971080064774
+          },
+          "16": {
+            "both_still_held": false,
+            "assisted_minus_native": -0.08512030419817554,
+            "z_difference_mm": 33.64229202270508,
+            "xy_difference_mm": -25.173377245664597
+          },
+          "32": {
+            "both_still_held": false,
+            "assisted_minus_native": 1.4551383474194268,
+            "z_difference_mm": 93.1430384516716,
+            "xy_difference_mm": -21.969381719827652
+          }
+        }
+      },
+      {
+        "seed": 30008,
+        "lane": 16,
+        "lift": 299,
+        "first_correction": 300,
+        "native": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 2,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 167.1312004327774,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.000476837158203125,
+          "max_red_shift_episode_mm": 0.000476837158203125,
+          "full": false,
+          "change_requests": 1,
+          "max_command_xy_error_mm": 0.06062882312107831
+        },
+        "assisted": {
+          "low_side": false,
+          "first_streak_side_on_loss": false,
+          "held_steps": 2,
+          "far_up": false,
+          "far_hover12": false,
+          "best_xy_mm": 167.05194115638733,
+          "xy20": false,
+          "top_pose": false,
+          "max_red_shift_while_held_mm": 0.000476837158203125,
+          "max_red_shift_episode_mm": 0.000476837158203125,
+          "full": false,
+          "change_requests": 1,
+          "max_command_xy_error_mm": 0.06062882312107831
+        },
+        "reward_windows": {
+          "1": {
+            "both_still_held": true,
+            "assisted_minus_native": 0.00038182735443115234,
+            "z_difference_mm": 1.795947551727295,
+            "xy_difference_mm": -0.07925927639007568
+          }
+        }
+      }
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-27T04:47:13.695222+08:00",
+  "finished": "2026-11-27T04:47:14.216440+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

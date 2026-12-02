@@ -1,0 +1,183 @@
+{
+  "states": {
+    "E2201.pt": {
+      "actor_logstd": [
+        0.35331,
+        0.30403,
+        0.36852,
+        0.52285,
+        0.47817,
+        0.25037,
+        0.71551,
+        0.11263
+      ]
+    },
+    "input_signed8.pt": {
+      "actor_logstd": [
+        0.35291,
+        0.30316,
+        0.36773,
+        0.52054,
+        0.47725,
+        0.24985,
+        0.71566,
+        0.1116
+      ]
+    },
+    "ckpt_26_success0.969.pt": {
+      "actor_logstd": [
+        0.34845,
+        0.30173,
+        0.36578,
+        0.51666,
+        0.47461,
+        0.24862,
+        0.71812,
+        0.10814
+      ]
+    },
+    "ckpt_51_success0.938.pt": {
+      "actor_logstd": [
+        0.34497,
+        0.3001,
+        0.36355,
+        0.51172,
+        0.46876,
+        0.24692,
+        0.71822,
+        0.10474
+      ]
+    },
+    "ckpt_76_success0.938.pt": {
+      "actor_logstd": [
+        0.34277,
+        0.29846,
+        0.36254,
+        0.50751,
+        0.46561,
+        0.24558,
+        0.71748,
+        0.1016
+      ]
+    }
+  },
+  "tb": {
+    "losses/alpha": {
+      "n": 75,
+      "first": 0.0,
+      "last": 0.0859375,
+      "median": 0.0,
+      "exceed": 5
+    },
+    "charts/learning_rate": {
+      "n": 75,
+      "first": 1.9999999494757503E-05,
+      "last": 1.9999999494757503E-05,
+      "median": 1.9999999494757503E-05,
+      "exceed": 0
+    },
+    "losses/approx_kl": {
+      "n": 75,
+      "first": 0.03415147587656975,
+      "last": 0.02085375413298607,
+      "median": 0.021257175132632256,
+      "exceed": 6
+    },
+    "losses/value_loss": {
+      "n": 75,
+      "first": 4.827664852142334,
+      "last": 6.960023403167725,
+      "median": 4.601792812347412,
+      "exceed": 75
+    },
+    "losses/explained_variance": {
+      "n": 75,
+      "first": 0.9327008128166199,
+      "last": 0.9429839849472046,
+      "median": 0.9351943135261536,
+      "exceed": 75
+    },
+    "losses/entropy": {
+      "n": 75,
+      "first": 2.805384635925293,
+      "last": 2.5916314125061035,
+      "median": 2.695098400115967,
+      "exceed": 75
+    },
+    "losses/tcl_loss": {
+      "n": 75,
+      "first": 3.604642629623413,
+      "last": 3.0975990295410156,
+      "median": 3.1276235580444336,
+      "exceed": 75
+    },
+    "losses/roi_loss": {
+      "n": 75,
+      "first": 0.39571845531463623,
+      "last": 0.27511849999427795,
+      "median": 0.2629445791244507,
+      "exceed": 75
+    },
+    "losses/clipfrac": {
+      "n": 75,
+      "first": 0.19958801567554474,
+      "last": 0.15257568657398224,
+      "median": 0.171356201171875,
+      "exceed": 75
+    },
+    "losses/policy_loss": {
+      "n": 75,
+      "first": 0.012338782660663128,
+      "last": 0.005254314746707678,
+      "median": 0.004207840654999018,
+      "exceed": 0
+    }
+  },
+  "alpha_reads": {
+    "get_value": [],
+    "get_action": [],
+    "get_action_and_value": []
+  },
+  "tags": [
+    "eval/success_once",
+    "eval/return",
+    "eval/episode_len",
+    "eval/reward",
+    "eval/success_at_end",
+    "time/eval_time",
+    "train/success_once",
+    "train/return",
+    "train/episode_len",
+    "train/reward",
+    "train/success_at_end",
+    "losses/pos_sim_mean",
+    "losses/hard_neg_sim",
+    "losses/top1_acc_row",
+    "losses/top1_acc_col",
+    "losses/aw_sigma",
+    "losses/aw_used",
+    "losses/logit_scale",
+    "charts/learning_rate",
+    "losses/value_loss",
+    "losses/roi_loss",
+    "losses/vis_loss",
+    "losses/alpha",
+    "losses/tcl_loss",
+    "losses/policy_loss",
+    "losses/entropy",
+    "losses/old_approx_kl",
+    "losses/approx_kl",
+    "losses/clipfrac",
+    "losses/explained_variance",
+    "charts/SPS",
+    "time/step",
+    "time/update_time",
+    "time/rollout_time",
+    "time/rollout_fps",
+    "time/total_eval_time",
+    "time/total_rollout_time",
+    "time/total_update_time",
+    "time/total_rollout+update_time"
+  ],
+  "cpu": "no simulator"
+}

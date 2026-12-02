@@ -1,0 +1,53 @@
+{
+  "h3c_build_mm": [
+    330,
+    320,
+    325
+  ],
+  "housing_mm": [
+    310.0,
+    252.0,
+    192.0
+  ],
+  "assembled_mm": [
+    310.0,
+    300.0,
+    192.0
+  ],
+  "free_span_mm": 100.0,
+  "rear_clearance_mm": 34.0,
+  "bar_section_depth_height_mm": [
+    14.0,
+    16.0
+  ],
+  "bolt_pitch_mm": 114.0,
+  "hole_diameter_mm": 4.5,
+  "handle_query_m": [
+    0,
+    0.041,
+    0.044
+  ],
+  "side_clearance_mm": 0.8,
+  "print_bounds_mm": {
+    "01_cabinet_back_down": [
+      310.0,
+      192.0,
+      252.0
+    ],
+    "02_lower_tray": [
+      300.4,
+      247.0,
+      87.0
+    ],
+    "03_upper_tray": [
+      300.4,
+      247.0,
+      87.0
+    ],
+    "04_bridge_handle": [
+      128.0,
+      48.0,
+      16.0
+    ]
+  }
+}

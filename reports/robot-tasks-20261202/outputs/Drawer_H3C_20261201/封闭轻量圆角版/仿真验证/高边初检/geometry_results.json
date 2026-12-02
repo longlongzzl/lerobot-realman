@@ -1,0 +1,57 @@
+[
+  {
+    "seed": 3,
+    "clean_hold_controls": 235,
+    "clean_held_pull_mm": 67.29305535554886,
+    "clean_open60": true,
+    "withdrawn": true,
+    "qualified": [
+      3,
+      1,
+      2
+    ],
+    "max_ik_error_mm": 1.2182772159576416,
+    "peak_shift_mm": 6.1712730675935745,
+    "final_phase": "withdraw"
+  },
+  {
+    "seed": 2,
+    "clean_hold_controls": 0,
+    "clean_held_pull_mm": 0.0,
+    "clean_open60": false,
+    "withdrawn": false,
+    "qualified": [],
+    "max_ik_error_mm": 2.580956959263858e-05,
+    "peak_shift_mm": 13.995741493999958,
+    "final_phase": "approach"
+  },
+  {
+    "seed": 4,
+    "clean_hold_controls": 235,
+    "clean_held_pull_mm": 65.79465419054031,
+    "clean_open60": true,
+    "withdrawn": true,
+    "qualified": [
+      3,
+      1,
+      2
+    ],
+    "max_ik_error_mm": 1.7934804782271385,
+    "peak_shift_mm": 5.102867726236582,
+    "final_phase": "withdraw"
+  },
+  {
+    "seed": 5,
+    "clean_hold_controls": 188,
+    "clean_held_pull_mm": 61.60065904259682,
+    "clean_open60": true,
+    "withdrawn": false,
+    "qualified": [
+      3,
+      1
+    ],
+    "max_ik_error_mm": 2.593981847167015,
+    "peak_shift_mm": 5.492848344147205,
+    "final_phase": "pull"
+  }
+]

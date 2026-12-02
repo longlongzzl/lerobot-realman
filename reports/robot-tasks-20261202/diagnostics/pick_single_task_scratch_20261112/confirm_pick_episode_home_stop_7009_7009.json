@@ -1,0 +1,35 @@
+{
+  "host": "7009",
+  "started": "2026-11-30T21:19:56.029108+08:00",
+  "finished": "2026-11-30T21:19:56.737122+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "queue_status": "failed",
+    "queue_reason": "owner_stop",
+    "result": {
+      "status": "failed",
+      "worker_pid": 31052,
+      "exit_code": -15,
+      "reason": "owner_stop",
+      "observed_peak_mib": 15497,
+      "finished": 1796047187.0268714
+    },
+    "lease_status": "idle",
+    "pids": {
+      "worker_pid": 31052,
+      "supervisor_pid": 30966
+    },
+    "live": {
+      "worker_pid": false,
+      "supervisor_pid": false
+    },
+    "gpu_processes": [
+      "24149, GPU-c5b58791-2378-5708-bb4a-33af80c09462, 12428"
+    ],
+    "retries": {
+      "guard_retry": false,
+      "automatic_retry": false
+    }
+  }
+}

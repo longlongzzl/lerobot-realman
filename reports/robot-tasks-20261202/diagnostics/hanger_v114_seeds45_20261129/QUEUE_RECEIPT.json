@@ -1,0 +1,287 @@
+{
+  "host": "2222",
+  "at": "2026-11-29T22:55:02.089608+08:00",
+  "master_pid": 3809934,
+  "jobs": [
+    {
+      "id": "hanger_v114_ours_s4_20261129_r1",
+      "status": "queued",
+      "method": "Ours",
+      "seed": 4,
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "training_steps_cap": 30013440,
+      "target_labels": null,
+      "dependencies": [],
+      "workdir": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_ours_s4_20261129_r1"
+    },
+    {
+      "id": "hanger_v114_ppo_s4_20261129_r1",
+      "status": "queued",
+      "method": "ppo",
+      "seed": 4,
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "training_steps_cap": 30013440,
+      "target_labels": null,
+      "dependencies": [],
+      "workdir": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_ppo_s4_20261129_r1/hanger"
+    },
+    {
+      "id": "hanger_v114_squint_s4_20261129_r1",
+      "status": "queued",
+      "method": "squint",
+      "seed": 4,
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "training_steps_cap": 49999872,
+      "target_labels": null,
+      "dependencies": [],
+      "workdir": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_squint_s4_20261129_r1/hanger_squint"
+    },
+    {
+      "id": "hanger_v114_teacher_s4_20261129_r1",
+      "status": "queued",
+      "method": "teacher",
+      "seed": 4,
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "training_steps_cap": 45238272,
+      "target_labels": null,
+      "dependencies": [],
+      "workdir": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_teacher_s4_20261129_r1"
+    },
+    {
+      "id": "hanger_v114_bc_s4_20261129_r1",
+      "status": "queued",
+      "method": "bc",
+      "seed": 4,
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "training_steps_cap": null,
+      "target_labels": 1600000,
+      "dependencies": [
+        {
+          "qualification_path": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_teacher_s4_20261129_r1/qualification.json",
+          "task_version": "V114",
+          "minimum_success": 0.9765625
+        }
+      ],
+      "workdir": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_bc_s4_20261129_r1"
+    },
+    {
+      "id": "hanger_v114_dagger_s4_20261129_r1",
+      "status": "queued",
+      "method": "dagger",
+      "seed": 4,
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "training_steps_cap": null,
+      "target_labels": 1600000,
+      "dependencies": [
+        {
+          "qualification_path": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_teacher_s4_20261129_r1/qualification.json",
+          "task_version": "V114",
+          "minimum_success": 0.9765625
+        }
+      ],
+      "workdir": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_dagger_s4_20261129_r1"
+    },
+    {
+      "id": "hanger_v114_ours_s5_20261129_r1",
+      "status": "queued",
+      "method": "Ours",
+      "seed": 5,
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "training_steps_cap": 30013440,
+      "target_labels": null,
+      "dependencies": [],
+      "workdir": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_ours_s5_20261129_r1"
+    },
+    {
+      "id": "hanger_v114_ppo_s5_20261129_r1",
+      "status": "queued",
+      "method": "ppo",
+      "seed": 5,
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "training_steps_cap": 30013440,
+      "target_labels": null,
+      "dependencies": [],
+      "workdir": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_ppo_s5_20261129_r1/hanger"
+    },
+    {
+      "id": "hanger_v114_squint_s5_20261129_r1",
+      "status": "queued",
+      "method": "squint",
+      "seed": 5,
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "training_steps_cap": 49999872,
+      "target_labels": null,
+      "dependencies": [],
+      "workdir": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_squint_s5_20261129_r1/hanger_squint"
+    },
+    {
+      "id": "hanger_v114_teacher_s5_20261129_r1",
+      "status": "queued",
+      "method": "teacher",
+      "seed": 5,
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "training_steps_cap": 45238272,
+      "target_labels": null,
+      "dependencies": [],
+      "workdir": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_teacher_s5_20261129_r1"
+    },
+    {
+      "id": "hanger_v114_bc_s5_20261129_r1",
+      "status": "queued",
+      "method": "bc",
+      "seed": 5,
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "training_steps_cap": null,
+      "target_labels": 1600000,
+      "dependencies": [
+        {
+          "qualification_path": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_teacher_s5_20261129_r1/qualification.json",
+          "task_version": "V114",
+          "minimum_success": 0.9765625
+        }
+      ],
+      "workdir": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_bc_s5_20261129_r1"
+    },
+    {
+      "id": "hanger_v114_dagger_s5_20261129_r1",
+      "status": "queued",
+      "method": "dagger",
+      "seed": 5,
+      "priority": 90,
+      "priority_tier_requested": 3,
+      "training_steps_cap": null,
+      "target_labels": 1600000,
+      "dependencies": [
+        {
+          "qualification_path": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_teacher_s5_20261129_r1/qualification.json",
+          "task_version": "V114",
+          "minimum_success": 0.9765625
+        }
+      ],
+      "workdir": "/data4/py/hanger_v114_seeds45_20261129/hanger_v114_dagger_s5_20261129_r1"
+    }
+  ],
+  "rerouted_older_students": [
+    "hanger_v114_bc_s1_20261126_r1",
+    "hanger_v114_bc_s2_20261126_r1",
+    "hanger_v114_bc_s3_20261126_r1",
+    "hanger_v114_dagger_s1_20261126_r1",
+    "hanger_v114_dagger_s2_20261126_r1",
+    "hanger_v114_dagger_s3_20261126_r1"
+  ],
+  "shared_qualification": "/data4/py/hanger_v114_seeds45_20261129/qualified_teacher/qualification.json",
+  "checks_passed": 12,
+  "latest": {
+    "at": "2026-11-29T22:55:15.957532+08:00",
+    "jobs": [
+      {
+        "id": "hanger_v114_ours_s4_20261129_r1",
+        "status": "running",
+        "gpu": 0,
+        "priority_tier_requested": 3,
+        "reason": null,
+        "exit_code": null
+      },
+      {
+        "id": "hanger_v114_ppo_s4_20261129_r1",
+        "status": "queued",
+        "gpu": null,
+        "priority_tier_requested": 3,
+        "reason": null,
+        "exit_code": null
+      },
+      {
+        "id": "hanger_v114_squint_s4_20261129_r1",
+        "status": "queued",
+        "gpu": null,
+        "priority_tier_requested": 3,
+        "reason": null,
+        "exit_code": null
+      },
+      {
+        "id": "hanger_v114_teacher_s4_20261129_r1",
+        "status": "queued",
+        "gpu": null,
+        "priority_tier_requested": 3,
+        "reason": null,
+        "exit_code": null
+      },
+      {
+        "id": "hanger_v114_bc_s4_20261129_r1",
+        "status": "queued",
+        "gpu": null,
+        "priority_tier_requested": 3,
+        "reason": null,
+        "exit_code": null
+      },
+      {
+        "id": "hanger_v114_dagger_s4_20261129_r1",
+        "status": "queued",
+        "gpu": null,
+        "priority_tier_requested": 3,
+        "reason": null,
+        "exit_code": null
+      },
+      {
+        "id": "hanger_v114_ours_s5_20261129_r1",
+        "status": "queued",
+        "gpu": null,
+        "priority_tier_requested": 3,
+        "reason": null,
+        "exit_code": null
+      },
+      {
+        "id": "hanger_v114_ppo_s5_20261129_r1",
+        "status": "queued",
+        "gpu": null,
+        "priority_tier_requested": 3,
+        "reason": null,
+        "exit_code": null
+      },
+      {
+        "id": "hanger_v114_squint_s5_20261129_r1",
+        "status": "queued",
+        "gpu": null,
+        "priority_tier_requested": 3,
+        "reason": null,
+        "exit_code": null
+      },
+      {
+        "id": "hanger_v114_teacher_s5_20261129_r1",
+        "status": "queued",
+        "gpu": null,
+        "priority_tier_requested": 3,
+        "reason": null,
+        "exit_code": null
+      },
+      {
+        "id": "hanger_v114_bc_s5_20261129_r1",
+        "status": "queued",
+        "gpu": null,
+        "priority_tier_requested": 3,
+        "reason": null,
+        "exit_code": null
+      },
+      {
+        "id": "hanger_v114_dagger_s5_20261129_r1",
+        "status": "queued",
+        "gpu": null,
+        "priority_tier_requested": 3,
+        "reason": null,
+        "exit_code": null
+      }
+    ],
+    "old_waiters": 6
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "matched_seeds": true,
+  "current": {
+    "normal": {
+      "seeds": [
+        41001,
+        41002,
+        41003,
+        41004,
+        41005,
+        41006,
+        41007,
+        41008
+      ],
+      "capture_controls": 695,
+      "avg_raw_command_near": -0.7182382690820762,
+      "median_closest_pad_m": 0.03082871437072754
+    },
+    "empty": {
+      "seeds": [
+        42001,
+        42002,
+        42003,
+        42004,
+        42005,
+        42006,
+        42007,
+        42008
+      ],
+      "capture_controls": 1141,
+      "avg_raw_command_near": -0.7379251660013492,
+      "median_closest_pad_m": 0.02894962579011917
+    }
+  },
+  "previous": {
+    "normal": {
+      "seeds": [
+        41001,
+        41002,
+        41003,
+        41004,
+        41005,
+        41006,
+        41007,
+        41008
+      ],
+      "capture_controls": 0,
+      "avg_raw_command_near": null,
+      "median_closest_pad_m": 0.07711462676525116
+    },
+    "empty": {
+      "seeds": [
+        42001,
+        42002,
+        42003,
+        42004,
+        42005,
+        42006,
+        42007,
+        42008
+      ],
+      "capture_controls": 0,
+      "avg_raw_command_near": null,
+      "median_closest_pad_m": 0.06816942617297173
+    }
+  },
+  "optimizer_rounds": 244,
+  "full_updates": 242,
+  "fewer_than_half": 2
+}

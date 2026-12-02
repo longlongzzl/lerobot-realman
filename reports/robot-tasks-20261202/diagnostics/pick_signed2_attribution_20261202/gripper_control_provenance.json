@@ -1,0 +1,77 @@
+{
+  "historical": {
+    "sept_grasp_only": {
+      "job": "/home/lpy/lerobot-sim2real/experiments/grasp_only_20260926/grasp_only_long_job.json",
+      "mode": [
+        "--ppo.control_mode=pd_joint_target_delta_pos"
+      ],
+      "used_default": true,
+      "base_gripper": {
+        "path": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/agents/robots/realman/realman_with_gripper.py",
+        "lines": {
+          "84": ")",
+          "85": "",
+          "86": "gripper_pd_joint_delta_pos = PDJointPosMimicControllerConfig(",
+          "87": "joint_names=active_roots,",
+          "88": "lower=-0.05, upper=0.05,",
+          "89": "use_delta=True, normalize_action=True,",
+          "90": "stiffness=self.gripper_stiffness,",
+          "91": "damping=self.gripper_damping,"
+        },
+        "sha256": "e5f437ff70f949d4f92d7a8d70061c318cb04b1eb77a37fe6e381eddad20db37"
+      },
+      "registered_mode": {
+        "path": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/agents/robots/realman/realman_with_gripper.py",
+        "lines": {
+          "132": "arm_pd_joint_target_delta_pos = deepcopy(arm_pd_joint_delta_pos)",
+          "133": "arm_pd_joint_target_delta_pos.use_target = True",
+          "134": "gripper_pd_joint_target_delta_pos = deepcopy(gripper_pd_joint_delta_pos)",
+          "135": "# gripper_pd_joint_target_delta_pos.use_target = True",
+          "136": "",
+          "137": "",
+          "138": "return dict(",
+          "139": "pd_joint_delta_pos=dict(",
+          "140": "arm=arm_pd_joint_delta_pos,",
+          "141": "gripper=gripper_pd_joint_delta_pos,",
+          "142": "gripper_passive=gripper_passive_config,",
+          "143": "),",
+          "144": "pd_joint_pos=dict(",
+          "145": "arm=arm_pd_joint_pos,",
+          "146": "gripper=gripper_pd_joint_delta_pos,",
+          "147": "gripper_passive=gripper_passive_config,",
+          "148": "),",
+          "149": "pd_joint_target_delta_pos=dict(",
+          "150": "arm=arm_pd_joint_target_delta_pos,",
+          "151": "gripper=gripper_pd_joint_target_delta_pos,"
+        },
+        "sha256": "e5f437ff70f949d4f92d7a8d70061c318cb04b1eb77a37fe6e381eddad20db37"
+      }
+    },
+    "oct_signed": {
+      "path": "/home/lpy/lerobot-sim2real/experiments/pickcube_E_signed_home_long_20261012/train.py",
+      "lines": {
+        "15": "assert not g.config.use_delta and not g.config.use_target and g.config.lower==0 and g.config.upper==.91",
+        "16": "assert arm.config.use_delta and arm.config.use_target and u.control_freq==20"
+      }
+    },
+    "oct_dense": {
+      "path": "/home/lpy/lerobot-sim2real/experiments/pickcube_home_reference_long_20261014/train.py",
+      "lines": {
+        "23": "assert not g.config.use_delta and not g.config.use_target and g.config.lower == 0 and g.config.upper == .91",
+        "24": "assert arm.config.use_delta and arm.config.use_target and u.control_freq == 20",
+        "39": "assert not current['gripper'].config.use_delta and not current['gripper'].config.use_target",
+        "41": "assert current['arm'].config.use_delta and current['arm'].config.use_target"
+      }
+    }
+  },
+  "current": {
+    "pick_signed2_from_liftshare10m_3m_7009_20261202_r1": {
+      "path": "/myhome/lpy/claude_exp_queue_20261027/pick_signed2_from_liftshare10m_3m_7009_20261202_r1/train.log",
+      "runtime_line": "FLEET_CONTROLLER_VERIFIED absolute reflong_full_hold 32 PDJointPosMimicControllerConfig(joint_names=['gripper_Right_1_Joint', 'gripper_Left_1_Joint'], lower=0.0, upper=0.91, stiffness=1000.0, damping=100, force_limit=5, friction=1, use_delta=False, use_target=False, interpolate=False, normalize_action=True, drive_mode='force', mimic={'gripper_Left_1_Joint': {'joint': 'gripper_Right_1_Joint', 'multiplier': 1.0, 'offset': 0.0}})"
+    },
+    "pick_liftshare_physical_home_scratch_7009_20261201_r1": {
+      "path": "/myhome/lpy/claude_exp_queue_20261027/pick_liftshare_physical_home_scratch_7009_20261201_r1/train.log",
+      "runtime_line": "FLEET_CONTROLLER_VERIFIED absolute reflong_full_hold 32 PDJointPosMimicControllerConfig(joint_names=['gripper_Right_1_Joint', 'gripper_Left_1_Joint'], lower=0.0, upper=0.91, stiffness=1000.0, damping=100, force_limit=5, friction=1, use_delta=False, use_target=False, interpolate=False, normalize_action=True, drive_mode='force', mimic={'gripper_Left_1_Joint': {'joint': 'gripper_Right_1_Joint', 'multiplier': 1.0, 'offset': 0.0}})"
+    }
+  }
+}

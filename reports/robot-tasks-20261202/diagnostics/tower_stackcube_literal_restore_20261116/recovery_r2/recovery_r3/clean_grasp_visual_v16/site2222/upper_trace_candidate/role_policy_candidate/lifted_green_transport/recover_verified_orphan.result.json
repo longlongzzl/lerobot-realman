@@ -1,0 +1,17 @@
+{
+  "id": "21a83715cce64bbba9723e0fc8d7892c",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "recovered": true,
+    "orphan_rpc_pid": 1912989,
+    "snapshot_lock_available": true
+  },
+  "host": "2222",
+  "started": "2026-11-26T23:27:15.505947+08:00",
+  "finished": "2026-11-26T23:27:15.696305+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

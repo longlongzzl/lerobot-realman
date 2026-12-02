@@ -1,0 +1,132 @@
+{
+  "host": "22",
+  "started": "2026-11-30T21:20:58.996976+08:00",
+  "finished": "2026-11-30T21:20:59.695530+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "gpu": 0,
+    "progress": {
+      "iteration": 292,
+      "step": 11960320,
+      "actual": 128,
+      "planned": 128,
+      "approx_kl": 0.039247818291187286,
+      "kl_limit": 0.05,
+      "learning_rate": 0.0001
+    },
+    "update_total": 31111,
+    "latest_eval": {
+      "control": "absolute",
+      "reward": "reflong_full_hold",
+      "phase": "formal_scratch",
+      "evaluation": 6,
+      "n": 32,
+      "seed": 20261010,
+      "checkpoint_iteration": 251,
+      "ever": {
+        "retry_failed_close": 0,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 0,
+        "lift_ever": 0,
+        "current_lift_hold": 0,
+        "verified_failed": 0,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0,
+        "home_success_ever": 0,
+        "home_current": 0
+      },
+      "at_end": {
+        "retry_failed_close": 0,
+        "retry_opened": 0,
+        "retry_regrasped": 0,
+        "grasp_ever": 0,
+        "lift_ever": 0,
+        "current_lift_hold": 0,
+        "verified_failed": 0,
+        "verified_opened": 0,
+        "verified_regrasped": 0,
+        "verified_recovered": 0,
+        "home_success_ever": 0,
+        "home_current": 0
+      },
+      "mean": {
+        "action": -1.321306824684143,
+        "close_saturated": 0.0,
+        "open_command": 0.988574206829071,
+        "closed_fraction": 0.0055171349085867405,
+        "pair": 0.0,
+        "home_active": 0.0,
+        "home_reward_raw": 0.0,
+        "home_toward_fraction": 0.0,
+        "home_away_fraction": 0.0,
+        "mean_abs_home_progress_rad": 0.0,
+        "touch_table": 0.0,
+        "tcp_distance": 0.033339470624923706
+      },
+      "reopen_given_failed": null,
+      "regrasp_given_reopened": null,
+      "time_unix": 1796042011.2997231
+    },
+    "last_model": "/home/lpy/claude_exp_queue_20261027/pick_episode_home_step_progress_20261130_r1/runs/ours_pick_episode_home_step_progress_22_20261130_r1_1/ckpt_251_success0.000.pt",
+    "checkpoint_bytes": 6886690,
+    "checkpoints": [
+      "runs/ours_pick_episode_home_step_progress_22_20261130_r1_1/ckpt_1_success0.000.pt",
+      "runs/ours_pick_episode_home_step_progress_22_20261130_r1_1/ckpt_51_success0.000.pt",
+      "runs/ours_pick_episode_home_step_progress_22_20261130_r1_1/ckpt_101_success0.000.pt",
+      "runs/ours_pick_episode_home_step_progress_22_20261130_r1_1/ckpt_151_success0.000.pt",
+      "runs/ours_pick_episode_home_step_progress_22_20261130_r1_1/ckpt_201_success0.000.pt",
+      "runs/ours_pick_episode_home_step_progress_22_20261130_r1_1/ckpt_251_success0.000.pt"
+    ],
+    "state_markers": {
+      "optimizer": false,
+      "optimizer_state_dict": false,
+      "exp_avg": false,
+      "param_groups": false,
+      "rng_state": false,
+      "iteration": false
+    },
+    "other_saves": [
+      "                torch.save(agent.state_dict(), model_path)",
+      "        torch.save(agent.state_dict(), model_path)"
+    ],
+    "other_state_paths": [],
+    "forbid_external_model": true,
+    "lease": {
+      "status": "running",
+      "task": "ours_pick_episode_home_step_progress_22_20261130_r1",
+      "priority_tier": 3,
+      "peak_budget_mib": 26547,
+      "gpu_index": 0,
+      "gpu_uuid": "GPU-31cfeec2-d467-3b7a-1ad4-f29cd58de446",
+      "expected_peak_mib": 26547,
+      "guard_mib": 26547,
+      "shared_with": [
+        {
+          "lease": "/home/lpy/claude_gpu_leases/gpu0_queue_ours_tower_six_stage_contact_s1_22_20261130_r1/owner.json",
+          "task": "ours_tower_six_stage_contact_s1_22_20261130_r1",
+          "budget_mib": 12555.0
+        }
+      ],
+      "dispatcher_pid": 44599,
+      "owner": "ops13",
+      "started": 1796025213.6519406,
+      "supervisor_pid": 59514,
+      "worker_pid": 59527,
+      "worker_birth": "1054288191",
+      "log": "/home/lpy/claude_exp_queue_20261027/pick_episode_home_step_progress_20261130_r1/train.log",
+      "peak_mib": 21269,
+      "tracked_pids": [
+        59527
+      ],
+      "tracked_births": {
+        "59527": "1054288191"
+      },
+      "updated": 1796044918.325639
+    },
+    "full_budget": 125829120
+  }
+}

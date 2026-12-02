@@ -1,0 +1,46 @@
+{
+  "at": 1796027007.6531436,
+  "state": "running",
+  "reason": null,
+  "gpu": 1,
+  "hold": null,
+  "running": [
+    {
+      "id": "ours_tower_six_stage_contact_s1_22_20261130_r1",
+      "gpu": 0,
+      "age": 1975
+    },
+    {
+      "id": "ours_pick_episode_home_step_progress_22_20261130_r1",
+      "gpu": 0,
+      "age": 1794
+    },
+    {
+      "id": "broom_rear_stage_510_20261129_r1_from_1291_22",
+      "gpu": 1,
+      "age": 431
+    }
+  ],
+  "native": {
+    "at": 1796026576.2284048,
+    "gpu": "GPU-592c719b-f855-a49d-9a83-25d5d3e9163a",
+    "start": 1292,
+    "end": 1974
+  },
+  "restore": {
+    "passed": true,
+    "completed_iteration": 1291,
+    "exact_model_main_ROI_four_RNG": true,
+    "parent_evaluation_controls": 0,
+    "simulation_state_restored": false
+  },
+  "gate": true,
+  "guard": {},
+  "it": 1292,
+  "steps": 4415488,
+  "updates": 128,
+  "cp": 1292,
+  "log": "landed_episodes\": 1, \"iteration_reward_receivers\": 0, \"iteration_reward_episode_rate\": 0.0, \"iteration_landed_reward_episode_rate\": 0.0}\nRESUME15_SAVED {\"path\": \"/home/lpy/claude_exp/broom_rear_5to10_port_1130/broom_rear_stage_510_20261129_r1_from_1291_22/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1292.pt\", \"model\": \"/home/lpy/claude_exp/broom_rear_5to10_port_1130/broom_rear_stage_510_20261129_r1_from_1291_22/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1292_model.pt\", \"completed_iteration\": 1292, \"sha256\": \"1ed2a3b22b0ad8dead02ec7caf34ead84abbdd09b3e16f24353e63ac8f64aa9b\", \"model_sha256\": \"160ebaef0df7a83b2d0f98e20476d2d55c5f642ce76f75f581861af61cb85504\", \"adam_states\": 40, \"roi_adam_states\": 18, \"rng\": [\"torch\", \"cuda\", \"numpy\", \"python\"]}\nEpoch: 1293, global_step=10584064\n/home/lpy/claude_exp/broom_rear_5to10_port_1130/support/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n",
+  "sup": "",
+  "eval_ready": false
+}

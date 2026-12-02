@@ -1,0 +1,677 @@
+{
+  "id": "eval_stack_close_alignment_2222_20261127_r1",
+  "status": "completed",
+  "gpu": 1,
+  "result": {
+    "status": "completed",
+    "worker_pid": 2853833,
+    "exit_code": 0,
+    "reason": null,
+    "observed_peak_mib": 5509,
+    "finished": 1795755882.1116288,
+    "automatic_retry": false,
+    "evaluation_contract": "short-evaluation-v1",
+    "requires_owner_review": false
+  },
+  "report": {
+    "passed": true,
+    "id": "eval_stack_close_alignment_2222_20261127_r1",
+    "task_version": "RM75StackTowerGraspEpisodeHome-v1",
+    "episodes": 128,
+    "controls": 40960,
+    "training_steps": 0,
+    "optimizer_steps": 0,
+    "checkpoint_sha256": "fe8c23871874c482d0f4b8e51627051e3b377a5fa14215735ee8882ee33379fd",
+    "comparison": "Single 12-control closure intervention when the cube enters the gripper capture region",
+    "records": [
+      {
+        "episodes": 32,
+        "frames": 10240,
+        "distances_cm": {
+          "best_by_episode": [
+            1.92398,
+            2.17775,
+            2.94996,
+            6.57567,
+            10.19224
+          ],
+          "last": [
+            2.05371,
+            2.53542,
+            3.6633,
+            8.4267,
+            17.99274
+          ]
+        },
+        "raw_action": [
+          -0.99602,
+          -0.92892,
+          -0.8223,
+          -0.59911,
+          -0.0888
+        ],
+        "open_saturation_fraction": 0.0,
+        "close_saturation_fraction": 0.0,
+        "closure_fraction": [
+          0.0,
+          0.03555,
+          0.08967,
+          0.19835,
+          0.39685
+        ],
+        "end_closure_fraction": [
+          0.02636,
+          0.0496,
+          0.1071,
+          0.20153,
+          0.34707
+        ],
+        "episodes_within_45mm": 23,
+        "episodes_within_22mm": 4,
+        "episodes_in_grasp_region": 4,
+        "region_frames": 123,
+        "raw_action_within_22mm": [
+          -0.90902,
+          -0.87721,
+          -0.8459,
+          -0.8138,
+          -0.78102
+        ],
+        "raw_action_in_region": [
+          -0.90902,
+          -0.87721,
+          -0.8459,
+          -0.8138,
+          -0.78102
+        ],
+        "episodes_with_raw_close_in_region": 0,
+        "episodes_with_override": 0,
+        "override_controls": 0,
+        "any_grasp": 0,
+        "bilateral_ever": 0,
+        "bilateral_5": 0,
+        "grasped_lift_4cm": 0,
+        "bilateral_lift_10": 0,
+        "one_finger_touch": 9,
+        "closing_over_half": 0,
+        "closing_over_half_after_20": 0,
+        "closing_over_half_near": 0,
+        "mode": "normal",
+        "seed": 41001,
+        "condition": "policy",
+        "initial_rgb_sha256": "4de07cb3bbe6ec7ac2ff68afcb05d2254c3b635e9f565a6112545a323e9ced33",
+        "physical_start_sha256": "7f96e8bf99e011a367d1405ad48d4197da6334087a6451e8d62c304c0ec153e7",
+        "stack_end": 0,
+        "stack_home_end": 0
+      },
+      {
+        "episodes": 32,
+        "frames": 10240,
+        "distances_cm": {
+          "best_by_episode": [
+            0.87191,
+            1.43774,
+            2.94996,
+            6.57567,
+            10.19224
+          ],
+          "last": [
+            2.37707,
+            2.79614,
+            3.88767,
+            9.34496,
+            22.29621
+          ]
+        },
+        "raw_action": [
+          -0.99602,
+          -0.9289,
+          -0.82269,
+          -0.58975,
+          -0.0888
+        ],
+        "open_saturation_fraction": 0.0,
+        "close_saturation_fraction": 0.0,
+        "closure_fraction": [
+          0.0,
+          0.03555,
+          0.09028,
+          0.2067,
+          0.91807
+        ],
+        "end_closure_fraction": [
+          0.02636,
+          0.0496,
+          0.11423,
+          0.21815,
+          0.34707
+        ],
+        "episodes_within_45mm": 23,
+        "episodes_within_22mm": 4,
+        "episodes_in_grasp_region": 4,
+        "region_frames": 91,
+        "raw_action_within_22mm": [
+          -0.91791,
+          -0.89235,
+          -0.84155,
+          -0.75215,
+          -0.59152
+        ],
+        "raw_action_in_region": [
+          -0.91791,
+          -0.89235,
+          -0.84155,
+          -0.75215,
+          -0.59152
+        ],
+        "episodes_with_raw_close_in_region": 0,
+        "episodes_with_override": 4,
+        "override_controls": 48,
+        "any_grasp": 4,
+        "bilateral_ever": 4,
+        "bilateral_5": 4,
+        "grasped_lift_4cm": 0,
+        "bilateral_lift_10": 0,
+        "one_finger_touch": 13,
+        "closing_over_half": 4,
+        "closing_over_half_after_20": 4,
+        "closing_over_half_near": 4,
+        "mode": "normal",
+        "seed": 41001,
+        "condition": "close_once",
+        "initial_rgb_sha256": "4de07cb3bbe6ec7ac2ff68afcb05d2254c3b635e9f565a6112545a323e9ced33",
+        "physical_start_sha256": "7f96e8bf99e011a367d1405ad48d4197da6334087a6451e8d62c304c0ec153e7",
+        "stack_end": 0,
+        "stack_home_end": 0
+      },
+      {
+        "episodes": 32,
+        "frames": 10240,
+        "distances_cm": {
+          "best_by_episode": [
+            1.28094,
+            2.17543,
+            3.10837,
+            6.81634,
+            9.56232
+          ],
+          "last": [
+            1.33261,
+            2.72679,
+            3.93084,
+            9.01184,
+            17.13146
+          ]
+        },
+        "raw_action": [
+          -0.99553,
+          -0.92671,
+          -0.83049,
+          -0.62896,
+          -0.25746
+        ],
+        "open_saturation_fraction": 0.0,
+        "close_saturation_fraction": 0.0,
+        "closure_fraction": [
+          0.0,
+          0.03673,
+          0.08459,
+          0.1798,
+          0.34126
+        ],
+        "end_closure_fraction": [
+          0.0103,
+          0.05672,
+          0.09515,
+          0.17736,
+          0.30442
+        ],
+        "episodes_within_45mm": 26,
+        "episodes_within_22mm": 4,
+        "episodes_in_grasp_region": 4,
+        "region_frames": 321,
+        "raw_action_within_22mm": [
+          -0.91429,
+          -0.8924,
+          -0.69684,
+          -0.61408,
+          -0.49441
+        ],
+        "raw_action_in_region": [
+          -0.91429,
+          -0.8924,
+          -0.69684,
+          -0.61408,
+          -0.49441
+        ],
+        "episodes_with_raw_close_in_region": 0,
+        "episodes_with_override": 0,
+        "override_controls": 0,
+        "any_grasp": 0,
+        "bilateral_ever": 0,
+        "bilateral_5": 0,
+        "grasped_lift_4cm": 0,
+        "bilateral_lift_10": 0,
+        "one_finger_touch": 10,
+        "closing_over_half": 0,
+        "closing_over_half_after_20": 0,
+        "closing_over_half_near": 0,
+        "mode": "normal",
+        "seed": 41007,
+        "condition": "policy",
+        "initial_rgb_sha256": "c4bb27d3ba59cece5b03bca4dbb23eef083ae44222ebd708dd75747dc68bdb69",
+        "physical_start_sha256": "a96840e2042c6130f0f50a4956836e51bd85617d30dcea0d6e40945b40f3614d",
+        "stack_end": 0,
+        "stack_home_end": 0
+      },
+      {
+        "episodes": 32,
+        "frames": 10240,
+        "distances_cm": {
+          "best_by_episode": [
+            1.16023,
+            1.5984,
+            3.10837,
+            6.81634,
+            9.56232
+          ],
+          "last": [
+            2.11298,
+            2.90189,
+            3.97891,
+            9.01184,
+            17.13146
+          ]
+        },
+        "raw_action": [
+          -0.99553,
+          -0.92457,
+          -0.82632,
+          -0.62729,
+          -0.25746
+        ],
+        "open_saturation_fraction": 0.0,
+        "close_saturation_fraction": 0.0,
+        "closure_fraction": [
+          0.0,
+          0.03744,
+          0.08696,
+          0.18481,
+          0.90219
+        ],
+        "end_closure_fraction": [
+          0.0103,
+          0.06056,
+          0.10099,
+          0.18637,
+          0.30442
+        ],
+        "episodes_within_45mm": 26,
+        "episodes_within_22mm": 4,
+        "episodes_in_grasp_region": 4,
+        "region_frames": 106,
+        "raw_action_within_22mm": [
+          -0.92463,
+          -0.88663,
+          -0.83907,
+          -0.76967,
+          -0.62149
+        ],
+        "raw_action_in_region": [
+          -0.92463,
+          -0.88663,
+          -0.83907,
+          -0.76967,
+          -0.62149
+        ],
+        "episodes_with_raw_close_in_region": 0,
+        "episodes_with_override": 4,
+        "override_controls": 48,
+        "any_grasp": 4,
+        "bilateral_ever": 4,
+        "bilateral_5": 4,
+        "grasped_lift_4cm": 0,
+        "bilateral_lift_10": 0,
+        "one_finger_touch": 13,
+        "closing_over_half": 4,
+        "closing_over_half_after_20": 4,
+        "closing_over_half_near": 4,
+        "mode": "normal",
+        "seed": 41007,
+        "condition": "close_once",
+        "initial_rgb_sha256": "c4bb27d3ba59cece5b03bca4dbb23eef083ae44222ebd708dd75747dc68bdb69",
+        "physical_start_sha256": "a96840e2042c6130f0f50a4956836e51bd85617d30dcea0d6e40945b40f3614d",
+        "stack_end": 0,
+        "stack_home_end": 0
+      }
+    ]
+  },
+  "records": [
+    {
+      "episodes": 32,
+      "frames": 10240,
+      "distances_cm": {
+        "best_by_episode": [
+          0.87191,
+          1.43774,
+          2.94996,
+          6.57567,
+          10.19224
+        ],
+        "last": [
+          2.37707,
+          2.79614,
+          3.88767,
+          9.34496,
+          22.29621
+        ]
+      },
+      "raw_action": [
+        -0.99602,
+        -0.9289,
+        -0.82269,
+        -0.58975,
+        -0.0888
+      ],
+      "open_saturation_fraction": 0.0,
+      "close_saturation_fraction": 0.0,
+      "closure_fraction": [
+        0.0,
+        0.03555,
+        0.09028,
+        0.2067,
+        0.91807
+      ],
+      "end_closure_fraction": [
+        0.02636,
+        0.0496,
+        0.11423,
+        0.21815,
+        0.34707
+      ],
+      "episodes_within_45mm": 23,
+      "episodes_within_22mm": 4,
+      "episodes_in_grasp_region": 4,
+      "region_frames": 91,
+      "raw_action_within_22mm": [
+        -0.91791,
+        -0.89235,
+        -0.84155,
+        -0.75215,
+        -0.59152
+      ],
+      "raw_action_in_region": [
+        -0.91791,
+        -0.89235,
+        -0.84155,
+        -0.75215,
+        -0.59152
+      ],
+      "episodes_with_raw_close_in_region": 0,
+      "episodes_with_override": 4,
+      "override_controls": 48,
+      "any_grasp": 4,
+      "bilateral_ever": 4,
+      "bilateral_5": 4,
+      "grasped_lift_4cm": 0,
+      "bilateral_lift_10": 0,
+      "one_finger_touch": 13,
+      "closing_over_half": 4,
+      "closing_over_half_after_20": 4,
+      "closing_over_half_near": 4,
+      "mode": "normal",
+      "seed": 41001,
+      "condition": "close_once",
+      "initial_rgb_sha256": "4de07cb3bbe6ec7ac2ff68afcb05d2254c3b635e9f565a6112545a323e9ced33",
+      "physical_start_sha256": "7f96e8bf99e011a367d1405ad48d4197da6334087a6451e8d62c304c0ec153e7",
+      "stack_end": 0,
+      "stack_home_end": 0
+    },
+    {
+      "episodes": 32,
+      "frames": 10240,
+      "distances_cm": {
+        "best_by_episode": [
+          1.92398,
+          2.17775,
+          2.94996,
+          6.57567,
+          10.19224
+        ],
+        "last": [
+          2.05371,
+          2.53542,
+          3.6633,
+          8.4267,
+          17.99274
+        ]
+      },
+      "raw_action": [
+        -0.99602,
+        -0.92892,
+        -0.8223,
+        -0.59911,
+        -0.0888
+      ],
+      "open_saturation_fraction": 0.0,
+      "close_saturation_fraction": 0.0,
+      "closure_fraction": [
+        0.0,
+        0.03555,
+        0.08967,
+        0.19835,
+        0.39685
+      ],
+      "end_closure_fraction": [
+        0.02636,
+        0.0496,
+        0.1071,
+        0.20153,
+        0.34707
+      ],
+      "episodes_within_45mm": 23,
+      "episodes_within_22mm": 4,
+      "episodes_in_grasp_region": 4,
+      "region_frames": 123,
+      "raw_action_within_22mm": [
+        -0.90902,
+        -0.87721,
+        -0.8459,
+        -0.8138,
+        -0.78102
+      ],
+      "raw_action_in_region": [
+        -0.90902,
+        -0.87721,
+        -0.8459,
+        -0.8138,
+        -0.78102
+      ],
+      "episodes_with_raw_close_in_region": 0,
+      "episodes_with_override": 0,
+      "override_controls": 0,
+      "any_grasp": 0,
+      "bilateral_ever": 0,
+      "bilateral_5": 0,
+      "grasped_lift_4cm": 0,
+      "bilateral_lift_10": 0,
+      "one_finger_touch": 9,
+      "closing_over_half": 0,
+      "closing_over_half_after_20": 0,
+      "closing_over_half_near": 0,
+      "mode": "normal",
+      "seed": 41001,
+      "condition": "policy",
+      "initial_rgb_sha256": "4de07cb3bbe6ec7ac2ff68afcb05d2254c3b635e9f565a6112545a323e9ced33",
+      "physical_start_sha256": "7f96e8bf99e011a367d1405ad48d4197da6334087a6451e8d62c304c0ec153e7",
+      "stack_end": 0,
+      "stack_home_end": 0
+    },
+    {
+      "episodes": 32,
+      "frames": 10240,
+      "distances_cm": {
+        "best_by_episode": [
+          1.16023,
+          1.5984,
+          3.10837,
+          6.81634,
+          9.56232
+        ],
+        "last": [
+          2.11298,
+          2.90189,
+          3.97891,
+          9.01184,
+          17.13146
+        ]
+      },
+      "raw_action": [
+        -0.99553,
+        -0.92457,
+        -0.82632,
+        -0.62729,
+        -0.25746
+      ],
+      "open_saturation_fraction": 0.0,
+      "close_saturation_fraction": 0.0,
+      "closure_fraction": [
+        0.0,
+        0.03744,
+        0.08696,
+        0.18481,
+        0.90219
+      ],
+      "end_closure_fraction": [
+        0.0103,
+        0.06056,
+        0.10099,
+        0.18637,
+        0.30442
+      ],
+      "episodes_within_45mm": 26,
+      "episodes_within_22mm": 4,
+      "episodes_in_grasp_region": 4,
+      "region_frames": 106,
+      "raw_action_within_22mm": [
+        -0.92463,
+        -0.88663,
+        -0.83907,
+        -0.76967,
+        -0.62149
+      ],
+      "raw_action_in_region": [
+        -0.92463,
+        -0.88663,
+        -0.83907,
+        -0.76967,
+        -0.62149
+      ],
+      "episodes_with_raw_close_in_region": 0,
+      "episodes_with_override": 4,
+      "override_controls": 48,
+      "any_grasp": 4,
+      "bilateral_ever": 4,
+      "bilateral_5": 4,
+      "grasped_lift_4cm": 0,
+      "bilateral_lift_10": 0,
+      "one_finger_touch": 13,
+      "closing_over_half": 4,
+      "closing_over_half_after_20": 4,
+      "closing_over_half_near": 4,
+      "mode": "normal",
+      "seed": 41007,
+      "condition": "close_once",
+      "initial_rgb_sha256": "c4bb27d3ba59cece5b03bca4dbb23eef083ae44222ebd708dd75747dc68bdb69",
+      "physical_start_sha256": "a96840e2042c6130f0f50a4956836e51bd85617d30dcea0d6e40945b40f3614d",
+      "stack_end": 0,
+      "stack_home_end": 0
+    },
+    {
+      "episodes": 32,
+      "frames": 10240,
+      "distances_cm": {
+        "best_by_episode": [
+          1.28094,
+          2.17543,
+          3.10837,
+          6.81634,
+          9.56232
+        ],
+        "last": [
+          1.33261,
+          2.72679,
+          3.93084,
+          9.01184,
+          17.13146
+        ]
+      },
+      "raw_action": [
+        -0.99553,
+        -0.92671,
+        -0.83049,
+        -0.62896,
+        -0.25746
+      ],
+      "open_saturation_fraction": 0.0,
+      "close_saturation_fraction": 0.0,
+      "closure_fraction": [
+        0.0,
+        0.03673,
+        0.08459,
+        0.1798,
+        0.34126
+      ],
+      "end_closure_fraction": [
+        0.0103,
+        0.05672,
+        0.09515,
+        0.17736,
+        0.30442
+      ],
+      "episodes_within_45mm": 26,
+      "episodes_within_22mm": 4,
+      "episodes_in_grasp_region": 4,
+      "region_frames": 321,
+      "raw_action_within_22mm": [
+        -0.91429,
+        -0.8924,
+        -0.69684,
+        -0.61408,
+        -0.49441
+      ],
+      "raw_action_in_region": [
+        -0.91429,
+        -0.8924,
+        -0.69684,
+        -0.61408,
+        -0.49441
+      ],
+      "episodes_with_raw_close_in_region": 0,
+      "episodes_with_override": 0,
+      "override_controls": 0,
+      "any_grasp": 0,
+      "bilateral_ever": 0,
+      "bilateral_5": 0,
+      "grasped_lift_4cm": 0,
+      "bilateral_lift_10": 0,
+      "one_finger_touch": 10,
+      "closing_over_half": 0,
+      "closing_over_half_after_20": 0,
+      "closing_over_half_near": 0,
+      "mode": "normal",
+      "seed": 41007,
+      "condition": "policy",
+      "initial_rgb_sha256": "c4bb27d3ba59cece5b03bca4dbb23eef083ae44222ebd708dd75747dc68bdb69",
+      "physical_start_sha256": "a96840e2042c6130f0f50a4956836e51bd85617d30dcea0d6e40945b40f3614d",
+      "stack_end": 0,
+      "stack_home_end": 0
+    }
+  ],
+  "events": [
+    "{\"time\": 1795755543.8716073, \"event\": \"dispatched\", \"id\": \"eval_stack_close_alignment_2222_20261127_r1\", \"gpu\": 1, \"pid\": 2853826, \"log\": \"/data4/py/eval_stack_close_alignment_2222_20261127_r1/artifacts/audit.log\"}",
+    "{\"time\": 1795755543.8718784, \"event\": \"dispatch_latency\", \"id\": \"eval_stack_close_alignment_2222_20261127_r1\", \"eligible_at\": 1795755539.8453982, \"latency_seconds\": 4.026442050933838, \"order\": [2, 3, true, 30, \"eval_stack_close_alignment_2222_20261127_r1\"]}",
+    "{\"time\": 1795755882.112166, \"event\": \"worker_finished\", \"id\": \"eval_stack_close_alignment_2222_20261127_r1\", \"status\": \"completed\", \"worker_pid\": 2853833, \"exit_code\": 0, \"reason\": null, \"observed_peak_mib\": 5509, \"finished\": 1795755882.1116288, \"automatic_retry\": false, \"evaluation_contract\": \"short-evaluation-v1\", \"requires_owner_review\": false}"
+  ],
+  "tail": "ction\": [0.0103, 0.05672, 0.09515, 0.17736, 0.30442], \"episodes_within_45mm\": 26, \"episodes_within_22mm\": 4, \"episodes_in_grasp_region\": 4, \"region_frames\": 321, \"raw_action_within_22mm\": [-0.91429, -0.8924, -0.69684, -0.61408, -0.49441], \"raw_action_in_region\": [-0.91429, -0.8924, -0.69684, -0.61408, -0.49441], \"episodes_with_raw_close_in_region\": 0, \"episodes_with_override\": 0, \"override_controls\": 0, \"any_grasp\": 0, \"bilateral_ever\": 0, \"bilateral_5\": 0, \"grasped_lift_4cm\": 0, \"bilateral_lift_10\": 0, \"one_finger_touch\": 10, \"closing_over_half\": 0, \"closing_over_half_after_20\": 0, \"closing_over_half_near\": 0, \"mode\": \"normal\", \"seed\": 41007, \"condition\": \"policy\", \"initial_rgb_sha256\": \"c4bb27d3ba59cece5b03bca4dbb23eef083ae44222ebd708dd75747dc68bdb69\", \"physical_start_sha256\": \"a96840e2042c6130f0f50a4956836e51bd85617d30dcea0d6e40945b40f3614d\", \"stack_end\": 0, \"stack_home_end\": 0}\nGRASP_AUDIT_BATCH {\"episodes\": 32, \"frames\": 10240, \"distances_cm\": {\"best_by_episode\": [1.16023, 1.5984, 3.10837, 6.81634, 9.56232], \"last\": [2.11298, 2.90189, 3.97891, 9.01184, 17.13146]}, \"raw_action\": [-0.99553, -0.92457, -0.82632, -0.62729, -0.25746], \"open_saturation_fraction\": 0.0, \"close_saturation_fraction\": 0.0, \"closure_fraction\": [0.0, 0.03744, 0.08696, 0.18481, 0.90219], \"end_closure_fraction\": [0.0103, 0.06056, 0.10099, 0.18637, 0.30442], \"episodes_within_45mm\": 26, \"episodes_within_22mm\": 4, \"episodes_in_grasp_region\": 4, \"region_frames\": 106, \"raw_action_within_22mm\": [-0.92463, -0.88663, -0.83907, -0.76967, -0.62149], \"raw_action_in_region\": [-0.92463, -0.88663, -0.83907, -0.76967, -0.62149], \"episodes_with_raw_close_in_region\": 0, \"episodes_with_override\": 4, \"override_controls\": 48, \"any_grasp\": 4, \"bilateral_ever\": 4, \"bilateral_5\": 4, \"grasped_lift_4cm\": 0, \"bilateral_lift_10\": 0, \"one_finger_touch\": 13, \"closing_over_half\": 4, \"closing_over_half_after_20\": 4, \"closing_over_half_near\": 4, \"mode\": \"normal\", \"seed\": 41007, \"condition\": \"close_once\", \"initial_rgb_sha256\": \"c4bb27d3ba59cece5b03bca4dbb23eef083ae44222ebd708dd75747dc68bdb69\", \"physical_start_sha256\": \"a96840e2042c6130f0f50a4956836e51bd85617d30dcea0d6e40945b40f3614d\", \"stack_end\": 0, \"stack_home_end\": 0}\n"
+}

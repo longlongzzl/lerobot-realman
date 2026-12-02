@@ -1,0 +1,1 @@
+{"gate_positives": 7409, "gate_negatives": 2831, "joint_labels": 34769, "grip_labels": 4967, "grip": 1.0, "action_fit_mae": 1.1131313470968962e-07, "gate_train_loss": 0.1181812509894371, "gate_scenes": [942611, 942612], "arm_scenes": [817051, 817052]}

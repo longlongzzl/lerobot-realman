@@ -1,0 +1,121 @@
+{
+  "host": "7009",
+  "started": "2026-12-01T15:44:51.401573+08:00",
+  "finished": "2026-12-01T15:44:52.496146+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "event_files": [
+      {
+        "path": "runs/ours_pick_dense_home_finetune_7009_20261201_r1_1/events.out.tfevents.1796109602.ubuntu.28072.0",
+        "tags": {
+          "images": [],
+          "audio": [],
+          "histograms": [],
+          "scalars": [
+            "eval/success_once",
+            "eval/return",
+            "eval/episode_len",
+            "eval/reward",
+            "eval/success_at_end",
+            "time/eval_time",
+            "train/success_once",
+            "train/return",
+            "train/episode_len",
+            "train/reward",
+            "train/success_at_end",
+            "losses/pos_sim_mean",
+            "losses/hard_neg_sim",
+            "losses/top1_acc_row",
+            "losses/top1_acc_col",
+            "losses/aw_sigma",
+            "losses/aw_used",
+            "losses/logit_scale",
+            "charts/learning_rate",
+            "losses/value_loss",
+            "losses/roi_loss",
+            "losses/vis_loss",
+            "losses/alpha",
+            "losses/tcl_loss",
+            "losses/policy_loss",
+            "losses/entropy",
+            "losses/old_approx_kl",
+            "losses/approx_kl",
+            "losses/clipfrac",
+            "losses/explained_variance",
+            "charts/SPS",
+            "time/step",
+            "time/update_time",
+            "time/rollout_time",
+            "time/rollout_fps",
+            "time/total_eval_time",
+            "time/total_rollout_time",
+            "time/total_update_time",
+            "time/total_rollout+update_time"
+          ],
+          "distributions": [],
+          "tensors": [
+            "hyperparameters/text_summary"
+          ],
+          "graph": false,
+          "meta_graph": false,
+          "run_metadata": []
+        },
+        "example_train_scalars": {
+          "train/success_once": {
+            "first": [
+              40960,
+              0.0
+            ],
+            "last": [
+              2048000,
+              0.0
+            ],
+            "count": 50,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          "train/return": {
+            "first": [
+              40960,
+              202.23757934570312
+            ],
+            "last": [
+              2048000,
+              201.08558654785156
+            ],
+            "count": 50,
+            "minimum": 176.77127075195312,
+            "maximum": 230.7364501953125
+          },
+          "train/reward": {
+            "first": [
+              40960,
+              0.6319924592971802
+            ],
+            "last": [
+              2048000,
+              0.6283924579620361
+            ],
+            "count": 50,
+            "minimum": 0.5524101853370667,
+            "maximum": 0.7210513949394226
+          },
+          "train/success_at_end": {
+            "first": [
+              40960,
+              0.0
+            ],
+            "last": [
+              2048000,
+              0.0
+            ],
+            "count": 50,
+            "minimum": 0.0,
+            "maximum": 0.0
+          }
+        }
+      }
+    ]
+  }
+}

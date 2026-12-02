@@ -1,0 +1,68 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T22:26:52.397686+08:00",
+  "finished": "2026-11-26T22:26:53.138913+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "same_command_ignoring_job_identity": true,
+    "env_differences": {
+      "FLEET_REWARD": [
+        "reflong_full_hold",
+        "pick_carry_home"
+      ]
+    },
+    "source_hash_equal": {
+      "env_config.json": true,
+      "task.py": false,
+      "parent_v35.py": true,
+      "grasp_only.py": true,
+      "reflong_grasp_reward.py": true,
+      "train.py": false,
+      "benchmark_trace.py": false,
+      "reflong_retry_tracker.py": true,
+      "runtime/lerobot_sim2real/rl/ppo_rgb.py": false
+    },
+    "init_model_same": true,
+    "checkpoints": [
+      null,
+      null
+    ],
+    "learning_rate": [
+      {
+        "initial": 0.0001,
+        "begin_decay_step": 40960000,
+        "floor_step": 90112000,
+        "floor": 2e-05
+      },
+      {
+        "initial": 0.0001,
+        "begin_decay_step": 40960000,
+        "floor_step": 90112000,
+        "floor": 2e-05
+      }
+    ],
+    "actual_learner_changes": [
+      "--- \n",
+      "+++ \n",
+      "@@ -2391,0 +2392 @@\n",
+      "+        updates_at_start = train_step_num",
+      "@@ -2947,0 +2949,7 @@\n",
+      "+        import json",
+      "+        with open(\"PPO_UPDATES.jsonl\",\"a\") as update_log:",
+      "+            json.dump(dict(iteration=iteration,step=global_step,actual=train_step_num-updates_at_start,",
+      "+                           planned=args.update_epochs*args.num_minibatches,",
+      "+                           approx_kl=float(approx_kl.item()),kl_limit=args.target_kl,",
+      "+                           learning_rate=float(lrnow)),update_log,allow_nan=False)",
+      "+            update_log.write(\"\\n\")"
+    ],
+    "termination_options": [
+      "envs = ManiSkillVectorEnv(envs, args.num_envs, ignore_terminations=not args.partial_reset, record_metrics=True)",
+      "eval_envs = ManiSkillVectorEnv(eval_envs, args.num_eval_envs, ignore_terminations=not args.eval_partial_reset, record_metrics=True)"
+    ],
+    "jobs": [
+      "ours_pick_reflong_full_hold_7009_20261125_r1",
+      "ours_pick_carry_home_7009_20261126_r1"
+    ]
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:28:11.841658+08:00",
+  "finished": "2026-11-26T18:28:12.738029+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": [
+    {
+      "file": "/home/lpy/claude_exp/pa_home_splitclip_20261101/effective_ppo.py",
+      "hits": [
+        [
+          123,
+          "    prefix = f\"roi_bbox_{cam_idx}_\""
+        ],
+        [
+          148,
+          "    print(f\"[ROI] no roi_bbox_0_* found; fallback to {fallback}\")"
+        ],
+        [
+          159,
+          "        bbox = observations.get(f\"roi_bbox_{cam_idx}_{roi_key}\")"
+        ],
+        [
+          2313,
+          "    roi_bbox_bufs = None"
+        ],
+        [
+          2325,
+          "        # bg = infos[\"roi_bbox_0_gripper\"].to(device) if isinstance(infos[\"roi_bbox_0_gripper\"], torch.Tensor) else torch.tensor(infos[\"roi_bbox_0_gripper\"], device=device)"
+        ],
+        [
+          2326,
+          "        # bo = infos[\"roi_bbox_0_object\"].to(device) if isinstance(infos[\"roi_bbox_0_object\"], torch.Tensor) else torch.tensor(infos[\"roi_bbox_0_object\"], device=device)"
+        ],
+        [
+          2351,
+          "        roi_bbox_bufs = None"
+        ],
+        [
+          2353,
+          "            roi_bbox_bufs = {"
+        ],
+        [
+          2437,
+          "                        if roi_keys and all(f\"roi_bbox_0_{roi_key}\" in eval_infos for roi_key in roi_keys):"
+        ],
+        [
+          2445,
+          "                                [_to_np_4(eval_infos[f\"roi_bbox_0_{roi_key}\"]) for roi_key in roi_keys],"
+        ],
+        [
+          2622,
+          "            if roi_bbox_bufs is not None:"
+        ],
+        [
+          2624,
+          "                    roi_key for roi_key in roi_keys if f\"roi_bbox_0_{roi_key}\" not in infos"
+        ],
+        [
+          2628,
+          "                        roi_bbox_bufs[roi_key][step] = infos[f\"roi_bbox_0_{roi_key}\"].to(device)"
+        ],
+        [
+          2805,
+          "                if roi_bbox_bufs is not None and isinstance(mb_obs, dict):"
+        ],
+        [
+          2808,
+          "                        b_roi = roi_bbox_bufs[roi_key].reshape(-1, 4)"
+        ],
+        [
+          2809,
+          "                        mb_obs[f\"roi_bbox_0_{roi_key}\"] = b_roi[mb_inds]"
+        ],
+        [
+          2881,
+          "                                    mb_obs.get(f\"roi_bbox_0_{roi_key}\") is not None"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/claude_exp/pa_home_splitclip_20261101/pick_anything_v11_contact_approach_20261018/ppo_rgb_pick_anything_v1.py",
+      "hits": [
+        [
+          123,
+          "    prefix = f\"roi_bbox_{cam_idx}_\""
+        ],
+        [
+          148,
+          "    print(f\"[ROI] no roi_bbox_0_* found; fallback to {fallback}\")"
+        ],
+        [
+          159,
+          "        bbox = observations.get(f\"roi_bbox_{cam_idx}_{roi_key}\")"
+        ],
+        [
+          2313,
+          "    roi_bbox_bufs = None"
+        ],
+        [
+          2325,
+          "        # bg = infos[\"roi_bbox_0_gripper\"].to(device) if isinstance(infos[\"roi_bbox_0_gripper\"], torch.Tensor) else torch.tensor(infos[\"roi_bbox_0_gripper\"], device=device)"
+        ],
+        [
+          2326,
+          "        # bo = infos[\"roi_bbox_0_object\"].to(device) if isinstance(infos[\"roi_bbox_0_object\"], torch.Tensor) else torch.tensor(infos[\"roi_bbox_0_object\"], device=device)"
+        ],
+        [
+          2351,
+          "        roi_bbox_bufs = None"
+        ],
+        [
+          2353,
+          "            roi_bbox_bufs = {"
+        ],
+        [
+          2428,
+          "                        if roi_keys and all(f\"roi_bbox_0_{roi_key}\" in eval_infos for roi_key in roi_keys):"
+        ],
+        [
+          2436,
+          "                                [_to_np_4(eval_infos[f\"roi_bbox_0_{roi_key}\"]) for roi_key in roi_keys],"
+        ],
+        [
+          2613,
+          "            if roi_bbox_bufs is not None:"
+        ],
+        [
+          2615,
+          "                    roi_key for roi_key in roi_keys if f\"roi_bbox_0_{roi_key}\" not in infos"
+        ],
+        [
+          2619,
+          "                        roi_bbox_bufs[roi_key][step] = infos[f\"roi_bbox_0_{roi_key}\"].to(device)"
+        ],
+        [
+          2796,
+          "                if roi_bbox_bufs is not None and isinstance(mb_obs, dict):"
+        ],
+        [
+          2799,
+          "                        b_roi = roi_bbox_bufs[roi_key].reshape(-1, 4)"
+        ],
+        [
+          2800,
+          "                        mb_obs[f\"roi_bbox_0_{roi_key}\"] = b_roi[mb_inds]"
+        ],
+        [
+          2872,
+          "                                    mb_obs.get(f\"roi_bbox_0_{roi_key}\") is not None"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/claude_exp/pa_home_splitclip_20261101/pick_anything_v11_contact_approach_20261018/parent_v52.py",
+      "hits": [
+        [
+          1244,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/base_env.py",
+      "hits": [
+        [
+          1313,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ],
+        [
+          1357,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/digital_twins/RM75_open_door.py",
+      "hits": [
+        [
+          352,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/digital_twins/v1_simple_RM75_open_door.py",
+      "hits": [
+        [
+          352,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/digital_twins/push_T.py",
+      "hits": [
+        [
+          350,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/digital_twins/stack_cube.py",
+      "hits": [
+        [
+          477,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/stack_cube20260723.py",
+      "hits": [
+        [
+          548,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door.py",
+      "hits": [
+        [
+          362,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/push_T(20260716).py",
+      "hits": [
+        [
+          469,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/false_RM75_open_door.py",
+      "hits": [
+        [
+          384,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/stack_cube20260724.py",
+      "hits": [
+        [
+          549,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/515_push_T.py",
+      "hits": [
+        [
+          432,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/SAME_push_T.py",
+      "hits": [
+        [
+          469,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/v1_simple_RM75_open_door.py",
+      "hits": [
+        [
+          352,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/push_T.py",
+      "hits": [
+        [
+          868,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/org_stack_cube.py",
+      "hits": [
+        [
+          544,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/RM75_open_door20260727.py",
+      "hits": [
+        [
+          387,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/random_color_stack_cube.py",
+      "hits": [
+        [
+          546,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/so101_arm_with_two_cameras/stack_cube.py",
+      "hits": [
+        [
+          588,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    },
+    {
+      "file": "/home/lpy/anaconda3/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/tabletop/RM75_open_door.py",
+      "hits": [
+        [
+          282,
+          "                    info[f\"roi_bbox_{rgb_index}_{roi_name}\"] = bbox"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "host": "22",
+  "started": "2026-12-01T21:58:01.124305+08:00",
+  "finished": "2026-12-01T21:58:01.745949+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "actual_hash": {
+      "home_task.py": "fcccaea717e9b8ebe0da421bda9f9ec84e7d953b06ebe5078bd69aede0c783e4",
+      "held_lift_reward.py": "72f33252cde72b2fc5457df3ebfb03599cf4f76f6bac8118d6b10c45c11c083c",
+      "pa_pick_home_mesh.py": "ade0d1b6c4759feadd64787c01f256176823732b39639d5a077604a06de6593c",
+      "pick_home_counter.py": "7520905c66cfc119df33a55155ee46cd594cb5ffc812bca96982a71aec10a5f8",
+      "pick_dense_episode.py": "b792c570755bc89688896721a48465e56ac93748c0641162c3e31fd52c3fd4d6",
+      "pick_home_budget.py": "5718a9381691425e2aa4c9b2317cf6a360b2604d90d7a9f80ae32652e7275e3b",
+      "train.py": "50d78e945321348dce3bd1daa30ac5bb0dd12a0809a55aaeb8152d294723e835"
+    },
+    "matches": true,
+    "reward_check": {
+      "controls": 12800,
+      "training_controls": 5120,
+      "evaluation_controls": 7680,
+      "max_reward_error": 0.0,
+      "max_grip_target_error": 5.960464477539063e-08,
+      "normalization_divisor": 6.0
+    },
+    "closed_reset": [
+      14,
+      7,
+      1
+    ],
+    "eval_traces": [
+      "trace_00001_300101.pt"
+    ],
+    "init": {
+      "from_scratch": true,
+      "seed": 1,
+      "checkpoint_loads": [],
+      "model_digest": "e7f5c5b943ba4c7e27609334a1b23f180f97f4fca53cfb499950ea2eb325fc29",
+      "optimizer_states": [
+        0,
+        0,
+        0
+      ],
+      "training_controls": 0
+    }
+  }
+}

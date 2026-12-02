@@ -1,0 +1,195 @@
+{
+  "job": "pipeline_remote_dock_home_20261201_r2",
+  "status": "completed",
+  "gpu": 6,
+  "native": true,
+  "rebuilds": 8,
+  "frames": 2048,
+  "independent_resets": 640,
+  "home_error_rad": 4.371139006309477e-08,
+  "dock_error": 8.392333984419409e-07,
+  "worst_extrinsic_error": 7.229613507298005e-07,
+  "training_steps": 1048576,
+  "adam_updates": 14414,
+  "learned_eval": [
+    {
+      "train_steps": 917504,
+      "metric": "eval/success_at_end",
+      "value": 0.0
+    },
+    {
+      "train_steps": 983040,
+      "metric": "eval/success_at_end",
+      "value": 0.0
+    }
+  ],
+  "checkpoints": [
+    {
+      "name": "ckpt_121_success0.000.pt",
+      "bytes": 6886690
+    },
+    {
+      "name": "final_ckpt.pt",
+      "bytes": 6885986
+    }
+  ],
+  "final_counts": {
+    "first_grasp": 0,
+    "first_held_lift": 0,
+    "first_insert": 0,
+    "first_stable_seat": 0,
+    "success_at_end": 0
+  },
+  "stage_evaluations": [],
+  "x_range_m": [
+    0.16305017471313477,
+    0.24199312925338745
+  ],
+  "y_range_m": [
+    -0.07496228069067001,
+    0.007977485656738281
+  ],
+  "yaw_range_deg": [
+    -178.24119031654303,
+    178.27222669613158
+  ],
+  "min_initial_gap": 0.0063936784863471985,
+  "readback_time": "2026-12-02T00:00:11.253531+08:00",
+  "paper_home_deg": [
+    90,
+    0,
+    0,
+    -90,
+    0,
+    -90,
+    60
+  ],
+  "dock_world_pose_m_deg": {
+    "x": 0.255,
+    "y": 0.105,
+    "z": 0,
+    "yaw": 90
+  },
+  "backgrounds": 40670,
+  "table_texture_count": 647,
+  "reference_rollouts": [
+    {
+      "yaw_deg": 0.0,
+      "xy_m": [
+        0.195,
+        -0.051
+      ],
+      "success": true,
+      "hold_after_release_s": 2.8
+    },
+    {
+      "yaw_deg": 90.0,
+      "xy_m": [
+        0.203,
+        -0.043
+      ],
+      "success": true,
+      "hold_after_release_s": 2.8
+    },
+    {
+      "yaw_deg": -90.0,
+      "xy_m": [
+        0.204,
+        -0.057
+      ],
+      "success": true,
+      "hold_after_release_s": 2.8
+    },
+    {
+      "yaw_deg": -120.0,
+      "xy_m": [
+        0.176,
+        -0.025
+      ],
+      "success": true,
+      "hold_after_release_s": 2.85
+    },
+    {
+      "yaw_deg": -150.0,
+      "xy_m": [
+        0.202,
+        -0.05
+      ],
+      "success": true,
+      "hold_after_release_s": 2.85
+    },
+    {
+      "yaw_deg": -180.0,
+      "xy_m": [
+        0.182,
+        -0.03
+      ],
+      "success": true,
+      "hold_after_release_s": 2.8
+    },
+    {
+      "yaw_deg": -30.0,
+      "xy_m": [
+        0.191,
+        -0.053
+      ],
+      "success": true,
+      "hold_after_release_s": 2.8
+    },
+    {
+      "yaw_deg": -60.0,
+      "xy_m": [
+        0.197,
+        -0.034
+      ],
+      "success": true,
+      "hold_after_release_s": 2.85
+    },
+    {
+      "yaw_deg": 120.0,
+      "xy_m": [
+        0.185,
+        -0.045
+      ],
+      "success": true,
+      "hold_after_release_s": 2.85
+    },
+    {
+      "yaw_deg": 150.0,
+      "xy_m": [
+        0.204,
+        -0.039
+      ],
+      "success": true,
+      "hold_after_release_s": 2.75
+    },
+    {
+      "yaw_deg": 179.0,
+      "xy_m": [
+        0.185,
+        -0.025
+      ],
+      "success": true,
+      "hold_after_release_s": 2.85
+    },
+    {
+      "yaw_deg": 30.0,
+      "xy_m": [
+        0.201,
+        -0.042
+      ],
+      "success": true,
+      "hold_after_release_s": 2.8
+    },
+    {
+      "yaw_deg": 60.0,
+      "xy_m": [
+        0.195,
+        -0.05
+      ],
+      "success": true,
+      "hold_after_release_s": 2.85
+    }
+  ],
+  "source": "native queue and sensor readbacks from 2222; reference rollouts use separate scripted CPU PhysX drives"
+}

@@ -1,0 +1,100 @@
+{
+  "model": "7097ed4b241bc8e0f63c265cbd9f218f32e0327f7e02ce63d5bdc756111d8449",
+  "iteration": 410,
+  "scene": 30002,
+  "lane": 0,
+  "control_hz": 20,
+  "recorded_rgb_hz": 5,
+  "comparison": {
+    "rgb_exact_frames": 75,
+    "rgb_mean_abs_diff": 0.0,
+    "first_rgb_mean_abs_diff": 0.0,
+    "qpos_max_abs_diff": 0.0,
+    "first_arm_max_abs_diff": 0.0,
+    "action_max_abs_diff": 0.0,
+    "frames": 75
+  },
+  "original_video": {
+    "estimate": "FK with measured seven arm angles and master gripper angle",
+    "min_nominal_pad_z_mm": 56.72356710856785,
+    "median_final_10s_pad_z_mm": 65.48803192676,
+    "min_nominal_tcp_z_mm": 58.324287205232864,
+    "nominal_lowest_frame": 73
+  },
+  "replay": {
+    "min_pad_z": {
+      "tick": 292,
+      "time_s": 14.6,
+      "pad_z_mm": 56.76,
+      "red_center_z_mm": 20.0,
+      "red_top_mm": 40.0,
+      "pad_minus_red_center_mm": 36.76,
+      "pad_minus_red_top_mm": 16.76,
+      "lowest_patch_above_top_mm": 1.69,
+      "xy_error_mm": 16.17,
+      "can_close": false,
+      "level_only_closeable": true,
+      "jaw_command_percent": 28.54
+    },
+    "closest_xy": {
+      "tick": 271,
+      "time_s": 13.55,
+      "pad_z_mm": 61.41,
+      "red_center_z_mm": 20.0,
+      "red_top_mm": 40.0,
+      "pad_minus_red_center_mm": 41.41,
+      "pad_minus_red_top_mm": 21.41,
+      "lowest_patch_above_top_mm": 6.17,
+      "xy_error_mm": 6.77,
+      "can_close": false,
+      "level_only_closeable": true,
+      "jaw_command_percent": 26.24
+    },
+    "closest_3d": {
+      "tick": 282,
+      "time_s": 14.1,
+      "pad_z_mm": 57.11,
+      "red_center_z_mm": 20.0,
+      "red_top_mm": 40.0,
+      "pad_minus_red_center_mm": 37.11,
+      "pad_minus_red_top_mm": 17.11,
+      "lowest_patch_above_top_mm": 2.23,
+      "xy_error_mm": 14.05,
+      "can_close": false,
+      "level_only_closeable": true,
+      "jaw_command_percent": 28.95
+    },
+    "strongest_jaw": {
+      "tick": 284,
+      "time_s": 14.2,
+      "pad_z_mm": 57.23,
+      "red_center_z_mm": 20.0,
+      "red_top_mm": 40.0,
+      "pad_minus_red_center_mm": 37.23,
+      "pad_minus_red_top_mm": 17.23,
+      "lowest_patch_above_top_mm": 2.29,
+      "xy_error_mm": 14.6,
+      "can_close": false,
+      "level_only_closeable": true,
+      "jaw_command_percent": 29.2
+    },
+    "max_pct_on_original_video": 29.198509454727173,
+    "min_contact_patch_above_red_top_mm": 1.690780131342752,
+    "fit_at_recorded_height": 0,
+    "fit_when_level_with_cube": 277,
+    "fit_if_only_recenter_xy": 0,
+    "frames": 300,
+    "red_contact_ticks": 0,
+    "held_ticks": 0,
+    "red_center_z_range_mm": [
+      20.0,
+      20.0
+    ],
+    "min_xy_mm": 6.774050183594227,
+    "nominal_fk_error_median_max_mm": [
+      0.032,
+      0.241
+    ],
+    "max_red_displacement_mm": 0.0009546361070533749
+  }
+}

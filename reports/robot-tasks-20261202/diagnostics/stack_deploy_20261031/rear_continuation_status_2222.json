@@ -1,0 +1,123 @@
+{
+  "id": "rear_continuation_status",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "arms": {
+      "stage": {
+        "job": "broom_rear_stage_510_20261129_r1_from_1291",
+        "status": "held",
+        "gpu": null,
+        "iteration": 1291,
+        "steps": 4407296,
+        "updates": 60805,
+        "segment_updates": 0,
+        "segment_start": 1291,
+        "recent": [],
+        "approach": null,
+        "push": null,
+        "tracking": {},
+        "restored": {},
+        "pipeline": {},
+        "last_checkpoint": null,
+        "guard": {},
+        "last_log": "",
+        "live": {},
+        "reducer": {
+          "pid": 1340474,
+          "output": "/data4/py/broom_size_profile_5to10_20261126/rear_sweep_sources_20261129/PAIRED_EVAL.json"
+        },
+        "native_resume": {},
+        "formal_batches": 0,
+        "eval": null,
+        "completed": null
+      },
+      "control": {
+        "job": "broom_rear_control_510_20261129_r1_from_1118",
+        "status": "running",
+        "gpu": 6,
+        "iteration": 1180,
+        "steps": 3497984,
+        "updates": 47628,
+        "segment_updates": 6523,
+        "segment_start": 1118,
+        "recent": [
+          [
+            1176,
+            128
+          ],
+          [
+            1177,
+            128
+          ],
+          [
+            1178,
+            128
+          ],
+          [
+            1179,
+            128
+          ],
+          [
+            1180,
+            62
+          ]
+        ],
+        "approach": 83754,
+        "push": 0,
+        "tracking": {
+          "first_miss": 30,
+          "retreat": 14,
+          "later_brush": 14,
+          "distinct_resweep": 0,
+          "later_success": 1,
+          "successful_distinct_resweep": 0
+        },
+        "restored": {
+          "model": true,
+          "main_adam": true,
+          "roi_pending": true,
+          "parent_iteration": 1118,
+          "new_phase_model_step": 9158656,
+          "optimizer_updates": 0,
+          "parent_sha256": "4c57eda9c4adaad0dd6d8f4cdcb3583959446857b5484975d265f8ded2b13694"
+        },
+        "pipeline": {
+          "passed": true,
+          "controls": 8192,
+          "candidate": false,
+          "affected_lane_controls": 0,
+          "before_first_ppo": true
+        },
+        "last_checkpoint": 1180,
+        "guard": {},
+        "last_log": "_landed_episodes\": 10, \"iteration_reward_receivers\": 8, \"iteration_reward_episode_rate\": 0.049689440993788817, \"iteration_landed_reward_episode_rate\": 0.8}\nRESUME15_SAVED {\"path\": \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1_from_1118/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1180.pt\", \"model\": \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_control_510_20261129_r1_from_1118/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1180_model.pt\", \"completed_iteration\": 1180, \"sha256\": \"1918f7cab6bf1d0654a8fe3aa4650ea94a58081ca188f596a2afc171328f3e2f\", \"model_sha256\": \"465419ba39e2a44d2d477f3ce0534ee59a2db62f880c45ba6d20965ca86451ba\", \"adam_states\": 40, \"roi_adam_states\": 18, \"rng\": [\"torch\", \"cuda\", \"numpy\", \"python\"]}\nEpoch: 1181, global_step=9666560\n/data4/py/broom_20261023/codex_stage19_20261025/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n",
+        "live": {
+          "at": 1796024786.4287012,
+          "gpu": "GPU-c51dd04f-0a37-7711-5512-c5f0ae460d2f",
+          "start": 1119,
+          "end": 1974
+        },
+        "reducer": {
+          "pid": 1340474,
+          "output": "/data4/py/broom_size_profile_5to10_20261126/rear_sweep_sources_20261129/PAIRED_EVAL.json"
+        },
+        "native_resume": {
+          "passed": true,
+          "completed_iteration": 1118,
+          "exact_model_main_ROI_four_RNG": true,
+          "parent_evaluation_controls": 0,
+          "simulation_state_restored": false
+        },
+        "formal_batches": 0,
+        "eval": null,
+        "completed": null
+      }
+    },
+    "at": 1796031772.619812
+  },
+  "host": "2222",
+  "started": "2026-11-30T17:42:52.305325+08:00",
+  "finished": "2026-11-30T17:42:52.554614+08:00",
+  "persistent_connection": true
+}

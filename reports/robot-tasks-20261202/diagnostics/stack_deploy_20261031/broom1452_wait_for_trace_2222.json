@@ -1,0 +1,13 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T21:25:23.612833+08:00",
+  "finished": "2026-11-30T21:25:35.279464+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "frames": 250,
+    "done": false,
+    "reason": null
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T16:18:24.654934+08:00",
+  "finished": "2026-12-02T16:18:25.856791+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "replay": {
+      "hover": {
+        "all_frames": 4800,
+        "noncontact_max": -0.06313500553369522,
+        "near_frames": 3970,
+        "previous_near_median": 0.12053821980953217,
+        "corrected_near_median": -0.07472588866949081
+      },
+      "contact": {
+        "valid_side_frames": 34,
+        "valid_side_min": 0.25185805559158325,
+        "valid_side_median": 0.28596562147140503,
+        "pressing_frames": 5278,
+        "pressing_max": -0.09891398996114731
+      }
+    },
+    "job": "pipeline_remote_dock_home_white_progress_20261202_r6",
+    "status": "running",
+    "gpu": 3,
+    "steps": 196608,
+    "updates": 2515,
+    "stages": [
+      {
+        "train_steps": 0,
+        "episodes": 16,
+        "control_steps": 300,
+        "grasp": 15,
+        "held_lift": 11,
+        "insert": 0,
+        "stable_once": 0,
+        "stable_end": 0,
+        "median_closest_mm": 28.273033142089844,
+        "side_grip": 11,
+        "side_lift": 11
+      },
+      {
+        "train_steps": 65536,
+        "episodes": 16,
+        "control_steps": 300,
+        "grasp": 14,
+        "held_lift": 5,
+        "insert": 0,
+        "stable_once": 0,
+        "stable_end": 0,
+        "median_closest_mm": 26.150827407836914,
+        "side_grip": 3,
+        "side_lift": 3
+      },
+      {
+        "train_steps": 131072,
+        "episodes": 16,
+        "control_steps": 300,
+        "grasp": 15,
+        "held_lift": 6,
+        "insert": 0,
+        "stable_once": 0,
+        "stable_end": 0,
+        "median_closest_mm": 32.5219841003418,
+        "side_grip": 6,
+        "side_lift": 6
+      }
+    ],
+    "native": true,
+    "white": 640,
+    "black": 0,
+    "camera_frames": 2048,
+    "independent_status": "completed",
+    "frozen": {
+      "train_steps": 65536,
+      "episodes": 48,
+      "scenes": [
+        160401,
+        160402,
+        160403
+      ],
+      "counts": {
+        "first_grasp": 38,
+        "first_held_lift": 10,
+        "first_insert": 0,
+        "first_stable_seat": 0,
+        "success_at_end": 0
+      },
+      "side": {
+        "side_grip_step": 11,
+        "side_lift_step": 10
+      },
+      "checkpoint": "bc1e707a3ff1aef457df866c64d33b66d4b00d9e32c0e961e6ea2ed84c46b886"
+    }
+  }
+}

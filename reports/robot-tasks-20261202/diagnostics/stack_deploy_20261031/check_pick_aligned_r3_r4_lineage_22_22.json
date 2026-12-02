@@ -1,0 +1,93 @@
+{
+  "host": "22",
+  "started": "2026-11-27T01:03:44.483751+08:00",
+  "finished": "2026-11-27T01:03:45.131309+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "ours_pick_aligned_home_22_20261127_r3": {
+      "parent_cost": {
+        "parent": "ours_pick_aligned_home_22_20261126_r1",
+        "parent_checkpoint": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261126_r1/runs/ours_pick_aligned_home_22_20261126_r1_1/ckpt_101_success0.000.pt",
+        "parent_checkpoint_sha256": "d1d43ee97aa083b38c81c9e033554e6bb8a679882eed55dac6b28660e3931280",
+        "checkpoint_model_steps": 4096000,
+        "charged_steps": 4751360,
+        "remaining_steps": 121077760,
+        "cumulative_cap": 125829120,
+        "fresh_adam": true,
+        "rng_restored": false,
+        "model_tensors": 60
+      },
+      "original_budget_steps": 125829120,
+      "segment_training_steps": 121077760,
+      "owner": "ops13",
+      "status": "running",
+      "reason": null,
+      "method": "Ours RGB PPO",
+      "seed": 1,
+      "parent": null,
+      "task_version": "Fleet8-carry-home-aligned",
+      "argv_delta": [
+        "--ppo.total_timesteps=125829120",
+        "--ppo.checkpoint=/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r3/parent_model.pt"
+      ],
+      "INITIALIZATION.json": {
+        "checkpoint": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261127_r3/parent_model.pt",
+        "fresh_adam": true,
+        "charged_steps": 4751360,
+        "model_sha256": "ec17bfa5f914744cddf0cf9face8c2959cc2601aa7fcd2ecca6934f1d1daf4d7",
+        "planned_training_steps": 125829120,
+        "optimizer_groups": 1
+      },
+      "EXPERIMENT.json": {
+        "actor_checkpoint_input": null,
+        "optimizer_parent": null,
+        "model_only_continuation": {
+          "parent": "ours_pick_aligned_home_22_20261126_r1",
+          "parent_checkpoint": "/home/lpy/claude_exp_queue_20261027/pick_aligned_home_20261126_r1/runs/ours_pick_aligned_home_22_20261126_r1_1/ckpt_101_success0.000.pt",
+          "parent_checkpoint_sha256": "d1d43ee97aa083b38c81c9e033554e6bb8a679882eed55dac6b28660e3931280",
+          "checkpoint_model_steps": 4096000,
+          "charged_steps": 4751360,
+          "remaining_steps": 121077760,
+          "cumulative_cap": 125829120,
+          "fresh_adam": true,
+          "rng_restored": false,
+          "model_tensors": 60
+        }
+      },
+      "updates": [
+        "{\"iteration\": 146, \"step\": 5980160, \"actual\": 128, \"planned\": 128, \"approx_kl\": 0.03152702376246452, \"kl_limit\": 0.05, \"learning_rate\": 0.0001}"
+      ]
+    },
+    "ours_pick_aligned_home_22_20261127_r4": {
+      "parent_cost": null,
+      "original_budget_steps": 125829120,
+      "segment_training_steps": 125829120,
+      "owner": "ops13",
+      "status": "running",
+      "reason": null,
+      "method": "Ours RGB PPO",
+      "seed": 1,
+      "parent": null,
+      "task_version": "Fleet8-carry-home-aligned",
+      "argv_delta": [
+        "--ppo.total_timesteps=125829120"
+      ],
+      "INITIALIZATION.json": {
+        "checkpoint": null,
+        "fresh_adam": true,
+        "model_sha256": "c104582be5b80deb4ae5008d4517db1206f2e7eae822cd8e9f1a5b370d17d81b",
+        "planned_training_steps": 125829120,
+        "optimizer_groups": 1
+      },
+      "EXPERIMENT.json": {
+        "actor_checkpoint_input": null,
+        "optimizer_parent": null,
+        "controller_reward_observation_optimizer_recipe_identical": true
+      },
+      "updates": [
+        "{\"iteration\": 22, \"step\": 901120, \"actual\": 128, \"planned\": 128, \"approx_kl\": 0.004354745615273714, \"kl_limit\": 0.05, \"learning_rate\": 0.0001}"
+      ]
+    }
+  }
+}

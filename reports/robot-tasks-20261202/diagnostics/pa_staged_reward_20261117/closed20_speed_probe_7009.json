@@ -1,0 +1,8 @@
+{
+  "host": "7009",
+  "started": "2026-11-30T15:37:24.848263+08:00",
+  "finished": "2026-11-30T15:37:37.199272+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "filesystem ext2/ext3\natomic_median_mean_ms 99.84804899431765 106.09234033230071\nbudget.before(kind,n);out=list(env.step(a));budget.after(kind,n);out[0]=augment(out[0],True)\nGPU 10s samples # gpu     sm    mem    enc    dec    jpg    ofa \n# Idx      %      %      %      %      %      % \n    1     13      0      0      0      0      0 \n    1     13      0      0      0      0      0 \n    1     12      0      0      0      0      0 \n    1     12      0      0      0      0      0 \n    1      0      0      0      0      0      0 \n    1      0      0      0      0      0      0 \n    1      0      0      0      0      0      0 \n    1      0      0      0      0      0      0 \n    1     13      0      0      0      0      0 \n    1     13      0      0      0      0      0 \n"
+}

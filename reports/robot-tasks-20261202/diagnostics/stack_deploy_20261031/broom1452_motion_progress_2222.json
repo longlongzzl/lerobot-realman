@@ -1,0 +1,27 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T21:26:25.691635+08:00",
+  "finished": "2026-11-30T21:26:26.755630+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "reason": null,
+    "gpu": 0,
+    "elapsed": 552,
+    "parts": [
+      "trace_050.npz",
+      "trace_100.npz",
+      "trace_150.npz",
+      "trace_200.npz",
+      "trace_250.npz",
+      "trace_300.npz"
+    ],
+    "result": false,
+    "log": [
+      "TRACE_PROGRESS 200 1250 0.0",
+      "TRACE_PROGRESS 250 1250 0.0",
+      "TRACE_PROGRESS 300 1250 0.0"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T02:27:53.868822+08:00",
+  "finished": "2026-12-02T02:27:54.945443+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "steps": 65536,
+    "updates": 1024,
+    "eval": {
+      "train_steps": 65536,
+      "metric": "eval/success_at_end",
+      "value": 0.0
+    },
+    "stage": {
+      "train_steps": 65536,
+      "episodes": 16,
+      "control_steps": 300,
+      "grasp": 15,
+      "held_lift": 0,
+      "insert": 0,
+      "stable_once": 0,
+      "stable_end": 0,
+      "median_closest_mm": 26.8449764251709,
+      "side_grip": 0,
+      "side_lift": 0
+    },
+    "final": null
+  }
+}

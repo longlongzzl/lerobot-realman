@@ -1,0 +1,13 @@
+{
+  "steps": 8063232,
+  "n": 32,
+  "median_follow_mm": 0.9649991989135742,
+  "follow_5mm": 0,
+  "median_min_mm": 21.311678886413574,
+  "approach": 9,
+  "open_le10pct_before15": 0,
+  "any_held": 0,
+  "clean_first": 0,
+  "clean_retained": 0,
+  "retained_sequence": 0
+}

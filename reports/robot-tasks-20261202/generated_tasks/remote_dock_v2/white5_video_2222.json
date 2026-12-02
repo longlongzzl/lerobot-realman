@@ -1,0 +1,18 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T15:39:33.218987+08:00",
+  "finished": "2026-12-02T15:39:41.549600+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_remote_dock_home_white5_1048576_video_20261202",
+    "workdir": "/data4/py/remote_dock_home_white5_1048576_video_20261202",
+    "status": "queued",
+    "peak": 9935,
+    "sha256": "8239800af691d93f8ca09d017d2b4bb00c527d021517b2253c7eed87f8b5d0fd",
+    "seed_count": 1,
+    "num_episodes": 16,
+    "ram": 0.6704344361071067,
+    "last_start_age": 477.33587884902954
+  }
+}

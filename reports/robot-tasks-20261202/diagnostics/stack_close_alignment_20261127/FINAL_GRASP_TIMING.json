@@ -1,0 +1,32 @@
+{
+  "sha256": "5e1104f59cd5f08e195b1e4b59f572585572a31e1d97cd8b82c8d9cd20c6d4db",
+  "checkpoint": "9ee2d0824fe46ca2a144130b22f2b8bb20f72514fb850fd1420995f3b4a529fb",
+  "episode_steps": 320,
+  "grasp5": 20,
+  "by_control_50": 1,
+  "first_grasp5_median_control": 116.5,
+  "first_grasp5_min_control": 22,
+  "first_grasp5_max_control": 305,
+  "ticks": [
+    22,
+    60,
+    64,
+    67,
+    74,
+    76,
+    82,
+    86,
+    110,
+    114,
+    119,
+    122,
+    128,
+    142,
+    152,
+    164,
+    196,
+    211,
+    301,
+    305
+  ]
+}

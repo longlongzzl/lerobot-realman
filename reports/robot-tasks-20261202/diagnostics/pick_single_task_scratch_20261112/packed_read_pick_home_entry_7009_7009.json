@@ -1,0 +1,22 @@
+{
+  "host": "7009",
+  "started": "2026-11-26T16:45:44.584846+08:00",
+  "finished": "2026-11-26T16:45:45.636023+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "scope": "Kinematic interpolation only, no simulation or policy action",
+    "checkpoint_steps": 77824000,
+    "grasp_lanes": 30,
+    "actual_fk_max_error_mm": 0.0037026293153816195,
+    "first_tenth_z_delta_mm_median": 8.013287434444807,
+    "first_tenth_z_positive_count": 30,
+    "first_tenth_xy_mm_median": 9.769685114908484,
+    "first_tenth_xy_greater_than_abs_z": 16,
+    "any_initial_descent_over_1mm": 0,
+    "first_tenth_height_range_mm": [
+      2.678615360793779,
+      13.180896019752975
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "rear_continuation_status",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "arms": {
+      "stage": {
+        "job": "broom_rear_stage_510_20261129_r1",
+        "status": "failed",
+        "gpu": 6,
+        "iteration": 1291,
+        "steps": 4407296,
+        "updates": 60805,
+        "segment_updates": 60805,
+        "segment_start": 753,
+        "recent": [
+          [
+            1287,
+            46
+          ],
+          [
+            1288,
+            98
+          ],
+          [
+            1289,
+            128
+          ],
+          [
+            1290,
+            128
+          ],
+          [
+            1291,
+            128
+          ]
+        ],
+        "approach": 609106,
+        "push": 493,
+        "tracking": {
+          "first_miss": 72,
+          "retreat": 32,
+          "later_brush": 33,
+          "distinct_resweep": 0,
+          "later_success": 3,
+          "successful_distinct_resweep": 0
+        },
+        "restored": {
+          "model": true,
+          "main_adam": true,
+          "roi_pending": true,
+          "parent_iteration": 753,
+          "new_phase_model_step": 6168576,
+          "optimizer_updates": 0,
+          "parent_sha256": "959d9a473c90dcfb91f76766c25ca662616bc97eccd77b100493f0b5f097cad3"
+        },
+        "pipeline": {
+          "passed": true,
+          "controls": 8192,
+          "candidate": false,
+          "affected_lane_controls": 0,
+          "before_first_ppo": true
+        },
+        "last_checkpoint": 1291,
+        "guard": {
+          "exit_code": 1,
+          "child_exit_code": 1,
+          "reason": null,
+          "guard_error": null,
+          "cleanup_error": null,
+          "cleanup": {
+            "owned_pgid": 3227534,
+            "leader_waited": true,
+            "signals": [],
+            "all_descendants_exit_not_inferred_from_leader_only": true
+          },
+          "started": 1795967165.708349,
+          "finished": 1796024756.9937077,
+          "automatic_retry": false,
+          "resource_or_monitoring_errors_not_ignored": true
+        },
+        "last_log": "0, in reward\n    row=dict(controls=count,samples=count*b.num_envs,episode_resets=episode_starts,\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/rear_sweep_reward.py\", line 130, in reward\n    base = previous_reward(env, obs, action, info)\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/brush_height_reward.py\", line 39, in reward\n    terminal = terminal_reward(self, obs, action, info)\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/terminal_sweep_reward.py\", line 26, in reward\n    native_reward(self, obs, action, info)\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/runtime/stop_reward14.py\", line 34, in compute\n    base=reward(self,obs,action,info)\n  File \"/data4/py/broom_size_profile_5to10_20261126/broom_rear_stage_510_20261129_r1/runtime/RM75_sweep_table_v60.py\", line 72, in compute_dense_reward\n    assert torch.allclose(rebuilt[fresh], old[fresh], atol=1e-3), float((rebuilt - old)[fresh].abs().max())\nAssertionError: 0.2835920453071594\n",
+        "live": {
+          "at": 1795967165.705272,
+          "gpu": "GPU-c51dd04f-0a37-7711-5512-c5f0ae460d2f",
+          "start": 754,
+          "end": 1974
+        },
+        "reducer": {
+          "pid": 1340474,
+          "output": "/data4/py/broom_size_profile_5to10_20261126/rear_sweep_sources_20261129/PAIRED_EVAL.json"
+        },
+        "native_resume": {
+          "passed": true,
+          "completed_iteration": 753,
+          "exact_model_main_ROI_four_RNG": true,
+          "parent_evaluation_controls": 32000,
+          "simulation_state_restored": false
+        },
+        "formal_batches": 0,
+        "eval": null,
+        "completed": null
+      },
+      "control": {
+        "job": "broom_rear_control_510_20261129_r1_from_1118",
+        "status": "running",
+        "gpu": 6,
+        "iteration": 1118,
+        "steps": 2990080,
+        "updates": 41105,
+        "segment_updates": 0,
+        "segment_start": 1118,
+        "recent": [],
+        "approach": null,
+        "push": null,
+        "tracking": {},
+        "restored": {},
+        "pipeline": {},
+        "last_checkpoint": null,
+        "guard": {},
+        "last_log": "s\": {\"transport\": 6.0, \"paper\": 8.0, \"crossed\": 4.0, \"caught\": 20.0}, \"pickup_rewards\": false, \"early_reset_on_failure\": true, \"early_reset_on_success\": true, \"motion_measurement_hz\": 500, \"sweep_speed_soft_mps\": 0.2, \"paper_xy_speed_soft_mps\": 0.25, \"physical_stop_controls\": 10, \"completion_budget_split\": [8, 4, 8], \"stop_window_point_span_m\": 0.003, \"stop_window_joint_span_rad\": 0.01, \"all_substep_poses\": true, \"speed_cost_basis\": \"episode_contact_peak\", \"speed_cost_budget\": 8, \"launch_cost_budget\": 8, \"after_motion_cost_budget\": 4, \"initial_std_factor\": 0.1, \"logstd_lr_multiplier\": 100, \"entropy_coefficient\": 0.0, \"directed_paper_progress\": true, \"baseline_v39\": false, \"no_reset_eval\": true, \"relative_grip\": true, \"retreat_cost\": false, \"clearance_route_credit\": true, \"roi_keys\": [\"dustpan\", \"paper\", \"gripper\"], \"broom_roi\": false, \"dustpan_roi\": true, \"eval_controls\": 500, \"task\": \"Physically hold, gently sweep paper into tray, decelerate and stop across 10 consecutive full 0.5-second pose windows\"}\n{}\n✓ 已加载 647 个桌面纹理文件\n正在加载 40670 张背景图片...\n",
+        "live": {
+          "at": 1796024786.4287012,
+          "gpu": "GPU-c51dd04f-0a37-7711-5512-c5f0ae460d2f",
+          "start": 1119,
+          "end": 1974
+        },
+        "reducer": {
+          "pid": 1340474,
+          "output": "/data4/py/broom_size_profile_5to10_20261126/rear_sweep_sources_20261129/PAIRED_EVAL.json"
+        },
+        "native_resume": {},
+        "formal_batches": 0,
+        "eval": null,
+        "completed": null
+      }
+    },
+    "at": 1796024793.9351733
+  },
+  "host": "2222",
+  "started": "2026-11-30T15:46:33.657834+08:00",
+  "finished": "2026-11-30T15:46:33.867947+08:00",
+  "persistent_connection": true
+}

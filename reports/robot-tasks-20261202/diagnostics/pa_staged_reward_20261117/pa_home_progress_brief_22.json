@@ -1,0 +1,96 @@
+{
+  "host": "22",
+  "started": "2026-12-02T15:07:44.213091+08:00",
+  "finished": "2026-12-02T15:07:44.932513+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "steps": 7659520,
+    "recent20": {
+      "n": 320,
+      "grasp": 15.0,
+      "lift": 0.0,
+      "home": 0,
+      "carry_frames": 11,
+      "actor_updates": 724,
+      "critic_updates": 492
+    },
+    "full": {
+      "n": 23936,
+      "grasp": 48.0,
+      "lift": 0.0,
+      "home": 0,
+      "carry_frames": 30,
+      "actor_updates": 75864,
+      "critic_updates": 11601
+    },
+    "eval": [
+      {
+        "steps": 5120,
+        "attempts": 0,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "home": 0
+      },
+      {
+        "steps": 102400,
+        "attempts": 6,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "home": 0
+      },
+      {
+        "steps": 1003520,
+        "attempts": 0,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "home": 0
+      },
+      {
+        "steps": 2001920,
+        "attempts": 1,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "home": 0
+      },
+      {
+        "steps": 3000320,
+        "attempts": 13,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "home": 0
+      },
+      {
+        "steps": 4003840,
+        "attempts": 6,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "home": 0
+      },
+      {
+        "steps": 5002240,
+        "attempts": 35,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "home": 0
+      },
+      {
+        "steps": 6000640,
+        "attempts": 38,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "home": 0
+      },
+      {
+        "steps": 7004160,
+        "attempts": 23,
+        "grasp": 0.0,
+        "lift": 0.0,
+        "home": 0
+      }
+    ],
+    "guard_status": "armed",
+    "guard_live": true,
+    "target": 10004480
+  }
+}

@@ -1,0 +1,71 @@
+    def _initialize_episode(self, env_idx, options):
+        batch,device=len(env_idx),self.device
+        self.table.set_pose(Pose.create_from_pq(p=TABLE_WORLD_POS.tolist(), q=TABLE_WORLD_QUAT.tolist(), device=device))
+        self.agent.robot.set_pose(Pose.create_from_pq(p=[0.,0.,0.],q=euler2quat(0,0,np.pi/2),device=device))
+        # Start open above the tabletop pickup. The base's paper yaw is already folded into joint 1.
+        poses=torch.as_tensor(READY_Q,dtype=torch.float32,device=device)
+        blend=torch.rand((batch,1),device=device)
+        q=self.rest_qpos.expand(batch,-1).clone()
+        q[:,:7]=poses[0]+blend*(poses[1]-poses[0])+.012*torch.randn((batch,7),device=device)
+        self.agent.reset(q)
+        for name,actor,center in [('remote',self.remote,SOURCE_XY),('dock',self.dock,RECEIVER_XY)]:
+            scale=self.object_parameters[name]['scale'][env_idx]
+            xy=torch.tensor(center,device=device)+(2*torch.rand((batch,2),device=device)-1)*.006
+            yaw=(np.pi/2)+(2*torch.rand(batch,device=device)-1)*np.deg2rad(5)
+            quat=torch.zeros((batch,4),device=device)
+            quat[:,0],quat[:,3]=torch.cos(yaw/2),torch.sin(yaw/2)
+            z=.014*scale+.00035 if name=='remote' else torch.zeros_like(scale)
+            actor.set_pose(Pose.create_from_pq(p=torch.cat((xy,z[:,None]),dim=-1),q=quat))
+        zero=torch.zeros((batch,3),device=device)
+        self.remote.set_linear_velocity(zero)
+        self.remote.set_angular_velocity(zero)
+        self.camera_mount.set_pose(self.sample_camera_poses(n=batch))
+        self.progress.reset(env_idx)
+
+    def _get_obs_sensor_data(self,apply_texture_transforms=True):
+        obs=super()._get_obs_sensor_data(apply_texture_transforms)
+        cam=obs.get('base_camera',{})
+        for name,box in cam.get('roi_bboxes',{}).items():
+            vis=torch.isin(cam['segmentation'][...,0],self._segmentation_ids_by_roi[name]).any((1,2))
+            box[~vis]=0
+        return obs
+
+    def _get_obs_extra(self,info):
+        return {'dist_to_rest_qpos':self._get_arm_target_qpos()-self.rest_qpos[:7]}
+
+    def get_info(self):
+        info=BaseEnv.get_info(self)
+        info.update(remote_pose=self.remote.pose.raw_pose,dock_pose=self.dock.pose.raw_pose,
+                    tcp_pose=self.agent.tcp_pose.raw_pose)
+        return info
+
+    def evaluate(self):
+        scale=self.object_parameters['remote']['scale']
+        ds=self.object_parameters['dock']['scale']
+        obj=self.remote.pose.p
+        rot=self.remote.pose.to_transformation_matrix()[:,:3,:3]
+        dock_rot=self.dock.pose.to_transformation_matrix()[:,:3,:3]
+        tip=obj-.069*scale[:,None]*rot[:,:,0]
+        local=(dock_rot.transpose(1,2)@(tip-self.dock.pose.p)[:,:,None]).squeeze(-1)
+        pad1,pad2=self.agent.finger1_pad.pose.p,self.agent.finger2_pad.pose.p
+        grip=obj+scale[:,None]*(.034*rot[:,:,0]+.012*rot[:,:,2])
+        jaw=torch.nn.functional.normalize(pad2-pad1,dim=-1)
+        norm=lambda a,b:torch.linalg.vector_norm(self.scene.get_pairwise_contact_forces(a,b),dim=-1)
+        fingers=torch.stack([norm(link,self.remote) for link in (self.agent.finger1_link,self.agent.finger2_link)],dim=-1)
+        hit_table=self._compute_contact_mask(self.gripper_links,self.table,.1)
+        hit_dock=self._compute_contact_mask(self.gripper_links,self.dock,.1)
+        x=dict(scale=scale,dock_scale=ds,height=obj[:,2],reach=torch.linalg.vector_norm(grip-(pad1+pad2)/2,dim=-1),
+               jaw_align=(jaw*rot[:,:,1]).sum(-1).abs(),pair=fingers.amin(-1)>.05,one_side=fingers.amax(-1)>.05,
+               throat_x=local[:,0],throat_y=local[:,1],depth=.062*ds-local[:,2],up=rot[:,2,0],
+               hand=self._compute_contact_mask(self.gripper_links,self.remote,.02),bad=hit_dock|hit_table,
+               support=norm(self.remote,self.dock),object_table=norm(self.remote,self.table),
+               settled=(self.remote.linear_velocity.norm(dim=-1)<.012)&(self.remote.angular_velocity.norm(dim=-1)<.25))
+        return dict(self.progress.step(self.elapsed_steps,x),reach_m=x['reach'],depth_m=x['depth'],height_m=x['height'],
+                    xy_error_m=local[:,:2].norm(dim=-1),upright=x['up'],table_contact=hit_table,
+                    receiver_contact=hit_dock,dock_support_n=x['support'])
+
+    def compute_dense_reward(self,obs,action,info):
+        return info['stage_reward']
+
+    def compute_normalized_dense_reward(self,obs,action,info):
+        return info['stage_reward']/4.

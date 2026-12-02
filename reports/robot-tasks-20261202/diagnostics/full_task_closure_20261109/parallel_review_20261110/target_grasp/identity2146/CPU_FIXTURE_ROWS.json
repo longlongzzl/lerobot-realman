@@ -1,0 +1,4576 @@
+[
+  {
+    "case": "motion",
+    "scope": "fabricated CPU pixels, not native/real video",
+    "rows": [
+      {
+        "frame": 0,
+        "object": {
+          "frame": 0,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "7deeea0826aead73099580f195a5ed65045a60038f31500b9cab638c4a024304",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "selected",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 0,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e52916c30c2ec1942509b48ebc1d8ed9d70b87c5870e0e06a5809d599f206e17",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "selected",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 1,
+        "object": {
+          "frame": 1,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "7deeea0826aead73099580f195a5ed65045a60038f31500b9cab638c4a024304",
+          "rgb_sha256": "0878e01c6f8ac0113d9a43d6f6f7ba1031cd7837e870f461c479dea8199cae44",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              61,
+              61,
+              69,
+              69
+            ],
+            "center": [
+              64.5,
+              64.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                61,
+                61,
+                69,
+                69
+              ],
+              "center": [
+                64.5,
+                64.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                61,
+                61,
+                69,
+                69
+              ],
+              "center": [
+                64.5,
+                64.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 1,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e52916c30c2ec1942509b48ebc1d8ed9d70b87c5870e0e06a5809d599f206e17",
+          "rgb_sha256": "0878e01c6f8ac0113d9a43d6f6f7ba1031cd7837e870f461c479dea8199cae44",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 2,
+        "object": {
+          "frame": 2,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "7deeea0826aead73099580f195a5ed65045a60038f31500b9cab638c4a024304",
+          "rgb_sha256": "b80c342fffa7379e09f3ab8b62bf698251c1caa84e43d4d3908db78bb9390c36",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              62,
+              62,
+              70,
+              70
+            ],
+            "center": [
+              65.5,
+              65.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                62,
+                62,
+                70,
+                70
+              ],
+              "center": [
+                65.5,
+                65.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                62,
+                62,
+                70,
+                70
+              ],
+              "center": [
+                65.5,
+                65.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 2,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e52916c30c2ec1942509b48ebc1d8ed9d70b87c5870e0e06a5809d599f206e17",
+          "rgb_sha256": "b80c342fffa7379e09f3ab8b62bf698251c1caa84e43d4d3908db78bb9390c36",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 3,
+        "object": {
+          "frame": 3,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "7deeea0826aead73099580f195a5ed65045a60038f31500b9cab638c4a024304",
+          "rgb_sha256": "de32669beee8ad7f90d09b8c32153144edee6aa102c0b7aa577ef80930d3943b",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              63,
+              63,
+              71,
+              71
+            ],
+            "center": [
+              66.5,
+              66.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                63,
+                63,
+                71,
+                71
+              ],
+              "center": [
+                66.5,
+                66.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                63,
+                63,
+                71,
+                71
+              ],
+              "center": [
+                66.5,
+                66.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 3,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e52916c30c2ec1942509b48ebc1d8ed9d70b87c5870e0e06a5809d599f206e17",
+          "rgb_sha256": "de32669beee8ad7f90d09b8c32153144edee6aa102c0b7aa577ef80930d3943b",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 4,
+        "object": {
+          "frame": 4,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "7deeea0826aead73099580f195a5ed65045a60038f31500b9cab638c4a024304",
+          "rgb_sha256": "fe5e5628b835e56381cd01f4ab75d41e6e8f7d703d889531c9088df7ded1a7a6",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              64,
+              64,
+              72,
+              72
+            ],
+            "center": [
+              67.5,
+              67.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                64,
+                64,
+                72,
+                72
+              ],
+              "center": [
+                67.5,
+                67.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                64,
+                64,
+                72,
+                72
+              ],
+              "center": [
+                67.5,
+                67.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 4,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e52916c30c2ec1942509b48ebc1d8ed9d70b87c5870e0e06a5809d599f206e17",
+          "rgb_sha256": "fe5e5628b835e56381cd01f4ab75d41e6e8f7d703d889531c9088df7ded1a7a6",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 5,
+        "object": {
+          "frame": 5,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "7deeea0826aead73099580f195a5ed65045a60038f31500b9cab638c4a024304",
+          "rgb_sha256": "dd5668cde5ed854dcc46c77c1cb5fc37381b6075027ee14745c711f874c7299a",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              65,
+              65,
+              73,
+              73
+            ],
+            "center": [
+              68.5,
+              68.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                65,
+                65,
+                73,
+                73
+              ],
+              "center": [
+                68.5,
+                68.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                65,
+                65,
+                73,
+                73
+              ],
+              "center": [
+                68.5,
+                68.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 5,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e52916c30c2ec1942509b48ebc1d8ed9d70b87c5870e0e06a5809d599f206e17",
+          "rgb_sha256": "dd5668cde5ed854dcc46c77c1cb5fc37381b6075027ee14745c711f874c7299a",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 6,
+        "object": {
+          "frame": 6,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "7deeea0826aead73099580f195a5ed65045a60038f31500b9cab638c4a024304",
+          "rgb_sha256": "f718ee553aa85558ca8515b18e7c4faf13869b9fd50bd744ea648f118d1cc022",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              66,
+              66,
+              74,
+              74
+            ],
+            "center": [
+              69.5,
+              69.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                66,
+                66,
+                74,
+                74
+              ],
+              "center": [
+                69.5,
+                69.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                66,
+                66,
+                74,
+                74
+              ],
+              "center": [
+                69.5,
+                69.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 6,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e52916c30c2ec1942509b48ebc1d8ed9d70b87c5870e0e06a5809d599f206e17",
+          "rgb_sha256": "f718ee553aa85558ca8515b18e7c4faf13869b9fd50bd744ea648f118d1cc022",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 7,
+        "object": {
+          "frame": 7,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "7deeea0826aead73099580f195a5ed65045a60038f31500b9cab638c4a024304",
+          "rgb_sha256": "9ca8c3e4d62e6f2ae414efbf136d6bb5da169dd11ab5bcd3f09918357ed0c81a",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              67,
+              67,
+              75,
+              75
+            ],
+            "center": [
+              70.5,
+              70.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                67,
+                67,
+                75,
+                75
+              ],
+              "center": [
+                70.5,
+                70.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                67,
+                67,
+                75,
+                75
+              ],
+              "center": [
+                70.5,
+                70.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 7,
+          "scene": "motion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e52916c30c2ec1942509b48ebc1d8ed9d70b87c5870e0e06a5809d599f206e17",
+          "rgb_sha256": "9ca8c3e4d62e6f2ae414efbf136d6bb5da169dd11ab5bcd3f09918357ed0c81a",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      }
+    ]
+  },
+  {
+    "case": "ambiguity",
+    "scope": "fabricated CPU pixels, not native/real video",
+    "rows": [
+      {
+        "frame": 0,
+        "object": {
+          "frame": 0,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "81cf770a6ae9894e8a0cd4f957236be73b7759a826f9cb6c56ab636e0be3632d",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "selected",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 0,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e6b9e0262725f69dd6cfc8eeb967e34e94449ca7a330ef53a20ad58bdd505b2f",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "selected",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 1,
+        "object": {
+          "frame": 1,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "81cf770a6ae9894e8a0cd4f957236be73b7759a826f9cb6c56ab636e0be3632d",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 1,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e6b9e0262725f69dd6cfc8eeb967e34e94449ca7a330ef53a20ad58bdd505b2f",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 2,
+        "object": {
+          "frame": 2,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "81cf770a6ae9894e8a0cd4f957236be73b7759a826f9cb6c56ab636e0be3632d",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 2,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e6b9e0262725f69dd6cfc8eeb967e34e94449ca7a330ef53a20ad58bdd505b2f",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 3,
+        "object": {
+          "frame": 3,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "81cf770a6ae9894e8a0cd4f957236be73b7759a826f9cb6c56ab636e0be3632d",
+          "rgb_sha256": "deefbd2c5ddba1a232a3734ea4224fc4419be8fec08d7f371b00c03e03d05052",
+          "status": "ambiguous",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                52,
+                68,
+                60
+              ],
+              "center": [
+                63.5,
+                55.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                68,
+                68,
+                76
+              ],
+              "center": [
+                63.5,
+                71.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                52,
+                68,
+                60
+              ],
+              "center": [
+                63.5,
+                55.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                68,
+                68,
+                76
+              ],
+              "center": [
+                63.5,
+                71.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 3,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e6b9e0262725f69dd6cfc8eeb967e34e94449ca7a330ef53a20ad58bdd505b2f",
+          "rgb_sha256": "deefbd2c5ddba1a232a3734ea4224fc4419be8fec08d7f371b00c03e03d05052",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      },
+      {
+        "frame": 4,
+        "object": {
+          "frame": 4,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "81cf770a6ae9894e8a0cd4f957236be73b7759a826f9cb6c56ab636e0be3632d",
+          "rgb_sha256": "deefbd2c5ddba1a232a3734ea4224fc4419be8fec08d7f371b00c03e03d05052",
+          "status": "latched_no_reassociation",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                52,
+                68,
+                60
+              ],
+              "center": [
+                63.5,
+                55.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                68,
+                68,
+                76
+              ],
+              "center": [
+                63.5,
+                71.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                52,
+                68,
+                60
+              ],
+              "center": [
+                63.5,
+                55.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                68,
+                68,
+                76
+              ],
+              "center": [
+                63.5,
+                71.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 4,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e6b9e0262725f69dd6cfc8eeb967e34e94449ca7a330ef53a20ad58bdd505b2f",
+          "rgb_sha256": "deefbd2c5ddba1a232a3734ea4224fc4419be8fec08d7f371b00c03e03d05052",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      },
+      {
+        "frame": 5,
+        "object": {
+          "frame": 5,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "81cf770a6ae9894e8a0cd4f957236be73b7759a826f9cb6c56ab636e0be3632d",
+          "rgb_sha256": "deefbd2c5ddba1a232a3734ea4224fc4419be8fec08d7f371b00c03e03d05052",
+          "status": "latched_no_reassociation",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                52,
+                68,
+                60
+              ],
+              "center": [
+                63.5,
+                55.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                68,
+                68,
+                76
+              ],
+              "center": [
+                63.5,
+                71.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                52,
+                68,
+                60
+              ],
+              "center": [
+                63.5,
+                55.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                68,
+                68,
+                76
+              ],
+              "center": [
+                63.5,
+                71.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 5,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e6b9e0262725f69dd6cfc8eeb967e34e94449ca7a330ef53a20ad58bdd505b2f",
+          "rgb_sha256": "deefbd2c5ddba1a232a3734ea4224fc4419be8fec08d7f371b00c03e03d05052",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      },
+      {
+        "frame": 6,
+        "object": {
+          "frame": 6,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "81cf770a6ae9894e8a0cd4f957236be73b7759a826f9cb6c56ab636e0be3632d",
+          "rgb_sha256": "deefbd2c5ddba1a232a3734ea4224fc4419be8fec08d7f371b00c03e03d05052",
+          "status": "latched_no_reassociation",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                52,
+                68,
+                60
+              ],
+              "center": [
+                63.5,
+                55.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                68,
+                68,
+                76
+              ],
+              "center": [
+                63.5,
+                71.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                52,
+                68,
+                60
+              ],
+              "center": [
+                63.5,
+                55.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                68,
+                68,
+                76
+              ],
+              "center": [
+                63.5,
+                71.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 6,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e6b9e0262725f69dd6cfc8eeb967e34e94449ca7a330ef53a20ad58bdd505b2f",
+          "rgb_sha256": "deefbd2c5ddba1a232a3734ea4224fc4419be8fec08d7f371b00c03e03d05052",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      },
+      {
+        "frame": 7,
+        "object": {
+          "frame": 7,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "81cf770a6ae9894e8a0cd4f957236be73b7759a826f9cb6c56ab636e0be3632d",
+          "rgb_sha256": "deefbd2c5ddba1a232a3734ea4224fc4419be8fec08d7f371b00c03e03d05052",
+          "status": "latched_no_reassociation",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                52,
+                68,
+                60
+              ],
+              "center": [
+                63.5,
+                55.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                68,
+                68,
+                76
+              ],
+              "center": [
+                63.5,
+                71.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                52,
+                68,
+                60
+              ],
+              "center": [
+                63.5,
+                55.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                68,
+                68,
+                76
+              ],
+              "center": [
+                63.5,
+                71.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 7,
+          "scene": "ambiguity",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "e6b9e0262725f69dd6cfc8eeb967e34e94449ca7a330ef53a20ad58bdd505b2f",
+          "rgb_sha256": "deefbd2c5ddba1a232a3734ea4224fc4419be8fec08d7f371b00c03e03d05052",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      }
+    ]
+  },
+  {
+    "case": "occlusion",
+    "scope": "fabricated CPU pixels, not native/real video",
+    "rows": [
+      {
+        "frame": 0,
+        "object": {
+          "frame": 0,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "a52ed52f961a2036b7254702bd660b08d160f5847ee34528e0f84edeed0fc81b",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "selected",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 0,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "ec5dbaab893998cb2ca33eaf0f0657c9ac16c4f3b537a21c2f9f5a71861fedb8",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "selected",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 1,
+        "object": {
+          "frame": 1,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "a52ed52f961a2036b7254702bd660b08d160f5847ee34528e0f84edeed0fc81b",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 1,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "ec5dbaab893998cb2ca33eaf0f0657c9ac16c4f3b537a21c2f9f5a71861fedb8",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 2,
+        "object": {
+          "frame": 2,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "a52ed52f961a2036b7254702bd660b08d160f5847ee34528e0f84edeed0fc81b",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 2,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "ec5dbaab893998cb2ca33eaf0f0657c9ac16c4f3b537a21c2f9f5a71861fedb8",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 3,
+        "object": {
+          "frame": 3,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "a52ed52f961a2036b7254702bd660b08d160f5847ee34528e0f84edeed0fc81b",
+          "rgb_sha256": "d35e154bae31ab4d80c354145a6156bdf0e02b5b7f5c3a8387033aa371cf6eb5",
+          "status": "lost_or_occluded_or_appearance_changed",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 3,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "ec5dbaab893998cb2ca33eaf0f0657c9ac16c4f3b537a21c2f9f5a71861fedb8",
+          "rgb_sha256": "d35e154bae31ab4d80c354145a6156bdf0e02b5b7f5c3a8387033aa371cf6eb5",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      },
+      {
+        "frame": 4,
+        "object": {
+          "frame": 4,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "a52ed52f961a2036b7254702bd660b08d160f5847ee34528e0f84edeed0fc81b",
+          "rgb_sha256": "d35e154bae31ab4d80c354145a6156bdf0e02b5b7f5c3a8387033aa371cf6eb5",
+          "status": "latched_no_reassociation",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 4,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "ec5dbaab893998cb2ca33eaf0f0657c9ac16c4f3b537a21c2f9f5a71861fedb8",
+          "rgb_sha256": "d35e154bae31ab4d80c354145a6156bdf0e02b5b7f5c3a8387033aa371cf6eb5",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      },
+      {
+        "frame": 5,
+        "object": {
+          "frame": 5,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "a52ed52f961a2036b7254702bd660b08d160f5847ee34528e0f84edeed0fc81b",
+          "rgb_sha256": "d35e154bae31ab4d80c354145a6156bdf0e02b5b7f5c3a8387033aa371cf6eb5",
+          "status": "latched_no_reassociation",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 5,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "ec5dbaab893998cb2ca33eaf0f0657c9ac16c4f3b537a21c2f9f5a71861fedb8",
+          "rgb_sha256": "d35e154bae31ab4d80c354145a6156bdf0e02b5b7f5c3a8387033aa371cf6eb5",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      },
+      {
+        "frame": 6,
+        "object": {
+          "frame": 6,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "a52ed52f961a2036b7254702bd660b08d160f5847ee34528e0f84edeed0fc81b",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "latched_no_reassociation",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 6,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "ec5dbaab893998cb2ca33eaf0f0657c9ac16c4f3b537a21c2f9f5a71861fedb8",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      },
+      {
+        "frame": 7,
+        "object": {
+          "frame": 7,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "a52ed52f961a2036b7254702bd660b08d160f5847ee34528e0f84edeed0fc81b",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "latched_no_reassociation",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 7,
+          "scene": "occlusion",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "ec5dbaab893998cb2ca33eaf0f0657c9ac16c4f3b537a21c2f9f5a71861fedb8",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      }
+    ]
+  },
+  {
+    "case": "appearance",
+    "scope": "fabricated CPU pixels, not native/real video",
+    "rows": [
+      {
+        "frame": 0,
+        "object": {
+          "frame": 0,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "24523686edc240beb5e461d19b7f9f3c09e211aa60fd4faa0f7db456d87bd545",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "selected",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 0,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "50d94fb8bed7a4a269a767b829212123544fa88558ba48f0793fdcb10fea6d6a",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "selected",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 1,
+        "object": {
+          "frame": 1,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "24523686edc240beb5e461d19b7f9f3c09e211aa60fd4faa0f7db456d87bd545",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 1,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "50d94fb8bed7a4a269a767b829212123544fa88558ba48f0793fdcb10fea6d6a",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 2,
+        "object": {
+          "frame": 2,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "24523686edc240beb5e461d19b7f9f3c09e211aa60fd4faa0f7db456d87bd545",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 2,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "50d94fb8bed7a4a269a767b829212123544fa88558ba48f0793fdcb10fea6d6a",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 3,
+        "object": {
+          "frame": 3,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "24523686edc240beb5e461d19b7f9f3c09e211aa60fd4faa0f7db456d87bd545",
+          "rgb_sha256": "90f7293b3ca010188d59487c64d9f8cc1104a6bf2695750011d3ca2d2f5d3ebf",
+          "status": "lost_or_occluded_or_appearance_changed",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 3,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "50d94fb8bed7a4a269a767b829212123544fa88558ba48f0793fdcb10fea6d6a",
+          "rgb_sha256": "90f7293b3ca010188d59487c64d9f8cc1104a6bf2695750011d3ca2d2f5d3ebf",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      },
+      {
+        "frame": 4,
+        "object": {
+          "frame": 4,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "24523686edc240beb5e461d19b7f9f3c09e211aa60fd4faa0f7db456d87bd545",
+          "rgb_sha256": "90f7293b3ca010188d59487c64d9f8cc1104a6bf2695750011d3ca2d2f5d3ebf",
+          "status": "latched_no_reassociation",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 4,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "50d94fb8bed7a4a269a767b829212123544fa88558ba48f0793fdcb10fea6d6a",
+          "rgb_sha256": "90f7293b3ca010188d59487c64d9f8cc1104a6bf2695750011d3ca2d2f5d3ebf",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      },
+      {
+        "frame": 5,
+        "object": {
+          "frame": 5,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "24523686edc240beb5e461d19b7f9f3c09e211aa60fd4faa0f7db456d87bd545",
+          "rgb_sha256": "90f7293b3ca010188d59487c64d9f8cc1104a6bf2695750011d3ca2d2f5d3ebf",
+          "status": "latched_no_reassociation",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 5,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "50d94fb8bed7a4a269a767b829212123544fa88558ba48f0793fdcb10fea6d6a",
+          "rgb_sha256": "90f7293b3ca010188d59487c64d9f8cc1104a6bf2695750011d3ca2d2f5d3ebf",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      },
+      {
+        "frame": 6,
+        "object": {
+          "frame": 6,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "24523686edc240beb5e461d19b7f9f3c09e211aa60fd4faa0f7db456d87bd545",
+          "rgb_sha256": "90f7293b3ca010188d59487c64d9f8cc1104a6bf2695750011d3ca2d2f5d3ebf",
+          "status": "latched_no_reassociation",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 6,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "50d94fb8bed7a4a269a767b829212123544fa88558ba48f0793fdcb10fea6d6a",
+          "rgb_sha256": "90f7293b3ca010188d59487c64d9f8cc1104a6bf2695750011d3ca2d2f5d3ebf",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      },
+      {
+        "frame": 7,
+        "object": {
+          "frame": 7,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "24523686edc240beb5e461d19b7f9f3c09e211aa60fd4faa0f7db456d87bd545",
+          "rgb_sha256": "90f7293b3ca010188d59487c64d9f8cc1104a6bf2695750011d3ca2d2f5d3ebf",
+          "status": "latched_no_reassociation",
+          "blocked": true,
+          "selected_component": null,
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 7,
+          "scene": "appearance",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "50d94fb8bed7a4a269a767b829212123544fa88558ba48f0793fdcb10fea6d6a",
+          "rgb_sha256": "90f7293b3ca010188d59487c64d9f8cc1104a6bf2695750011d3ca2d2f5d3ebf",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": null
+      }
+    ]
+  },
+  {
+    "case": "indistinguishable_replacement",
+    "scope": "fabricated CPU pixels, not native/real video",
+    "rows": [
+      {
+        "frame": 0,
+        "object": {
+          "frame": 0,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "1dd5f19dd7eb9a61873e2060f0c5ae7f4e6060aad6df3573039905b63c4316a6",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "selected",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 0,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "652ff0b9a138c1ed39ea5f250d71d5e0eee1463c41640146f6be236138e36770",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "selected",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 1,
+        "object": {
+          "frame": 1,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "1dd5f19dd7eb9a61873e2060f0c5ae7f4e6060aad6df3573039905b63c4316a6",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 1,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "652ff0b9a138c1ed39ea5f250d71d5e0eee1463c41640146f6be236138e36770",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 2,
+        "object": {
+          "frame": 2,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "1dd5f19dd7eb9a61873e2060f0c5ae7f4e6060aad6df3573039905b63c4316a6",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            },
+            {
+              "bbox": [
+                60,
+                101,
+                68,
+                109
+              ],
+              "center": [
+                63.5,
+                104.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 2,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "652ff0b9a138c1ed39ea5f250d71d5e0eee1463c41640146f6be236138e36770",
+          "rgb_sha256": "8fceaeb4e0f048c25e95f7d175d505f2ffca0a5baed65aa901b86181341fd599",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 1.0
+      },
+      {
+        "frame": 3,
+        "object": {
+          "frame": 3,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "1dd5f19dd7eb9a61873e2060f0c5ae7f4e6060aad6df3573039905b63c4316a6",
+          "rgb_sha256": "41dd2a3b0e7b9fa4900a37042b63ebf500d3a44e948bc9f1a39ea19cdc25647a",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 3,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "652ff0b9a138c1ed39ea5f250d71d5e0eee1463c41640146f6be236138e36770",
+          "rgb_sha256": "41dd2a3b0e7b9fa4900a37042b63ebf500d3a44e948bc9f1a39ea19cdc25647a",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 0.0
+      },
+      {
+        "frame": 4,
+        "object": {
+          "frame": 4,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "1dd5f19dd7eb9a61873e2060f0c5ae7f4e6060aad6df3573039905b63c4316a6",
+          "rgb_sha256": "41dd2a3b0e7b9fa4900a37042b63ebf500d3a44e948bc9f1a39ea19cdc25647a",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 4,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "652ff0b9a138c1ed39ea5f250d71d5e0eee1463c41640146f6be236138e36770",
+          "rgb_sha256": "41dd2a3b0e7b9fa4900a37042b63ebf500d3a44e948bc9f1a39ea19cdc25647a",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 0.0
+      },
+      {
+        "frame": 5,
+        "object": {
+          "frame": 5,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "1dd5f19dd7eb9a61873e2060f0c5ae7f4e6060aad6df3573039905b63c4316a6",
+          "rgb_sha256": "41dd2a3b0e7b9fa4900a37042b63ebf500d3a44e948bc9f1a39ea19cdc25647a",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 5,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "652ff0b9a138c1ed39ea5f250d71d5e0eee1463c41640146f6be236138e36770",
+          "rgb_sha256": "41dd2a3b0e7b9fa4900a37042b63ebf500d3a44e948bc9f1a39ea19cdc25647a",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 0.0
+      },
+      {
+        "frame": 6,
+        "object": {
+          "frame": 6,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "1dd5f19dd7eb9a61873e2060f0c5ae7f4e6060aad6df3573039905b63c4316a6",
+          "rgb_sha256": "41dd2a3b0e7b9fa4900a37042b63ebf500d3a44e948bc9f1a39ea19cdc25647a",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 6,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "652ff0b9a138c1ed39ea5f250d71d5e0eee1463c41640146f6be236138e36770",
+          "rgb_sha256": "41dd2a3b0e7b9fa4900a37042b63ebf500d3a44e948bc9f1a39ea19cdc25647a",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 0.0
+      },
+      {
+        "frame": 7,
+        "object": {
+          "frame": 7,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "object",
+          "selected_identity": "1dd5f19dd7eb9a61873e2060f0c5ae7f4e6060aad6df3573039905b63c4316a6",
+          "rgb_sha256": "41dd2a3b0e7b9fa4900a37042b63ebf500d3a44e948bc9f1a39ea19cdc25647a",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              60,
+              60,
+              68,
+              68
+            ],
+            "center": [
+              63.5,
+              63.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                60,
+                60,
+                68,
+                68
+              ],
+              "center": [
+                63.5,
+                63.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "goal": {
+          "frame": 7,
+          "scene": "indistinguishable_replacement",
+          "epoch": 0,
+          "role": "goal",
+          "selected_identity": "652ff0b9a138c1ed39ea5f250d71d5e0eee1463c41640146f6be236138e36770",
+          "rgb_sha256": "41dd2a3b0e7b9fa4900a37042b63ebf500d3a44e948bc9f1a39ea19cdc25647a",
+          "status": "tracked",
+          "blocked": false,
+          "selected_component": {
+            "bbox": [
+              20,
+              20,
+              28,
+              28
+            ],
+            "center": [
+              23.5,
+              23.5
+            ],
+            "area": 64
+          },
+          "candidates": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "eligible": [
+            {
+              "bbox": [
+                20,
+                20,
+                28,
+                28
+              ],
+              "center": [
+                23.5,
+                23.5
+              ],
+              "area": 64
+            }
+          ],
+          "action_authorized": false,
+          "mechanical_grasp_verified": false
+        },
+        "selected_true_identity_fraction": 0.0
+      }
+    ]
+  }
+]

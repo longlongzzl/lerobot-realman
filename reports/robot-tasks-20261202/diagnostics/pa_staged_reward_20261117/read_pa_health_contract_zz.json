@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-28T00:15:14.012987+08:00",
+  "finished": "2026-11-28T00:15:14.629305+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "def healthy_rounds(values):\n    if len(values) < 3:\n        return False\n    tail = values[-3:]\n    try:\n        return (all(positive(x['planned']) and positive(x['actual']) and\n                    x['actual'] >= x['planned'] * .5 and math.isfinite(x['kl']) and\n                    positive(x['sps']) for x in tail) and\n                all(b['iteration'] > a['iteration'] and b['step'] > a['step']\n                    for a, b in zip(tail, tail[1:])))\n    except (KeyError, TypeError, ValueError):\n        return False\n\ndef serial_ready(rows):\n p=R/'serial_start.json'\n if not p.exists():return True\n d=json.loads(p.read_text());w=pathlib.Path(d['workdir']);h=w/'health.jsonl'\n if not h.exists():return False\n if h.stat().st_mtime<d['started']:return False\n values=[json.loads(l)for l in h.read_text().splitlines()if l.strip()]\n # Only new dedicated runs are admitted; historical copied logs never count.\n return len(values)>=3 and all(v.get('healthy') is True for v in values[-3:])\n\n return len(values)>=3 and all(v.get('healthy') is True for v in values[-3:])\nfrom zz_dynamic_policy import peak_budget, output_decision, healthy_rounds\n          healthy_rounds(rows[:3]) and bool(evaluations) and evaluations[-1].get('n',0)>0 and\n  if not healthy_rounds(rows) or not peak_budget(peak):return False\n  return healthy_rounds(values[:3])\n"
+}

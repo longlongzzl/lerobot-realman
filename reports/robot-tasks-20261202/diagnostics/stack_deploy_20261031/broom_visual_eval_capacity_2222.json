@@ -1,0 +1,123 @@
+{
+  "host": "2222",
+  "started": "2026-11-30T20:23:41.739753+08:00",
+  "finished": "2026-11-30T20:23:43.507524+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "short": "\"\"\"Helpers used by the EXISTING ops14c dispatcher; no executor or daemon here.\n\nAll external paths and measurements must be supplied and pinned. A contract is\nnot evidence that an evaluator, resource measurement, or GPU is ready.\n\"\"\"\nimport json\nimport math\nimport re\nimport time\nfrom pathlib import Path\n\nfrom short_eval_dispatch import CONTRACT, is_short_eval, sha, validate_row\n\nSCHEDULER_CONTRACT = \"ops14c-short-evaluation-v1\"\nPROTOCOL_FIELDS = (\"task\", \"task_version\", \"method\", \"seed\", \"checkpoint_sha256\",\n                   \"evaluation_episodes\", \"max_episode_steps\", \"scene_seeds\",\n                   \"deterministic\", \"success_metric\", \"training_steps\", \"optimizer_steps\")\n\n\ndef validate_2222(row):\n    errors = list(validate_row(row))\n    if row.get(\"scheduler_contract\") != SCHEDULER_CONTRACT:\n        errors.append(\"ops14c_short_evaluation_contract_required\")\n    if not re.fullmatch(r\"eval_[A-Za-z0-9_-]+\", str(row.get(\"id\", \"\"))):\n        errors.append(\"fresh_eval_id_required\")\n    for key in (\"method\", \"workdir\", \"queue_root\", \"python\", \"adapter_entry\", \"native_entry\",\n                \"evaluation_spec\", \"evaluation_protocol\", \"resource_evidence\", \"runtime_evidence\",\n                \"artifact_dir\", \"log\", \"supervisor_log\"):\n        if not isinstance(row.get(key), str) or not row[key]:\n            errors.append(key + \"_required\")\n    for key in (\"seed\", \"max_episode_steps\", \"output_ceiling_bytes\"):\n        if type(row.get(key)) is not int or row[key] < (0 if key == \"seed\" else 1):\n            errors.append(key + \"_integer_bound_required\")\n    if not isinstance(row.get(\"scene_seeds\"), list) or not row[\"scene_seeds\"] or any(type(x) is not int for x in row[\"scene_seeds\"]):\n        errors.append(\"explicit_scene_seeds_required\")\n    if row.get(\"deterministic\") is not True:\n        errors.append(\"deterministic_evaluation_required\")\n    if row.get(\"automatic_retry\") is not False or row.get(\"guard_retry\") is not True:\n        errors.append(\"terminal_failure_no_retry_required\")\n    if type(row.get(\"priority\")) is not int or not isinstance(row.get(\"dependencies\"), list):\n        errors.append(\"original_queue_priority_and_dependencies_required\")\n    for key in (\"resume_checkpoint\", \"adopt_worker_pid\", \"tower_resume\", \"ops14c_peak_budget\"):\n        if row.get(key) is not None:\n            errors.append(\"evaluation_forbids_\" + key)\n    if any(key in row.get(\"env\", {}) for key in (\"QUEUE_RESUME\", \"SQUINT_RESUME\", \"B1_RESUME_META\")):\n        errors.append(\"training_resume_env_forbidden\")\n    peak = row.get(\"measured_peak_mib\")\n    if type(peak) not in (int, float) or not math.isfinite(peak) or peak <= 0:\n        errors.append(\"measured_peak_evidence_required\")\n    if not re.fullmatch(r\"[0-9a-f]{64}\", str(row.get(\"checkpoint_sha256\", \"\"))):\n        errors.append(\"checkpoint_sha256_required\")\n    manifest = row.get(\"transfer_manifest\", {})\n    if not isinstance(manifest, dict) or any(not isinstance(k, str) or not re.fullmatch(r\"[0-9a-f]{64}\", str(v)) for k, v in manifest.items()):\n        errors.append(\"sha256_manifest_required\")\n    return sorted(set(errors))\n\n\ndef load_bound_spec(row):\n    \"\"\"Check actual files, command, same-version protocol, and measurement pins.\n\n    The spec does NOT embed the row/manifest. The original dispatcher creates the\n    launch row, avoiding an impossible spec-hashes-itself manifest cycle.\n    \"\"\"\n    errors = validate_2222(row)\n    if errors:\n        raise ValueError(errors)\n    work = Path(row[\"workdir\"]).resolve()\n    artifacts = Path(row[\"artifact_dir\"]).resolve()\n    if work not in artifacts.parents:\n        raise ValueError(\"dedicated artifact directory must be inside evaluation workdir\")\n    for key in (\"log\", \"supervisor_log\", \"evaluation_receipt\"):\n        if artifacts not in Path(row[key]).resolve().parents:\n            raise ValueError(key + \" must be inside the bounded artifact directory\")\n    pins = {(work / name).resolve(): value for name, value in row[\"transfer_manifest\"].items()}\n    code = Path(__file__).resolve().parent\n    required = [Path(row[k]).resolve() for k in (\"checkpoint\", \"adapter_entry\", \"native_entry\", \"evaluation_spec\",\n                \"evaluation_protocol\", \"resource_evidence\", \"runtime_evidence\")]\n    required += [code / name for name in (\"short_eval_2222.py\", \"short_eval_dispatch.py\", \"short_eval_entry.py\")]\n    if any(path not in pins for path in required):\n        raise ValueError(\"manifest must cover checkpoint/spec/protocol/entry/helpers/resource/runtime\")\n    for path, expected in pins.items():\n        if sha(path) != expected:\n            raise ValueError(\"manifest changed: \" + str(path))\n    if pins[Path(row[\"checkpoint\"]).resolve()] != row[\"checkpoint_sha256\"]:\n        raise ValueError(\"checkpoint pin differs from row\")\n    if pins[Path(row[\"evaluation_protocol\"]).resolve()] != row.get(\"evaluation_protocol_sha256\"):\n        raise ValueError(\"protocol pin differs from row\")\n    protocol = json.loads(Path(row[\"evaluation_protocol\"]).read_text(encoding=\"utf-8\"))\n    if any(protocol.get(key) != row.get(key) for key in PROTOCOL_FIELDS):\n        raise ValueError(\"same-version bounded protocol differs from row\")\n    evidence = protocol.get(\"same_version_sources\")\n    if not isinstance(evidence, list) or not evidence or any(Path(x).resolve() not in pins for x in evidence):\n        raise ValueError(\"same-version source evidence must be pinned, not asserted\")\n    measurement = json.loads(Path(row[\"resource_evidence\"]).read_text(encoding=\"utf-8\"))\n    if measurement.get(\"task_version\") != row[\"task_version\"] or measurement.get(\"measured_peak_mib\") != row[\"measured_peak_mib\"] or not measurement.get(\"source\"):\n        raise ValueError(\"resource peak must match actual same-version evidence\")\n    runtime = json.loads(Path(row[\"runtime_evidence\"]).read_text(encoding=\"utf-8\"))\n    if runtime.get(\"python\") != row[\"python\"] or runtime.get(\"task_version\") != row[\"task_version\"] or runtime.get(\"passed\") is not True:\n        raise ValueError(\"same-version runtime preflight evidence required\")\n    spec = json.loads(Path(row[\"evaluation_spec\"]).read_text(encoding=\"utf-8\"))\n    if spec.get(\"native_entry\") != row[\"native_entry\"] or spec.get(\"native_entry_sha256\") != pins[Path(row[\"native_entry\"]).resolve()] or spec.get(\"evaluation_protocol_sha256\") != row[\"evaluation_protocol_sha256\"]:\n        raise ValueError(\"native evaluator/spec pins differ from row\")\n    if not isinstance(spec.get(\"native_argv\"), list) or not all(isinstance(x, str) for x in spec[\"native_argv\"]):\n        raise ValueError(\"exact reviewed native argv required\")\n    if artifacts not in Path(spec[\"native_report\"]).resolve().parents:\n        raise ValueError(\"native report must be inside artifact directory\")\n    expected = [row[\"python\"], \"-B\", \"-u\", row[\"adapter_entry\"], \"--launch\",\n                str(Path(row[\"queue_root\"]) / (row[\"id\"] + \".launch.json\")), \"--spec\", row[\"evaluation_spec\"]]\n    if row[\"command\"] != expected:\n        raise ValueError(\"command must use the original launch row and pinned one-shot adapter\")\n    return spec\n\n\ndef admission_errors(row, queue_root):\n    try:\n        if Path(row[\"queue_root\"]).resolve() != Path(queue_root).resolve():\n            raise ValueError(\"different canonical queue root\")\n        spec = load_bound_spec(row)\n        for path in (Path(queue_root) / (row[\"id\"] + \".result.json\"), Path(row[\"evaluation_receipt\"]), Path(spec[\"native_report\"])):\n            if path.exists():\n                raise ValueError(\"prior result/receipt exists; preserve evidence, no automatic replay: \" + str(path))\n        return []\n    except (OSError, ValueError, KeyError, TypeError) as exc:\n        return [str(exc)]\n\n\ndef interruption(row, available_ram, now=None):\n    \"\"\"Only evaluated for explicit short jobs; training guards remain untouched.\"\"\"\n    now = time.time() if now is None else now\n    if now >= row[\"start_time\"] + row[\"max_runtime_seconds\"]:\n        return \"short evaluation runtime budget\"\n    if available_ram() < .15:\n        return \"short evaluation RAM below 15%\"\n    try:\n        size = 0\n        for path in Path(row[\"artifact_dir\"]).rglob(\"*\"):\n            if path.is_symlink():\n                return \"short evaluation artifact symlink requires review\"\n            if path.is_file():\n                size += path.stat().st_size\n        if size > row[\"output_ceiling_bytes\"]:\n            return \"short evaluation output ceiling\"\n    except OSError as exc:\n        return \"short evaluation artifact read error: \" + str(exc)\n    return None\n\n\ndef completion_error(row, worker_pid):\n    try:\n        spec = load_bound_spec(row)\n        receipt = json.loads(Path(row[\"evaluation_receipt\"]).read_text(encoding=\"utf-8\"))\n        report = json.loads(Path(spec[\"native_report\"]).read_text(encoding=\"utf-8\"))\n        expected = {key: row[key] for key in PROTOCOL_FIELDS}\n        expected[\"episodes\"] = row[\"evaluation_episodes\"]\n        for record in (receipt, report):\n            if any(record.get(key) != value for key, value in expected.items()) or record.get(\"passed\") is not True:\n                raise ValueError(\"native report/receipt contract mismatch\")\n        if receipt.get(\"id\") != row[\"id\"] or receipt.get(\"schema_version\") != CONTRACT or receipt.get(\"executor_pids\") != [worker_pid]:\n            raise ValueError(\"receipt executor identity mismatch\")\n        start, end = receipt.get(\"started\"), receipt.get(\"finished\")\n        if any(type(t) not in (int, float) or not math.isfinite(t) for t in (start, end)) or not row[\"start_time\"] <= start <= end <= row[\"start_time\"] + row[\"max_runtime_seconds\"]:\n            raise ValueError(\"receipt outside this attempt runtime\")\n        if receipt.get(\"native_report_sha256\") != sha(spec[\"native_report\"]) or receipt.get(\"checkpoint_sha256\") != sha(row[\"checkpoint\"]):\n            raise ValueError(\"terminal checkpoint/report changed\")\n        if type(report.get(\"successes\")) is not int or not 0 <= report[\"successes\"] <= row[\"evaluation_episodes\"]:\n            raise ValueError(\"actual numerator missing\")\n        return None\n    except (OSError, ValueError, KeyError, TypeError) as exc:\n        return \"short evaluation terminal evidence: \" + str(exc)\n",
+    "example": {
+      "adapter_entry": "/data4/py/eval_tower_sixstage_pick_cp0164_2222_20261130_r1/adapter.py",
+      "allowed_gpus": [
+        1
+      ],
+      "artifact_dir": "/data4/py/eval_tower_sixstage_pick_cp0164_2222_20261130_r1/artifacts",
+      "authorization": {
+        "authorized": true,
+        "evidence": "User requested Tower evaluation and video on an idle GPU, and asked to continue monitoring the same long run."
+      },
+      "automatic_retry": false,
+      "checkpoint": "/data4/py/diag_tower_sixstage_cp0164_actor22_20261130/actor.pt",
+      "checkpoint_sha256": "69195ca7ffc61512e5ceb467e21888b5e743772acce8b49ed0dee1cf395233ab",
+      "command": [
+        "/data4/py/baseline_validation_22/venv/bin/python",
+        "-B",
+        "-u",
+        "/data4/py/eval_tower_sixstage_pick_cp0164_2222_20261130_r1/adapter.py",
+        "--launch",
+        "/data4/py/claude_queue/eval_tower_sixstage_pick_cp0164_2222_20261130_r1.launch.json",
+        "--spec",
+        "/data4/py/eval_tower_sixstage_pick_cp0164_2222_20261130_r1/SPEC.json"
+      ],
+      "dependencies": [],
+      "deterministic": true,
+      "evaluation_contract": "short-evaluation-v1",
+      "evaluation_episodes": 64,
+      "evaluation_protocol": "/data4/py/eval_tower_sixstage_pick_cp0164_2222_20261130_r1/PROTOCOL.json",
+      "evaluation_protocol_sha256": "14de115a30b75cd73484c4a5705973a36d81a1b93e71fdc173635d39a12bfc3d",
+      "evaluation_receipt": "/data4/py/eval_tower_sixstage_pick_cp0164_2222_20261130_r1/artifacts/EVALUATION_RECEIPT.json",
+      "evaluation_spec": "/data4/py/eval_tower_sixstage_pick_cp0164_2222_20261130_r1/SPEC.json",
+      "guard_retry": true,
+      "id": "eval_tower_sixstage_pick_cp0164_2222_20261130_r1",
+      "kind": "authorized-evaluation",
+      "log": "/data4/py/eval_tower_sixstage_pick_cp0164_2222_20261130_r1/artifacts/native.log",
+      "max_episode_steps": 300,
+      "max_runtime_seconds": 1800,
+      "measured_peak_mib": 7785,
+      "method": "Frozen first six-stage PPO checkpoint from HOME; measure physical reach, actual opening, alignment and grasp.",
+      "native_entry": "/data4/py/eval_tower_sixstage_pick_cp0164_2222_20261130_r1/native_replay.py",
+      "optimizer_steps": 0,
+      "output_ceiling_bytes": 180000000,
+      "preferred_gpu": 1,
+      "priority": 90,
+      "priority_tier_requested": 2,
+      "python": "/data4/py/baseline_validation_22/venv/bin/python",
+      "queue_root": "/data4/py/claude_queue",
+      "require_empty_gpu": true,
+      "resource_evidence": "/data4/py/eval_tower_sixstage_pick_cp0164_2222_20261130_r1/RESOURCE.json",
+      "runtime_evidence": "/data4/py/eval_tower_sixstage_pick_cp0164_2222_20261130_r1/RUNTIME.json",
+      "scene_seeds": [
+        30001,
+        30002
+      ],
+      "scheduler_contract": "ops14c-short-evaluation-v1",
+      "seed": 1,
+      "status": "completed",
+      "success_metric": "original episode-end simultaneous full tower",
+      "supervisor_log": "/data4/py/eval_tower_sixstage_pick_cp0164_2222_20261130_r1/artifacts/supervisor.log",
+      "task": "Tower",
+      "task_version": "Tower-six-stage-contact-v1",
+      "training_job": false,
+      "training_steps": 0,
+      "workdir": "/data4/py/eval_tower_sixstage_pick_cp0164_2222_20261130_r1",
+      "peak_mib": 10366,
+      "budget_basis": "30b measured peak; validated rebuilds=0",
+      "vmstat_before_start": {
+        "time": 1796034633.9523866,
+        "output": "procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----\n r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st\n 7  0      0 157022096 12340848 186526960    0    0     5   119    0    0  4  1 95  0  0\n 9  0      0 156991776 12340848 186527008    0    0     0    64 9664 12634  8  1 91  0  0\n 9  0      0 157041824 12340848 186527008    0    0     0  1300 8018 10136  7  1 92  0  0\n 7  0      0 157033248 12340848 186527072    0    0     0  4384 9600 13912  7  1 92  0  0\n 9  0      0 156983856 12340848 186527104    0    0     0  1296 7423 8755  7  0 92  0  0\n"
+      },
+      "owner": "ops14c",
+      "sps_protection": [],
+      "gpu": 1,
+      "gpu_uuid": "GPU-19c4c7c4-baa1-a33b-d177-6674ea3dc570",
+      "guard_mib": 22528,
+      "lease": "/data4/py/claude_gpu_leases/gpu1_queue_eval_tower_sixstage_pick_cp0164_2222_20261130_r1/owner.json",
+      "shared_with": [],
+      "start_time": 1796034633.9531884,
+      "supervisor_pid": 202796,
+      "worker_pid": 202805,
+      "exit_code": 0,
+      "reason": null,
+      "observed_peak_mib": 3827,
+      "finished": 1796034965.0805316,
+      "requires_owner_review": false
+    },
+    "running": [
+      [
+        "hanger_v114_squint_s4_20261129_r1",
+        7
+      ],
+      [
+        "hanger_v114_teacher_s4_20261129_r1",
+        5
+      ],
+      [
+        "hanger_v114_ours_s5_20261129_r1",
+        2
+      ],
+      [
+        "hanger_v114_squint_s5_20261129_r1",
+        4
+      ],
+      [
+        "hanger_v114_teacher_s5_20261129_r1",
+        3
+      ],
+      [
+        "broom_rear_control_510_20261129_r1_from_1118",
+        6
+      ]
+    ],
+    "gpu": "0, 24209 MiB, 0 %\n1, 24251 MiB, 0 %\n2, 13265 MiB, 39 %\n3, 15735 MiB, 0 %\n4, 14928 MiB, 0 %\n5, 15751 MiB, 41 %\n6, 15578 MiB, 64 %\n7, 15062 MiB, 49 %"
+  }
+}

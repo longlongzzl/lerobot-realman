@@ -1,0 +1,16 @@
+{
+  "id": "67e31fb2908f495893f1d0fa5e479ef8",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "admission": "def admission(j,g,u,total,free,others):\n if _short_eval(j):\n  errors=_eval_admission_errors(j,R)\n  if errors:return False,dict(reason='short evaluation preparation incomplete',missing=errors)\n if C['host']=='2222' and g==1 and not _short_eval(j):return False,dict(reason='GPU1 reserved for <=1h short jobs; ops14c entries are long training')\n if any(str(p) in j.get('avoid_shared_leases',[]) for p,d in others):return False,dict(reason='prior tier1 SPS regression; wait for another sharing slot')\n if not new_budget(j):return False,dict(reason='no measured/smoke peak evidence')\n apps=[]\n for row in command(['nvidia-smi','--query-compute-apps=gpu_uuid,pid,used_memory','--format=csv,noheader,nounits']).splitlines():\n  uu,pid,used=[x.strip() for x in row.split(',')]\n  if uu==u:apps.append((int(pid),int(used)))\n accounted=set();peaks=[]\n for p,d in others:\n  ids=set()\n  for key in ['worker_pid','supervisor_pid']:\n   if live(d.get(key)):ids.update(proc_tree(d[key]))\n  actual=sum(v for pid,v in apps if pid in ids and pid not in accounted);accounted.update(ids)\n  peak=measured(d)\n  # A starting worker has not allocated CUDA yet: reserve its NEW budget until observable.\n  if d.get('status')=='starting' or (d.get('owner')=='ops14c' and time.time()-d.get('started',0)<120):peak=max(peak or 0,budget(d))\n  peaks.append(dict(lease=str(p),peak_mib=max(peak or actual,actual)))\n untracked=sum(v for pid,v in apps if pid not in accounted)\n peak_sum=sum(x['peak_mib'] for x in peaks)+untracked\n estimate=j['measured_peak_mib']; b=j['peak_mib']\n detail=dict(total=total,free=free,current_used=total-free,new_budget=b,peak_sum=peak_sum,existing=peaks,untracked=untracked)\n return free>=estimate+2048 and total-free+b+1536<=total and peak_sum+b+1536<=total,detail\n",
+    "cards": ""
+  },
+  "host": "2222",
+  "started": "2026-11-30T15:34:58.368703+08:00",
+  "finished": "2026-11-30T15:34:58.435840+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

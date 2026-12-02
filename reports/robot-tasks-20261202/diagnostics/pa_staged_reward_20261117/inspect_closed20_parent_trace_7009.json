@@ -1,0 +1,8 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T23:01:22.284042+08:00",
+  "finished": "2026-11-29T23:01:22.803268+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "trace_eval_periodic_lift_2006_300101.json 3006933\nvideo_model_2262.pt 6071260\nupdates_2262.json 347913\ntrace_eval_lift_credit_long_dev64_300104.json 3011422\ntrace_eval_periodic_lift_2006_300103.json 3013934\nPHASE_UPDATE_2262.json 5793\neval_periodic_lift_2134.json 1232\nPHASE_ROI_2262.json 5838\neval_lift_credit_long_dev64.json 1296\ntrace_eval_periodic_lift_2134_300102.json 3017053\nTRAINING_START_2262.json 235\ntrace_eval_lift_credit_long_dev64_300103.json 3007584\ntrace_eval_periodic_lift_2134_300103.json 3012113\neval_periodic_lift_2006.json 1231\ntrace_eval_periodic_lift_1878_300102.json 3007901\ntrace_eval_periodic_lift_2006_300102.json 3011750\ntrace_eval_lift_credit_long_dev64_300101.json 3009999\ntrace_eval_periodic_lift_2006_300104.json 3012760\ntrace_eval_periodic_lift_1878_300101.json 3004539\neval_periodic_lift_1878.json 1231\ntrace_eval_periodic_lift_2134_300101.json 3010999\ntrace_eval_periodic_lift_1878_300103.json 3012854\ntrace_eval_periodic_lift_1878_300104.json 3014855\ntrace_eval_lift_credit_long_dev64_300102.json 3007594\ntrace_eval_periodic_lift_2134_300104.json 3018159\nphase_update_2262.npz 969835\n"
+}

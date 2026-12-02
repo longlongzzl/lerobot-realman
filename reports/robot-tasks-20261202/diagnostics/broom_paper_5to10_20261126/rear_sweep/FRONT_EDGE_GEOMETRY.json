@@ -1,0 +1,20 @@
+{
+  "checkpoint": 1319,
+  "episodes": 8,
+  "frames": 571,
+  "old_nonpositive_projected_gap": 540,
+  "new_target_gap_cm": 2.0,
+  "max_gap_error_cm": 6.661338147750939e-15,
+  "at_target_ready": [
+    4,
+    33
+  ],
+  "episode1_frame2s": {
+    "old_gap_cm": -1.2907466867386606,
+    "new_gap_cm": 1.9999999999999998,
+    "xy_shift_cm": 3.3144136695714215,
+    "z_shift_cm": 1.4096508730956554
+  },
+  "method": "For each recorded orientation translate the same brush to its old and new exact 3D waypoint; no policy training or contact simulation.",
+  "source_sha256": "3a36feeea8885a37da678af44f6455dcdf46a9fb36259f87de15b80722a7cc32"
+}

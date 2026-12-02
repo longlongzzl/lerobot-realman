@@ -1,0 +1,94 @@
+{
+  "id": "5cc4e1a84acf4f4aaf0d1c863a0ebac1",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "36": [
+      "def tier1(p,d):",
+      " text=(str(p)+' '+str(d.get('task',''))).lower()",
+      " if str(d.get('task','')).startswith(('teacher_','baseline_','ppo_','squint_','ours_','bc_','dagger_')) and d.get('priority_tier')==3:return False",
+      " return d.get('priority_tier')==1 or any(t in text for t in ['drawer','domino','peninholder','tower','抓笔','抽屉','多米诺','tier1','priority1']) or bool(re.search(r'(^|[/_\\s])pen(?:\\d|[_\\s]|$)',text))",
+      "def budget(d):",
+      " vals=[d.get(k) for k in (['peak_budget_mib'] if isinstance(d.get('peak_budget_mib'),(int,float)) else ['guard_mib','expected_peak_mib','expected_mib','budget_mib'])]"
+    ],
+    "37": [
+      " text=(str(p)+' '+str(d.get('task',''))).lower()",
+      " if str(d.get('task','')).startswith(('teacher_','baseline_','ppo_','squint_','ours_','bc_','dagger_')) and d.get('priority_tier')==3:return False",
+      " return d.get('priority_tier')==1 or any(t in text for t in ['drawer','domino','peninholder','tower','抓笔','抽屉','多米诺','tier1','priority1']) or bool(re.search(r'(^|[/_\\s])pen(?:\\d|[_\\s]|$)',text))",
+      "def budget(d):",
+      " vals=[d.get(k) for k in (['peak_budget_mib'] if isinstance(d.get('peak_budget_mib'),(int,float)) else ['guard_mib','expected_peak_mib','expected_mib','budget_mib'])]",
+      " vals=[float(v) for v in vals if isinstance(v,(int,float))]"
+    ],
+    "72": [
+      " for key in ['exit_code','reason','finished','observed_peak_mib','qualification_checked','qualification_exit_code','adopt_worker_pid']:j.pop(key,None)",
+      " j.update(status='starting',gpu=gpu,gpu_uuid=uuid,guard_mib=guard,lease=str(lease/'owner.json'),shared_with=shared,start_time=time.time())",
+      " atomic(lease/'owner.json',dict(status='starting',task=j['id'],priority_tier=j.get('priority_tier_requested',3),peak_budget_mib=j['peak_mib'],gpu_index=gpu,gpu_uuid=uuid,expected_peak_mib=j['peak_mib'],guard_mib=guard,shared_with=shared,dispatcher_pid=os.getpid(),owner='ops14c',started=time.time()))",
+      " launch=R/(j['id']+'.launch.json');atomic(launch,j)",
+      " with pathlib.Path(j['supervisor_log']).open('a') as f:",
+      "  p=subprocess.Popen(['nohup',sys.executable,'-B','-u',str(pathlib.Path(__file__)),'--worker',str(launch)],cwd=j['workdir'],env=os.environ.copy(),stdin=subprocess.DEVNULL,stdout=f,stderr=subprocess.STDOUT,start_new_session=True)"
+    ],
+    "115": [
+      "    if not all(dependency_ok(d) for d in j['dependencies']):continue",
+      "    reasons=[]",
+      "    for g,u,t,f in sorted(cards,key=lambda c:(c[0]!=j.get('preferred_gpu'),c[0])):",
+      "     others=active_leases(g,u)",
+      "     ok,evidence=admission(j,g,u,t,f,others)",
+      "     if not ok:"
+    ],
+    "161": [
+      "",
+      "def job_order(j):",
+      " # Numeric priority identifies the existing scheduling band; resumes lead inside that band.",
+      " band=int(j['priority'])//10",
+      " resume=bool(j.get('resume_checkpoint') and pathlib.Path(j['resume_checkpoint']).is_file())",
+      " return (j.get('priority_tier_requested',3),band,not resume,int(j['priority']),j['id'])"
+    ],
+    "162": [
+      "def job_order(j):",
+      " # Numeric priority identifies the existing scheduling band; resumes lead inside that band.",
+      " band=int(j['priority'])//10",
+      " resume=bool(j.get('resume_checkpoint') and pathlib.Path(j['resume_checkpoint']).is_file())",
+      " return (j.get('priority_tier_requested',3),band,not resume,int(j['priority']),j['id'])",
+      ""
+    ],
+    "164": [
+      " band=int(j['priority'])//10",
+      " resume=bool(j.get('resume_checkpoint') and pathlib.Path(j['resume_checkpoint']).is_file())",
+      " return (j.get('priority_tier_requested',3),band,not resume,int(j['priority']),j['id'])",
+      "",
+      "def recover_orphan(j):",
+      " lease=pathlib.Path(j.get('lease','/nonexistent'))"
+    ],
+    "196": [
+      "  if not live(d.get('supervisor_pid')):continue",
+      "  others=[(lp,ld) for lp,ld in active_leases(j['gpu'],j['gpu_uuid']) if lp!=p]",
+      "  if any(tier1(lp,ld) or ld.get('priority_tier')==2 for lp,ld in others):",
+      "   request=R/(j['id']+'.yield.json')",
+      "   if not request.exists():",
+      "    atomic(request,dict(requested=time.time(),reason='higher priority needs card',checkpoint=j.get('resume_checkpoint')))"
+    ],
+    "199": [
+      "   request=R/(j['id']+'.yield.json')",
+      "   if not request.exists():",
+      "    atomic(request,dict(requested=time.time(),reason='higher priority needs card',checkpoint=j.get('resume_checkpoint')))",
+      "    emit('safe_yield_requested',id=j['id'])",
+      "",
+      "def worker(path):"
+    ],
+    "204": [
+      "def worker(path):",
+      " j=json.loads(pathlib.Path(path).read_text());lease=pathlib.Path(j['lease']);p=None;reason=None;peak=0;tracked={};rc=None;delegated=False",
+      " d=json.loads(lease.read_text());d.update(supervisor_pid=os.getpid(),priority_tier=j.get('priority_tier_requested',3),peak_budget_mib=j['peak_mib'],expected_peak_mib=j['peak_mib'],guard_mib=j['guard_mib'])",
+      " adopted=j.get('adopt_worker_pid');stopping=[False];detaching=[False]",
+      " def stop(sig,frame):stopping[0]=True",
+      " signal.signal(signal.SIGTERM,stop);signal.signal(signal.SIGINT,stop)"
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-30T15:34:03.576106+08:00",
+  "finished": "2026-11-30T15:34:03.636244+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

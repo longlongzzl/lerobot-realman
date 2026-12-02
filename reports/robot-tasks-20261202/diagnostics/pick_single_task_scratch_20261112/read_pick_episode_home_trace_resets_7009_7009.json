@@ -1,0 +1,11 @@
+{
+  "host": "7009",
+  "started": "2026-11-29T22:49:53.254655+08:00",
+  "finished": "2026-11-29T22:49:53.737398+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "direct_reset.txt": "e76e8d9df293556a0f52e1d4ac609b6a38fffb83310d92de43e1a890c0104e19",
+    "direct_hold_reset.txt": "e76e8d9df293556a0f52e1d4ac609b6a38fffb83310d92de43e1a890c0104e19"
+  }
+}

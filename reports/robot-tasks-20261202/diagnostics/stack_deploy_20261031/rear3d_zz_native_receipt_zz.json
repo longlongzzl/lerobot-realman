@@ -1,0 +1,35 @@
+{
+  "host": "zz",
+  "started": "2026-11-30T22:18:52.222875+08:00",
+  "finished": "2026-11-30T22:18:53.068559+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1796048332.9634845,
+    "status": "running",
+    "gpu": "7, NVIDIA A800-SXM4-80GB, GPU-b8329079-b7eb-db97-10f9-10579c408705",
+    "stage_3d": true,
+    "checkpoint_754_verified": "17d9809ef03df3e6f53719040ed6305793c4854a4ce6f3bca2c5906adda6eab8",
+    "model_changed_from_753": true,
+    "positive_approach_lane_steps": 2847,
+    "positive_push_lane_steps": 7,
+    "logged_controls": 16384,
+    "detector": {
+      "passed": true,
+      "detector": "old",
+      "roi_updates_during_PPO": 0
+    },
+    "last": [
+      [
+        754,
+        128
+      ],
+      [
+        755,
+        128
+      ]
+    ],
+    "steps": 16384,
+    "updates": 256
+  }
+}

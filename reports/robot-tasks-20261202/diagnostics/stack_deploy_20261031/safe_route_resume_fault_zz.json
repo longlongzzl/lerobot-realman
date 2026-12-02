@@ -1,0 +1,57 @@
+{
+  "host": "zz",
+  "started": "2026-12-01T20:47:42.446338+08:00",
+  "finished": "2026-12-01T20:47:43.369378+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "tail": "bot_rl/envs/maniskill3/lib/python3.9/site-packages/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nTraceback (most recent call last):\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/runtime/train_entry17.py\", line 84, in <module>\n    runpy.run_path('train_sweep_v60.py',run_name='__main__')\n  File \"/data-training/zz/claude_robot_rl/envs/maniskill3/lib/python3.9/runpy.py\", line 268, in run_path\n    return _run_module_code(code, init_globals, run_name,\n  File \"/data-training/zz/claude_robot_rl/envs/maniskill3/lib/python3.9/runpy.py\", line 97, in _run_module_code\n    _run_code(code, mod_globals, init_globals,\n  File \"/data-training/zz/claude_robot_rl/envs/maniskill3/lib/python3.9/runpy.py\", line 87, in _run_code\n    exec(code, run_globals)\n  File \"train_sweep_v60.py\", line 81, in <module>\n    exec(compile(s, str(r / 'train_sweep_v56.py'), 'exec'), dict(__name__='__main__', __file__=str(r / 'train_sweep_v56.py')))\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/runtime/train_sweep_v56.py\", line 18, in <module>\n    exec(compile(s,str(r/'train_sweep_v55.py'),'exec'),dict(__name__='__main__',__file__=str(r/'train_sweep_v55.py')))\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/runtime/train_sweep_v55.py\", line 17, in <module>\n    exec(compile(s,str(r/'train_sweep_v54.py'),'exec'),dict(__name__='__main__',__file__=str(r/'train_sweep_v54.py')))\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/runtime/train_sweep_v54.py\", line 19, in <module>\n    exec(compile(s,str(r/'train_sweep_v52.py'),'exec'),dict(__name__='__main__',__file__=str(r/'train_sweep_v52.py')))\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/runtime/train_sweep_v52.py\", line 9, in <module>\n    exec(compile(s,str(r/'train_sweep_v50.py'),'exec'),dict(__name__='__main__',__file__=str(r/'train_sweep_v50.py')))\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/runtime/train_sweep_v50.py\", line 14, in <module>\n    exec(compile(s,str(r/'train_sweep_v48.py'),'exec'),dict(__name__='__main__',__file__=str(r/'train_sweep_v48.py')))\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/runtime/train_sweep_v48.py\", line 14, in <module>\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/runtime/train_sweep_v45.py\", line 31, in <module>\n    exec(compile(s, str(r/'train_sweep_v44.py'), 'exec'),\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/runtime/train_sweep_v44.py\", line 26, in <module>\n    dict(__name__='__main__', __file__=str(r/'train_sweep_v40.py')))\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/runtime/train_sweep_v40.py\", line 36, in <module>\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/runtime/train_sweep_v37.py\", line 90, in <module>\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/runtime/train_sweep_v32.py\", line 174, in <module>\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/repair_runtime.py\", line 35, in start\n    return s(P,args)\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/ablation_hooks.py\", line 287, in start\n    return P.train(args)\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/runtime/ppo_rgb_sweep_v33_impl.py\", line 2701, in train\n    copy_obs_into_pinned_buffer(obs, step, next_obs)\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/near_highwater_training_integration.py\", line 79, in before\n    result=before_native(iteration,envs,optimizer,agent,args)\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/private15_training_binding.py\", line 60, in before\n    return original_before(iteration, envs, optimizer, agent, args)\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/runtime/train_entry17.py\", line 23, in before13\n    if iteration==__import__(\"resume17\").START:return train_checks13.platform(envs)\n  File \"/data-training/zz/claude_robot_rl/out/broom_route_safe_path_1348_1201_r1_from1455/train.py\", line 162, in platform\n    assert report['passed'],report\nAssertionError: {'passed': False, 'position_error_m': 1.4901161193847656e-08, 'position_bound_m': 1.430511474609375e-05, 'quaternion_component_error': 5.960464477539062e-07, 'quaternion_bound': 4.76837158203125e-07, 'joint_error_rad': 0.0, 'joint_bound_rad': 7.94288382621744e-07, 'float32_epsilon': 1.1920928955078125e-07, 'world_coordinate_scale_m': 30.0, 'criterion': 'four float32 rounding units at actual world coordinate scale; original task thresholds unchanged'}\n",
+    "reset": {
+      "passed": false,
+      "position_error_m": 1.4901161193847656e-08,
+      "position_bound_m": 1.430511474609375e-05,
+      "quaternion_component_error": 5.960464477539062e-07,
+      "quaternion_bound": 4.76837158203125e-07,
+      "joint_error_rad": 0.0,
+      "joint_bound_rad": 7.94288382621744e-07,
+      "float32_epsilon": 1.1920928955078125e-07,
+      "world_coordinate_scale_m": 30.0,
+      "criterion": "four float32 rounding units at actual world coordinate scale; original task thresholds unchanged"
+    },
+    "stats": {
+      "job": "broom_route_safe_path_1348_1201_r1_from1455",
+      "reserved": [
+        1456
+      ],
+      "completed": {},
+      "execution": {
+        "1456": {
+          "status": "unknown",
+          "issue_count": 1,
+          "reason": "train_entry exception"
+        }
+      },
+      "eval_reserved": [],
+      "eval_completed": {},
+      "eval_execution": {}
+    },
+    "guard": {
+      "exit_code": 1,
+      "child_exit_code": 1,
+      "reason": null,
+      "guard_error": null,
+      "cleanup_error": null,
+      "cleanup": {
+        "owned_pgid": 754426,
+        "leader_waited": true,
+        "signals": [],
+        "all_descendants_exit_not_inferred_from_leader_only": true
+      },
+      "started": 1796128962.8001492,
+      "finished": 1796129233.3257906,
+      "automatic_retry": false,
+      "resource_or_monitoring_errors_not_ignored": true
+    },
+    "scene": null
+  }
+}

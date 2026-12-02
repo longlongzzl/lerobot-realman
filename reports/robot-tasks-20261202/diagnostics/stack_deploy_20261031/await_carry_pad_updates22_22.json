@@ -1,0 +1,34 @@
+{
+  "host": "22",
+  "started": "2026-12-01T16:24:53.430833+08:00",
+  "finished": "2026-12-01T16:25:09.210463+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "running",
+    "steps": 36864,
+    "adam": 768,
+    "exposure": {
+      "controls": 36864,
+      "counts": {
+        "arm_hit": 0,
+        "full_ordered": 0,
+        "hit_stack_during_green_pickup": 0,
+        "near_goal": 0,
+        "red_toppled": 0,
+        "stage_1": 36848,
+        "stage_2": 11,
+        "stage_3": 5,
+        "stage_4": 0,
+        "stage_5": 0,
+        "stage_6": 0,
+        "valid_release": 0,
+        "wrong_block": 5,
+        "wrong_gripper": 45
+      },
+      "iteration": 3
+    },
+    "log": "ated_count\": 0, \"timeout_only_count\": 0, \"rollout_value_absmax\": 1.943748950958252, \"final_bootstrap_absmax\": 0.0, \"return_absmax\": 1.3248507976531982, \"clip_coef_mean_semantics\": \"hypothetical shared coefficient at the mean total norm\", \"actor_clip_coef_mean\": 0.01482250913977623, \"critic_clip_coef_mean\": 1.0}\nSPS: 445\nEpoch: 4, global_step=36864\n",
+    "supervisor": ""
+  }
+}

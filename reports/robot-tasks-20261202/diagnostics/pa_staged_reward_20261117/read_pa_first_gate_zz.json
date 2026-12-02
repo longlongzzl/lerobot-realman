@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-28T00:14:59.414261+08:00",
+  "finished": "2026-11-28T00:15:00.246445+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "stack_closehold400_r2_adapter     def serial_ready(rows):\n        try:\n            from short_eval_dispatch import sha\n            r=ns['R'];marker=json.loads((r/'serial_start.json').read_text())\n            if marker.get('id')!=PREVIOUS:return old_serial(rows)\n            p=r/'stack_closehold400_failure_review_20261110.json'\n            if sha(p)!=FAILURE_REVIEW_SHA:return False\n            review=json.loads(p.read_text());previous=next(j for j in rows if j['id']==PREVIOUS)\n            result=json.loads((r/(PREVIOUS+'.result.json')).read_text());lease=json.loads(Path(review['lease_path']).read_text())\n            if not reviewed_failure(review,marker,previous,result,lease,ns['live']):return False\n            if any(sha(p)!=h for p,h in review['evidence'].items()):return False\n            return not any(present(ROOT/'out'/PREVIOUS/n) for n in ('native','FACTORY_STARTED.json','native_report.json','evaluation_receipt.json'))\n        except (OSError,ValueError,KeyError,TypeError,StopIteration):return False\n\n"
+}

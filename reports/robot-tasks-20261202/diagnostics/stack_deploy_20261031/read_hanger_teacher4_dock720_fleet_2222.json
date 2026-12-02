@@ -1,0 +1,38 @@
+{
+  "host": "2222",
+  "started": "2026-12-02T00:40:57.889370+08:00",
+  "finished": "2026-12-02T00:40:58.917812+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "dock": {
+      "episodes": 48,
+      "successes": 0,
+      "counts": {
+        "first_grasp": 7,
+        "first_held_lift": 0,
+        "first_insert": 0,
+        "first_stable_seat": 0,
+        "success_at_end": 0
+      }
+    },
+    "teacher_files": [
+      "train.log",
+      "env/video_eval.py",
+      "env/gate_eval.py",
+      "env/material_eval.py",
+      "env/scripts/patch_eval_roi.py",
+      "env/scripts/patch_eval.py",
+      "env/scripts/unified_eval_roi.py",
+      "env/scripts/unified_eval_fix.py"
+    ],
+    "teacher": [
+      "/data4/py/baseline_validation_22/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.",
+      "  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):",
+      "V114_TASK_RUNTIME {\"num_envs\": 32, \"gripper\": {\"use_delta\": true, \"use_target\": false, \"lower\": -0.05, \"upper\": 0.05, \"normalize_action\": true}, \"reward\": \"v114-released-support-no-static-20261009\", \"policy_switch\": false}",
+      "/data4/py/baseline_validation_22/venv/lib/python3.9/site-packages/gymnasium/core.py:311: UserWarning: \u001b[33mWARN: env.single_action_space to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.single_action_space` for environment variables or `env.get_wrapper_attr('single_action_space')` that will search the reminding wrappers.\u001b[0m",
+      "  logger.warn(",
+      "HANGER_STD_MANIFEST native_n32.json {\"mismatches\": [], \"fov\": 0.7840456592544321, \"offset_min\": [-0.01249149751962253, -0.012437366964348162, -0.012422658239203188], \"offset_max\": [0.012499001500000273, 0.012493110177985822, 0.01247452970902374], \"textures\": 647, \"backgrounds\": 40670}"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "host": "22",
+  "started": "2026-11-30T17:15:53.173715+08:00",
+  "finished": "2026-11-30T17:15:53.788158+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "checkpoints": [
+      [
+        "watch_0003.pt",
+        23273450
+      ],
+      [
+        "milestone_0082.pt",
+        23300842
+      ],
+      [
+        "resume.pt",
+        23273514
+      ]
+    ],
+    "keys": [
+      "episodes",
+      "no_auto_reset",
+      "original_episode_end_steps",
+      "physical_quality",
+      "seed",
+      "success",
+      "success_flags"
+    ]
+  }
+}

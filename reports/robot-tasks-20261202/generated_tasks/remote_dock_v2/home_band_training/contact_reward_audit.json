@@ -1,0 +1,91 @@
+{
+  "demo": {
+    "phase": 4,
+    "first_at_seconds": {
+      "0": 0.05,
+      "1": 3.1,
+      "2": 3.9,
+      "3": 8.1,
+      "4": 9.3
+    },
+    "stable_end_s": 2.65,
+    "reward_sum": 24.815,
+    "final_depth_mm": 56.00000211932508,
+    "final_success": true
+  },
+  "plus": {
+    "phase": 4,
+    "first_at_seconds": {
+      "0": 0.05,
+      "1": 3.1,
+      "2": 3.9,
+      "3": 8.1,
+      "4": 9.55
+    },
+    "stable_end_s": 2.4,
+    "reward_sum": 24.489,
+    "final_depth_mm": 55.99996219924085,
+    "final_success": true
+  },
+  "minus": {
+    "phase": 4,
+    "first_at_seconds": {
+      "0": 0.05,
+      "1": 3.1,
+      "2": 3.9,
+      "3": 8.1,
+      "4": 9.4
+    },
+    "stable_end_s": 2.55,
+    "reward_sum": 24.614,
+    "final_depth_mm": 56.000011848652875,
+    "final_success": true
+  },
+  "no_grasp": {
+    "phase": 0,
+    "first_at_seconds": {
+      "0": 0.05
+    },
+    "stable_end_s": 0.0,
+    "reward_sum": 1.039,
+    "final_depth_mm": 48.00000038423799,
+    "final_success": false
+  },
+  "no_release": {
+    "phase": 3,
+    "first_at_seconds": {
+      "0": 0.05,
+      "1": 3.1,
+      "2": 3.9,
+      "3": 8.1
+    },
+    "stable_end_s": 0.0,
+    "reward_sum": 15.805,
+    "final_depth_mm": -20.846580736372385,
+    "final_success": false
+  },
+  "early_release": {
+    "phase": 2,
+    "first_at_seconds": {
+      "0": 0.05,
+      "1": 3.1,
+      "2": 3.9
+    },
+    "stable_end_s": 0.0,
+    "reward_sum": 8.266,
+    "final_depth_mm": 47.99955679617863,
+    "final_success": false
+  },
+  "rim": {
+    "phase": 2,
+    "first_at_seconds": {
+      "0": 0.05,
+      "1": 3.1,
+      "2": 3.9
+    },
+    "stable_end_s": 0.0,
+    "reward_sum": 10.084,
+    "final_depth_mm": 1.9168467472479995,
+    "final_success": false
+  }
+}

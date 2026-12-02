@@ -1,0 +1,8 @@
+{
+  "host": "zz",
+  "started": "2026-11-27T23:40:26.223431+08:00",
+  "finished": "2026-11-27T23:40:27.049711+08:00",
+  "rc": 0,
+  "stderr": "",
+  "stdout": "42753 MiB, 99 %, 165.82 W\nical_cap\": 61440,\n  \"optimizer_cap\": 528,\n  \"phase\": \"evaluation\",\n  \"updated\": 1795794026.7421672\n}\n"
+}

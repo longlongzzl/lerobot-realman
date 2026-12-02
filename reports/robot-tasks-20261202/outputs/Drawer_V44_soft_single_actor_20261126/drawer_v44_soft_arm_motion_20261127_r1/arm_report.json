@@ -1,0 +1,648 @@
+{
+  "weight": "1e6c12cf96facc1a2ac3f5ae700a2dd9fa3cbf29c0052638133ef19c4f3f780c",
+  "calibration": {
+    "calibration_seeds": [
+      762201,
+      762202
+    ],
+    "opened": [
+      29,
+      30
+    ],
+    "low": [
+      -1.2342649698257446,
+      -0.5028045773506165,
+      -0.14073938131332397,
+      -0.8456728458404541,
+      -0.1302599310874939,
+      -0.17677021026611328,
+      -0.9727987051010132
+    ],
+    "high": [
+      0.12399827688932419,
+      0.34543806314468384,
+      0.6315330266952515,
+      0.22122466564178467,
+      0.6336129903793335,
+      0.6661169528961182,
+      0.11999999731779099
+    ],
+    "margin_rad": 0.12,
+    "tracking_limit_rad": 0.12
+  },
+  "seed_list": [
+    761101,
+    761102
+  ],
+  "nominal_steps": 120,
+  "stress_steps": 240,
+  "control_hz": 20,
+  "conditions": {
+    "fixed_native": {
+      "n": 64,
+      "grasp": 58,
+      "opened": 58,
+      "released": 58,
+      "home": 0,
+      "moved": 0,
+      "base_motion_max_m": 0.0,
+      "end_gap_median_mm": 88.32056075334549,
+      "end_handle_contact": 0,
+      "end_legacy_success_at_120": 27,
+      "any_terminal_at_120": 0,
+      "late_tcp_path_median_m": 1.4946496486663818,
+      "last2s_tcp_path_median_m": 0.27081605792045593,
+      "peak_tracking_error_median_rad": 5.03230094909668,
+      "max_arm_speed_median_rad_s": 7.579085826873779,
+      "any_physical_joint_over_2rad_from_home": 64,
+      "samples": {
+        "40": {
+          "measured_max_home_error_median_rad": 0.542191743850708,
+          "commanded_max_home_error_median_rad": 0.565908670425415,
+          "tracking_error_median_rad": 0.033355534076690674,
+          "raw_max_arm_action_median": 0.4820096492767334,
+          "tcp_distance_to_start_median_m": 0.10664834827184677,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "60": {
+          "measured_max_home_error_median_rad": 0.8845866918563843,
+          "commanded_max_home_error_median_rad": 0.9669382572174072,
+          "tracking_error_median_rad": 0.11022989451885223,
+          "raw_max_arm_action_median": 0.382778525352478,
+          "tcp_distance_to_start_median_m": 0.09110821783542633,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 22
+        },
+        "80": {
+          "measured_max_home_error_median_rad": 1.2301311492919922,
+          "commanded_max_home_error_median_rad": 1.2764583826065063,
+          "tracking_error_median_rad": 0.07655328512191772,
+          "raw_max_arm_action_median": 0.6658145189285278,
+          "tcp_distance_to_start_median_m": 0.13265442848205566,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 64
+        },
+        "100": {
+          "measured_max_home_error_median_rad": 1.785301685333252,
+          "commanded_max_home_error_median_rad": 1.8393372297286987,
+          "tracking_error_median_rad": 0.07011547684669495,
+          "raw_max_arm_action_median": 0.8368163108825684,
+          "tcp_distance_to_start_median_m": 0.2872774600982666,
+          "measured_over_2rad": 16,
+          "command_outside_grasp_envelope": 64
+        },
+        "120": {
+          "measured_max_home_error_median_rad": 2.5355288982391357,
+          "commanded_max_home_error_median_rad": 2.6043105125427246,
+          "tracking_error_median_rad": 0.07605814933776855,
+          "raw_max_arm_action_median": 1.4559688568115234,
+          "tcp_distance_to_start_median_m": 0.5473171472549438,
+          "measured_over_2rad": 53,
+          "command_outside_grasp_envelope": 64
+        },
+        "160": {
+          "measured_max_home_error_median_rad": 4.037228584289551,
+          "commanded_max_home_error_median_rad": 4.544470310211182,
+          "tracking_error_median_rad": 0.6738614439964294,
+          "raw_max_arm_action_median": 2.0553808212280273,
+          "tcp_distance_to_start_median_m": 0.4561946988105774,
+          "measured_over_2rad": 64,
+          "command_outside_grasp_envelope": 64
+        },
+        "200": {
+          "measured_max_home_error_median_rad": 4.344903945922852,
+          "commanded_max_home_error_median_rad": 6.544472694396973,
+          "tracking_error_median_rad": 2.900562286376953,
+          "raw_max_arm_action_median": 2.305985927581787,
+          "tcp_distance_to_start_median_m": 0.4335838556289673,
+          "measured_over_2rad": 64,
+          "command_outside_grasp_envelope": 64
+        },
+        "240": {
+          "measured_max_home_error_median_rad": 4.6579484939575195,
+          "commanded_max_home_error_median_rad": 8.54448127746582,
+          "tracking_error_median_rad": 5.03230094909668,
+          "raw_max_arm_action_median": 2.666624069213867,
+          "tcp_distance_to_start_median_m": 0.2664264440536499,
+          "measured_over_2rad": 64,
+          "command_outside_grasp_envelope": 64
+        }
+      },
+      "legacy_success_ever_in_native_horizon": 51,
+      "legacy_success_while_moving": 51,
+      "median_first_physical_2rad_s": 5.3
+    },
+    "free_native": {
+      "n": 64,
+      "grasp": 51,
+      "opened": 51,
+      "released": 51,
+      "home": 0,
+      "moved": 61,
+      "base_motion_max_m": 0.0,
+      "end_gap_median_mm": 77.7096152305603,
+      "end_handle_contact": 0,
+      "end_legacy_success_at_120": 1,
+      "any_terminal_at_120": 0,
+      "late_tcp_path_median_m": 0.910275936126709,
+      "last2s_tcp_path_median_m": 0.3147991895675659,
+      "peak_tracking_error_median_rad": 6.099575996398926,
+      "max_arm_speed_median_rad_s": 7.775567054748535,
+      "any_physical_joint_over_2rad_from_home": 64,
+      "samples": {
+        "40": {
+          "measured_max_home_error_median_rad": 0.5472838878631592,
+          "commanded_max_home_error_median_rad": 0.5681107044219971,
+          "tracking_error_median_rad": 0.03325718641281128,
+          "raw_max_arm_action_median": 0.4553525745868683,
+          "tcp_distance_to_start_median_m": 0.10680545121431351,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "60": {
+          "measured_max_home_error_median_rad": 1.07389497756958,
+          "commanded_max_home_error_median_rad": 1.1191201210021973,
+          "tracking_error_median_rad": 0.07612891495227814,
+          "raw_max_arm_action_median": 0.6831409931182861,
+          "tcp_distance_to_start_median_m": 0.15024003386497498,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 50
+        },
+        "80": {
+          "measured_max_home_error_median_rad": 1.6508705615997314,
+          "commanded_max_home_error_median_rad": 1.6965640783309937,
+          "tracking_error_median_rad": 0.08850610256195068,
+          "raw_max_arm_action_median": 0.8612858057022095,
+          "tcp_distance_to_start_median_m": 0.2643589973449707,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 64
+        },
+        "100": {
+          "measured_max_home_error_median_rad": 2.3856711387634277,
+          "commanded_max_home_error_median_rad": 2.461702346801758,
+          "tracking_error_median_rad": 0.07617801427841187,
+          "raw_max_arm_action_median": 1.3691989183425903,
+          "tcp_distance_to_start_median_m": 0.5716962814331055,
+          "measured_over_2rad": 61,
+          "command_outside_grasp_envelope": 64
+        },
+        "120": {
+          "measured_max_home_error_median_rad": 3.386247158050537,
+          "commanded_max_home_error_median_rad": 3.4617013931274414,
+          "tracking_error_median_rad": 0.0765390396118164,
+          "raw_max_arm_action_median": 1.98567795753479,
+          "tcp_distance_to_start_median_m": 0.5706629753112793,
+          "measured_over_2rad": 64,
+          "command_outside_grasp_envelope": 64
+        },
+        "160": {
+          "measured_max_home_error_median_rad": 4.111565589904785,
+          "commanded_max_home_error_median_rad": 5.4383649826049805,
+          "tracking_error_median_rad": 1.60996675491333,
+          "raw_max_arm_action_median": 2.1202878952026367,
+          "tcp_distance_to_start_median_m": 0.4416537880897522,
+          "measured_over_2rad": 64,
+          "command_outside_grasp_envelope": 64
+        },
+        "200": {
+          "measured_max_home_error_median_rad": 4.500840187072754,
+          "commanded_max_home_error_median_rad": 7.438371658325195,
+          "tracking_error_median_rad": 3.738637685775757,
+          "raw_max_arm_action_median": 2.520819902420044,
+          "tcp_distance_to_start_median_m": 0.42966341972351074,
+          "measured_over_2rad": 64,
+          "command_outside_grasp_envelope": 64
+        },
+        "240": {
+          "measured_max_home_error_median_rad": 4.672736167907715,
+          "commanded_max_home_error_median_rad": 9.42896842956543,
+          "tracking_error_median_rad": 6.099575996398926,
+          "raw_max_arm_action_median": 2.796340227127075,
+          "tcp_distance_to_start_median_m": 0.24609780311584473,
+          "measured_over_2rad": 64,
+          "command_outside_grasp_envelope": 64
+        }
+      },
+      "legacy_success_ever_in_native_horizon": 13,
+      "legacy_success_while_moving": 13,
+      "median_first_physical_2rad_s": 4.55,
+      "prior_median_end_home_rad": [
+        4.673733711242676,
+        4.668185710906982
+      ]
+    },
+    "free_tracking": {
+      "n": 64,
+      "grasp": 51,
+      "opened": 51,
+      "released": 13,
+      "home": 0,
+      "moved": 61,
+      "base_motion_max_m": 0.0,
+      "end_gap_median_mm": 10.612040758132935,
+      "end_handle_contact": 5,
+      "end_legacy_success_at_120": 3,
+      "any_terminal_at_120": 0,
+      "late_tcp_path_median_m": 0.27595555782318115,
+      "last2s_tcp_path_median_m": 2.7033982405555435e-05,
+      "peak_tracking_error_median_rad": 0.12000036239624023,
+      "max_arm_speed_median_rad_s": 1.4934587478637695,
+      "any_physical_joint_over_2rad_from_home": 58,
+      "samples": {
+        "40": {
+          "measured_max_home_error_median_rad": 0.5494236946105957,
+          "commanded_max_home_error_median_rad": 0.5677623152732849,
+          "tracking_error_median_rad": 0.03321939706802368,
+          "raw_max_arm_action_median": 0.47964203357696533,
+          "tcp_distance_to_start_median_m": 0.10683531314134598,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "60": {
+          "measured_max_home_error_median_rad": 1.0667471885681152,
+          "commanded_max_home_error_median_rad": 1.112804889678955,
+          "tracking_error_median_rad": 0.0749766007065773,
+          "raw_max_arm_action_median": 0.7035604119300842,
+          "tcp_distance_to_start_median_m": 0.15001995861530304,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 47
+        },
+        "80": {
+          "measured_max_home_error_median_rad": 1.5889897346496582,
+          "commanded_max_home_error_median_rad": 1.6305077075958252,
+          "tracking_error_median_rad": 0.08202961087226868,
+          "raw_max_arm_action_median": 0.8262876868247986,
+          "tcp_distance_to_start_median_m": 0.24680393934249878,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 58
+        },
+        "100": {
+          "measured_max_home_error_median_rad": 2.2811031341552734,
+          "commanded_max_home_error_median_rad": 2.353727340698242,
+          "tracking_error_median_rad": 0.07246819138526917,
+          "raw_max_arm_action_median": 1.224611759185791,
+          "tcp_distance_to_start_median_m": 0.53431236743927,
+          "measured_over_2rad": 55,
+          "command_outside_grasp_envelope": 58
+        },
+        "120": {
+          "measured_max_home_error_median_rad": 3.2262797355651855,
+          "commanded_max_home_error_median_rad": 3.298379898071289,
+          "tracking_error_median_rad": 0.07250422239303589,
+          "raw_max_arm_action_median": 1.8359448909759521,
+          "tcp_distance_to_start_median_m": 0.6004976034164429,
+          "measured_over_2rad": 58,
+          "command_outside_grasp_envelope": 58
+        },
+        "160": {
+          "measured_max_home_error_median_rad": 3.7696640491485596,
+          "commanded_max_home_error_median_rad": 3.779566764831543,
+          "tracking_error_median_rad": 0.11999988555908203,
+          "raw_max_arm_action_median": 1.9982655048370361,
+          "tcp_distance_to_start_median_m": 0.5103750824928284,
+          "measured_over_2rad": 58,
+          "command_outside_grasp_envelope": 58
+        },
+        "200": {
+          "measured_max_home_error_median_rad": 3.7795658111572266,
+          "commanded_max_home_error_median_rad": 3.779566764831543,
+          "tracking_error_median_rad": 0.12000012397766113,
+          "raw_max_arm_action_median": 2.0008182525634766,
+          "tcp_distance_to_start_median_m": 0.509968638420105,
+          "measured_over_2rad": 58,
+          "command_outside_grasp_envelope": 58
+        },
+        "240": {
+          "measured_max_home_error_median_rad": 3.7795660495758057,
+          "commanded_max_home_error_median_rad": 3.779566764831543,
+          "tracking_error_median_rad": 0.12000012397766113,
+          "raw_max_arm_action_median": 2.0061068534851074,
+          "tcp_distance_to_start_median_m": 0.5099685192108154,
+          "measured_over_2rad": 58,
+          "command_outside_grasp_envelope": 58
+        }
+      },
+      "legacy_success_ever_in_native_horizon": 11,
+      "legacy_success_while_moving": 11,
+      "median_first_physical_2rad_s": 4.625,
+      "ever_grasp_paired_lost": 0,
+      "ever_grasp_paired_new": 0,
+      "opened_paired_lost": 0,
+      "opened_paired_new": 0,
+      "moved_paired_lost": 0,
+      "moved_paired_new": 0
+    },
+    "free_workspace": {
+      "n": 64,
+      "grasp": 51,
+      "opened": 51,
+      "released": 0,
+      "home": 0,
+      "moved": 61,
+      "base_motion_max_m": 0.0,
+      "end_gap_median_mm": 16.14062301814556,
+      "end_handle_contact": 37,
+      "end_legacy_success_at_120": 0,
+      "any_terminal_at_120": 0,
+      "late_tcp_path_median_m": 0.002577804960310459,
+      "last2s_tcp_path_median_m": 0.00023674391559325159,
+      "peak_tracking_error_median_rad": 0.07290813326835632,
+      "max_arm_speed_median_rad_s": 0.9322633147239685,
+      "any_physical_joint_over_2rad_from_home": 0,
+      "samples": {
+        "40": {
+          "measured_max_home_error_median_rad": 0.5494236946105957,
+          "commanded_max_home_error_median_rad": 0.5677623152732849,
+          "tracking_error_median_rad": 0.03321939706802368,
+          "raw_max_arm_action_median": 0.47964203357696533,
+          "tcp_distance_to_start_median_m": 0.10683531314134598,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "60": {
+          "measured_max_home_error_median_rad": 0.9926823377609253,
+          "commanded_max_home_error_median_rad": 0.9980623722076416,
+          "tracking_error_median_rad": 0.03577019274234772,
+          "raw_max_arm_action_median": 0.6520925760269165,
+          "tcp_distance_to_start_median_m": 0.13550116121768951,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "80": {
+          "measured_max_home_error_median_rad": 1.0049207210540771,
+          "commanded_max_home_error_median_rad": 1.004883050918579,
+          "tracking_error_median_rad": 0.02292342483997345,
+          "raw_max_arm_action_median": 0.6083159446716309,
+          "tcp_distance_to_start_median_m": 0.13829398155212402,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "100": {
+          "measured_max_home_error_median_rad": 1.005090355873108,
+          "commanded_max_home_error_median_rad": 1.004883050918579,
+          "tracking_error_median_rad": 0.019344478845596313,
+          "raw_max_arm_action_median": 0.612763524055481,
+          "tcp_distance_to_start_median_m": 0.13835826516151428,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "120": {
+          "measured_max_home_error_median_rad": 1.0048611164093018,
+          "commanded_max_home_error_median_rad": 1.004883050918579,
+          "tracking_error_median_rad": 0.011043339967727661,
+          "raw_max_arm_action_median": 0.6042280197143555,
+          "tcp_distance_to_start_median_m": 0.13837406039237976,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "160": {
+          "measured_max_home_error_median_rad": 1.0048072338104248,
+          "commanded_max_home_error_median_rad": 1.004883050918579,
+          "tracking_error_median_rad": 0.006610393524169922,
+          "raw_max_arm_action_median": 0.6035453081130981,
+          "tcp_distance_to_start_median_m": 0.13838566839694977,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "200": {
+          "measured_max_home_error_median_rad": 1.0048530101776123,
+          "commanded_max_home_error_median_rad": 1.004883050918579,
+          "tracking_error_median_rad": 0.0052950382232666016,
+          "raw_max_arm_action_median": 0.5808016657829285,
+          "tcp_distance_to_start_median_m": 0.13837942481040955,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "240": {
+          "measured_max_home_error_median_rad": 1.00486159324646,
+          "commanded_max_home_error_median_rad": 1.004883050918579,
+          "tracking_error_median_rad": 0.006588935852050781,
+          "raw_max_arm_action_median": 0.5819553136825562,
+          "tcp_distance_to_start_median_m": 0.1383741796016693,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        }
+      },
+      "legacy_success_ever_in_native_horizon": 0,
+      "legacy_success_while_moving": 0,
+      "median_first_physical_2rad_s": null,
+      "ever_grasp_paired_lost": 0,
+      "ever_grasp_paired_new": 0,
+      "opened_paired_lost": 0,
+      "opened_paired_new": 0,
+      "moved_paired_lost": 0,
+      "moved_paired_new": 0
+    },
+    "free_envelope": {
+      "n": 64,
+      "grasp": 51,
+      "opened": 51,
+      "released": 0,
+      "home": 0,
+      "moved": 61,
+      "base_motion_max_m": 0.0,
+      "end_gap_median_mm": 16.5456123650074,
+      "end_handle_contact": 38,
+      "end_legacy_success_at_120": 0,
+      "any_terminal_at_120": 0,
+      "late_tcp_path_median_m": 0.0015392869245260954,
+      "last2s_tcp_path_median_m": 0.00021510336955543607,
+      "peak_tracking_error_median_rad": 0.07379521429538727,
+      "max_arm_speed_median_rad_s": 0.9355762004852295,
+      "any_physical_joint_over_2rad_from_home": 0,
+      "samples": {
+        "40": {
+          "measured_max_home_error_median_rad": 0.547278642654419,
+          "commanded_max_home_error_median_rad": 0.5686421394348145,
+          "tracking_error_median_rad": 0.0330510139465332,
+          "raw_max_arm_action_median": 0.4630930423736572,
+          "tcp_distance_to_start_median_m": 0.10644619166851044,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "60": {
+          "measured_max_home_error_median_rad": 0.9992976188659668,
+          "commanded_max_home_error_median_rad": 1.0029964447021484,
+          "tracking_error_median_rad": 0.03609524667263031,
+          "raw_max_arm_action_median": 0.6400177478790283,
+          "tcp_distance_to_start_median_m": 0.1345055103302002,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "80": {
+          "measured_max_home_error_median_rad": 1.0169527530670166,
+          "commanded_max_home_error_median_rad": 1.016969084739685,
+          "tracking_error_median_rad": 0.024073243141174316,
+          "raw_max_arm_action_median": 0.6056075692176819,
+          "tcp_distance_to_start_median_m": 0.13572490215301514,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "100": {
+          "measured_max_home_error_median_rad": 1.0169919729232788,
+          "commanded_max_home_error_median_rad": 1.016969084739685,
+          "tracking_error_median_rad": 0.020868435502052307,
+          "raw_max_arm_action_median": 0.6069129705429077,
+          "tcp_distance_to_start_median_m": 0.13571815192699432,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "120": {
+          "measured_max_home_error_median_rad": 1.016951322555542,
+          "commanded_max_home_error_median_rad": 1.016969084739685,
+          "tracking_error_median_rad": 0.01282617449760437,
+          "raw_max_arm_action_median": 0.6104159355163574,
+          "tcp_distance_to_start_median_m": 0.13558930158615112,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "160": {
+          "measured_max_home_error_median_rad": 1.0169289112091064,
+          "commanded_max_home_error_median_rad": 1.016969084739685,
+          "tracking_error_median_rad": 0.00930696725845337,
+          "raw_max_arm_action_median": 0.5997070074081421,
+          "tcp_distance_to_start_median_m": 0.1357002854347229,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "200": {
+          "measured_max_home_error_median_rad": 1.0169572830200195,
+          "commanded_max_home_error_median_rad": 1.016969084739685,
+          "tracking_error_median_rad": 0.013198554515838623,
+          "raw_max_arm_action_median": 0.5911020040512085,
+          "tcp_distance_to_start_median_m": 0.1356962025165558,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "240": {
+          "measured_max_home_error_median_rad": 1.0169496536254883,
+          "commanded_max_home_error_median_rad": 1.016969084739685,
+          "tracking_error_median_rad": 0.01225203275680542,
+          "raw_max_arm_action_median": 0.5820251107215881,
+          "tcp_distance_to_start_median_m": 0.13569560647010803,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        }
+      },
+      "legacy_success_ever_in_native_horizon": 0,
+      "legacy_success_while_moving": 0,
+      "median_first_physical_2rad_s": null,
+      "ever_grasp_paired_lost": 0,
+      "ever_grasp_paired_new": 0,
+      "opened_paired_lost": 0,
+      "opened_paired_new": 0,
+      "moved_paired_lost": 0,
+      "moved_paired_new": 0
+    },
+    "free_endpull": {
+      "n": 64,
+      "grasp": 51,
+      "opened": 51,
+      "released": 38,
+      "home": 0,
+      "moved": 59,
+      "base_motion_max_m": 0.0,
+      "end_gap_median_mm": 100.92145949602127,
+      "end_handle_contact": 3,
+      "end_legacy_success_at_120": 26,
+      "any_terminal_at_120": 0,
+      "late_tcp_path_median_m": 5.525015512830578e-05,
+      "last2s_tcp_path_median_m": 1.823225466068834e-05,
+      "peak_tracking_error_median_rad": 0.07349419593811035,
+      "max_arm_speed_median_rad_s": 0.8370033502578735,
+      "any_physical_joint_over_2rad_from_home": 0,
+      "samples": {
+        "40": {
+          "measured_max_home_error_median_rad": 0.547278642654419,
+          "commanded_max_home_error_median_rad": 0.5686421394348145,
+          "tracking_error_median_rad": 0.0326305627822876,
+          "raw_max_arm_action_median": 0.4630930423736572,
+          "tcp_distance_to_start_median_m": 0.10722485184669495,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "60": {
+          "measured_max_home_error_median_rad": 0.6485282182693481,
+          "commanded_max_home_error_median_rad": 0.6488465070724487,
+          "tracking_error_median_rad": 9.861588478088379e-05,
+          "raw_max_arm_action_median": 0.7054988145828247,
+          "tcp_distance_to_start_median_m": 0.10674411058425903,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "80": {
+          "measured_max_home_error_median_rad": 0.6487371921539307,
+          "commanded_max_home_error_median_rad": 0.6488465070724487,
+          "tracking_error_median_rad": 2.411752939224243e-05,
+          "raw_max_arm_action_median": 0.5790766477584839,
+          "tcp_distance_to_start_median_m": 0.10674034059047699,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "100": {
+          "measured_max_home_error_median_rad": 0.6488475203514099,
+          "commanded_max_home_error_median_rad": 0.6488465070724487,
+          "tracking_error_median_rad": 3.1501054763793945e-05,
+          "raw_max_arm_action_median": 0.48552364110946655,
+          "tcp_distance_to_start_median_m": 0.10674269497394562,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "120": {
+          "measured_max_home_error_median_rad": 0.6488479971885681,
+          "commanded_max_home_error_median_rad": 0.6488465070724487,
+          "tracking_error_median_rad": 3.6403536796569824e-05,
+          "raw_max_arm_action_median": 0.4737190008163452,
+          "tcp_distance_to_start_median_m": 0.1067424863576889,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "160": {
+          "measured_max_home_error_median_rad": 0.6488476991653442,
+          "commanded_max_home_error_median_rad": 0.6488465070724487,
+          "tracking_error_median_rad": 3.668665885925293e-05,
+          "raw_max_arm_action_median": 0.46109825372695923,
+          "tcp_distance_to_start_median_m": 0.10674260556697845,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "200": {
+          "measured_max_home_error_median_rad": 0.6488480567932129,
+          "commanded_max_home_error_median_rad": 0.6488465070724487,
+          "tracking_error_median_rad": 3.667175769805908e-05,
+          "raw_max_arm_action_median": 0.4646596908569336,
+          "tcp_distance_to_start_median_m": 0.10674305260181427,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        },
+        "240": {
+          "measured_max_home_error_median_rad": 0.6488481760025024,
+          "commanded_max_home_error_median_rad": 0.6488465070724487,
+          "tracking_error_median_rad": 3.647804260253906e-05,
+          "raw_max_arm_action_median": 0.4724830389022827,
+          "tcp_distance_to_start_median_m": 0.10674266517162323,
+          "measured_over_2rad": 0,
+          "command_outside_grasp_envelope": 0
+        }
+      },
+      "legacy_success_ever_in_native_horizon": 26,
+      "legacy_success_while_moving": 0,
+      "median_first_physical_2rad_s": null,
+      "stopped_after_measured_open": 50,
+      "aborted_at_limit": 14,
+      "stopped_open_gripper_no_handle_force": 47,
+      "stopped_open_gripper_clear_6cm": 38,
+      "stopped_still_open_6cm": 37,
+      "stopped_and_still_open_without_cabinet_disturbance": 0,
+      "last2s_tcp_path_p95_m": 7.961537594383108e-05,
+      "ever_grasp_paired_lost": 0,
+      "ever_grasp_paired_new": 0,
+      "opened_paired_lost": 0,
+      "opened_paired_new": 0,
+      "moved_paired_lost": 2,
+      "moved_paired_new": 0
+    }
+  },
+  "video_candidate": "free_envelope"
+}

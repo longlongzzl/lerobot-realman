@@ -1,0 +1,26 @@
+{
+  "id": "e77826d672b544f9845a9b14ec49e250",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "diag_tower_paired_learned_carry_0820_2222_20261126",
+    "result": "occupied",
+    "priority": 90,
+    "site": "2222",
+    "gpu": null,
+    "eligible": [],
+    "empty_card_decisions": {
+      "1": [
+        "False",
+        "{'reason': 'GPU1 reserved for <=1h short jobs; ops14c entries are long training'}"
+      ]
+    }
+  },
+  "host": "2222",
+  "started": "2026-11-27T00:33:44.962216+08:00",
+  "finished": "2026-11-27T00:33:47.596724+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

@@ -1,0 +1,590 @@
+{
+  "id": "754252b3c2e246a7a7304c356481ce34",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "status": "completed",
+    "gpu": 1,
+    "exit_code": 0,
+    "work": "/data4/py/eval_tower_held_visual_2050_2222_20261127",
+    "iteration": 2050,
+    "seeds": [
+      30001,
+      30002,
+      30003,
+      30004,
+      30005,
+      30006,
+      30007,
+      30008
+    ],
+    "verified": true,
+    "teardown": true,
+    "receipt": true,
+    "scenes": [
+      {
+        "seed": 30001,
+        "aggregate": {
+          "ab_pose_ready_ever": 5,
+          "ca_pose_ready_ever": 0,
+          "ab_released_stable10": 16,
+          "both_released_good10": 0,
+          "ab_released_stable_end": 16,
+          "both_released_good_end": 0,
+          "ab_support_force_seen": 16,
+          "ca_support_force_seen": 0
+        },
+        "full": 0,
+        "match": {
+          "success": 32,
+          "end": 32,
+          "grasp3_flags": 32,
+          "stable_lift4cm10_flags": 32,
+          "placement10_flags": 32,
+          "placement_end_flags": 32
+        },
+        "quality": {
+          "grasp3_counts": [
+            30,
+            3
+          ],
+          "stable_lift4cm10_counts": [
+            30,
+            3
+          ],
+          "end_held4cm_counts": [
+            8,
+            1
+          ]
+        },
+        "ordered": {
+          "lower10": 16,
+          "green_grasp3": 3,
+          "green_lift10": 3,
+          "full20": 0,
+          "red_grasp3": 30,
+          "red_lift10": 30,
+          "carried_lower10": 16,
+          "carried_green_grasp3": 3,
+          "carried_green_lift10": 3,
+          "carried_full20": 0
+        },
+        "upper_discount_steps": null,
+        "chosen_lane": 31,
+        "chosen_rank": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          -0.06646114587783813
+        ],
+        "chosen_same": true,
+        "clip": "ppo_30001_lane31.mp4",
+        "sha": "cf3f5429307d59974f63ace12aefcc907d85e3bc5726d427d97e048687b70bf5"
+      },
+      {
+        "seed": 30002,
+        "aggregate": {
+          "ab_pose_ready_ever": 10,
+          "ca_pose_ready_ever": 0,
+          "ab_released_stable10": 24,
+          "both_released_good10": 0,
+          "ab_released_stable_end": 24,
+          "both_released_good_end": 0,
+          "ab_support_force_seen": 24,
+          "ca_support_force_seen": 0
+        },
+        "full": 0,
+        "match": {
+          "success": 32,
+          "end": 32,
+          "grasp3_flags": 32,
+          "stable_lift4cm10_flags": 32,
+          "placement10_flags": 32,
+          "placement_end_flags": 32
+        },
+        "quality": {
+          "grasp3_counts": [
+            31,
+            1
+          ],
+          "stable_lift4cm10_counts": [
+            31,
+            1
+          ],
+          "end_held4cm_counts": [
+            2,
+            0
+          ]
+        },
+        "ordered": {
+          "lower10": 24,
+          "green_grasp3": 1,
+          "green_lift10": 1,
+          "full20": 0,
+          "red_grasp3": 31,
+          "red_lift10": 31,
+          "carried_lower10": 24,
+          "carried_green_grasp3": 1,
+          "carried_green_lift10": 1,
+          "carried_full20": 0
+        },
+        "upper_discount_steps": null,
+        "chosen_lane": 31,
+        "chosen_rank": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          -0.09666182845830917
+        ],
+        "chosen_same": true,
+        "clip": "ppo_30002_lane31.mp4",
+        "sha": "5114a659c6e0e26d91440e74cc78571c8cddf6501e2cd996b95f58a1dadd59b9"
+      },
+      {
+        "seed": 30003,
+        "aggregate": {
+          "ab_pose_ready_ever": 9,
+          "ca_pose_ready_ever": 0,
+          "ab_released_stable10": 20,
+          "both_released_good10": 0,
+          "ab_released_stable_end": 19,
+          "both_released_good_end": 0,
+          "ab_support_force_seen": 20,
+          "ca_support_force_seen": 0
+        },
+        "full": 0,
+        "match": {
+          "success": 32,
+          "end": 32,
+          "grasp3_flags": 32,
+          "stable_lift4cm10_flags": 32,
+          "placement10_flags": 32,
+          "placement_end_flags": 32
+        },
+        "quality": {
+          "grasp3_counts": [
+            30,
+            1
+          ],
+          "stable_lift4cm10_counts": [
+            30,
+            0
+          ],
+          "end_held4cm_counts": [
+            3,
+            0
+          ]
+        },
+        "ordered": {
+          "lower10": 20,
+          "green_grasp3": 1,
+          "green_lift10": 0,
+          "full20": 0,
+          "red_grasp3": 30,
+          "red_lift10": 30,
+          "carried_lower10": 19,
+          "carried_green_grasp3": 1,
+          "carried_green_lift10": 0,
+          "carried_full20": 0
+        },
+        "upper_discount_steps": null,
+        "chosen_lane": 15,
+        "chosen_rank": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          -1.0
+        ],
+        "chosen_same": true,
+        "clip": "ppo_30003_lane15.mp4",
+        "sha": "f2d947722f44fc9da9aecb3359ce0ececd5b6cc113a30b2a041f78f4616e4e0d"
+      },
+      {
+        "seed": 30004,
+        "aggregate": {
+          "ab_pose_ready_ever": 5,
+          "ca_pose_ready_ever": 0,
+          "ab_released_stable10": 18,
+          "both_released_good10": 0,
+          "ab_released_stable_end": 18,
+          "both_released_good_end": 0,
+          "ab_support_force_seen": 18,
+          "ca_support_force_seen": 0
+        },
+        "full": 0,
+        "match": {
+          "success": 32,
+          "end": 32,
+          "grasp3_flags": 32,
+          "stable_lift4cm10_flags": 32,
+          "placement10_flags": 32,
+          "placement_end_flags": 32
+        },
+        "quality": {
+          "grasp3_counts": [
+            31,
+            2
+          ],
+          "stable_lift4cm10_counts": [
+            30,
+            2
+          ],
+          "end_held4cm_counts": [
+            2,
+            1
+          ]
+        },
+        "ordered": {
+          "lower10": 18,
+          "green_grasp3": 2,
+          "green_lift10": 2,
+          "full20": 0,
+          "red_grasp3": 31,
+          "red_lift10": 30,
+          "carried_lower10": 18,
+          "carried_green_grasp3": 2,
+          "carried_green_lift10": 2,
+          "carried_full20": 0
+        },
+        "upper_discount_steps": null,
+        "chosen_lane": 6,
+        "chosen_rank": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          -0.08457393944263458
+        ],
+        "chosen_same": true,
+        "clip": "ppo_30004_lane06.mp4",
+        "sha": "af52f2bcba236262bca2d4b90287515ed49c6a8fe3488b659809c3a1bf6023a3"
+      },
+      {
+        "seed": 30005,
+        "aggregate": {
+          "ab_pose_ready_ever": 12,
+          "ca_pose_ready_ever": 0,
+          "ab_released_stable10": 23,
+          "both_released_good10": 0,
+          "ab_released_stable_end": 21,
+          "both_released_good_end": 0,
+          "ab_support_force_seen": 24,
+          "ca_support_force_seen": 0
+        },
+        "full": 0,
+        "match": {
+          "success": 32,
+          "end": 32,
+          "grasp3_flags": 32,
+          "stable_lift4cm10_flags": 32,
+          "placement10_flags": 32,
+          "placement_end_flags": 32
+        },
+        "quality": {
+          "grasp3_counts": [
+            32,
+            4
+          ],
+          "stable_lift4cm10_counts": [
+            32,
+            2
+          ],
+          "end_held4cm_counts": [
+            2,
+            1
+          ]
+        },
+        "ordered": {
+          "lower10": 23,
+          "green_grasp3": 4,
+          "green_lift10": 2,
+          "full20": 0,
+          "red_grasp3": 32,
+          "red_lift10": 32,
+          "carried_lower10": 23,
+          "carried_green_grasp3": 4,
+          "carried_green_lift10": 2,
+          "carried_full20": 0
+        },
+        "upper_discount_steps": null,
+        "chosen_lane": 6,
+        "chosen_rank": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          -0.09111201763153076
+        ],
+        "chosen_same": true,
+        "clip": "ppo_30005_lane06.mp4",
+        "sha": "b9cf4e7820e259f393835200b330618168fb764859a319b13eaadb8a1954c30b"
+      },
+      {
+        "seed": 30006,
+        "aggregate": {
+          "ab_pose_ready_ever": 13,
+          "ca_pose_ready_ever": 0,
+          "ab_released_stable10": 22,
+          "both_released_good10": 0,
+          "ab_released_stable_end": 22,
+          "both_released_good_end": 0,
+          "ab_support_force_seen": 22,
+          "ca_support_force_seen": 0
+        },
+        "full": 0,
+        "match": {
+          "success": 32,
+          "end": 32,
+          "grasp3_flags": 32,
+          "stable_lift4cm10_flags": 32,
+          "placement10_flags": 32,
+          "placement_end_flags": 32
+        },
+        "quality": {
+          "grasp3_counts": [
+            31,
+            1
+          ],
+          "stable_lift4cm10_counts": [
+            31,
+            1
+          ],
+          "end_held4cm_counts": [
+            1,
+            0
+          ]
+        },
+        "ordered": {
+          "lower10": 22,
+          "green_grasp3": 1,
+          "green_lift10": 1,
+          "full20": 0,
+          "red_grasp3": 31,
+          "red_lift10": 31,
+          "carried_lower10": 22,
+          "carried_green_grasp3": 1,
+          "carried_green_lift10": 1,
+          "carried_full20": 0
+        },
+        "upper_discount_steps": null,
+        "chosen_lane": 1,
+        "chosen_rank": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          -0.09243277460336685
+        ],
+        "chosen_same": true,
+        "clip": "ppo_30006_lane01.mp4",
+        "sha": "9e7c1a754e957bb23a50dc99b18d1715882e47635a8248d318668d51043b73ce"
+      },
+      {
+        "seed": 30007,
+        "aggregate": {
+          "ab_pose_ready_ever": 5,
+          "ca_pose_ready_ever": 0,
+          "ab_released_stable10": 17,
+          "both_released_good10": 0,
+          "ab_released_stable_end": 16,
+          "both_released_good_end": 0,
+          "ab_support_force_seen": 17,
+          "ca_support_force_seen": 0
+        },
+        "full": 0,
+        "match": {
+          "success": 32,
+          "end": 32,
+          "grasp3_flags": 32,
+          "stable_lift4cm10_flags": 32,
+          "placement10_flags": 32,
+          "placement_end_flags": 32
+        },
+        "quality": {
+          "grasp3_counts": [
+            29,
+            2
+          ],
+          "stable_lift4cm10_counts": [
+            28,
+            1
+          ],
+          "end_held4cm_counts": [
+            2,
+            0
+          ]
+        },
+        "ordered": {
+          "lower10": 17,
+          "green_grasp3": 2,
+          "green_lift10": 1,
+          "full20": 0,
+          "red_grasp3": 29,
+          "red_lift10": 28,
+          "carried_lower10": 17,
+          "carried_green_grasp3": 2,
+          "carried_green_lift10": 1,
+          "carried_full20": 0
+        },
+        "upper_discount_steps": null,
+        "chosen_lane": 17,
+        "chosen_rank": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          -0.06781837344169617
+        ],
+        "chosen_same": true,
+        "clip": "ppo_30007_lane17.mp4",
+        "sha": "88ad4b936fa8012644de2981211683e433c33a1b537cc427dfecd973c37cc410"
+      },
+      {
+        "seed": 30008,
+        "aggregate": {
+          "ab_pose_ready_ever": 13,
+          "ca_pose_ready_ever": 0,
+          "ab_released_stable10": 21,
+          "both_released_good10": 0,
+          "ab_released_stable_end": 20,
+          "both_released_good_end": 0,
+          "ab_support_force_seen": 21,
+          "ca_support_force_seen": 0
+        },
+        "full": 0,
+        "match": {
+          "success": 32,
+          "end": 32,
+          "grasp3_flags": 32,
+          "stable_lift4cm10_flags": 32,
+          "placement10_flags": 32,
+          "placement_end_flags": 32
+        },
+        "quality": {
+          "grasp3_counts": [
+            32,
+            6
+          ],
+          "stable_lift4cm10_counts": [
+            30,
+            3
+          ],
+          "end_held4cm_counts": [
+            0,
+            1
+          ]
+        },
+        "ordered": {
+          "lower10": 21,
+          "green_grasp3": 5,
+          "green_lift10": 2,
+          "full20": 0,
+          "red_grasp3": 32,
+          "red_lift10": 30,
+          "carried_lower10": 20,
+          "carried_green_grasp3": 4,
+          "carried_green_lift10": 2,
+          "carried_full20": 0
+        },
+        "upper_discount_steps": null,
+        "chosen_lane": 1,
+        "chosen_rank": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          -0.06688430160284042
+        ],
+        "chosen_same": true,
+        "clip": "ppo_30008_lane01.mp4",
+        "sha": "3003edba9e119270fbb828210f242b150d4c2ef023e720a8b26259a0d7ff9fb6"
+      }
+    ],
+    "completed_seeds": 8,
+    "strict_ordered_success": 0,
+    "model": "f2abd6e16881246e5834a2b186b994a1050bc0b17ef0469f509d4bfb7455f94f",
+    "log": "00/40670 张图片...\n  已加载 32000/40670 张图片...\n  已加载 33000/40670 张图片...\n  已加载 34000/40670 张图片...\n  已加载 35000/40670 张图片...\n  已加载 36000/40670 张图片...\n  已加载 37000/40670 张图片...\n  已加载 38000/40670 张图片...\n  已加载 39000/40670 张图片...\n  已加载 40000/40670 张图片...\n✓ 背景图片加载完成\n✓ 已加载 40670 个背景图片（CPU内存，128x128，约 1906.4MB）\n/data4/py/codex_paper_pick_s3_2222_sol2535/pick/experiments/pickcube_fleet8_20261010/runtime/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\n"
+  },
+  "host": "2222",
+  "started": "2026-11-27T09:47:04.484010+08:00",
+  "finished": "2026-11-27T09:47:04.694268+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

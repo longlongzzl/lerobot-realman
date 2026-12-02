@@ -1,0 +1,13 @@
+{
+  "host": "22",
+  "started": "2026-11-30T16:07:38.898221+08:00",
+  "finished": "2026-11-30T16:07:40.014722+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "job": "broom_rear_stage_510_20261129_r1_from_1291_22",
+    "held": true,
+    "cards": [],
+    "parent": "4672d5221aa5dba83ca8e21bfa04a58a632d8862905114154c6fd50f4e13f73b"
+  }
+}

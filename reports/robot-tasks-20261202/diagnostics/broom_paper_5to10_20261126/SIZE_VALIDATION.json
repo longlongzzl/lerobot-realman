@@ -1,0 +1,47 @@
+{
+  "host": "2222",
+  "started": "2026-11-26T17:33:45.527124+08:00",
+  "finished": "2026-11-26T17:34:00.499166+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "original": {
+      "root": "/data4/py/broom_size_profile_5to10_20261126/broom_original_5to10",
+      "train_dry_passed": true,
+      "source_profile": "024b17a4817dc3d98453bfb6882bd2c7a54cfd9f9e5cd35ee68c1507d35c4518"
+    },
+    "geometry": {
+      "seed_samples": {
+        "train": {
+          "count": 256,
+          "min_cm": 5.014450001093628,
+          "max_cm": 9.989621560119401,
+          "mean_cm": 7.496367759308752
+        },
+        "eval": {
+          "count": 256,
+          "min_cm": 5.011049336276152,
+          "max_cm": 9.986376772248423,
+          "mean_cm": 7.624158464551467
+        }
+      },
+      "endpoint_meshes": 64,
+      "largest_collision_diameter_error_mm": 4.772590461721293E-06,
+      "largest_visual_diameter_error_mm": 2.9959541097968057E-06,
+      "inscribed_circle_cm": 10.557057772141876,
+      "tightest_tested_10cm_edge_clearance_mm": 3.0664755499184295,
+      "mass_sample_range_g": [
+        5.165119367361043,
+        92.8580064118195
+      ],
+      "source_reward": "original",
+      "physics_rollouts": 0,
+      "ppo_updates": 0
+    },
+    "terminal": {
+      "root": "/data4/py/broom_size_profile_5to10_20261126/broom_terminal_5to10",
+      "train_dry_passed": true,
+      "source_profile": "024b17a4817dc3d98453bfb6882bd2c7a54cfd9f9e5cd35ee68c1507d35c4518"
+    }
+  }
+}

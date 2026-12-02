@@ -1,0 +1,448 @@
+{
+  "absolute": {
+    "rows": [
+      {
+        "seed": 761101,
+        "lane": 0,
+        "handoff_step": 91,
+        "peak_arm_qvel_norm_after": 0.8813931941986084,
+        "rail_excursion_m": 0.026175569742918015,
+        "rail_speed_finite_difference_m_s": 0.028112679719924927,
+        "counted_home": false
+      },
+      {
+        "seed": 761101,
+        "lane": 1,
+        "handoff_step": 74,
+        "peak_arm_qvel_norm_after": 0.923765242099762,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 4,
+        "handoff_step": 83,
+        "peak_arm_qvel_norm_after": 0.9546091556549072,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 10,
+        "handoff_step": 80,
+        "peak_arm_qvel_norm_after": 0.9463700652122498,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 11,
+        "handoff_step": 80,
+        "peak_arm_qvel_norm_after": 0.9781460165977478,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 12,
+        "handoff_step": 77,
+        "peak_arm_qvel_norm_after": 0.9080694913864136,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 13,
+        "handoff_step": 75,
+        "peak_arm_qvel_norm_after": 0.8706021904945374,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 14,
+        "handoff_step": 75,
+        "peak_arm_qvel_norm_after": 0.8381760716438293,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 15,
+        "handoff_step": 92,
+        "peak_arm_qvel_norm_after": 0.9015809893608093,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 16,
+        "handoff_step": 86,
+        "peak_arm_qvel_norm_after": 0.8585792779922485,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 19,
+        "handoff_step": 98,
+        "peak_arm_qvel_norm_after": 0.8738855123519897,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 20,
+        "handoff_step": 101,
+        "peak_arm_qvel_norm_after": 0.9172372221946716,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 21,
+        "handoff_step": 82,
+        "peak_arm_qvel_norm_after": 1.005969762802124,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 25,
+        "handoff_step": 74,
+        "peak_arm_qvel_norm_after": 0.9160410165786743,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 26,
+        "handoff_step": 76,
+        "peak_arm_qvel_norm_after": 0.8918322920799255,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 27,
+        "handoff_step": 88,
+        "peak_arm_qvel_norm_after": 0.9111673831939697,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 30,
+        "handoff_step": 82,
+        "peak_arm_qvel_norm_after": 0.9901813268661499,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 31,
+        "handoff_step": 72,
+        "peak_arm_qvel_norm_after": 0.9113679528236389,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761102,
+        "lane": 3,
+        "handoff_step": 80,
+        "peak_arm_qvel_norm_after": 0.9132271409034729,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761102,
+        "lane": 11,
+        "handoff_step": 79,
+        "peak_arm_qvel_norm_after": 0.9229163527488708,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761102,
+        "lane": 19,
+        "handoff_step": 84,
+        "peak_arm_qvel_norm_after": 0.8810610175132751,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761102,
+        "lane": 20,
+        "handoff_step": 75,
+        "peak_arm_qvel_norm_after": 0.8867596983909607,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761102,
+        "lane": 24,
+        "handoff_step": 85,
+        "peak_arm_qvel_norm_after": 0.9738818407058716,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761102,
+        "lane": 28,
+        "handoff_step": 83,
+        "peak_arm_qvel_norm_after": 1.168325424194336,
+        "rail_excursion_m": 0.001222461462020874,
+        "rail_speed_finite_difference_m_s": 0.007424801588058472,
+        "counted_home": false
+      }
+    ],
+    "n": 24,
+    "over10mm": 1,
+    "worst_m": 0.026175569742918015
+  },
+  "current_delta": {
+    "rows": [
+      {
+        "seed": 761101,
+        "lane": 0,
+        "handoff_step": 91,
+        "peak_arm_qvel_norm_after": 0.8724513649940491,
+        "rail_excursion_m": 0.023941442370414734,
+        "rail_speed_finite_difference_m_s": 0.03489881753921509,
+        "counted_home": false
+      },
+      {
+        "seed": 761101,
+        "lane": 1,
+        "handoff_step": 74,
+        "peak_arm_qvel_norm_after": 0.9050295948982239,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 4,
+        "handoff_step": 83,
+        "peak_arm_qvel_norm_after": 0.9379115104675293,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 10,
+        "handoff_step": 80,
+        "peak_arm_qvel_norm_after": 0.9290935397148132,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 11,
+        "handoff_step": 80,
+        "peak_arm_qvel_norm_after": 0.9587625861167908,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 12,
+        "handoff_step": 77,
+        "peak_arm_qvel_norm_after": 0.8921604156494141,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 13,
+        "handoff_step": 75,
+        "peak_arm_qvel_norm_after": 0.8516301512718201,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 14,
+        "handoff_step": 75,
+        "peak_arm_qvel_norm_after": 0.8207749128341675,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 15,
+        "handoff_step": 92,
+        "peak_arm_qvel_norm_after": 0.8863351941108704,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 16,
+        "handoff_step": 86,
+        "peak_arm_qvel_norm_after": 0.8477663397789001,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 19,
+        "handoff_step": 98,
+        "peak_arm_qvel_norm_after": 0.8608832359313965,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 20,
+        "handoff_step": 101,
+        "peak_arm_qvel_norm_after": 0.9039037227630615,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 21,
+        "handoff_step": 82,
+        "peak_arm_qvel_norm_after": 0.9870628118515015,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 25,
+        "handoff_step": 74,
+        "peak_arm_qvel_norm_after": 0.8977903127670288,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 26,
+        "handoff_step": 76,
+        "peak_arm_qvel_norm_after": 0.8766526579856873,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 27,
+        "handoff_step": 88,
+        "peak_arm_qvel_norm_after": 0.899013340473175,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 30,
+        "handoff_step": 82,
+        "peak_arm_qvel_norm_after": 0.9702234864234924,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761101,
+        "lane": 31,
+        "handoff_step": 72,
+        "peak_arm_qvel_norm_after": 0.8947665691375732,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761102,
+        "lane": 3,
+        "handoff_step": 80,
+        "peak_arm_qvel_norm_after": 0.9013432264328003,
+        "rail_excursion_m": 0.010713815689086914,
+        "rail_speed_finite_difference_m_s": 0.06102472543716431,
+        "counted_home": false
+      },
+      {
+        "seed": 761102,
+        "lane": 11,
+        "handoff_step": 79,
+        "peak_arm_qvel_norm_after": 0.9065803289413452,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761102,
+        "lane": 19,
+        "handoff_step": 84,
+        "peak_arm_qvel_norm_after": 0.8642352819442749,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761102,
+        "lane": 20,
+        "handoff_step": 75,
+        "peak_arm_qvel_norm_after": 0.8688825368881226,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761102,
+        "lane": 24,
+        "handoff_step": 85,
+        "peak_arm_qvel_norm_after": 0.9554128050804138,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      },
+      {
+        "seed": 761102,
+        "lane": 28,
+        "handoff_step": 83,
+        "peak_arm_qvel_norm_after": 1.5629768371582031,
+        "rail_excursion_m": 0.0,
+        "rail_speed_finite_difference_m_s": 0.0,
+        "counted_home": true
+      }
+    ],
+    "n": 24,
+    "over10mm": 2,
+    "worst_m": 0.023941442370414734
+  }
+}

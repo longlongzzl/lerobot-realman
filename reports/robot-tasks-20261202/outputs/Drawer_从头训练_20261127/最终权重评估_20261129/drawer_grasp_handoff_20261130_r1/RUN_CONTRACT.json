@@ -1,0 +1,22 @@
+{
+  "training_cap_per_arm": 0,
+  "checkpoint": "/data-training/zz/claude_robot_rl/out/drawer_fresh_train_20261130_r2/runs/fresh_clean_drawer_714302/final_ckpt.pt",
+  "sha256": "49626c328a26f06035711ff0d475b72023a009270a559e0a81dc242ade157c7c",
+  "evaluation_steps": 18432,
+  "seeds": [
+    741913,
+    741950,
+    741951,
+    741952,
+    741953,
+    741954,
+    741955,
+    741956,
+    741957,
+    741958,
+    741959
+  ],
+  "motion_audit": false,
+  "handoff_controls": 32,
+  "grasp_probe": true
+}

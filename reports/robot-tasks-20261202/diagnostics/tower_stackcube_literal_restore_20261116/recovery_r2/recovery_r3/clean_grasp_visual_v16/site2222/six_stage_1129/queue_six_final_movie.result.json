@@ -1,0 +1,19 @@
+{
+  "id": "ac12b9ebd11e4aa99e4d2a6fadbbcdbd",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "id": "eval_tower_sixstage_ppo_final_movie_2222_20261201_r1",
+    "status": "queued",
+    "priority": 90,
+    "gpu": 1,
+    "episodes": 32
+  },
+  "host": "2222",
+  "started": "2026-12-01T14:33:32.704029+08:00",
+  "finished": "2026-12-01T14:33:36.477732+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

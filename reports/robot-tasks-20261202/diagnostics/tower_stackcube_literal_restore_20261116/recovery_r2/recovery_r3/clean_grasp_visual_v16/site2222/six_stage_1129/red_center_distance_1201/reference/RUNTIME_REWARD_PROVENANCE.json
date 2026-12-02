@@ -1,0 +1,9 @@
+{
+  "path": "/data4/py/codex_paper_pick_s3_2222_sol2535/pick/experiments/pickcube_fleet8_20261010/runtime/mani_skill/envs/tasks/tabletop/stack_cube.py",
+  "full_file_sha256": "ff76ae608f79ba3ea13334e61ccb72f291660f9461895c70e3c30f8390694440",
+  "extraction_result_sha256": "08e4d419cc1fe9127f28c69a16a759ea9a824c1798f32fa5ab787a8017b3ecd3",
+  "method_artifacts": {
+    "compute_dense_reward": "76f57f0b3470910409369fd567262cb7743844d0cc4f1e8705bac409e35701f0",
+    "compute_normalized_dense_reward": "9657567152d07c22bf12029507ad0acdd0921480bd580f79d15f3d3069bd52bd"
+  }
+}

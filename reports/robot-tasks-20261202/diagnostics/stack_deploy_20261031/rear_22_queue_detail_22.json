@@ -1,0 +1,44 @@
+{
+  "host": "22",
+  "started": "2026-11-30T16:07:12.582913+08:00",
+  "finished": "2026-11-30T16:07:13.213823+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "jobs": [
+      {
+        "id": "ours_tower_six_stage_contact_s1_22_20261130_r1",
+        "status": "running",
+        "gpu": 0,
+        "preferred_gpu": 0,
+        "start_time": 1796025031.9498558,
+        "max_runtime_seconds": 172800,
+        "hold_reason": null,
+        "priority": 90
+      },
+      {
+        "id": "ours_pick_episode_home_step_progress_22_20261130_r1",
+        "status": "running",
+        "gpu": 0,
+        "preferred_gpu": 0,
+        "start_time": 1796025213.6519306,
+        "max_runtime_seconds": 345600,
+        "hold_reason": null,
+        "priority": 86
+      },
+      {
+        "id": "eval_tower_sixstage_home_2441_baseline_fixed_22_20261130",
+        "status": "running",
+        "gpu": 1,
+        "preferred_gpu": 1,
+        "start_time": 1796025939.7037451,
+        "max_runtime_seconds": 3600,
+        "hold_reason": null,
+        "priority": 90
+      }
+    ],
+    "time": 1796026095.5310538,
+    "start": "def start(j,gpu,uuid,total,others):\n j['owner']='ops13'\n shared=[dict(lease=str(p),task=d.get('task'),budget_mib=budget(d)) for p,d in others]\n guard=int(j['peak_mib'])\n j['sps_protection']=[dict(lease=str(p),log=d.get('log'),baseline=sps(d.get('log')),baseline_round=round_count(d.get('log'))) for p,d in others if tier1(p,d)]\n lease=pathlib.Path(C['lease_root'])/('gpu%d_queue_%s'%(gpu,j['id']));lease.mkdir(parents=True,exist_ok=True)\n for key in ['exit_code','reason','finished','observed_peak_mib','qualification_checked','qualification_exit_code','adopt_worker_pid']:j.pop(key,None)\n j.update(status='starting',gpu=gpu,gpu_uuid=uuid,guard_mib=guard,lease=str(lease/'owner.json'),shared_with=shared,start_time=time.time())\n atomic(lease/'owner.json',dict(status='starting',task=j['id'],priority_tier=j.get('priority_tier_requested',3),peak_budget_mib=j['peak_mib'],gpu_index=gpu,gpu_uuid=uuid,expected_peak_mib=j['peak_mib'],guard_mib=guard,shared_with=shared,dispatcher_pid=os.getpid(),owner='ops13',started=time.time()))\n launch=R/(j['id']+'.launch.json');atomic(launch,j)\n with pathlib.Path(j['supervisor_log']).open('a') as f:\n  p=subprocess.Popen(['nohup',sys.executable,'-B','-u',str(R/'unified_dispatcher.py'),'--worker',str(launch)],cwd=j['workdir'],env=os.environ.copy(),stdin=subprocess.DEVNULL,stdout=f,stderr=subprocess.STDOUT,start_new_session=True)\n j.update(supervisor_pid=p.pid,status='running');emit('dispatched',id=j['id'],gpu=gpu,pid=p.pid,log=j['log'])\n",
+    "leases": "def active_leases(gpu,uuid):\n result=[]\n for root in C['lease_roots']:\n  for p in pathlib.Path(root).rglob('*.json'):\n   if p.name!='owner.json' and p.parent!=pathlib.Path(root):continue\n   if any(x.startswith(('released_','idle_')) for x in p.parts):continue\n   try:d=json.loads(p.read_text())\n   except Exception:continue\n   if not isinstance(d,dict):continue\n   if str(d.get('status','')).lower().startswith(('idle','released','finished','complete','paused','failed','stopped')):continue\n   match=d.get('gpu_uuid')==uuid or str(d.get('gpu_index',d.get('gpu','')))==str(gpu) or bool(re.match(r'gpu'+str(gpu)+r'[_\\.]',p.parent.name if p.name=='owner.json' else p.name))\n   if not match:continue\n   # An active record without trustworthy PID evidence remains reserved.\n   pids=[v for k,v in d.items() if 'pid' in k and isinstance(v,int)]\n   if pids and not any(live(v) for v in pids):continue\n   result.append((p,d))\n return result\n"
+  }
+}

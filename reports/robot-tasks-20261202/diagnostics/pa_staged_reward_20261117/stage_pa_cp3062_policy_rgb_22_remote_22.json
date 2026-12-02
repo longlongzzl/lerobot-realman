@@ -1,0 +1,17 @@
+{
+  "host": "22",
+  "started": "2026-11-26T18:20:30.838319+08:00",
+  "finished": "2026-11-26T18:20:33.556656+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "staged": true,
+    "root": "/home/lpy/claude_exp/pa_cp3062_policy_rgb_22_20261126_r1",
+    "pins": 50,
+    "checkpoint": {
+      "model_digest": "70c2e5c5bfd0f47f37af0a6d3d01e1aefe64024c0a883aee770feedf0a4bf768",
+      "checkpoint_iteration": 3062
+    },
+    "evaluation_only": true
+  }
+}

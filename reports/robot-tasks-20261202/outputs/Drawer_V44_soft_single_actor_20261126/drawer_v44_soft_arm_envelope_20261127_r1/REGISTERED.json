@@ -1,0 +1,35 @@
+{
+  "job": "drawer_v44_soft_arm_envelope_20261127_r1",
+  "preferred_gpu": 4,
+  "admissions": [
+    [
+      2,
+      false,
+      {
+        "reason": "shared needs budget+8GiB",
+        "free": 24651,
+        "budget": 17700
+      }
+    ],
+    [
+      4,
+      true,
+      {
+        "total": 81920,
+        "free": 26619,
+        "current_used": 55301,
+        "new_budget": 17700,
+        "peak_sum": 54478,
+        "existing": [
+          {
+            "lease": "/data-training/zz/claude_robot_rl/claude_gpu_leases/gpu4_queue_drawer_v44_soft_arm_motion_20261127_r1/owner.json",
+            "peak_mib": 5906
+          }
+        ],
+        "untracked": 48572
+      }
+    ]
+  ],
+  "serial_ready": true,
+  "at": 1795712363.0672286
+}

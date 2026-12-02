@@ -1,0 +1,90 @@
+{
+  "id": "a9e2bb8ee7e54003af7678b5867ce8ac",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "storage_ok": true,
+    "free_gb": 13709,
+    "gpus": [
+      [
+        1,
+        2,
+        0,
+        false,
+        "(False, {'reason': 'GPU1 reserved for <=1h short jobs; ops14c entries are long training'})"
+      ],
+      [
+        3,
+        8583,
+        36,
+        true,
+        "(True, {'total': 24576, 'free': 15671, 'current_used': 8905, 'new_budget': 10366, 'peak_sum': 8559, 'existing': [], 'untracked': 8559})"
+      ],
+      [
+        4,
+        10482,
+        27,
+        true,
+        "(True, {'total': 24576, 'free': 13772, 'current_used': 10804, 'new_budget': 10366, 'peak_sum': 10449, 'existing': [], 'untracked': 10449})"
+      ],
+      [
+        5,
+        8503,
+        0,
+        true,
+        "(True, {'total': 24576, 'free': 15751, 'current_used': 8825, 'new_budget': 10366, 'peak_sum': 8479, 'existing': [], 'untracked': 8479})"
+      ],
+      [
+        6,
+        8676,
+        67,
+        true,
+        "(True, {'total': 24576, 'free': 15578, 'current_used': 8998, 'new_budget': 10366, 'peak_sum': 8646, 'existing': [], 'untracked': 8646})"
+      ],
+      [
+        7,
+        10411,
+        28,
+        true,
+        "(True, {'total': 24576, 'free': 13842, 'current_used': 10734, 'new_budget': 10366, 'peak_sum': 10385, 'existing': [], 'untracked': 10385})"
+      ]
+    ],
+    "active": [
+      [
+        "hanger_v114_ours_s4_20261129_r1",
+        0
+      ],
+      [
+        "hanger_v114_squint_s4_20261129_r1",
+        7
+      ],
+      [
+        "hanger_v114_teacher_s4_20261129_r1",
+        5
+      ],
+      [
+        "hanger_v114_ours_s5_20261129_r1",
+        2
+      ],
+      [
+        "hanger_v114_squint_s5_20261129_r1",
+        4
+      ],
+      [
+        "hanger_v114_teacher_s5_20261129_r1",
+        3
+      ],
+      [
+        "broom_rear_control_510_20261129_r1_from_1118",
+        6
+      ]
+    ]
+  },
+  "host": "2222",
+  "started": "2026-11-30T16:46:11.146096+08:00",
+  "finished": "2026-11-30T16:46:12.774541+08:00",
+  "persistent_connection": true,
+  "new_connection_for_this_operation": false,
+  "transport": "SSH via ZZ",
+  "original_relay_host_label": "2222"
+}

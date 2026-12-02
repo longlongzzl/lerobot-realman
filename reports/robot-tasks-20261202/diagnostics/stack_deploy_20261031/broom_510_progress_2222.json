@@ -1,0 +1,126 @@
+{
+  "host": "2222",
+  "started": "2026-11-28T19:03:05.376293+08:00",
+  "finished": "2026-11-28T19:03:06.538146+08:00",
+  "rc": 0,
+  "stderr": "",
+  "data": {
+    "at": 1795863786.9382827,
+    "jobs": {
+      "original": {
+        "status": "completed",
+        "gpu": 6,
+        "preferred_gpu": 6,
+        "reason": null,
+        "worker_pid": 2329197,
+        "exit_code": 0,
+        "native_started": true,
+        "restored": 753,
+        "reward_check": true,
+        "detector": {
+          "passed": true,
+          "detector": "old",
+          "roi_updates_during_PPO": 0
+        },
+        "rounds": 1221,
+        "iteration": 1974,
+        "new_steps": 10002432,
+        "adam_updates": 147802,
+        "recent_updates": [
+          [
+            1973,
+            128
+          ],
+          [
+            1974,
+            128
+          ]
+        ],
+        "issued": 1221,
+        "scenes": 10952,
+        "guard": {
+          "exit_code": 0,
+          "child_exit_code": 0,
+          "reason": null,
+          "guard_error": null,
+          "cleanup_error": null,
+          "cleanup": {
+            "owned_pgid": 2329199,
+            "leader_waited": true,
+            "signals": [],
+            "all_descendants_exit_not_inferred_from_leader_only": true
+          },
+          "started": 1795687686.2997828,
+          "finished": 1795826531.15706,
+          "automatic_retry": false,
+          "resource_or_monitoring_errors_not_ignored": true
+        },
+        "first_train_batch": {
+          "manifest": "build_00000_n128_scene.json",
+          "count": 128,
+          "min_cm": 5.064307199412856,
+          "max_cm": 9.996251858587444
+        },
+        "log": "N_EVAL ORIGINAL_REWARD 1974 970004 0\n[sweep] build scene\n[sweep] base table built\n[sweep] desk built\n[sweep] pan built\n[sweep] broom built\n[sweep] paper built\n[sweep] scene complete\n[sweep] lighting\nABLATION_EVAL ORIGINAL_REWARD 1974 970005 0\n[sweep] build scene\n[sweep] base table built\n[sweep] desk built\n[sweep] pan built\n[sweep] broom built\n[sweep] paper built\n[sweep] scene complete\n[sweep] lighting\nABLATION_EVAL ORIGINAL_REWARD 1974 970006 0\n[sweep] build scene\n[sweep] base table built\n[sweep] desk built\n[sweep] pan built\n[sweep] broom built\n[sweep] paper built\n[sweep] scene complete\n[sweep] lighting\nABLATION_EVAL ORIGINAL_REWARD 1974 970007 0\nRESUME15_SAVED {\"path\": \"/data4/py/broom_size_profile_5to10_20261126/broom_original_5to10/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1974.pt\", \"model\": \"/data4/py/broom_size_profile_5to10_20261126/broom_original_5to10/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1974_model.pt\", \"completed_iteration\": 1974, \"sha256\": \"445cb76801479ee0a43929c77110c0adee5c3e4dcc0b394227cc6a8994bbd63d\", \"model_sha256\": \"2e78ed459857d9fc53d34759f9c5bd7731724c53cc81dcfbf5813437a7053828\", \"adam_states\": 40, \"roi_adam_states\": 18, \"rng\": [\"torch\", \"cuda\", \"numpy\", \"python\"]}\nmodel saved to runs/broom_s2_paper_dr_ft_1023/final_ckpt.pt\nSWEEP_TRAINING_COMPLETE\n",
+        "supervisor": ""
+      },
+      "terminal": {
+        "status": "completed",
+        "gpu": 7,
+        "preferred_gpu": 7,
+        "reason": null,
+        "worker_pid": 2377946,
+        "exit_code": 0,
+        "native_started": true,
+        "restored": 753,
+        "reward_check": true,
+        "detector": {
+          "passed": true,
+          "detector": "old",
+          "roi_updates_during_PPO": 0
+        },
+        "rounds": 1221,
+        "iteration": 1974,
+        "new_steps": 10002432,
+        "adam_updates": 116906,
+        "recent_updates": [
+          [
+            1973,
+            128
+          ],
+          [
+            1974,
+            128
+          ]
+        ],
+        "issued": 1221,
+        "scenes": 10952,
+        "guard": {
+          "exit_code": 0,
+          "child_exit_code": 0,
+          "reason": null,
+          "guard_error": null,
+          "cleanup_error": null,
+          "cleanup": {
+            "owned_pgid": 2377947,
+            "leader_waited": true,
+            "signals": [],
+            "all_descendants_exit_not_inferred_from_leader_only": true
+          },
+          "started": 1795688025.306867,
+          "finished": 1795819148.7061572,
+          "automatic_retry": false,
+          "resource_or_monitoring_errors_not_ignored": true
+        },
+        "first_train_batch": {
+          "manifest": "build_00000_n128_scene.json",
+          "count": 128,
+          "min_cm": 5.064307199412856,
+          "max_cm": 9.996251858587444
+        },
+        "log": "N_EVAL ORIGINAL_REWARD 1974 970004 1\n[sweep] build scene\n[sweep] base table built\n[sweep] desk built\n[sweep] pan built\n[sweep] broom built\n[sweep] paper built\n[sweep] scene complete\n[sweep] lighting\nABLATION_EVAL ORIGINAL_REWARD 1974 970005 3\n[sweep] build scene\n[sweep] base table built\n[sweep] desk built\n[sweep] pan built\n[sweep] broom built\n[sweep] paper built\n[sweep] scene complete\n[sweep] lighting\nABLATION_EVAL ORIGINAL_REWARD 1974 970006 1\n[sweep] build scene\n[sweep] base table built\n[sweep] desk built\n[sweep] pan built\n[sweep] broom built\n[sweep] paper built\n[sweep] scene complete\n[sweep] lighting\nABLATION_EVAL ORIGINAL_REWARD 1974 970007 4\nRESUME15_SAVED {\"path\": \"/data4/py/broom_size_profile_5to10_20261126/broom_terminal_5to10/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1974.pt\", \"model\": \"/data4/py/broom_size_profile_5to10_20261126/broom_terminal_5to10/runtime/runs/broom_s2_paper_dr_ft_1023/resume_1974_model.pt\", \"completed_iteration\": 1974, \"sha256\": \"ae7ebdf0d01569250d1fb8b4c181bdad77fa0ce8c8d58bf7866ebae1eb972520\", \"model_sha256\": \"0bccbdba3607131057ae9f81396f5fc9b0b4d829f301e2725df2c98f385eea27\", \"adam_states\": 40, \"roi_adam_states\": 18, \"rng\": [\"torch\", \"cuda\", \"numpy\", \"python\"]}\nmodel saved to runs/broom_s2_paper_dr_ft_1023/final_ckpt.pt\nSWEEP_TRAINING_COMPLETE\n",
+        "supervisor": ""
+      }
+    }
+  }
+}

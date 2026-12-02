@@ -1,0 +1,97 @@
+{
+  "status": "completed",
+  "gpu": 2,
+  "started": true,
+  "rounds": 80,
+  "collected_at": 1795680204.6199982,
+  "completed": true,
+  "before": {
+    "seed": 1,
+    "lanes": 32,
+    "initial_distance_median": 0.13415366411209106,
+    "closest_clean_distance_median": 0.12830540537834167,
+    "within_8cm": 1,
+    "within_4cm": 0,
+    "within_25mm": 0,
+    "legal_grasp": 0,
+    "stable_grasp": 0,
+    "clean_pull_60mm": 0,
+    "final_home": 0,
+    "forbidden": 0,
+    "checkpoint_sha256": "d48d8af7948a06a40977d00d24b7f19d96923e46d1aa6f25f4d30f26d7369725",
+    "video_lanes": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "after": {
+    "seed": 1,
+    "lanes": 32,
+    "initial_distance_median": 0.13415366411209106,
+    "closest_clean_distance_median": 0.12636752426624298,
+    "within_8cm": 2,
+    "within_4cm": 0,
+    "within_25mm": 0,
+    "legal_grasp": 0,
+    "stable_grasp": 0,
+    "clean_pull_60mm": 0,
+    "final_home": 0,
+    "forbidden": 0,
+    "checkpoint_sha256": "26a845a2eefeec9caca436ec3155c13ce8d05e05a3a1ee3ec0bbec769357a552",
+    "video_lanes": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "updates": 300,
+  "median_updates": 3.0,
+  "last_kl": 0.061184462159872055,
+  "metrics": {
+    "0": {
+      "actual_grasp_episodes": 0,
+      "actual_HOME_episodes": 0,
+      "stable_legal_grasp_episodes": 0
+    },
+    "1": {
+      "actual_grasp_episodes": 0,
+      "actual_HOME_episodes": 0,
+      "stable_legal_grasp_episodes": 0
+    },
+    "2": {
+      "actual_grasp_episodes": 0,
+      "actual_HOME_episodes": 0,
+      "stable_legal_grasp_episodes": 0
+    },
+    "3": {
+      "actual_grasp_episodes": 259,
+      "actual_HOME_episodes": 0,
+      "stable_legal_grasp_episodes": 259
+    },
+    "4": {
+      "actual_grasp_episodes": 0,
+      "actual_HOME_episodes": 0,
+      "stable_legal_grasp_episodes": 0
+    }
+  },
+  "result": {
+    "status": "completed",
+    "worker_pid": 380013,
+    "exit_code": 0,
+    "reason": null,
+    "observed_peak_mib": 13858,
+    "finished": 1795620412.4295952
+  },
+  "log": "670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 23000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 24000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 25000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 26000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 27000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 28000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 29000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 30000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 31000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 32000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 33000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 34000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 35000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 36000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 37000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 38000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 39000/40670 \u5f20\u56fe\u7247...\n  \u5df2\u52a0\u8f7d 40000/40670 \u5f20\u56fe\u7247...\n\u2713 \u80cc\u666f\u56fe\u7247\u52a0\u8f7d\u5b8c\u6210\n\u2713 \u5df2\u52a0\u8f7d 40670 \u4e2a\u80cc\u666f\u56fe\u7247\uff08CPU\u5185\u5b58\uff0c128x128\uff0c\u7ea6 1906.4MB\uff09\n/data-training/zz/claude_robot_rl/code/doorclose_zero_retrain_20261111_2310_r2/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nMultiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.\n/data-training/zz/claude_robot_rl/code/doorclose_zero_retrain_20261111_2310_r2/vendor/mani_skill/envs/tasks/digital_twins/base_env.py:1180: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  with torch.no_grad(), torch.cuda.amp.autocast(dtype=torch.float16):\nafter {\"seed\": 1, \"lanes\": 32, \"initial_distance_median\": 0.13415366411209106, \"closest_clean_distance_median\": 0.12636752426624298, \"within_8cm\": 2, \"within_4cm\": 0, \"within_25mm\": 0, \"legal_grasp\": 0, \"stable_grasp\": 0, \"clean_pull_60mm\": 0, \"final_home\": 0, \"forbidden\": 0, \"checkpoint_sha256\": \"26a845a2eefeec9caca436ec3155c13ce8d05e05a3a1ee3ec0bbec769357a552\", \"video_lanes\": [0, 1, 2, 3]}\nPAYLOAD_COMPLETED_SAFE_EXIT /data-training/zz/claude_robot_rl/out/drawer_p26_natural_grasp_20261125_r5/matched_eval.py\n",
+  "artifacts": {
+    "before.mp4": "8d8862f60c85a4868086c5271cdadc76d43f3efeb255780f57bcb639eb566dc5",
+    "before_trace.npz": "3e123e79c7de6849855041ce490d6ce3a4c8d7c8108e36a8631adc3b94c332aa",
+    "before_natural.json": "331e207accba41a2ebb0aa365b9e576f1c171ec3891eecf36fa1f0010d935939",
+    "after.mp4": "845ff5e3170f0cdfac698435bb8fb5e8bd3f4aa279290ff0dd973a3e2726a30a",
+    "after_trace.npz": "32a959e211731bd1b7de42ac8685a38e551bd88db41f2628194947950100d294",
+    "after_natural.json": "880e088fa47201a4f5e5fe71fca229f4645baaf653659265bb3598ae47b170d1"
+  }
+}
